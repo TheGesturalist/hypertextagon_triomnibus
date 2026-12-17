@@ -12,4 +12,5 @@ tags:
 
 ## Books
 
+- [[books/682-writing-and-difference|Writing and Difference]]
 - [[books/772-impressions-of-africa|Impressions of Africa]]

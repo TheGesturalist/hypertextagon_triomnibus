@@ -11,6 +11,7 @@ tags:
 - [[shadows/2026-11-16-shadow-gerard-genette-day-1-the-most-irritating-pa|Shadow — Gérard Genette, day 1: The Most Irritating Palimpsest]] (2026-11-16)
 - [[shadows/2026-11-19-shadow-gerard-genette-day-4-the-right-to-be-unfait|Shadow — Gérard Genette, day 4: The Right to Be Unfaithful]] (2026-11-19)
 - [[shadows/2026-11-20-shadow-gerard-genette-day-5-gerard-ginette|Shadow — Gérard Genette, day 5: Gerard Ginette]] (2026-11-20)
+- [[shadows/2026-11-24-shadow-jacques-derrida-day-1-a-preface-bigger-than|Shadow — Jacques Derrida, day 1: A Preface Bigger Than the Book]] (2026-11-24)
 
 ## Books
 

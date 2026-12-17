@@ -11,3 +11,4 @@ tags:
 ## Books
 
 - [[books/868-selected-prose-of-heinrich-von-kleist-on-the-theat|Selected Prose of Heinrich von Kleist ('On the Theater of Marionettes')]]
+- [[books/10201-consciousness-and-the-novel|Consciousness and the Novel]]

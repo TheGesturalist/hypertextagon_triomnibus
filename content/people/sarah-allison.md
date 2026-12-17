@@ -1,0 +1,10 @@
+---
+title: "Sarah Allison"
+tags:
+  - person
+  - role/author
+---
+
+## As author
+
+- [[books/5417-quantitative-formalism-an-experiment-literary-lab|Quantitative Formalism: an Experiment (Literary Lab Pamphlet 1)]] — in [[sets/a-work-on-trial/2026-12-13-trial-moretti-graphs-maps-trees-day-5-the-verdict|Trial — Moretti, Graphs, Maps, Trees, day 5: The Verdict]]

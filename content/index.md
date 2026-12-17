@@ -4,7 +4,7 @@ title: "The Hypertext Triomnibus"
 
 *Scribrarium — Daily Resurfacings from a Thirteen-Thousand-Volume Library.*
 
-60 days and 182 distinct books resurfaced from one private library and read from their own files for what passes between them. Volume 1 (*Triads*) reads three books at a time across shared forms, motifs, genealogies, and conflicts; Volume 2 (*An Author and Their Shadow*) tracks a single writer per week across the library's full-text index.
+84 days and 293 distinct books resurfaced from one private library and read from their own files for what passes between them. Volume 1 (*Triads*) reads three books at a time across shared forms, motifs, genealogies, and conflicts; Volume 2 (*An Author and Their Shadow*) tracks a single writer per week across the library's full-text index.
 
 ## Ways in
 
@@ -21,14 +21,17 @@ title: "The Hypertext Triomnibus"
 - **Week 2:** [[shadows/weeks/susan-sontag|Shadow — Susan Sontag]] (*Idea* · 0 library mentions)
 - **Week 3:** [[shadows/weeks/pier-paolo-pasolini|Shadow — Pier Paolo Pasolini]] (*Idea* · 0 library mentions)
 - **Week 4:** [[shadows/weeks/peter-carey|Shadow — Peter Carey]] (*Idea* · 0 library mentions)
-- **Week 5:** [[shadows/weeks/jacques-derrida|Shadow — Jacques Derrida]] (*Idea* · 0 library mentions)
-- **Week 6:** [[shadows/weeks/stefan-zweig|Shadow — Stefan Zweig]] (*Idea* · 0 library mentions)
-- **Week 7:** [[shadows/weeks/black-mountain-poets|Shadow — Black Mountain Poets]] (*Idea* · 0 library mentions)
-- **Week 8:** [[shadows/weeks/new-york-school-poets|Shadow — New York School Poets]] (*Idea* · 0 library mentions)
-- **Week 9:** [[shadows/weeks/elias-canetti|Shadow — Elias Canetti]] (*Complete* · 343 library mentions)
-- **Week 10:** [[shadows/weeks/kathy-acker|Shadow — Kathy Acker]] (*Complete* · 265 library mentions)
-- **Week 11:** [[shadows/weeks/machado-de-assis|Shadow — Machado de Assis]] (*Complete* · 152 library mentions)
-- **Week 12:** [[shadows/weeks/gerard-genette|Shadow — Gérard Genette]] (*Complete* · 753 library mentions)
+- **Week 5:** [[shadows/weeks/stefan-zweig|Shadow — Stefan Zweig]] (*Idea* · 0 library mentions)
+- **Week 6:** [[shadows/weeks/black-mountain-poets|Shadow — Black Mountain Poets]] (*Idea* · 0 library mentions)
+- **Week 7:** [[shadows/weeks/new-york-school-poets|Shadow — New York School Poets]] (*Idea* · 0 library mentions)
+- **Week 8:** [[shadows/weeks/elias-canetti|Shadow — Elias Canetti]] (*Complete* · 343 library mentions)
+- **Week 9:** [[shadows/weeks/kathy-acker|Shadow — Kathy Acker]] (*Complete* · 265 library mentions)
+- **Week 10:** [[shadows/weeks/machado-de-assis|Shadow — Machado de Assis]] (*Complete* · 152 library mentions)
+- **Week 11:** [[shadows/weeks/gerard-genette|Shadow — Gérard Genette]] (*Complete* · 753 library mentions)
+- **Week 12:** [[shadows/weeks/jacques-derrida|Shadow — Jacques Derrida]] (*Complete* · 822 library mentions)
+- **Week 13:** [[shadows/weeks/auerbach-mimesis|Shadow — Auerbach, Mimesis]] (*Complete* · 509 library mentions)
+- **Week 14:** [[shadows/weeks/moretti-graphs-maps-trees|Shadow — Moretti, Graphs, Maps, Trees]] (*Complete* · 407 library mentions)
+- **Week 15:** [[shadows/weeks/bakhtin-the-dialogic-imagination|Shadow — Bakhtin, The Dialogic Imagination]] (*In progress* · 247 library mentions)
 
 1. 2026-10-26 — [[shadows/2026-10-26-shadow-elias-canetti-day-1-the-only-man|Shadow — Elias Canetti, day 1: The Only Man]]
 2. 2026-10-27 — [[shadows/2026-10-27-shadow-elias-canetti-day-2-the-quotation-survives|Shadow — Elias Canetti, day 2: The Quotation Survives]]
@@ -58,6 +61,33 @@ title: "The Hypertext Triomnibus"
 26. 2026-11-20 — [[shadows/2026-11-20-shadow-gerard-genette-day-5-gerard-ginette|Shadow — Gérard Genette, day 5: Gerard Ginette]]
 27. 2026-11-21 — [[shadows/2026-11-21-shadow-gerard-genette-day-6-people-off-to-the-side|Shadow — Gérard Genette, day 6: People Off to the Side]]
 28. 2026-11-22 — [[shadows/2026-11-22-shadow-gerard-genette-day-7-the-old-analogy|Shadow — Gérard Genette, day 7: The Old Analogy]]
+29. 2026-11-24 — [[shadows/2026-11-24-shadow-jacques-derrida-day-1-a-preface-bigger-than|Shadow — Jacques Derrida, day 1: A Preface Bigger Than the Book]]
+30. 2026-11-25 — [[shadows/2026-11-25-shadow-jacques-derrida-day-2-the-last-word-changes|Shadow — Jacques Derrida, day 2: The Last Word Changes]]
+31. 2026-11-26 — [[shadows/2026-11-26-shadow-jacques-derrida-day-3-nothing-beyond-the-te|Shadow — Jacques Derrida, day 3: Nothing Beyond the Text]]
+32. 2026-11-27 — [[shadows/2026-11-27-shadow-jacques-derrida-day-4-the-translator-s-name|Shadow — Jacques Derrida, day 4: The Translator's Name]]
+33. 2026-11-28 — [[shadows/2026-11-28-shadow-jacques-derrida-day-5-a-man-who-sits-down-t|Shadow — Jacques Derrida, day 5: A Man Who Sits Down to Breakfast]]
+34. 2026-11-29 — [[shadows/2026-11-29-shadow-jacques-derrida-day-6-the-quoter-quoted-bac|Shadow — Jacques Derrida, day 6: The Quoter Quoted Back]]
+35. 2026-11-30 — [[shadows/2026-11-30-shadow-jacques-derrida-day-7-the-page-that-isn-t-t|Shadow — Jacques Derrida, day 7: The Page That Isn't There]]
+
+## Additional Reading Series
+
+1. 2026-12-01 — [[sets/a-work-on-trial/2026-12-01-trial-auerbach-mimesis-day-1-the-case-for-the-book|Trial — Auerbach, Mimesis, day 1: The Case for the Book]] (*A work on trial*)
+2. 2026-12-02 — [[sets/a-work-on-trial/2026-12-02-trial-auerbach-mimesis-day-2-the-gloss-in-the-brac|Trial — Auerbach, Mimesis, day 2: The Gloss in the Brackets]] (*A work on trial*)
+3. 2026-12-03 — [[sets/a-work-on-trial/2026-12-03-trial-auerbach-mimesis-day-3-no-serious-man-will-s|Trial — Auerbach, Mimesis, day 3: No Serious Man Will Smile]] (*A work on trial*)
+4. 2026-12-04 — [[sets/a-work-on-trial/2026-12-04-trial-auerbach-mimesis-day-4-the-social-something|Trial — Auerbach, Mimesis, day 4: The Social Something]] (*A work on trial*)
+5. 2026-12-05 — [[sets/a-work-on-trial/2026-12-05-trial-auerbach-mimesis-day-5-the-cock-does-not-cro|Trial — Auerbach, Mimesis, day 5: The Cock Does Not Crow]] (*A work on trial*)
+6. 2026-12-06 — [[sets/a-work-on-trial/2026-12-06-trial-auerbach-mimesis-day-6-an-unreservedly-serio|Trial — Auerbach, Mimesis, day 6: An Unreservedly Serious Turn]] (*A work on trial*)
+7. 2026-12-07 — [[sets/a-work-on-trial/2026-12-07-trial-auerbach-mimesis-day-7-the-rival-who-agrees|Trial — Auerbach, Mimesis, day 7: The Rival Who Agrees]] (*A work on trial*)
+8. 2026-12-08 — [[sets/a-work-on-trial/2026-12-08-trial-auerbach-mimesis-day-8-the-verdict|Trial — Auerbach, Mimesis, day 8: The Verdict]] (*A work on trial*)
+9. 2026-12-09 — [[sets/a-work-on-trial/2026-12-09-trial-moretti-graphs-maps-trees-day-1-the-case-for|Trial — Moretti, Graphs, Maps, Trees, day 1: The Case for the Book]] (*A work on trial*)
+10. 2026-12-10 — [[sets/a-work-on-trial/2026-12-10-trial-moretti-graphs-maps-trees-day-2-the-footnote|Trial — Moretti, Graphs, Maps, Trees, day 2: The Footnotes Answer Back]] (*A work on trial*)
+11. 2026-12-11 — [[sets/a-work-on-trial/2026-12-11-trial-moretti-graphs-maps-trees-day-3-the-salt-in|Trial — Moretti, Graphs, Maps, Trees, day 3: The Salt in the Sugar-Basin]] (*A work on trial*)
+12. 2026-12-12 — [[sets/a-work-on-trial/2026-12-12-trial-moretti-graphs-maps-trees-day-4-readers-who|Trial — Moretti, Graphs, Maps, Trees, day 4: Readers Who Answer Back]] (*A work on trial*)
+13. 2026-12-13 — [[sets/a-work-on-trial/2026-12-13-trial-moretti-graphs-maps-trees-day-5-the-verdict|Trial — Moretti, Graphs, Maps, Trees, day 5: The Verdict]] (*A work on trial*)
+14. 2026-12-14 — [[sets/a-work-on-trial/2026-12-14-trial-bakhtin-the-dialogic-imagination-day-1-the-c|Trial — Bakhtin, The Dialogic Imagination, day 1: The Case for the Book]] (*A work on trial*)
+15. 2026-12-15 — [[sets/a-work-on-trial/2026-12-15-trial-bakhtin-the-dialogic-imagination-day-2-the-w|Trial — Bakhtin, The Dialogic Imagination, day 2: The Widow's Maid Quotes Virgil]] (*A work on trial*)
+16. 2026-12-16 — [[sets/a-work-on-trial/2026-12-16-trial-bakhtin-the-dialogic-imagination-day-3-the-b|Trial — Bakhtin, The Dialogic Imagination, day 3: The Barman Has No Quotation Marks]] (*A work on trial*)
+17. 2026-12-17 — [[sets/a-work-on-trial/2026-12-17-trial-bakhtin-the-dialogic-imagination-day-4-again|Trial — Bakhtin, The Dialogic Imagination, day 4: Again I Will Be Needed]] (*A work on trial*)
 
 ## Volume 1: The Triads
 

@@ -137,7 +137,7 @@ Most entries are illness, travel, walking, or the edge of sleep. None is a cave.
 
 ## 3. On Hashish — Walter Benjamin (written 1927–34; first collected 1972)
 
-PDF · Calibre ID 12603 · ed. and trans. Howard Eiland (Belknap/Harvard, 2006), intro. Mar-cus Boon. Scan with an OCR layer; italic passages in the protocols have some fused words. Locations are printed pages with PDF pages. → [[books/12603-on-hashish|book page]]
+PDF · Calibre ID 12603 · ed. and trans. Howard Eiland (Belknap/Harvard, 2006), intro. Marcus Boon. Scan with an OCR layer; italic passages in the protocols have some fused words. Locations are printed pages with PDF pages. → [[books/12603-on-hashish|book page]]
 
 **Selection logic.** The counter-voice. Benjamin keeps the posture (lying down, waiting, someone recording) and the word *illumination*, and argues that its source is profane. He also leaves the best evidence for the observation problem: a protocol with a hole in it.
 

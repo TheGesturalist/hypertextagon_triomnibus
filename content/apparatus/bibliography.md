@@ -4,7 +4,7 @@ tags:
   - apparatus
 ---
 
-All 182 distinct books resurfaced across 60 daily readings, alphabetical by first credited name. Calibre IDs refer to the Scribrarium catalogue.
+All 293 distinct books resurfaced across 84 daily readings, alphabetical by first credited name. Calibre IDs refer to the Scribrarium catalogue.
 
 - [[people/kathy-acker|Kathy Acker]]. *[[books/10951-blood-and-guts-in-high-school|Blood and Guts in High School]]*. 1978/1984 (Penguin Classics EPUB 2017). Calibre ID 10951.
 - [[people/kathy-acker|Kathy Acker]]. *[[books/1178-great-expectations|Great Expectations]]*. 1982 (Penguin Modern Classics EPUB 2018). Calibre ID 1178.
@@ -14,9 +14,12 @@ All 182 distinct books resurfaced across 60 daily readings, alphabetical by firs
 - [[people/james-agee|James Agee]], [[people/walker-evans|Walker Evans]] (contributor). *[[books/889-cotton-tenants-three-families|Cotton Tenants: Three Families]]*. 1936 (written); 2013 (first published). Calibre ID 889.
 - [[people/cesar-aira|César Aira]], [[people/chris-andrews|Chris Andrews]] (translator), [[people/roberto-bolano|Roberto Bolaño]] (contributor). *[[books/8201-an-episode-in-the-life-of-a-landscape-painter|An Episode in the Life of a Landscape Painter]]*. 2000 (Un episodio en la vida del pintor viajero); Eng. 2006. Calibre ID 8201.
 - [[people/miguel-molina-alarcon|Miguel Molina Alarcón]] (editor), [[people/arseny-avraamov|Arseny Avraamov]]. *[[books/10984-baku-symphony-of-sirens-sound-experiments-in-the-s|Baku: Symphony of Sirens. Sound Experiments in the Soviet Avant-Garde]]*. 1922 (event); 2008 (ReR booklet). Calibre ID 10984.
+- [[people/maureen-alden|Maureen Alden]]. *[[books/15230-para-narratives-in-the-odyssey-stories-in-the-fram|Para-Narratives in the Odyssey: Stories in the Frame]]*. 2017. Calibre ID 15230.
 - [[people/philip-s-alexander|Philip S. Alexander]] (editor), [[people/armin-lange|Armin Lange]] (editor), [[people/renate-j-pillinger|Renate J. Pillinger]] (editor). *[[books/6896-in-the-second-degree-paratextual-literature-in-anc|In the Second Degree: Paratextual Literature in Ancient Near Eastern and Ancient Mediterranean Culture and Its Reflections in Medieval Literature]]*. 2010. Calibre ID 6896.
 - [[people/graham-allen|Graham Allen]]. *[[books/3806-intertextuality|Intertextuality]]*. 2000. Calibre ID 3806.
+- [[people/sarah-allison|Sarah Allison]], [[people/ryan-heuser|Ryan Heuser]], [[people/matthew-jockers|Matthew Jockers]], [[people/franco-moretti|Franco Moretti]], [[people/michael-witmore|Michael Witmore]]. *[[books/5417-quantitative-formalism-an-experiment-literary-lab|Quantitative Formalism: an Experiment (Literary Lab Pamphlet 1)]]*. 2011. Calibre ID 5417.
 - [[people/joao-guimaraes-rosa-foreword-by-jorge-amado|João Guimarães Rosa; foreword by Jorge Amado]]. *[[books/13307-the-devil-to-pay-in-the-backlands|The Devil to Pay in the Backlands]]*. 1963. Calibre ID 13307.
+- [[people/sherwood-anderson|Sherwood Anderson]]. *[[books/3604-collected-stories-winesburg-ohio-the-triumph-of-th|Collected Stories: Winesburg, Ohio / the Triumph of the Egg / Horses and Men / Death in the Woods / Uncollected Stories]]*. 2012. Calibre ID 3604.
 - [[people/chris-andrews|Chris Andrews]]. *[[books/10153-how-to-do-things-with-forms-the-oulipo-and-its-inv|How to Do Things With Forms: The Oulipo and Its Inventions]]*. 2022. Calibre ID 10153.
 - [[people/anonymous|Anonymous]], [[people/michael-j-curley|Michael J. Curley]] (translator). *[[books/4597-physiologus-a-medieval-book-of-nature-lore|Physiologus: A Medieval Book of Nature Lore]]*. c. 2nd c. AD (Greek); trans. 1979. Calibre ID 4597.
 - [[people/louis-armand|Louis Armand]]. *[[books/14221-clair-obscur|Clair Obscur]]*. 2011 (Equus, Prague). Calibre ID 14221.
@@ -26,24 +29,42 @@ All 182 distinct books resurfaced across 60 daily readings, alphabetical by firs
 - [[people/joaquim-maria-machado-de-assis|Joaquim Maria Machado de Assis]], [[people/william-l-grossman|William L. Grossman]] (translator). *[[books/1138-the-alienist|The Alienist]]*. 1882. Calibre ID 1138.
 - [[people/machado-de-assis|Machado de Assis]], [[people/margaret-jull-costa|Margaret Jull Costa]] (translator), [[people/robin-patterson|Robin Patterson]] (translator). *[[books/2483-the-collected-stories-of-machado-de-assis|The Collected Stories of Machado de Assis]]*. 2018. Calibre ID 2483.
 - [[people/machado-de-assis|Machado de Assis]], [[people/william-l-grossman|William L. Grossman]] (translator), [[people/helen-caldwell|Helen Caldwell]] (translator). *[[books/4753-the-psychiatrist-other-stories|The Psychiatrist & Other Stories]]*. 1963. Calibre ID 4753.
+- [[people/erich-auerbach|Erich Auerbach]]. *[[books/467-mimesis-the-representation-of-reality-in-western-l|Mimesis: The Representation of Reality in Western Literature]]*. 1946 (tr. Trask 1953; ed. 2003). Calibre ID 467.
+- [[people/mikhail-bakhtin|Mikhail Bakhtin]]. *[[books/891-problems-of-dostoevsky-s-poetics|Problems of Dostoevsky's Poetics]]*. 1984 (tr. Caryl Emerson). Calibre ID 891.
+- [[people/mikhail-bakhtin|Mikhail Bakhtin]], [[people/helene-iswolsky|Hélène Iswolsky]] (translator). *[[books/1248-rabelais-and-his-world|Rabelais and His World]]*. 1965. Calibre ID 1248.
+- [[people/mikhail-bakhtin|Mikhail Bakhtin]], [[people/michael-holquist|Michael Holquist]] (editor). *[[books/2316-the-dialogic-imagination-four-essays|The Dialogic Imagination: Four Essays]]*. 1981. Calibre ID 2316.
 - [[people/mieke-bal|Mieke Bal]]. *[[books/9197-narratology-introduction-to-the-theory-of-narrativ|Narratology: Introduction to the Theory of Narrative]]*. 2017 (4th ed., University of Toronto Press; catalogue date 1978 is wrong). Calibre ID 9197.
+- [[people/ann-banfield|Ann Banfield]]. *[[books/6646-unspeakable-sentences-narration-and-representation|Unspeakable Sentences: Narration and Representation in the Language of Fiction]]*. 1982. Calibre ID 6646.
+- [[people/peter-i-barta|Peter I. Barta]], [[people/others-eds-chapter-by-daniel-b-mcglathery|others (eds.); chapter by Daniel B. McGlathery]]. *[[books/7223-carnivalizing-difference-bakhtin-and-the-other|Carnivalizing Difference: Bakhtin and the Other]]*. 2001. Calibre ID 7223.
 - [[people/roland-barthes|Roland Barthes]], [[people/nathalie-leger|Nathalie Léger]] (editor), [[people/richard-howard|Richard Howard]] (translator). *[[books/182-mourning-diary|Mourning Diary]]*. 1977-79 (written); 2009 (Journal de deuil). Calibre ID 182.
 - [[people/georges-bataille|Georges Bataille]], [[people/marina-galletti|Marina Galletti]] (editor), [[people/alastair-brotchie|Alastair Brotchie]] (editor), [[people/natasha-lehrer|Natasha Lehrer]] (translator), [[people/john-harman|John Harman]] (translator), [[people/meyer-barash|Meyer Barash]] (translator). *[[books/7729-the-sacred-conspiracy-the-internal-papers-of-the-s|The Sacred Conspiracy: The Internal Papers of the Secret Society of Acéphale and Lectures to the College of Sociology]]*. 1936–1939 (papers); 2017/2018 (Atlas Press edition). Calibre ID 7729.
+- [[people/kathryn-batchelor|Kathryn Batchelor]]. *[[books/13010-derrida-translating-reconceptualising-literary-and|Derrida Translating: Reconceptualising Literary and Philosophical Translation]]*. 2026. Calibre ID 13010.
 - [[people/kathryn-batchelor|Kathryn Batchelor]]. *[[books/7052-translation-and-paratexts|Translation and Paratexts]]*. 2018. Calibre ID 7052.
 - [[people/ibn-battuta|Ibn Battuta]], [[people/samuel-lee|Samuel Lee]] (translator). *[[books/13883-the-travels-of-ibn-battuta-in-the-near-east-asia-a|The Travels of Ibn Battuta: In the Near East, Asia and Africa, 1325-1354]]*. 1829 (Lee translation). Calibre ID 13883.
 - [[people/daniel-levin-becker|Daniel Levin Becker]]. *[[books/777-many-subtle-channels-in-praise-of-potential-litera|Many Subtle Channels: In Praise of Potential Literature]]*. 2012. Calibre ID 777.
 - [[people/john-stewart-bell|John Stewart Bell]]. *[[books/13286-speakable-and-unspeakable-in-quantum-mechanics-col|Speakable and Unspeakable in Quantum Mechanics: Collected Papers on Quantum Philosophy]]*. 1987 (2nd ed. 2004 with Aspect intro). Calibre ID 13286.
 - [[people/gene-h-bell-villada|Gene H. Bell-Villada]]. *[[books/13739-borges-and-his-fiction-a-guide-to-his-mind-and-art|Borges and His Fiction: A Guide to His Mind and Art]]*. 1981 (rev. ed. 1999). Calibre ID 13739.
 - [[people/walter-benjamin|Walter Benjamin]], [[people/howard-eiland|Howard Eiland]] (translator), [[people/marcus-boon|Marcus Boon]] (contributor). *[[books/12603-on-hashish|On Hashish]]*. 1972. Calibre ID 12603.
+- [[people/geoffrey-bennington|Geoffrey Bennington]], [[people/jacques-derrida|Jacques Derrida]], [[people/geoffrey-bennington|Geoffrey Bennington]] (translator). *[[books/6679-derridabase-circumfession|Derridabase & Circumfession]]*. 1991 (English 1993). Calibre ID 6679.
+- [[people/geoffrey-bennington|Geoffrey Bennington]]. *[[books/5544-not-half-no-end-militantly-melancholic-essays-in-m|Not Half No End: Militantly Melancholic Essays in Memory of Jacques Derrida]]*. 2010. Calibre ID 5544.
+- [[people/mei-mei-berssenbrugge|Mei-mei Berssenbrugge]]. *[[books/6295-i-love-artists-new-and-selected-poems|I Love Artists: New and Selected Poems]]*. 2006. Calibre ID 6295.
 - [[people/maurice-blanchot|Maurice Blanchot]], [[people/charlotte-mandell|Charlotte Mandell]] (translator). *[[books/3315-the-book-to-come|The Book to Come]]*. 1959. Calibre ID 3315.
+- [[people/courtney-m-block|Courtney M. Block]]. *[[books/12627-inside-the-worlds-haunted-libraries|Inside the World’s Haunted Libraries]]*. 2026. Calibre ID 12627.
 - [[people/roberto-bolano|Roberto Bolaño]], [[people/chris-andrews|Chris Andrews]] (translator). *[[books/14390-the-collected-short-stories-of-roberto-bolano-the|The Collected Short Stories of Roberto Bolaño ('The Insufferable Gaucho')]]*. 2003 (El gaucho insufrible); Eng. 2010. Calibre ID 14390.
 - [[people/lucia-boldrini|Lucia Boldrini]] (editor), [[people/julia-novak|Julia Novak]] (editor). *[[books/133-experiments-in-life-writing-intersections-of-auto|Experiments in Life-Writing: Intersections of Auto/Biography and Fiction]]*. 2017. Calibre ID 133.
+- [[people/micheal-sean-bolton|Micheal Sean Bolton]]. *[[books/11827-mosaic-of-juxtaposition-william-s-burroughs-narrat|Mosaic of Juxtaposition: William S. Burroughs’ Narrative Revolution]]*. 2014. Calibre ID 11827.
 - [[people/wayne-c-booth|Wayne C. Booth]]. *[[books/2180-the-rhetoric-of-fiction|The Rhetoric of Fiction]]*. 1961. Calibre ID 2180.
 - [[people/jorge-luis-borges|Jorge Luis Borges]], [[people/andrew-hurley|Andrew Hurley]] (translator). *[[books/7517-collected-fictions-the-south|Collected Fictions ('The South')]]*. 1953 (story); added to Ficciones 1956; Hurley trans. 1998. Calibre ID 7517.
+- [[people/geoff-boucher|Geoff Boucher]]. *[[books/12963-the-charmed-circle-of-ideology-a-critique-of-lacla|The Charmed Circle of Ideology: A Critique of Laclau and Mouffe, Butler and Žižek]]*. 2008. Calibre ID 12963.
+- [[people/r-bracht-branham|R. Bracht Branham]]. *[[books/12303-inventing-the-novel-bakhtin-and-petronius-face-to|Inventing the Novel: Bakhtin and Petronius Face to Face]]*. 2019. Calibre ID 12303.
 - [[people/joe-bray|Joe Bray]] (editor), [[people/alison-gibbons|Alison Gibbons]] (editor), [[people/brian-mchale|Brian McHale]] (editor). *[[books/708-the-routledge-companion-to-experimental-literature|The Routledge Companion to Experimental Literature]]*. 2012 (Routledge). Calibre ID 708.
 - [[people/katharine-breen|Katharine Breen]]. *[[books/13964-machines-of-the-mind-personification-in-medieval-l|Machines of the Mind: Personification in Medieval Literature]]*. 2021. Calibre ID 13964.
+- [[people/paul-breslin|Paul Breslin]]. *[[books/8804-nobody-s-nation-reading-derek-walcott|Nobody's Nation: Reading Derek Walcott]]*. 2001. Calibre ID 8804.
 - [[people/christine-brooke-rose|Christine Brooke-Rose]]. *[[books/721-four-novels-out-64-such-66-between-68-thru-75-the|Four Novels: Out ('64), Such ('66), Between ('68) & Thru ('75): The Christine Brooke-Rose Omnibus]]*. 1986. Calibre ID 721.
 - [[people/sir-thomas-browne|Sir Thomas Browne]]. *[[books/149-religio-medici-and-urne-buriall|Religio Medici and Urne-Buriall]]*. 1658. Calibre ID 149.
+- [[people/gerald-l-bruns|Gerald L. Bruns]]. *[[books/4715-the-material-of-poetry-sketches-for-a-philosophica|The Material of Poetry: Sketches for a Philosophical Poetics]]*. 2005. Calibre ID 4715.
+- [[people/sean-burke|Seán Burke]] (editor). *[[books/9164-authorship-from-plato-to-the-postmodern-a-reader|Authorship: From Plato to the Postmodern: A Reader]]*. 1995. Calibre ID 9164.
+- [[people/sean-burke|Seán Burke]]. *[[books/9137-the-death-and-return-of-the-author-criticism-and-s|The Death and Return of the Author: Criticism and Subjectivity in Barthes, Foucault and Derrida]]*. 1992 (file 3rd edn 2008). Calibre ID 9137.
 - [[people/robert-burton|Robert Burton]]. *[[books/8773-the-anatomy-of-melancholy|The Anatomy of Melancholy]]*. 1621. Calibre ID 8773.
 - [[people/heimrad-backer|Heimrad Bäcker]], [[people/patrick-greaney|Patrick Greaney]] (translator), [[people/vincent-kling|Vincent Kling]] (translator), [[people/friedrich-achleitner|Friedrich Achleitner]] (editor). *[[books/9312-transcript|Transcript]]*. 1986. Calibre ID 9312.
 - [[people/italo-calvino|Italo Calvino]], [[people/william-weaver|William Weaver]] (translator). *[[books/7787-if-on-a-winter-s-night-a-traveler|If on a Winter's Night a Traveler]]*. 1979 (Eng. 1981). Calibre ID 7787.
@@ -57,31 +78,59 @@ All 182 distinct books resurfaced across 60 daily readings, alphabetical by firs
 - [[people/elias-canetti|Elias Canetti]]. *[[books/420-the-tongue-set-free|The Tongue Set Free]]*. 1977 (German); English 1979. Calibre ID 420.
 - [[people/elias-canetti|Elias Canetti]]. *[[books/421-the-torch-in-my-ear|The Torch in My Ear]]*. 1980 (German); English 1982. Calibre ID 421.
 - [[people/john-carey|John Carey]]. *[[books/3632-the-intellectuals-and-the-masses-pride-and-prejudi|The Intellectuals and the Masses: Pride and Prejudice Among the Literary Intelligentsia 1880-1939]]*. 1992. Calibre ID 3632.
+- [[people/richard-kostelanetz-richard-carlin|Richard Kostelanetz; Richard Carlin]]. *[[books/13676-dictionary-of-the-avant-gardes|Dictionary of the Avant-Gardes]]*. catalogued 1993. Calibre ID 13676.
 - [[people/leonora-carrington|Leonora Carrington]], [[people/marina-warner|Marina Warner]] (contributor). *[[books/2343-down-below|Down Below]]*. 1944. Calibre ID 2343.
 - [[people/jodey-castricano|Jodey Castricano]]. *[[books/9756-cryptomimesis-the-gothic-and-jacques-derrida-s-gho|Cryptomimesis: The Gothic and Jacques Derrida's Ghost Writing]]*. 2001. Calibre ID 9756.
 - [[people/margaret-cavendish|Margaret Cavendish]]. *[[books/349-observations-upon-experimental-philosophy-extract|Observations upon Experimental Philosophy (extract: 'sky' sections)]]*. 1666 (2nd ed. 1668); file is a 15-page bilingual éditions Clinamen extract. Calibre ID 349.
 - [[people/daniel-frank-chamberlain|Daniel Frank Chamberlain]]. *[[books/13682-narrative-perspective-in-fiction-a-phenomenologica|Narrative Perspective in Fiction: A Phenomenological Mediation of Reader, Text, and World]]*. 1990. Calibre ID 13682.
+- [[people/robert-chandler|Robert Chandler]], [[people/boris-dralyuk|Boris Dralyuk]], [[people/irina-mashinski|Irina Mashinski]]. *[[books/2599-the-penguin-book-of-russian-poetry|The Penguin Book of Russian Poetry]]*. 2015. Calibre ID 2599.
+- [[people/g-k-chesterton|G. K. Chesterton]]. *[[books/14476-delphi-complete-works-of-g-k-chesterton-illustrate|Delphi Complete Works of G. K. Chesterton (Illustrated)]]*. 2013. Calibre ID 14476.
 - [[people/curt-cloninger|Curt Cloninger]]. *[[books/7214-some-ways-of-making-nothing-apophatic-apparatuses|Some Ways of Making Nothing: Apophatic Apparatuses in Contemporary Art]]*. 2021. Calibre ID 7214.
+- [[people/margaret-elizabeth-colvin|Margaret Elizabeth Colvin]]. *[[books/5618-baroque-fictions-revisioning-the-classical-in-marg|Baroque Fictions: Revisioning the Classical in Marguerite Yourcenar]]*. 2005. Calibre ID 5618.
 - [[people/james-cook|James Cook]], [[people/philip-edwards|Philip Edwards]] (editor), [[people/j-c-beaglehole|J. C. Beaglehole]] (editor). *[[books/4840-the-journals-of-captain-cook|The Journals of Captain Cook]]*. 1768–1779 (written); Penguin selection 1999/2003. Calibre ID 4840.
 - [[people/stanley-corngold|Stanley Corngold]]. *[[books/6272-franz-kafka-the-necessity-of-form|Franz Kafka: The Necessity of Form]]*. 1988. Calibre ID 6272.
 - [[people/eva-l-corredor|Eva L. Corredor]]. *[[books/7664-lukacs-after-communism-interviews-with-contemporar|Lukács After Communism: Interviews With Contemporary Intellectuals]]*. 1997. Calibre ID 7664.
 - [[people/machado-de-assis-tr-margaret-jull-costa|Machado de Assis; tr. Margaret Jull Costa]], [[people/robin-patterson|Robin Patterson]]. *[[books/15092-posthumous-memoirs-of-bras-cubas-a-novel|Posthumous Memoirs of Brás Cubas: A Novel]]*. 2020. Calibre ID 15092.
 - [[people/harry-crews|Harry Crews]]. *[[books/10998-a-childhood-the-biography-of-a-place|A Childhood: The Biography of a Place]]*. 1978. Calibre ID 10998.
+- [[people/simon-critchley|Simon Critchley]]. *[[books/5375-the-ethics-of-deconstruction-derrida-and-levinas|The Ethics of Deconstruction: Derrida and Levinas]]*. 1992. Calibre ID 5375.
+- [[people/ernst-robert-curtius|Ernst Robert Curtius]]. *[[books/5722-european-literature-and-the-latin-middle-ages|European Literature and the Latin Middle Ages]]*. 1948. Calibre ID 5722.
+- [[people/theo-d-haen|Theo D'haen]] (editor). *[[books/10511-world-literature-a-reader-auerbach-philology-and-w|World Literature: A Reader (Auerbach, 'Philology and Weltliteratur', 1952)]]*. 2012. Calibre ID 10511.
 - [[people/nicholas-dames|Nicholas Dames]]. *[[books/11289-the-chapter-a-segmented-history-from-antiquity-to|The Chapter: A Segmented History From Antiquity to the Twenty-First Century]]*. 2023. Calibre ID 11289.
+- [[people/jacques-derrida|Jacques Derrida]], [[people/eric-prenowitz|Eric Prenowitz]] (translator). *[[books/595-archive-fever-a-freudian-impression|Archive Fever: A Freudian Impression]]*. 1995. Calibre ID 595.
+- [[people/jacques-derrida|Jacques Derrida]], [[people/barbara-johnson|Barbara Johnson]] (translator). *[[books/606-dissemination|Dissemination]]*. 1972. Calibre ID 606.
+- [[people/jacques-derrida|Jacques Derrida]], [[people/peggy-kamuf|Peggy Kamuf]] (translator). *[[books/10348-specters-of-marx|Specters of Marx]]*. 1994. Calibre ID 10348.
+- [[people/jacques-derrida|Jacques Derrida]]. *[[books/682-writing-and-difference|Writing and Difference]]*. 1978. Calibre ID 682.
 - [[people/charles-dickens|Charles Dickens]]. *[[books/8747-complete-works-of-charles-dickens-illustrated|Complete Works of Charles Dickens (Illustrated)]]*. Delphi collection. Calibre ID 8747.
 - [[people/annie-dillard|Annie Dillard]]. *[[books/580-mornings-like-this|Mornings Like This]]*. 1995. Calibre ID 580.
 - [[people/lubomir-dolezel|Lubomír Doležel]]. *[[books/6729-heterocosmica-fiction-and-possible-worlds|Heterocosmica: Fiction and Possible Worlds]]*. 1998. Calibre ID 6729.
+- [[people/robert-doran|Robert Doran]] (editor). *[[books/9720-philosophy-of-history-after-hayden-white|Philosophy of History After Hayden White]]*. 2013. Calibre ID 9720.
+- [[people/edward-dorn|Edward Dorn]], [[people/marjorie-perloff|Marjorie Perloff]] (contributor). *[[books/5049-gunslinger|Gunslinger]]*. 1975. Calibre ID 5049.
 - [[people/rachel-douglas|Rachel Douglas]]. *[[books/12448-franketienne-and-rewriting-a-work-in-progress|Frankétienne and Rewriting: A Work in Progress]]*. 2009. Calibre ID 12448.
+- [[people/mary-douglas|Mary Douglas]]. *[[books/9852-thinking-in-circles-an-essay-on-ring-composition|Thinking in Circles: An Essay on Ring Composition]]*. 2007. Calibre ID 9852.
+- [[people/l-dowler|L. Dowler]] (editor). *[[books/11838-gateways-to-knowledge-the-role-of-academic-librari|Gateways to Knowledge: The Role of Academic Libraries in Teaching, Learning, and Research]]*. 1997. Calibre ID 11838.
 - [[people/caoimhe-doyle|Caoimhe Doyle]]. *[[books/5996-weaponising-speculation|Weaponising Speculation]]*. 2014. Calibre ID 5996.
+- [[people/christian-moraru-andrei-terian-alexandru-matei-eds-ch-1-by-t|Christian Moraru; Andrei Terian; Alexandru Matei (eds); ch. 1 by Teodora Dumitru]]. *[[books/10867-theory-in-the-post-era-a-vocabulary-for-the-21st-c|Theory in the Post Era: A Vocabulary for the 21st-Century Conceptual Commons]]*. 2021. Calibre ID 10867.
+- [[people/david-lloyd-dusenbury|David Lloyd Dusenbury]]. *[[books/11358-i-judge-no-one-a-political-life-of-jesus|I Judge No One: A Political Life of Jesus]]*. 2022. Calibre ID 11358.
 - [[people/craig-dworkin|Craig Dworkin]] (editor), [[people/kenneth-goldsmith|Kenneth Goldsmith]] (editor). *[[books/6336-against-expression-an-anthology-of-conceptual-writ|Against Expression: An Anthology of Conceptual Writing]]*. 2011 (Northwestern University Press). Calibre ID 6336.
 - [[people/craig-dworkin|Craig Dworkin]]. *[[books/4416-no-medium|No Medium]]*. 2013. Calibre ID 4416.
+- [[people/geoff-dyer|Geoff Dyer]]. *[[books/3892-anglo-english-attitudes|Anglo-English Attitudes]]*. 1999. Calibre ID 3892.
+- [[people/hernan-diaz|Hernán Díaz]]. *[[books/7348-borges-between-history-and-eternity|Borges, Between History and Eternity]]*. 2012. Calibre ID 7348.
 - [[people/roberto-gonzalez-echevarria|Roberto González Echevarría]], [[people/enrique-pupo-walker-eds-chapters-by-thomas-e-skidmore|Enrique Pupo-Walker (eds.); chapters by Thomas E. Skidmore]], [[people/massaud-moises|Massaud Moisés]]. *[[books/1261-the-cambridge-history-of-latin-american-literature|The Cambridge History of Latin American Literature, Volume 1: Discovery to Modernism]]*. 1996. Calibre ID 1261.
 - [[people/umberto-eco|Umberto Eco]], [[people/alastair-mcewen|Alastair McEwen]] (translator). *[[books/3929-kant-and-the-platypus-essays-on-language-and-cogni|Kant and the Platypus: Essays on Language and Cognition]]*. 1997. Calibre ID 3929.
+- [[people/t-s-eliot|T. S. Eliot]], [[people/lawrence-rainey|Lawrence Rainey]] (editor). *[[books/6691-the-annotated-waste-land-with-eliot-s-contemporary|The Annotated Waste Land with Eliot's Contemporary Prose]]*. 1922. Calibre ID 6691.
+- [[people/joseph-epstein|Joseph Epstein]]. *[[books/13790-the-ideal-of-culture-essays|The Ideal of Culture: Essays]]*. 2018. Calibre ID 13790.
 - [[people/desiderius-erasmus|Desiderius Erasmus]], [[people/betty-radice|Betty Radice]] (translator). *[[books/626-praise-of-folly|Praise of Folly]]*. 1511. Calibre ID 626.
+- [[people/rita-felski|Rita Felski]]. *[[books/9618-the-limits-of-critique|The Limits of Critique]]*. 2015. Calibre ID 9618.
+- [[people/henry-fielding|Henry Fielding]]. *[[books/12573-the-history-of-tom-jones|The History of Tom Jones]]*. 1749. Calibre ID 12573.
+- [[people/slavoj-zizek-ch-8-eds-finkelde|Slavoj Žižek (ch. 8); eds Finkelde]], [[people/zizek|Žižek]], [[people/menke|Menke]]. *[[books/7078-parallax-the-dialectics-of-mind-and-world|Parallax: The Dialectics of Mind and World]]*. 2021. Calibre ID 7078.
 - [[people/alice-w-flaherty|Alice W. Flaherty]]. *[[books/9808-the-midnight-disease-the-drive-to-write-writer-s-b|The Midnight Disease: The Drive to Write, Writer's Block, and the Creative Brain]]*. 2004. Calibre ID 9808.
 - [[people/gustave-flaubert|Gustave Flaubert]]. *[[books/2964-bouvard-and-pecuchet|Bouvard and Pécuchet]]*. 1881. Calibre ID 2964.
+- [[people/michael-a-flower|Michael A. Flower]] (editor). *[[books/15300-the-cambridge-companion-to-xenophon|The Cambridge Companion to Xenophon]]*. 2017. Calibre ID 15300.
+- [[people/theodor-fontane|Theodor Fontane]]. *[[books/7680-effi-briest|Effi Briest]]*. 1894–95 (tr. Rorrison and Chambers 1995; Penguin 2000). Calibre ID 7680.
+- [[people/michel-foucault|Michel Foucault]]. *[[books/403-aesthetics-method-and-epistemology-essential-works|Aesthetics, Method, and Epistemology: Essential Works of Foucault 1954-1984]]*. 1998 (essay 1972; tr. Bennington 1979). Calibre ID 403.
 - [[people/peter-france|Peter France]] (editor). *[[books/11676-the-oxford-guide-to-literature-in-english-translat|The Oxford Guide to Literature in English Translation]]*. 2000. Calibre ID 11676.
 - [[people/christopher-frayling|Christopher Frayling]] (editor). *[[books/4593-vampyres-genesis-and-resurrection-from-count-dracu|Vampyres: Genesis and Resurrection, from Count Dracula to Vampirella]]*. 1978 (rev. 1991; edition 2016). Calibre ID 4593.
+- [[people/sigmund-freud|Sigmund Freud]], [[people/david-mclintock|David McLintock]] (translator). *[[books/4033-civilization-and-its-discontents|Civilization and Its Discontents]]*. 2002. Calibre ID 4033.
 - [[people/brian-friel|Brian Friel]]. *[[books/6182-translations|Translations]]*. 1980. Calibre ID 6182.
 - [[people/laszlo-f-foldenyi|László F. Földényi]], [[people/ottilie-mulzet|Ottilie Mulzet]] (translator). *[[books/3123-dostoyevsky-reads-hegel-in-siberia-and-bursts-into|Dostoyevsky Reads Hegel in Siberia and Bursts Into Tears]]*. Hungarian essays 1990–2015; English 2020 (Yale UP). Calibre ID 3123.
 - [[people/mark-foster-gage|Mark Foster Gage]] (editor). *[[books/1200-aesthetic-theory-essential-texts-for-architecture|Aesthetic Theory: Essential Texts for Architecture and Design]]*. 2011 (Norton); Benjamin tr. Harry Zohn. Calibre ID 1200.
@@ -89,7 +138,9 @@ All 182 distinct books resurfaced across 60 daily readings, alphabetical by firs
 - [[people/gerard-genette|Gérard Genette]], [[people/alan-sheridan|Alan Sheridan]] (translator). *[[books/6534-figures-of-literary-discourse|Figures of Literary Discourse]]*. 1982 (essays 1961–1972). Calibre ID 6534.
 - [[people/gerard-genette|Gérard Genette]], [[people/jane-e-lewin|Jane E. Lewin]] (translator). *[[books/5343-narrative-discourse-an-essay-in-method|Narrative Discourse: An Essay in Method]]*. 1980 (Discours du récit 1972). Calibre ID 5343.
 - [[people/gerard-genette|Gérard Genette]], [[people/channa-newman|Channa Newman]] (translator), [[people/claude-doubinsky|Claude Doubinsky]] (translator). *[[books/2356-palimpsests-literature-in-the-second-degree|Palimpsests: Literature in the Second Degree]]*. 1982. Calibre ID 2356.
+- [[people/panos-gerakis|Panos Gerakis]]. *[[books/11631-anti-heroes-in-the-works-of-easton-ellis-coe-marte|Anti-Heroes in the Works of Easton Ellis, Coe, Martel, and Tsiolkas.]]*. 2024. Calibre ID 11631.
 - [[people/arnold-geulincx|Arnold Geulincx]], [[people/samuel-beckett|Samuel Beckett]] (contributor), [[people/martin-wilson|Martin Wilson]] (translator). *[[books/8067-ethics|Ethics]]*. 1665 (Treatise I); 1675 complete; Brill ed. 2006. Calibre ID 8067.
+- [[people/carlo-ginzburg|Carlo Ginzburg]]. *[[books/10311-clues-myths-and-the-historical-method|Clues, Myths, and the Historical Method]]*. 1986. Calibre ID 10311.
 - [[people/rene-girard|René Girard]], [[people/yvonne-freccero|Yvonne Freccero]] (translator). *[[books/8264-job-the-victim-of-his-people|Job: The Victim of His People]]*. 1985 (English 1987, Athlone/Stanford). Calibre ID 8264.
 - [[people/rene-girard|René Girard]], [[people/patrick-gregory|Patrick Gregory]] (translator). *[[books/7959-violence-and-the-sacred|Violence and the Sacred]]*. 1972 (English 1977). Calibre ID 7959.
 - [[people/loren-glass|Loren Glass]]. *[[books/12079-porn-archives-ch-6-up-from-underground|Porn Archives (ch. 6, 'Up from Underground')]]*. 2014. Calibre ID 12079.
@@ -97,13 +148,23 @@ All 182 distinct books resurfaced across 60 daily readings, alphabetical by firs
 - [[people/e-h-gombrich|E. H. Gombrich]], [[people/richard-woodfield|Richard Woodfield]] (editor). *[[books/408-the-essential-gombrich-truth-and-the-stereotype|The Essential Gombrich ('Truth and the Stereotype')]]*. 1960 (Art and Illusion ch. 2); anthology 1996. Calibre ID 408.
 - [[people/michael-greaney|Michael Greaney]]. *[[books/4688-conrad-language-and-narrative|Conrad, Language, and Narrative]]*. catalogue 1997. Calibre ID 4688.
 - [[people/boris-groys|Boris Groys]] (editor). *[[books/80-russian-cosmism|Russian Cosmism]]*. 2018. Calibre ID 80.
+- [[people/felix-guattari|Félix Guattari]], [[people/andrew-goffey|Andrew Goffey]] (translator). *[[books/6595-schizoanalytic-cartographies|Schizoanalytic Cartographies]]*. 1989. Calibre ID 6595.
 - [[people/per-hage|Per Hage]], [[people/frank-harary|Frank Harary]]. *[[books/9870-structural-models-in-anthropology|Structural Models in Anthropology]]*. 1983 (Calibre lists 1984; 2007 reissue). Calibre ID 9870.
 - [[people/micheal-o-haodha|Mícheál Ó hAodha]]. *[[books/13399-insubordinate-irish-travellers-in-the-text|'Insubordinate Irish': Travellers in the Text]]*. 2011. Calibre ID 13399.
 - [[people/graham-harman|Graham Harman]]. *[[books/389-prince-of-networks-bruno-latour-and-metaphysics|Prince of Networks: Bruno Latour and Metaphysics]]*. 2009. Calibre ID 389.
+- [[people/tony-hillerman-rosemary-herbert|Tony Hillerman; Rosemary Herbert]]. *[[books/9379-the-oxford-book-of-american-detective-stories|The Oxford Book of American Detective Stories]]*. 1996. Calibre ID 9379.
+- [[people/h-l-hix|H. L. Hix]]. *[[books/5563-understanding-william-h-gass|Understanding William H. Gass]]*. 2002. Calibre ID 5563.
+- [[people/patrick-colm-hogan|Patrick Colm Hogan]]. *[[books/6637-affective-narratology-the-emotional-structure-of-s|Affective Narratology: The Emotional Structure of Stories]]*. 2011. Calibre ID 6637.
+- [[people/matthew-hollis|Matthew Hollis]]. *[[books/10402-the-waste-land-a-biography-of-a-poem|The Waste Land: A Biography of a Poem]]*. 2022. Calibre ID 10402.
 - [[people/xavier-de-maistre-intro-richard-howard|Xavier de Maistre; intro. Richard Howard]]. *[[books/2031-voyage-around-my-room|Voyage Around My Room]]*. 1794. Calibre ID 2031.
 - [[people/suzanne-p-hudson|Suzanne P. Hudson]]. *[[books/13363-agnes-martin-night-sea|Agnes Martin: Night Sea]]*. 2016. Calibre ID 13363.
 - [[people/tim-ingold|Tim Ingold]]. *[[books/10557-lines-a-brief-history|Lines: A Brief History]]*. 2007. Calibre ID 10557.
 - [[people/joao-almino-elizabeth-jackson|João Almino; Elizabeth Jackson]]. *[[books/2269-the-book-of-emotions|The Book of Emotions]]*. 2012. Calibre ID 2269.
+- [[people/clive-james|Clive James]]. *[[books/2641-cultural-amnesia-necessary-memories-from-history-a|Cultural Amnesia: Necessary Memories From History and the Arts]]*. 2007. Calibre ID 2641.
+- [[people/david-james|David James]] (editor). *[[books/13813-modernism-and-close-reading|Modernism and Close Reading]]*. 2020. Calibre ID 13813.
+- [[people/fredric-jameson|Fredric Jameson]]. *[[books/3058-allegory-and-ideology|Allegory and Ideology]]*. 2019. Calibre ID 3058.
+- [[people/gregory-nagy-ed-irene-j-f-de-jong|Gregory Nagy (ed.); Irene J. F. de Jong]]. *[[books/7770-the-oral-traditional-background-of-ancient-greek-l|The Oral Traditional Background of Ancient Greek Literature (de Jong, 'Eurykleia and Odysseus' Scar')]]*. 2001 (note 1985). Calibre ID 7770.
+- [[people/james-joyce|James Joyce]]. *[[books/1268-ulysses|Ulysses]]*. 1922. Calibre ID 1268.
 - [[people/francois-jullien|François Jullien]], [[people/jody-gladding|Jody Gladding]] (translator). *[[books/6355-the-book-of-beginnings|The Book of Beginnings]]*. 2012 (Entrer dans une pensée); Eng. 2015. Calibre ID 6355.
 - [[people/ismail-kadare|Ismail Kadare]], [[people/jon-rothschild|Jon Rothschild]] (translator), [[people/david-bellos|David Bellos]] (translator). *[[books/14272-the-ghost-rider|The Ghost Rider]]*. 1980. Calibre ID 14272.
 - [[people/ismail-kadare|Ismail Kadare]], [[people/john-hodgson|John Hodgson]] (translator). *[[books/5867-the-traitor-s-niche|The Traitor's Niche]]*. 1978. Calibre ID 5867.
@@ -113,76 +174,126 @@ All 182 distinct books resurfaced across 60 daily readings, alphabetical by firs
 - [[people/edith-kern|Edith Kern]]. *[[books/3535-existential-thought-and-fictional-technique-kierke|Existential Thought and Fictional Technique: Kierkegaard Sartre Beckett]]*. 1970. Calibre ID 3535.
 - [[people/peter-kingsley|Peter Kingsley]]. *[[books/11256-in-the-dark-places-of-wisdom|In the Dark Places of Wisdom]]*. 1999. Calibre ID 11256.
 - [[people/heinrich-von-kleist|Heinrich von Kleist]], [[people/peter-wortsman|Peter Wortsman]] (translator). *[[books/868-selected-prose-of-heinrich-von-kleist-on-the-theat|Selected Prose of Heinrich von Kleist ('On the Theater of Marionettes')]]*. 1810 (essay); Archipelago ed. 2010. Calibre ID 868.
+- [[people/ilya-kliger|Ilya Kliger]] (editor), [[people/boris-maslov|Boris Maslov]] (editor). *[[books/4950-persistent-forms-explorations-in-historical-poetic|Persistent Forms: Explorations in Historical Poetics]]*. 2015. Calibre ID 4950.
+- [[people/richard-kostelanetz|Richard Kostelanetz]]. *[[books/2657-a-dictionary-of-the-avant-gardes|A Dictionary of the Avant-Gardes]]*. 1993 (as catalogued). Calibre ID 2657.
 - [[people/blaise-pascal-tr-a-j-krailsheimer|Blaise Pascal; tr. A. J. Krailsheimer]]. *[[books/7887-pensees|Pensees]]*. 1670. Calibre ID 7887.
 - [[people/markus-krajewski|Markus Krajewski]], [[people/peter-krapp|Peter Krapp]] (translator). *[[books/8480-paper-machines-about-cards-catalogs-1548-1929|Paper Machines: About Cards & Catalogs, 1548-1929]]*. 2002. Calibre ID 8480.
 - [[people/karl-kraus|Karl Kraus]], [[people/jonathan-franzen|Jonathan Franzen]] (translator), [[people/paul-reitter|Paul Reitter]] (contributor), [[people/daniel-kehlmann|Daniel Kehlmann]] (contributor). *[[books/401-the-kraus-project|The Kraus Project]]*. 2013. Calibre ID 401.
 - [[people/karl-kraus|Karl Kraus]], [[people/fred-bridgham|Fred Bridgham]] (translator), [[people/edward-timms|Edward Timms]] (translator). *[[books/6351-the-last-days-of-mankind-the-complete-text|The Last Days of Mankind: The Complete Text]]*. 1922. Calibre ID 6351.
 - [[people/rosalind-e-krauss|Rosalind E. Krauss]]. *[[books/729-the-originality-of-the-avant-garde-and-other-moder|The Originality of the Avant-Garde and Other Modernist Myths]]*. 1985 (title essay October 18, 1981). Calibre ID 729.
+- [[people/arnold-krupat|Arnold Krupat]]. *[[books/15249-the-voice-in-the-margin-native-american-literature|The Voice in the Margin: Native American Literature and the Canon]]*. 1989. Calibre ID 15249.
 - [[people/frank-kuppner|Frank Kuppner]]. *[[books/2912-arioflotga|Arioflotga]]*. 2008. Calibre ID 2912.
+- [[people/comte-de-lautreamont|Comte de Lautréamont]], [[people/alexis-lykiard|Alexis Lykiard]] (translator). *[[books/837-maldoror-and-poems|Maldoror and Poems]]*. 1869. Calibre ID 837.
+- [[people/gabriele-lazzari|Gabriele Lazzari]]. *[[books/10644-new-global-realism-thinking-totality-in-the-contem|New Global Realism: Thinking Totality in the Contemporary Novel]]*. 2024. Calibre ID 10644.
+- [[people/vincent-b-leitch|Vincent B. Leitch]] (editor). *[[books/3266-the-norton-anthology-of-theory-and-criticism|The Norton Anthology of Theory and Criticism]]*. 2001. Calibre ID 3266.
 - [[people/stanisaw-lem|Stanisław Lem]], [[people/michael-kandel|Michael Kandel]] (translator). *[[books/7480-a-perfect-vacuum|A Perfect Vacuum]]*. 1971. Calibre ID 7480.
 - [[people/andre-leroi-gourhan|André Leroi-Gourhan]], [[people/anna-bostock-berger|Anna Bostock Berger]] (translator), [[people/randall-white|Randall White]] (contributor). *[[books/1003-gesture-and-speech|Gesture and Speech]]*. 1964–65 (English 1993). Calibre ID 1003.
 - [[people/nikolai-leskov|Nikolai Leskov]], [[people/william-edgerton|William Edgerton]] (translator). *[[books/2800-lady-macbeth-of-mtsensk-selected-stories-of-nikola|Lady Macbeth of Mtsensk: Selected Stories of Nikolai Leskov ('The Steel Flea')]]*. 1881 ('The Steel Flea'); Edgerton trans. 1969; NYRB selection. Calibre ID 2800.
 - [[people/edouard-leve|Édouard Levé]], [[people/jan-steyn|Jan Steyn]] (translator). *[[books/252-works|Works]]*. 2002. Calibre ID 252.
+- [[people/david-lodge|David Lodge]]. *[[books/10201-consciousness-and-the-novel|Consciousness and the Novel]]*. 2002. Calibre ID 10201.
+- [[people/peter-melville-logan|Peter Melville Logan]] (editor). *[[books/3149-the-encyclopedia-of-the-novel|The Encyclopedia of the Novel]]*. 2011. Calibre ID 3149.
+- [[people/hoyt-long|Hoyt Long]]. *[[books/11797-the-values-in-numbers-reading-japanese-literature|The Values in Numbers: Reading Japanese Literature in a Global Information Age]]*. 2021. Calibre ID 11797.
+- [[people/albert-bates-lord|Albert Bates Lord]]. *[[books/7185-the-singer-of-tales|The Singer of Tales]]*. 1960. Calibre ID 7185.
 - [[people/dagmar-c-g-lorenz|Dagmar C. G. Lorenz]] (editor). *[[books/3312-a-companion-to-the-works-of-elias-canetti|A Companion to the Works of Elias Canetti]]*. 2004. Calibre ID 3312.
+- [[people/elias-lonnrot|Elias Lönnrot]], [[people/eino-friberg|Eino Friberg]] (translator). *[[books/8968-kalevala|Kalevala]]*. 1835. Calibre ID 8968.
 - [[people/gerard-genette-tr-jane-e-lewin-foreword-richard-macksey|Gérard Genette; tr. Jane E. Lewin; foreword Richard Macksey]]. *[[books/692-paratexts-thresholds-of-interpretation|Paratexts: Thresholds of Interpretation]]*. 1987. Calibre ID 692.
 - [[people/dale-maharidge|Dale Maharidge]], [[people/michael-williamson|Michael Williamson]] (contributor). *[[books/10207-and-their-children-after-them|And Their Children After Them]]*. 1989 (30th-anniversary ed. 2019). Calibre ID 10207.
 - [[people/catherine-malabou|Catherine Malabou]], [[people/tyler-m-williams|Tyler M. Williams]] (editor), [[people/dashiell-wasserman|Dashiell Wasserman]] (translator). *[[books/907-plasticity-the-promise-of-explosion-catalogued-as|Plasticity: The Promise of Explosion (catalogued as 'Plasticity at the Dusk of Writing')]]*. 2022 (ch. 8 delivered Cerisy 2002; French 2004). Calibre ID 907.
+- [[people/paul-de-man|Paul de Man]]. *[[books/444-blindness-and-insight|Blindness and Insight]]*. 1971 (2nd ed. 1983). Calibre ID 444.
 - [[people/alberto-manguel|Alberto Manguel]]. *[[books/1101-a-reader-on-reading|A Reader on Reading]]*. 2010. Calibre ID 1101.
 - [[people/alberto-manguel|Alberto Manguel]]. *[[books/760-a-reading-diary|A Reading Diary]]*. 2004. Calibre ID 760.
+- [[people/zachary-mason|Zachary Mason]]. *[[books/4238-the-lost-books-of-the-odyssey|The Lost Books of the Odyssey]]*. 2007. Calibre ID 4238.
 - [[people/paul-mattick|Paul Mattick]]. *[[books/997-art-in-its-time-theories-and-practices-of-modern-a|Art in Its Time: Theories and Practices of Modern Aesthetics]]*. 2003. Calibre ID 997.
 - [[people/tom-mccarthy|Tom McCarthy]]. *[[books/4209-remainder|Remainder]]*. 2005 (Metronome Press); Vintage ed. 2007. Calibre ID 4209.
 - [[people/tom-mccarthy|Tom McCarthy]]. *[[books/4206-typewriters-bombs-jellyfish|Typewriters, Bombs, Jellyfish]]*. 2017 (New York Review Books). Calibre ID 4206.
 - [[people/henri-michaux|Henri Michaux]], [[people/richard-sieburth|Richard Sieburth]] (translator). *[[books/5489-a-certain-plume|A Certain Plume]]*. 1930. Calibre ID 5489.
+- [[people/peta-mitchell|Peta Mitchell]]. *[[books/9104-contagious-metaphor|Contagious Metaphor]]*. 2012. Calibre ID 9104.
 - [[people/joseph-mitchell|Joseph Mitchell]]. *[[books/4670-up-in-the-old-hotel|Up in the Old Hotel]]*. 1992 (collection; pieces 1938–1964). Calibre ID 4670.
+- [[people/michel-de-montaigne|Michel de Montaigne]], [[people/cotton|Cotton]] (translator). *[[books/94-essays-of-montaigne-complete|Essays of Montaigne - Complete]]*. 1580–95; tr. 1685–86. Calibre ID 94.
+- [[people/franco-moretti|Franco Moretti]]. *[[books/139-distant-reading|Distant Reading]]*. 2013. Calibre ID 139.
+- [[people/franco-moretti|Franco Moretti]]. *[[books/471-graphs-maps-trees-abstract-models-for-a-literary-h|Graphs, Maps, Trees: Abstract Models for a Literary History]]*. 2005 (afterword by Alberto Piazza). Calibre ID 471.
 - [[people/franco-moretti|Franco Moretti]]. *[[books/5420-network-theory-plot-analysis-literary-lab-pamphlet|Network Theory, Plot Analysis (Literary Lab Pamphlet 2)]]*. 2011. Calibre ID 5420.
+- [[people/sam-moskowitz|Sam Moskowitz]] (editor). *[[books/14811-science-fiction-by-gaslight-a-history-and-antholog|Science Fiction by Gaslight: A History and Anthology of Science Fiction in the Popular Magazines, 1891-1911]]*. 1968. Calibre ID 14811.
 - [[people/harryette-mullen|Harryette Mullen]]. *[[books/5096-sleeping-with-the-dictionary|Sleeping with the Dictionary]]*. 2002. Calibre ID 5096.
 - [[people/iris-murdoch|Iris Murdoch]]. *[[books/2455-the-sovereignty-of-good|The Sovereignty of Good]]*. 1970. Calibre ID 2455.
 - [[people/gerald-murnane|Gerald Murnane]]. *[[books/15095-a-million-windows|A Million Windows]]*. 2014. Calibre ID 15095.
 - [[people/gerald-murnane|Gerald Murnane]]. *[[books/3172-stream-system|Stream System]]*. 2018. Calibre ID 3172.
 - [[people/eileen-myles|Eileen Myles]] (editor). *[[books/4852-pathetic-literature|Pathetic Literature]]*. 2022 (Grove Press). Calibre ID 4852.
+- [[people/gabriel-garcia-marquez|Gabriel García Márquez]]. *[[books/14737-collected-works|Collected Works]]*. n.d. (compilation). Calibre ID 14737.
 - [[people/vladimir-nabokov|Vladimir Nabokov]], [[people/gennady-barabtarlo|Gennady Barabtarlo]] (editor). *[[books/2515-insomniac-dreams-experiments-with-time-by-vladimir|Insomniac Dreams: Experiments With Time by Vladimir Nabokov]]*. 1964-65 (cards); 2017 (book). Calibre ID 2515.
 - [[people/bran-nicol|Bran Nicol]]. *[[books/6623-the-cambridge-introduction-to-postmodern-fiction|The Cambridge Introduction to Postmodern Fiction]]*. 2009 (Cambridge University Press). Calibre ID 6623.
 - [[people/andrej-nikolaidis|Andrej Nikolaidis]], [[people/will-firth|Will Firth]] (translator). *[[books/7415-the-coming|The Coming]]*. 2009. Calibre ID 7415.
+- [[people/kinya-nishi|Kinya Nishi]]. *[[books/9598-fate-nature-and-literary-form-the-politics-of-the|Fate, Nature, and Literary Form: The Politics of the Tragic in Japanese Literature]]*. 2020. Calibre ID 9598.
 - [[people/geoffrey-o-brien|Geoffrey O'Brien]] (editor). *[[books/10410-bartlett-s-familiar-quotations|Bartlett's Familiar Quotations]]*. 2012 (18th ed.). Calibre ID 10410.
 - [[people/gananath-obeyesekere|Gananath Obeyesekere]]. *[[books/8381-cannibal-talk-the-man-eating-myth-and-human-sacrif|Cannibal Talk: The Man-Eating Myth and Human Sacrifice in the South Seas]]*. 2005. Calibre ID 8381.
+- [[people/alice-oswald|Alice Oswald]]. *[[books/10089-memorial-a-version-of-homer-s-iliad|Memorial: A Version of Homer's Iliad]]*. 2011. Calibre ID 10089.
+- [[people/wolfgang-palaver|Wolfgang Palaver]], [[people/gabriel-borrud|Gabriel Borrud]] (translator). *[[books/8252-rene-girard-s-mimetic-theory|René Girard's Mimetic Theory]]*. 2008 (catalogue). Calibre ID 8252.
 - [[people/m-b-parkes|M. B. Parkes]]. *[[books/13526-pause-and-effect-an-introduction-to-the-history-of|Pause and Effect: An Introduction to the History of Punctuation in the West]]*. 1992 (UC Press ed. 1993). Calibre ID 13526.
+- [[people/allan-h-pasco|Allan H. Pasco]]. *[[books/6965-inner-workings-of-the-novel-studying-a-genre|Inner Workings of the Novel: Studying a Genre]]*. 2010. Calibre ID 6965.
 - [[people/georges-perec|Georges Perec]], [[people/david-bellos|David Bellos]] (translator). *[[books/773-life-a-user-s-manual|Life: A User's Manual]]*. 1978 (trans. 1987; Vintage ebook). Calibre ID 773.
 - [[people/georges-perec|Georges Perec]], [[people/david-bellos|David Bellos]] (translator). *[[books/782-portrait-of-a-man|Portrait of a Man]]*. written 1957–60; French publ. 2012 (Le Condottière); Eng. 2014. Calibre ID 782.
+- [[people/petronius|Petronius]], [[people/j-p-sullivan|J. P. Sullivan]] (translator). *[[books/2843-the-satyricon|The Satyricon]]*. c. 60 CE; tr. 1965, rev. 2011. Calibre ID 2843.
+- [[people/adam-phillips|Adam Phillips]]. *[[books/2257-promises-promises-essays-on-literature-and-psychoa|Promises, Promises: Essays on Literature and Psychoanalysis]]*. 2000. Calibre ID 2257.
+- [[people/andrew-piper|Andrew Piper]]. *[[books/863-enumerations-data-and-literary-study|Enumerations: Data and Literary Study]]*. 2018. Calibre ID 863.
 - [[people/michael-polanyi|Michael Polanyi]], [[people/amartya-sen|Amartya Sen]] (contributor). *[[books/6096-the-tacit-dimension|The Tacit Dimension]]*. 1966. Calibre ID 6096.
 - [[people/mark-polizzotti|Mark Polizzotti]]. *[[books/6515-sympathy-for-the-traitor-a-translation-manifesto|Sympathy for the Traitor: A Translation Manifesto]]*. 2018. Calibre ID 6515.
 - [[people/alessandro-portelli|Alessandro Portelli]]. *[[books/2627-they-say-in-harlan-county-an-oral-history|They Say in Harlan County: An Oral History]]*. 2011. Calibre ID 2627.
+- [[people/anthony-powell|Anthony Powell]]. *[[books/9428-a-dance-to-the-music-of-time-catalogue-dance-to-th|A Dance to the Music of Time (catalogue: Dance to the Music of Time Volume 4; the file holds all twelve novels)]]*. 1951–75. Calibre ID 9428.
+- [[people/mark-allan-powell|Mark Allan Powell]]. *[[books/13112-what-is-narrative-criticism-guides-to-biblical-sch|What Is Narrative Criticism? (Guides to Biblical Scholarship New Testament Series)]]*. 1990. Calibre ID 13112.
 - [[people/gerald-prince|Gerald Prince]]. *[[books/2975-narratology-the-form-and-functioning-of-narrative|Narratology: The Form and Functioning of Narrative]]*. 1982. Calibre ID 2975.
 - [[people/thomas-de-quincey|Thomas De Quincey]]. *[[books/8496-complete-works-of-thomas-de-quincey-with-illustrat|Complete Works of Thomas De Quincey (With Illustrations)]]*. 2019 (Suspiria de Profundis 1845). Calibre ID 8496.
 - [[people/paul-rabinow|Paul Rabinow]]. *[[books/1913-unconsolable-contemporary-observing-gerhard-richte|Unconsolable Contemporary: Observing Gerhard Richter]]*. 2017. Calibre ID 1913.
 - [[people/scott-abbott-zarko-radakovic|Scott Abbott; Žarko Radaković]]. *[[books/6002-vampires-a-reasonable-dictionary|Vampires & a Reasonable Dictionary]]*. 2014. Calibre ID 6002.
 - [[people/jacques-ranciere|Jacques Rancière]], [[people/steven-corcoran|Steven Corcoran]] (translator). *[[books/8698-mallarme-the-politics-of-the-siren|Mallarmé: The Politics of the Siren]]*. 1996. Calibre ID 8698.
+- [[people/jacques-ranciere|Jacques Rancière]], [[people/charlotte-mandell|Charlotte Mandell]] (translator). *[[books/9483-the-flesh-of-words-the-politics-of-writing|The Flesh of Words: The Politics of Writing]]*. 1998 (English tr.). Calibre ID 9483.
 - [[people/jacques-ranciere|Jacques Rancière]], [[people/kristin-ross|Kristin Ross]] (translator). *[[books/8939-the-ignorant-schoolmaster-five-lessons-in-intellec|The Ignorant Schoolmaster: Five Lessons in Intellectual Emancipation]]*. 1987. Calibre ID 8939.
+- [[people/jed-rasula|Jed Rasula]]. *[[books/11293-syncopations-the-stress-of-innovation-in-contempor|Syncopations: The Stress of Innovation in Contemporary American Poetry]]*. 2004. Calibre ID 11293.
 - [[people/edward-s-robinson|Edward S. Robinson]]. *[[books/5612-shift-linguals-cut-up-narratives-from-william-s-bu|Shift Linguals: Cut-Up Narratives From William S Burroughs to the Present]]*. 2011 (Rodopi). Calibre ID 5612.
 - [[people/courtney-roby|Courtney Roby]]. *[[books/4232-technical-ekphrasis-in-greek-and-roman-science-and|Technical Ekphrasis in Greek and Roman Science and Literature]]*. 2016. Calibre ID 4232.
+- [[people/david-rosenberg|David Rosenberg]]. *[[books/5877-a-literary-bible|A Literary Bible]]*. 2009. Calibre ID 5877.
 - [[people/raymond-roussel|Raymond Roussel]], [[people/mark-polizzotti|Mark Polizzotti]] (translator). *[[books/772-impressions-of-africa|Impressions of Africa]]*. 1910. Calibre ID 772.
+- [[people/stephen-cushman-clare-cavanagh-jahan-ramazani-paul-rouzer|Stephen Cushman; Clare Cavanagh; Jahan Ramazani; Paul Rouzer]] (editor). *[[books/12-the-princeton-encyclopedia-of-poetry-and-poetics-f|The Princeton Encyclopedia of Poetry and Poetics: Fourth Edition]]*. 2012. Calibre ID 12.
 - [[people/john-ruskin|John Ruskin]]. *[[books/4017-the-lamp-of-memory|The Lamp of Memory]]*. 1849. Calibre ID 4017.
 - [[people/marshall-sahlins|Marshall Sahlins]]. *[[books/8405-islands-of-history|Islands of History]]*. 1985. Calibre ID 8405.
+- [[people/edward-w-said|Edward W. Said]]. *[[books/2900-the-world-the-text-and-the-critic|The World, the Text, and the Critic]]*. 1983. Calibre ID 2900.
 - [[people/jean-paul-sartre|Jean-Paul Sartre]]. *[[books/14142-the-family-idiot-gustave-flaubert-1821-1857-volume|The Family Idiot: Gustave Flaubert, 1821-1857, Volume 1]]*. 1971 (tr. Carol Cosman, University of Chicago Press 1981). Calibre ID 14142.
 - [[people/gershom-scholem|Gershom Scholem]], [[people/r-j-zwi-werblowsky|R. J. Zwi Werblowsky]] (translator). *[[books/7651-sabbatai-sevi-the-mystical-messiah-1626-1676|Sabbatai Ṣevi: The Mystical Messiah, 1626-1676]]*. 1957. Calibre ID 7651.
+- [[people/jeffrey-t-nealon-vol-6-ch-16-gen-ed-alan-d-schrift|Jeffrey T. Nealon (vol. 6 ch. 16); gen. ed. Alan D. Schrift]]. *[[books/975-the-history-of-continental-philosophy|The History of Continental Philosophy]]*. 2010. Calibre ID 975.
 - [[people/franco-moretti-ed-chapter-by-roberto-schwarz|Franco Moretti (ed.); chapter by Roberto Schwarz]], [[people/sharon-lubkemann-allen|Sharon Lubkemann Allen]] (translator). *[[books/1275-the-novel-volume-1-history-geography-and-culture|The Novel, Volume 1: History, Geography, and Culture]]*. 2006. Calibre ID 1275.
 - [[people/albert-schweitzer|Albert Schweitzer]], [[people/w-montgomery|W. Montgomery]] (translator). *[[books/2643-the-quest-of-the-historical-jesus|The Quest of the Historical Jesus]]*. 1906. Calibre ID 2643.
+- [[people/michel-serres|Michel Serres]]. *[[books/685-geometry-the-third-book-of-foundations|Geometry: The Third Book of Foundations]]*. 1993. Calibre ID 685.
+- [[people/brian-w-shaffer|Brian W. Shaffer]] (editor). *[[books/3732-the-encyclopedia-of-twentieth-century-fiction-3-vo|The Encyclopedia of Twentieth-Century Fiction, 3 Volume Set (entry 'Powell, Anthony' by Nicholas Birns)]]*. 2010. Calibre ID 3732.
 - [[people/fred-r-shapiro|Fred R. Shapiro]] (editor). *[[books/2159-the-new-yale-book-of-quotations|The New Yale Book of Quotations]]*. 2021. Calibre ID 2159.
+- [[people/victor-shklovsky|Victor Shklovsky]]. *[[books/2294-theory-of-prose|Theory of Prose]]*. 1925 (tr. Benjamin Sher, 1990). Calibre ID 2294.
 - [[people/filipe-carreira-da-silva|Filipe Carreira da Silva]], [[people/monica-brito-vieira|Mónica Brito Vieira]]. *[[books/6773-the-politics-of-the-book-a-study-on-the-materialit|The Politics of the Book: A Study on the Materiality of Ideas]]*. 2019. Calibre ID 6773.
+- [[people/d-vance-smith|D. Vance Smith]]. *[[books/13018-atlas-s-bones-the-african-foundations-of-europe|Atlas's Bones: The African Foundations of Europe]]*. 2025. Calibre ID 13018.
+- [[people/warren-montag-ch-4-ed-michael-sprinker|Warren Montag (ch. 4); ed. Michael Sprinker]]. *[[books/7679-ghostly-demarcations-a-symposium-on-jacques-derrid|Ghostly Demarcations: A Symposium on Jacques Derrida's Specters of Marx]]*. 1999. Calibre ID 7679.
+- [[people/brian-kim-stefans|Brian Kim Stefans]]. *[[books/4144-word-toys-poetry-and-technics|Word Toys: Poetry and Technics]]*. 2017. Calibre ID 4144.
 - [[people/george-steiner|George Steiner]]. *[[books/2372-after-babel-aspects-of-language-and-translation|After Babel: Aspects of Language and Translation]]*. 1975. Calibre ID 2372.
+- [[people/george-steiner|George Steiner]]. *[[books/2137-errata-an-examined-life|Errata: An Examined Life]]*. 1997. Calibre ID 2137.
 - [[people/george-steiner|George Steiner]], [[people/robert-boyers|Robert Boyers]] (editor). *[[books/4026-george-steiner-at-the-new-yorker|George Steiner at the New Yorker]]*. 2009 ('A Tale of Three Cities', New Yorker, 22 Nov 1982). Calibre ID 4026.
 - [[people/george-steiner|George Steiner]]. *[[books/3587-lessons-of-the-masters|Lessons of the Masters]]*. 2003. Calibre ID 3587.
+- [[people/barry-stocker|Barry Stocker]]. *[[books/9624-routledge-philosophy-guidebook-to-derrida-on-decon|Routledge Philosophy Guidebook to Derrida on Deconstruction]]*. 2006. Calibre ID 9624.
+- [[people/rita-copeland-peter-t-struck|Rita Copeland; Peter T. Struck]]. *[[books/13131-the-cambridge-companion-to-allegory|The Cambridge Companion to Allegory]]*. 2010. Calibre ID 13131.
 - [[people/jonathan-swift|Jonathan Swift]], [[people/ian-higgins|Ian Higgins]] (contributor). *[[books/7513-gulliver-s-travels|Gulliver's Travels]]*. 1726. Calibre ID 7513.
 - [[people/peter-szendy|Peter Szendy]], [[people/jan-plug|Jan Plug]] (translator). *[[books/2071-of-stigmatology-punctuation-as-experience|Of Stigmatology: Punctuation as Experience]]*. 2013 (À coups de points); Eng. 2018. Calibre ID 2071.
+- [[people/jeremy-tambling|Jeremy Tambling]]. *[[books/13168-allegory|Allegory]]*. 2010. Calibre ID 13168.
 - [[people/jun-ichiro-tanizaki|Jun'ichirō Tanizaki]], [[people/gregory-starr|Gregory Starr]] (translator). *[[books/1155-in-praise-of-shadows|In Praise of Shadows]]*. 1933. Calibre ID 1155.
 - [[people/donald-s-taylor|Donald S. Taylor]]. *[[books/3327-thomas-chatterton-s-art-experiments-in-imagined-hi|Thomas Chatterton's Art: Experiments in Imagined History]]*. 1978 (Princeton UP; catalogue gives 1979). Calibre ID 3327.
 - [[people/eca-de-queiros-tr|Eça de Queirós; tr.]], [[people/intro-margaret-jull-costa|intro. Margaret Jull Costa]]. *[[books/5839-the-crime-of-father-amaro|The Crime of Father Amaro]]*. 2003. Calibre ID 5839.
+- [[people/gregory-l-ulmer|Gregory L. Ulmer]]. *[[books/378-applied-grammatology-post-e-pedagogy-from-jacques|Applied Grammatology: Post(e)-Pedagogy From Jacques Derrida to Joseph Beuys]]*. 1985. Calibre ID 378.
+- [[people/k-halsey-w-owens-eds-ch-4-by-anna-vaninskaya|K. Halsey; W. Owens (eds); ch. 4 by Anna Vaninskaya]]. *[[books/8579-the-history-of-reading-volume-2-evidence-from-the|The History of Reading, Volume 2: Evidence From the British Isles, C.1750-1950]]*. 2011. Calibre ID 8579.
 - [[people/various|Various]]. *[[books/5935-a-loeb-classical-library-reader|A Loeb Classical Library Reader]]*. Harvard University Press (Propertius ed. and tr. G. P. Goold). Calibre ID 5935.
 - [[people/various|Various]]. *[[books/5919-the-harvard-classics-fiction-collection-180-books|The Harvard Classics & Fiction Collection (180 Books)]]*. EPUB omnibus. Calibre ID 5919.
 - [[people/enrique-vila-matas|Enrique Vila-Matas]], [[people/jonathan-dunne|Jonathan Dunne]] (translator). *[[books/864-bartleby-co|Bartleby & Co.]]*. 2000 (Eng. 2004). Calibre ID 864.
+- [[people/virgil|Virgil]], [[people/j-w-mackail|J. W. Mackail]] (translator), [[people/others|others]] (translator). *[[books/12095-the-aeneid-in-the-complete-works-of-virgil|The Aeneid, in The Complete Works of Virgil]]*. 19 BC (edition 2014). Calibre ID 12095.
 - [[people/graham-wallas|Graham Wallas]]. *[[books/13262-the-art-of-thought|The Art of Thought]]*. 1926. Calibre ID 13262.
+- [[people/ian-watt|Ian Watt]]. *[[books/12230-the-rise-of-the-novel-studies-in-defoe-richardson|The Rise of the Novel: Studies in Defoe, Richardson and Fielding]]*. 1957. Calibre ID 12230.
 - [[people/simone-weil|Simone Weil]], [[people/gustave-thibon|Gustave Thibon]] (editor), [[people/emma-crawford|Emma Crawford]] (translator), [[people/mario-von-der-ruhr|Mario von der Ruhr]] (translator). *[[books/995-gravity-and-grace|Gravity and Grace]]*. 1947. Calibre ID 995.
 - [[people/heather-andrea-williams|Heather Andrea Williams]]. *[[books/12076-self-taught-african-american-education-in-slavery|Self-Taught: African American Education in Slavery and Freedom]]*. 2005. Calibre ID 12076.
 - [[people/stanislaw-ignacy-witkiewicz|Stanislaw Ignacy Witkiewicz]]. *[[books/1070-insatiability|Insatiability]]*. 1930 (tr. Iribarne 1977, rev. 1996). Calibre ID 1070.
+- [[people/virginia-woolf|Virginia Woolf]]. *[[books/3691-complete-works-of-virginia-woolf-to-the-lighthouse|Complete Works of Virginia Woolf (To the Lighthouse)]]*. 1927. Calibre ID 3691.
+- [[people/xenophon|Xenophon]]. *[[books/12068-the-complete-works-of-xenophon-oeconomicus|The Complete Works of Xenophon (Oeconomicus)]]*. 4th c. BCE (Delphi ed. 2008; Oeconomicus tr. Marchant 1923). Calibre ID 12068.
 - [[people/lu-xun|Lu Xun]], [[people/eileen-j-cheng|Eileen J. Cheng]] (editor), [[people/kirk-a-denton|Kirk A. Denton]] (editor). *[[books/4214-jottings-under-lamplight|Jottings Under Lamplight]]*. 1918–1936 (essays); 2017 (this edition). Calibre ID 4214.
 - [[people/carla-yanni|Carla Yanni]]. *[[books/9911-the-architecture-of-madness-insane-asylums-in-the|The Architecture of Madness: Insane Asylums in the United States]]*. 2007. Calibre ID 9911.
 - [[people/araki-yasusada|Araki Yasusada]], [[people/kent-johnson|Kent Johnson]] (contributor), [[people/tosa-motokiyu|Tosa Motokiyu]] (translator), [[people/ojiu-norinaga|Ojiu Norinaga]] (translator), [[people/okura-kyojin|Okura Kyojin]] (translator). *[[books/11327-doubled-flowering-from-the-notebooks-of-araki-yasu|Doubled Flowering: From the Notebooks of Araki Yasusada]]*. 1997. Calibre ID 11327.

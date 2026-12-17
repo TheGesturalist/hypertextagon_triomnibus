@@ -11,6 +11,7 @@ tags:
 - [[shadows/2026-11-06-shadow-kathy-acker-day-5-everything-s-closing-in|Shadow — Kathy Acker, day 5: Everything's Closing In]] (2026-11-06)
 - [[shadows/2026-11-13-shadow-machado-de-assis-day-5-not-in-his-biographi|Shadow — Machado de Assis, day 5: Not in His Biographical Dictionaries]] (2026-11-13)
 - [[shadows/2026-11-20-shadow-gerard-genette-day-5-gerard-ginette|Shadow — Gérard Genette, day 5: Gerard Ginette]] (2026-11-20)
+- [[shadows/2026-11-28-shadow-jacques-derrida-day-5-a-man-who-sits-down-t|Shadow — Jacques Derrida, day 5: A Man Who Sits Down to Breakfast]] (2026-11-28)
 
 ## Books
 

@@ -16,6 +16,7 @@ tags:
 
 - [[books/1176-literal-madness-3-novels-kathy-goes-to-haiti-my-de|Literal Madness: 3 Novels: Kathy Goes to Haiti, My Death My Life by Pier Paolo Pasolini, and Florida]]
 - [[books/1178-great-expectations|Great Expectations]]
+- [[books/4238-the-lost-books-of-the-odyssey|The Lost Books of the Odyssey]]
 - [[books/8747-complete-works-of-charles-dickens-illustrated|Complete Works of Charles Dickens (Illustrated)]]
 - [[books/12448-franketienne-and-rewriting-a-work-in-progress|Frankétienne and Rewriting: A Work in Progress]]
 - [[books/14142-the-family-idiot-gustave-flaubert-1821-1857-volume|The Family Idiot: Gustave Flaubert, 1821-1857, Volume 1]]

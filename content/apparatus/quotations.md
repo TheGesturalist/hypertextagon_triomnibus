@@ -95,6 +95,10 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “in order to give the impression of an old film, of the sound-memory of a recording that was never made.” (PDF p. 62)
 - “the melodies becoming completely unrecognizable to the masses” (PDF p. 73)
 
+### [[books/15230-para-narratives-in-the-odyssey-stories-in-the-fram|Para-Narratives in the Odyssey: Stories in the Frame]]
+
+- “The flaws in Auerbach’s thesis are well exposed by Lynn-George (1988: 8–27) and C. Segal (1994: 6–9).” (n. 52)
+
 ### [[books/6896-in-the-second-degree-paratextual-literature-in-anc|In the Second Degree: Paratextual Literature in Ancient Near Eastern and Ancient Mediterranean Culture and Its Reflections in Medieval Literature]]
 
 - "Before the inauguration of kings in Alexandria and in Pergamon, who competed with each other in gathering old books, there was not a work with a faked title" (Galen via Lange, p. 3 [PDF 18])
@@ -112,11 +116,27 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “Genette’s response to this kind of indeterminate case is perhaps revealing: ‘This is the most irritating palimpsest of all, which reduces me to hunches and to questionings’ (ibid.: 383).” (ch. 3, p. 108)
 - “that the reader has a choice between reading the text for itself or in terms of its intertextual relations is a kind of bad faith.” (ch. 3, p. 110)
 
+### [[books/5417-quantitative-formalism-an-experiment-literary-lab|Quantitative Formalism: an Experiment (Literary Lab Pamphlet 1)]]
+
+- “The answer is, fundamentally, Yes: but a Yes with so many complications that it is necessary to look at the entire process of our study.” (p. 1)
+- “The idea of a random sample, for instance, never really crossed our minds...” (p. 4)
+- “But bad, because the pattern was chronological, more than formal: one generation, then a second, more confused one, and then a third.” (p. 10)
+- “Remember, we didn’t want authors; we wanted genres.” (p. 13)
+- “If all men in an audience wore pink, and all women blue, the colours would differentiate them perfectly, and tell us nothing about them.” (p. 18)
+- “There is something paradoxical in these traits that classify so well, and explain so little.” (p. 24)
+- “these features cannot offer new insights into structure, because they aren’t independent traits, but mere consequences of higher-order choices.” (p. 24)
+
 ### [[books/13307-the-devil-to-pay-in-the-backlands|The Devil to Pay in the Backlands]]
 
 - “Its fiction has not yet freed itself from the apron strings of Machado de Assis, and goes on recreating the unimaginative, mediocre life of the middle class, eschewing startling innovations, experiments with language, a veritable model of polite phrasing.” (Foreword, ‘The Place of Guimarães Rosa in Brazilian Literature’)
 - “Brazilian and universal at one and the same time” (Foreword)
 - “transforming the vernacular of Brazil into an instrument of artistic creation” (Foreword)
+
+### [[books/3604-collected-stories-winesburg-ohio-the-triumph-of-th|Collected Stories: Winesburg, Ohio / the Triumph of the Egg / Horses and Men / Death in the Woods / Uncollected Stories]]
+
+- “Beyond the last house on Trunion Pike in Winesburg there is a great stretch of open fields.” (Winesburg, 'Departure')
+- “Tom had seen a thousand George Willards go out of their towns to the city.” (Winesburg, 'Departure')
+- “the town of Winesburg had disappeared and his life there had become but a background on which to paint the dreams of his manhood.” (Winesburg, 'Departure')
 
 ### [[books/10153-how-to-do-things-with-forms-the-oulipo-and-its-inv|How to Do Things With Forms: The Oulipo and Its Inventions]]
 
@@ -188,12 +208,101 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “doubtless erroneously, for, as everybody knew, the priest liked and admired the psychiatrist” (section XIII)
 - “By a curious coincidence, four-fifths of the people in Itaguai were found by Dr. Bacamarte to be mentally ill, and four-fifths of the persons residing in a certain part of Manhattan were recently found by investigators to be not “free enough of emotional symptoms to be considered well.”” (Introduction, William L. Grossman)
 
+### [[books/467-mimesis-the-representation-of-reality-in-western-l|Mimesis: The Representation of Reality in Western Literature]]
+
+- “The two styles, in their opposition, represent basic types” (ch. 1, p. 23)
+- “the Homeric style knows only a foreground, only a uniformly illuminated, uniformly objective present.” (ch. 1, p. 7)
+- “Homer can be analyzed, as we have essayed to do here, but he cannot be interpreted.” (ch. 1, p. 13)
+- “Precisely that is completely impossible in antiquity.” (ch. 2, p. 31)
+- “these basic motifs in the history of the representation of reality—provided I have seen them correctly—must be demonstrable in any random realistic text.” (ch. 20, p. 548)
+- “Life has always long since begun, and it is always still going on.” (ch. 20, p. 549)
+- “It was the story of Christ, with its ruthless mixture of everyday reality and the highest and most sublime tragedy, which had conquered the classical rule of styles.” (Epilogue, p. 555)
+- “it is quite possible that the book owes its existence to just this lack of a rich and specialized library.” (Epilogue, p. 557)
+- “I am on the whole not entirely satisfied with my first chapter.” (Epilegomena, p. 560)
+- “But the book is no theoretical construct; it aims to offer a view, and the very elastic thoughts or ideas that hold it together cannot be grasped and proven wrong in single, isolated phrases.” (Epilegomena, p. 562)
+- “a large number of conjunctions, adverbs, particles, and other syntactical tools, all clearly circumscribed and delicately differentiated in meaning” (ch. 1, p. 6)
+- “it unrolls with no episodes in a few independent sentences whose syntactical connection is of the most rudimentary sort.” (ch. 1, p. 9)
+- “It is unquestionably the Biblical form of parataxis” (ch. 3, p. 71)
+- “connected together without lacunae in a perpetual foreground [which technically speaking is parataxis, words and phrases added on rather than subordinated to each other]” (Said, Introduction, p. xviii)
+- “I may also mention that the book was written during the war and at Istanbul, where the libraries are not well equipped for European studies.” (Epilogue, p. 557)
+- “I was able to write the works on figura and passio because an entire set of Migne’s Patrologia was located in an attic-level library room of the Dominican monastery of San Pietro di Galata.” (Epilegomena, n. 15, p. 574)
+- “Precisely that is completely impossible in antiquity. There are, it is true, some transitional forms in bucolic and amatory poetry, but on the whole the rule of the separation of styles, touched upon in the first chapter of this study, remains inviolate.” (ch. 2, p. 31)
+- “I call the realism that is alien to antiquity serious, problematic, or tragic; I set it in express opposition to the ‘moralistic.’” (Epilegomena, p. 561)
+- “But the task that my theme imposed on me was a different one: I had to show not the transition but rather the complete change.” (Epilegomena, p. 562)
+- “In England, though the development was basically the same as in France, it came about more quietly and more gradually, without the sharp break between 1780 and 1830; it began much earlier and carried on traditional forms and viewpoints much longer, until far into the Victorian period.” (ch. 18, p. 491)
+- “the social realism in Fontane still does not go very deep” (ch. 17, p. 453)
+- “I am inclined to assign him a rank far below men like Gotthelf, Stifter, or Keller, but his clever and amiable art at any rate affords us the best picture we possess of the society of his period.” (ch. 19, p. 517)
+- “It is still a long way to a common life of mankind on earth, but the goal begins to be visible.” (ch. 20, p. 552)
+- “Of course this mingling of styles is not dictated by an artistic purpose.” (ch. 2, p. 41)
+- “it does not even occur to him to tell us how the incident ended, that is, how Peter got away” (ch. 2, p. 48)
+- “then the sensory occurrence pales before the power of the figural meaning” (ch. 2, p. 49)
+- “Figure surpasses fulfillment, or more properly: the fulfillment serves to bring out the figure in still more impressive relief.” (ch. 8, p. 200)
+- “The traditionalism of the serious, creatural realism of this period is explained by its origin. It stems from Christian figuralism” (ch. 10, p. 247)
+- “for I am convinced that these basic motifs in the history of the representation of reality—provided I have seen them correctly—must be demonstrable in any random realistic text.” (ch. 20, p. 548)
+- “As a result, merely comic works, works which indubitably remained within the realm of the low style, were excluded.” (Epilogue, p. 556)
+- “Those outside this class cannot appear except as accessories, and even then generally in merely comic, grotesque, or despicable roles.” (ch. 6, p. 139)
+- “The horizontal, that is the temporal and causal, connection of occurrences is dissolved” (ch. 3, p. 74)
+- “He sees in the book a theoretical construct, from which he seeks to extract theses in order to refute them.” (Epilegomena, p. 562)
+- “But I claim the differentiation of style, which is based on the prepon; a hierarchy of forms of expression corresponds to a hierarchy of topics.” (Epilegomena, p. 565)
+- “typological allegoresis is, after all, the subject of my investigations. Whether one calls it so or calls it figural explication is irrelevant.” (Epilegomena, p. 568)
+- “E. R. Curtius’ excellent interpretation (Zeitschrift für romanische Philologie, 56, 113ff., especially pp. 122 and 124) conclusively supports the idea of a figural fulfillment in the beyond.” (ch. 5, p. 116)
+- “the antique doctrine of the separation of styles which the medieval theorists of the art of rhetoric refused to let die.” (ch. 8, p. 186)
+- “first in Archivum Romanicum 22 [1938], reprinted in Neue Dantestudien, Istanbuler Schriften, no. 5 [Istanbul, 1944]” (Epilegomena, p. 567)
+- “As a social picture, this world is completely stable; wars take place only between different groups of the ruling class; nothing ever pushes up from below.” (ch. 1, p. 21)
+- “letting myself be guided by a few motifs which I have worked out gradually and without a specific purpose, and in trying them out on a series of texts which have become familiar and vital to me in the course of my philological activity” (ch. 20, p. 548)
+- “which in the mirror of the Vulgate become” (ch. 3, p. 70)
+
+### [[books/891-problems-of-dostoevsky-s-poetics|Problems of Dostoevsky's Poetics]]
+
+- “He does not think about phenomena, he speaks with them.” (ch. 5, iii, p. 237)
+- “Consequently his inner speech is constructed like a succession of living and impassioned replies to all the words of others he has heard or has been touched by, words gathered by him from his experience of the immediately preceding days.” (ch. 5, iii, p. 238)
+
+### [[books/1248-rabelais-and-his-world|Rabelais and His World]]
+
+- “This gesture was also part of the ritual of charivari.” (Chapter Two, 'The Language of the Marketplace in Rabelais')
+- “We have a description of a sixteenth-century charivari in the Roman du Fauvel” (Chapter Two)
+- “Cowbells figure in the descriptions of fourteenth-century charivari in the Roman de Fauvel.” (Chapter Three, 'Popular-Festive Forms and Images in Rabelais')
+
+### [[books/2316-the-dialogic-imagination-four-essays|The Dialogic Imagination: Four Essays]]
+
+- “the Bible could never represent the novel in a contrast with epic, since both, Bible and epic, would share a presumption of authority, a claim to absolute language” (Holquist, Introduction, pp. xxxii–xxxiii)
+- “Also distinctive for the idyll is the fact that it is severely limited to only a few of life’s basic realities. Love, birth, death, marriage, labor, food and drink, stages of growth—these are the basic realities of idyllic life.” ('Forms of Time and of the Chronotope', §IX)
+- “This little spatial world is limited and sufficient unto itself, not linked in any intrinsic way with other places, with the rest of the world.” ('Forms of Time and of the Chronotope', §IX)
+- “the novel is the sole genre that continues to develop, that is as yet uncompleted” ('Epic and Novel', p. 3)
+- “It is as closed as a circle; inside it everything is finished, already over.” ('Epic and Novel', p. 16)
+- “Neither an epic nor a tragic hero could ever step out in his own character during a pause in the plot or during an intermission: he has no face for it, no gesture, no language.” ('Epic and Novel', p. 36)
+- “All existing clothes are always too tight, and thus comical, on a man.” ('Epic and Novel', p. 37)
+- “The novel can be defined as a diversity of social speech types (sometimes even diversity of languages) and a diversity of individual voices, artistically organized.” ('Discourse in the Novel', p. 262)
+- “The word in language is half someone else’s.” ('Discourse in the Novel', p. 293)
+- “The language of the poetic genre is a unitary and singular Ptolemaic world outside of which nothing else exists and nothing else is needed.” ('Discourse in the Novel', p. 286)
+- “It can even be said that it is precisely the chronotope that defines genre and generic distinctions, for in literature the primary category in the chronotope is time.” ('Forms of Time and of the Chronotope', p. 85)
+- “Polyglossia had always existed” ('Epic and Novel', p. 12)
+- “Unfortunately the Greek novel only weakly embodied this new discourse that resulted from polyglot consciousness.” ('From the Prehistory of Novelistic Discourse', p. 65)
+- “It is unitary only as an abstract grammatical system of normative forms” ('Discourse in the Novel', p. 288)
+- “does not pass into an authentic heteroglossia” ('Discourse in the Novel', p. 308)
+- “A unitary language is not something given [dan] but is always in essence posited [zadan]” ('Discourse in the Novel', p. 270)
+- “Even when speaking of alien things, the poet speaks in his own language.” ('Discourse in the Novel', p. 287)
+- “Everything that enters the work must immerse itself in Lethe” ('Discourse in the Novel', p. 297)
+- “It goes without saying that we continually advance as typical the extreme to which poetic genres aspire” ('Discourse in the Novel', note 12, p. 422)
+- “There are no loopholes in it through which we glimpse the future” ('Epic and Novel', p. 16)
+- “it does not touch the reader and his real time” ('Epic and Novel', p. 31)
+- “He has already become everything that he could become” ('Epic and Novel', p. 34)
+
 ### [[books/9197-narratology-introduction-to-the-theory-of-narrativ|Narratology: Introduction to the Theory of Narrative]]
 
 - “With postmodernism, the question of narrative rhythm along these lines loses its meaning altogether.” (ch. 2 § 4, p. 98)
 - “As one critic wrote: ‘When Janey tells about the abortions in her life, she immediately makes clear that they should not be seen as dramatic moments in a life story. She tells about her abortions because they have for her symbolic value.’” (ch. 2 § 4, p. 99)
 - “My room is the room no one else in the world wants. My bedroom is the huge white hexagon in the front left corner of the hotel.” (ch. 2 § 5, p. 102, quoting Blood and Guts 36)
 - “The final sentence is totally unclear in terms of frequency.” (ch. 2 § 5, p. 102)
+
+### [[books/6646-unspeakable-sentences-narration-and-representation|Unspeakable Sentences: Narration and Representation in the Language of Fiction]]
+
+- “Rather than being narrated, consciousness in this style is represented unmediated by any judging point of view.” (ch. 2, p. 97; 'un mediated' split across a line in the PDF)
+
+### [[books/7223-carnivalizing-difference-bakhtin-and-the-other|Carnivalizing Difference: Bakhtin and the Other]]
+
+- “Strangely, however, Bakhtin does not apply to this particular tale the theories he elsewhere elucidates about the folkloric zone of the public square and the novelistic parody of ‘lofty’ genres.” (p. 120)
+- “As classicists have frequently pointed out, the Bakhtinian notion that epic and the other ‘high’ classical genres are monologic, or composed in a single voice, is too rigid.” (p. 120)
 
 ### [[books/182-mourning-diary|Mourning Diary]]
 
@@ -214,6 +323,14 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “Never utter a single word — not even the slightest allusion — regarding these encounters” (Prohibitions Regarding the Forest of Acéphale, rule 3, p. 175)
 - “A similar project to leave the supposed skull of Louis XVI at the same spot was likewise never carried out.” (Chronology, 1936, p. 113)
 - “Bataille suggested an annual celebration of the guillotining of Louis XVI at the Place de la Concorde. This was never put into practice” (Introduction, p. 83)
+
+### [[books/13010-derrida-translating-reconceptualising-literary-and|Derrida Translating: Reconceptualising Literary and Philosophical Translation]]
+
+- “Overall, Derrida has nothing positive to say about translation in ‘Plato’s Pharmacy’, concluding in damning, generalising terms” (ch. 2, p. 62)
+- “the traditional opposition between original and translation is firmly lodged in his mind” (ch. 2, p. 66)
+- “there is no hint of this instability in Derrida’s criticisms of the French translations of Plato” (ch. 2, p. 66)
+- “You will have noticed that we are using an established [consecrated] translation of Plato, the one published by Guillaume Budé, which is authoritative.” (ch. 2, p. 61)
+- “Crucially, however, Derrida only accords the possibility of this kind of reading strategy to the original Greek version.” (ch. 2, p. 65)
 
 ### [[books/7052-translation-and-paratexts|Translation and Paratexts]]
 
@@ -263,6 +380,24 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - "Just as waiting seems to be the proper state of the impassive thinker, doubt appears to be that of the flaneur." (Arcades M2,4, p. 139)
 - "The reader, the thinker, the person who waits, the flaneur, are types of illuminati—just as much as the opium eater, the dreamer, the ecstatic. And more profane." (p. 134)
 
+### [[books/6679-derridabase-circumfession|Derridabase & Circumfession]]
+
+- “he saw fit to do without any quotation and to limit himself to an argued exposition which would try to be as clear as possible” (contract, p. 1)
+- “translation involves everything that is at stake in the passage to philosophy” (Derridabase, ‘Translation’, p. 166)
+- “here it appears that we keep the same signifier and attach it to other signifieds” (Derridabase, ‘Translation’, p. 172)
+- “(how will I translate this term if ever I translate my text into English?)” (Derridabase, ‘Babel’, p. 178)
+- “I slip the alliance G. talks about on the other side to make it fall into the depths of my childhood” (Circumfession §34, p. 176)
+
+### [[books/5544-not-half-no-end-militantly-melancholic-essays-in-m|Not Half No End: Militantly Melancholic Essays in Memory of Jacques Derrida]]
+
+- “There is no outside-the-text. [Il n’y a pas de hors-texte].” (‘The Limits Of My Language’, p. 95)
+- “[I think that this last is often presented as though it were Derrida’s own position . . . ]” (p. 95)
+- “in Derrida there is no outside, no inside, no limits or frontier between language and something else, rather a differentiated” (p. 96)
+
+### [[books/6295-i-love-artists-new-and-selected-poems|I Love Artists: New and Selected Poems]]
+
+- “You have to accept you don't know the transcendental signified.” (57% through the text)
+
 ### [[books/3315-the-book-to-come|The Book to Come]]
 
 - “The Sirens: it seems they did indeed sing, but in an unfulfilling way, one that only gave a sign of where the real sources and real happiness of song opened.” (p. 3)
@@ -272,6 +407,10 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “We cannot deny that Ulysses heard a little of what Ahab saw, but he held firm in the midst of hearing” (p. 8)
 - “The presence of a song only still to come.” (p. 9)
 - “Mallarmé calls the reader ‘the operator.’” (p. 242)
+
+### [[books/12627-inside-the-worlds-haunted-libraries|Inside the World’s Haunted Libraries]]
+
+- “The sociological concept of hauntology might help us explain this idea of liminality.” (Introduction)
 
 ### [[books/14390-the-collected-short-stories-of-roberto-bolano-the|The Collected Short Stories of Roberto Bolaño ('The Insufferable Gaucho')]]
 
@@ -290,6 +429,13 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “Refutation, however, does not fully account for the liminality of epigraphs, whose use, as Gérard Genette has shown, “is always a mute gesture” that requires the active input of the reader to be interpreted.” (ch. 5, Pietra Palazzolo, at n. 8)
 - “that rhetorical figure that Gérard Genette defined as “any intrusion by the extradiegetic narrator or narratee into the diegetic universe (or by diegetic characters into a metadiegetic universe, etc.) or the inverse”” (ch. 9, María Alhambra Díaz, at n. 34)
 
+### [[books/11827-mosaic-of-juxtaposition-william-s-burroughs-narrat|Mosaic of Juxtaposition: William S. Burroughs’ Narrative Revolution]]
+
+- “As Jacques Derrida advises: The adventurous excess of a writing that is no longer directed by any knowledge does not abandon itself to improvisation.” (ch. I, p. 12)
+- “When a word inscribes itself as the citation of another sense of the same word, when the textual center-stage of the word pharmakon, even while it means remedy, cites, re-cites, and makes legible that which in the same word signifies, in another spot and on a different level of the stage, poison.” (ch. I, p. 25)
+- “Derrida uses the terms pharmakeus and pharmakos somewhat synonymously” (ch. II, p. 65 n. 107)
+- “There is at any rate no tenable place for [the reader] opposite the text, outside the text” (ch. V, p. 144)
+
 ### [[books/2180-the-rhetoric-of-fiction|The Rhetoric of Fiction]]
 
 - “Perhaps I shall eliminate the preceding chapter. Among other reasons, there is, in the last few lines, something that might be construed as an error on my part. . . . Let us look into the future. Seventy years from now, a thin, sallow, grey-haired fellow, who loves nothing but books, is bent over the preceding page trying to find the error.” (p. 148, epigraph to ch. VI 'Types of Narration')
@@ -305,6 +451,15 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “There was something in its sorry architecture that reminded Dahlmann of a steel engraving, perhaps from an old edition of Paulet Virginie.” (≈65%)
 - “It was as though the South itself had decided that Dahlmann should accept the challenge.” (≈92%)
 - “De Quincey says that man's brain is a palimpsest. Every new text covers the previous one, and is in turn covered by the text that follows” ('Shakespeare's Memory')
+
+### [[books/12963-the-charmed-circle-of-ideology-a-critique-of-lacla|The Charmed Circle of Ideology: A Critique of Laclau and Mouffe, Butler and Žižek]]
+
+- “Laclau and Mouffe’s insistence that there is nothing outside the text involves” (36% through the text)
+
+### [[books/12303-inventing-the-novel-bakhtin-and-petronius-face-to|Inventing the Novel: Bakhtin and Petronius Face to Face]]
+
+- “In retrospect, Auerbach’s tendency to reduce the classical hierarchy of styles and genres to ‘the role of the separation of styles’—and his one-dimensional conception of the comic that ‘denies meaning to wit’—led him to underestimate the possibilities inherent in disrupting that hierarchy” (ch. 4, p. 129)
+- “Trimalchio’s party is no more random in structure than is Plato’s Symposium” (ch. 4, p. 131)
 
 ### [[books/708-the-routledge-companion-to-experimental-literature|The Routledge Companion to Experimental Literature]]
 
@@ -323,6 +478,11 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “In later texts, it also illuminates the phenomenon of persons turning themselves into personifications.” (p. 25)
 - Excerpt pp. 5–6 (Gregory's machina)
 
+### [[books/8804-nobody-s-nation-reading-derek-walcott|Nobody's Nation: Reading Derek Walcott]]
+
+- “The epic, in this view, was never the font of orthodox authority that critical accounts from Hegel through Bakhtin claim it was.” (p. 244)
+- “a novel in verse rather than a putatively monologic, imperial epic” (p. 243)
+
 ### [[books/721-four-novels-out-64-such-66-between-68-thru-75-the|Four Novels: Out ('64), Such ('66), Between ('68) & Thru ('75): The Christine Brooke-Rose Omnibus]]
 
 - “But if he’s a small winner he’s at least a great loser.” (Thru, seminar scene, Doreen's essay)
@@ -331,6 +491,20 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 ### [[books/149-religio-medici-and-urne-buriall|Religio Medici and Urne-Buriall]]
 
 - "I beleeve that our estranged and divided ashes shall unite againe; that our separated dust after so many pilgrimages and transformations into the parts of mineralls, Plants, Animals, Elements, shall at the voyce of God returne into their primitive shapes, and joyne againe to make up their primary and predestinated formes." (RM I.48) | "I have heard some with deepe sighs lament the lost lines of Cicero; others with as many groanes deplore the combustion of the Library of Alexandria; for my owne part, I thinke there be too many in the world, and could with patience behold the urne and ashes of the Vatican" (RM I.24) | "But who knows the fate of his bones, or how often he is to be buried? who hath the Oracle of his ashes, or whither they are to be scattered?" (UB, Epistle Dedicatory) | "He that hath the ashes of his friend, hath an everlasting treasure" (UB III) | "But the iniquity of oblivion blindely scattereth her poppy, and deals with the memory of men without distinction to merit of perpetuity." (UB V) | "The Ægyptian Mummies, which Cambyses or time hath spared, avarice now consumeth. Mummie is become Merchandise, Miszraim cures wounds, and Pharaoh is sold for balsoms." (UB V) | "Though the earth had confounded the ashes of these Ossuaries, yet the bones were so smartly burnt, that some thin plates of brasse were found half melted among them" (UB III)
+
+### [[books/4715-the-material-of-poetry-sketches-for-a-philosophica|The Material of Poetry: Sketches for a Philosophical Poetics]]
+
+- “Bernstein wants to turn Bakhtin’s idea inside out.” (p. 35)
+- “conforms exactly to Bakhtin’s theory of the lyric” (on Mark Strand, p. 35)
+
+### [[books/9164-authorship-from-plato-to-the-postmodern-a-reader|Authorship: From Plato to the Postmodern: A Reader]]
+
+- “There is nothing outside ofthe text [there is no outside-text; il n'y a pas de hors-texte].” (Derrida extract, Spivak p. 158; ‘ofthe’ is OCR)
+
+### [[books/9137-the-death-and-return-of-the-author-criticism-and-s|The Death and Return of the Author: Criticism and Subjectivity in Barthes, Foucault and Derrida]]
+
+- “In its most infamous hour, the text declares:” (ch. 3 ‘Misread Intentions’, p. 122)
+- “There is nothing outside the text [there is no outside-text; il n’y a pas de horstexte].” (ch. 3, p. 122)
 
 ### [[books/8773-the-anatomy-of-melancholy|The Anatomy of Melancholy]]
 
@@ -424,6 +598,10 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “So in Canetti’s logic the crowd is both a subhuman monster and a community offering human fellowship and resistance to tyranny.” (ch. 1)
 - “Intellectuals believe in giving the public what intellectuals want; that, generally speaking, is what they mean by education.” (ch. 1)
 
+### [[books/13676-dictionary-of-the-avant-gardes|Dictionary of the Avant-Gardes]]
+
+- “mostly from memory, without footnotes, because useful libraries were far away” (Preface, p. xi)
+
 ### [[books/2343-down-below|Down Below]]
 
 - "Exactly three years ago, I was interned in Dr. Morales’s sanatorium in Santander, Spain, Dr. Pardo, of Madrid, and the British Consul having pronounced me incurably insane." (23 Aug 1943) | "(By looking at the map, you will see the respective positions of Villa Pilar, Radiografia, Covadonga, Amachu, and Abajo (Down Below); that will enable you to get your bearings.)" (24 Aug 1943) | "The pavilion with this name was for me the Earth, the Real World, Paradise, Eden, Jerusalem." (26 Aug 1943) | "I realized that I had to find my place in the circle, and sat at 45 degrees to the left of the door" (27 Aug 1943) | "that Covadonga and Amachu and Down Below were not Egypt, China, and Jerusalem, but pavilions for the insane and that I should get out as quickly as possible." (27 Aug 1943) | Excerpt: “Is Down Below nice?” “Delightful. Everyone is happy there.” “Take me with you.” “I can’t.” “Why not?” “Because you’re not well enough to go there.” (25 Aug 1943)
@@ -447,6 +625,18 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “Metalepsis is unacceptable to Genette because of the fundamentally visual and spatial nature of his understanding of narrative.” (p. 82)
 - “Metalepsis, is not a level but an ‘additional detour’ to the narrative levels (237).” (p. 81)
 
+### [[books/2599-the-penguin-book-of-russian-poetry|The Penguin Book of Russian Poetry]]
+
+- “Get lost, you mangy cur – or we’ll tickle you with our bayonets.” (Blok, 'The Twelve', trans. Robert Chandler, p. 193)
+- “Night, lantern, side street, drugstore” (Blok, from 'Dances of Death', trans. Robert Chandler, p. 191)
+- “I ken it tae – the truth’s in wine.” (Blok, 'The Stranger', trans. Hugh MacDiarmid, p. 187)
+
+### [[books/14476-delphi-complete-works-of-g-k-chesterton-illustrate|Delphi Complete Works of G. K. Chesterton (Illustrated)]]
+
+- “I changed the salt and sugar, and you kept quiet.” ('The Blue Cross')
+- “as you wouldn’t leave any tracks for the police, of course somebody had to.” ('The Blue Cross')
+- “It’s bad theology.” ('The Blue Cross')
+
 ### [[books/7214-some-ways-of-making-nothing-apophatic-apparatuses|Some Ways of Making Nothing: Apophatic Apparatuses in Contemporary Art]]
 
 - "There is, however, an important difference between abstaining from making something and purposefully making nothing." (p. 130)
@@ -455,6 +645,10 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - "Neither kataphasis nor apophasis ever get the last word." (p. 143)
 - "To equate blackness with nothing is to suffer from oculo-centrism" (p. 225)
 - "Some nothings leave you pointing west, some leave you pointing east, and some leave you spinning your wheels in a ditch." (p. 421)
+
+### [[books/5618-baroque-fictions-revisioning-the-classical-in-marg|Baroque Fictions: Revisioning the Classical in Marguerite Yourcenar]]
+
+- “Cixous coined the term “phallogocentrism” to describe this patriarchal language.” (ch. on Zénon, n. 25)
 
 ### [[books/4840-the-journals-of-captain-cook|The Journals of Captain Cook]]
 
@@ -505,6 +699,27 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “I did not like to look at them caught in the stiff, protected pages.” (ch. One)
 - “Some natural mimic in me picks up whatever verbal tics or mannerisms it gets close to.” (ch. One)
 
+### [[books/5375-the-ethics-of-deconstruction-derrida-and-levinas|The Ethics of Deconstruction: Derrida and Levinas]]
+
+- “The axial proposition of Of Grammatology is ‘Il n’y a pas de hors-texte’ (‘There is no outside-text’) (G 227/OG 158), or again, ‘Il n’y a rien hors du texte’” (ch. 1, p. 25)
+- “This is perhaps the reason why Derrida quotes at such length and with such regularity in his writings” (ch. 1, p. 25)
+
+### [[books/5722-european-literature-and-the-latin-middle-ages|European Literature and the Latin Middle Ages]]
+
+- “In the Homeric epic the base and the heroic (Thersites and Achilles) stand side by side.” (Excursus IV, p. 417)
+- “The influence of rhetoric also contributed toward obliterating the boundaries between jest and earnest.” (Excursus IV, p. 418)
+- “For they offer an example of grotesque humor within a sacred poetic genre.” (Excursus IV, p. 425)
+- “Biblical and Virgilian allegoresis meet and mingle in the Middle Ages. The result is that allegory becomes the basis of all textual interpretation whatsoever.” (ch. 11, p. 205)
+- “But in his study of the sacred text he persisted in the antiquarianizing and allegorizing method which Macrobius had applied to Cicero and Virgil.” (ch. 3, pp. 73–74)
+- “Only France has a classical literary system in the full sense. The will to systematic regulation is in fact an earmark of the French seventeenth century.” (ch. 14, p. 265)
+- “Germany was never able to compete with the literary world-powers of Romania. Her hour does not come until the Age of Goethe.” (ch. 2, p. 34)
+- “The collocation of jest and earnest is, however, not merely a piece of rhetorical elegance and a poetic conceit but, as we have already seen in Pliny, an ideal of life and accordingly a panegyrical topos.” (Excursus IV, p. 419)
+
+### [[books/10511-world-literature-a-reader-auerbach-philology-and-w|World Literature: A Reader (Auerbach, 'Philology and Weltliteratur', 1952)]]
+
+- “Despite the monstrosity of the materials it mobilizes” (p. 71)
+- “In the elaboration of this point of departure, the intellectual perspective enlarges itself both sufficiently and naturally” (p. 72)
+
 ### [[books/11289-the-chapter-a-segmented-history-from-antiquity-to|The Chapter: A Segmented History From Antiquity to the Twenty-First Century]]
 
 - “This is a book about ruptures. But traversable ones: gaps one crosses, fissures within continuities, the marks within an individual life.” (Ante Chapter, p. 3)
@@ -515,11 +730,55 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “The chapter is a pause on a step or landing, a continuing motion or gesture caught midway, the awkwardness of stopping somewhere one is meant to keep traversing.” (ch. 5, p. 163)
 - “Our comprehension of time is continually and inescapably punctuated and divided, not only in retrospect but in the very moments of its formation.” (Post Chapter, p. 290)
 
+### [[books/595-archive-fever-a-freudian-impression|Archive Fever: A Freudian Impression]]
+
+- “In other words, the exergue consists in capitalizing on an ellipsis.” (Exergue, p. 7)
+- “In 1966, I noted the following (forgive me for this long citation, I will not allow myself any others):” (p. 14)
+- “There is no archive without a place of consignation, without a technique of repetition, and without a certain exteriority. No archive without outside.” (p. 11)
+- “Judging it to be legitimately beyond the domain of his remarks, he cuts just before it.” (Foreword, p. 58)
+- “There is no meta-archive.” (p. 67)
+- “The archivist produces more archive, and that is why the archive is never closed.” (p. 68)
+
+### [[books/606-dissemination|Dissemination]]
+
+- “This (therefore) will not have been a book.” (Outwork, p. 3)
+- “The preface would thus occupy the entire location and duration of the book.” (Outwork, p. 13)
+- “The Latin authors confected prefaces any of which could be used to introduce a number of different books.” (Outwork, p. 15 n. 17)
+- “To allege that there is no absolute outside of the text is not to postulate some ideal immanence, the incessant reconstitution of writing’s relation to itself.” (Outwork, p. 35)
+- “There is nothing but text, there is nothing but extratext” (Outwork, p. 43)
+- “And yet, beneath the form of its protocolic block, the preface is everywhere; it is bigger than the book.” (Outwork, p. 56)
+- “In writing a preface that deals with the simultaneous impossibility and necessity of prefacing, Derrida has raised the prefatory double bind to a higher degree.” (Translator's Introduction, p. xxxii)
+- “A text is not a text unless it hides from the first comer, from the first glance, the law of its composition and the rules of its game.” ('Plato's Pharmacy', p. 63)
+- “A text is not a text unless it hides from the first comer, from the first glance, the law of its composition and the rules of its game.” (‘Plato’s Pharmacy’, p. 63)
+- “And hence, perpetually and essentially, they run the risk of being definitively lost.” (‘Plato’s Pharmacy’, p. 63)
+- “In the case of the Phaedrus, the translation is by Léon Robin.” (‘Plato’s Pharmacy’, p. 71)
+- “not only by the imprudence or empiricism of the translators, but first and foremost by the redoubtable, irreducible difficulty of translation” (‘Plato’s Pharmacy’, p. 72)
+- “The translation by “remedy” can thus be neither accepted nor simply rejected.” (‘Plato’s Pharmacy’, p. 99)
+- “Plato's “original” text is thus itself already the battlefield of an impossible process of translation.” (Translator’s Introduction, p. xxv)
+- “There is nothing outside of the text {il n'y a pas de hors-texte}.” (Translator’s Introduction, p. xiv)
+- “To allege that there is no absolute outside of the text is not to postulate some ideal immanence” (Outwork, p. 35)
+
+### [[books/10348-specters-of-marx|Specters of Marx]]
+
+- “‘Thou art a Scholler—speake to it, Horatio,’ he says naively, as if he were taking part in a colloquium.” (Exordium/ch. 1, p. 12)
+- “Thou art a Scholler; speake to it Horatio. . . . Question it.” (ch. 5, p. 221)
+
+### [[books/682-writing-and-difference|Writing and Difference]]
+
+- “I insist upon the forte which the Duc de Luynes left untranslated, an omission that Descartes did not deem necessary to correct when he went over the translation.” (‘Cogito and the History of Madness’, p. 45)
+- “It is in the case of sleep, and not in that of insanity” (‘Cogito and the History of Madness’, p. 51)
+- “I would be tempted to consider Foucault's book a powerful gesture of protection and internment.” (‘Cogito and the History of Madness’, p. 55)
+- “Its resemblance to memory is closer than that of the innocent Mystic Pad: the latter is no doubt infinitely more complex than slate or paper, less archaic than a palimpsest; but, compared to other machines for storing archives, it is a child’s toy.” ('Freud and the Scene of Writing')
+- “This resemblance—i.e., necessarily a certain Being-in-the-world of the psyche—did not happen to memory from without, any more than death surprises life. It founds memory.” ('Freud and the Scene of Writing')
+
 ### [[books/8747-complete-works-of-charles-dickens-illustrated|Complete Works of Charles Dickens (Illustrated)]]
 
 - “just out of Smithfield, and close by the coach-office.” (Great Expectations, ch. XX)
 - “This is the end of the first stage of Pip’s expectations.” (Great Expectations, ch. XIX)
 - “‘Alone, deary; worse luck for me, and better for you,’ replies a croaking voice.” (The Mystery of Edwin Drood, ch. XXIII)
+- “All buttoned-up men are weighty. All buttoned-up men are believed in.” (Little Dorrit, II.12)
+- “it is certain that the man to whom importance is accorded is the buttoned-up man” (Little Dorrit, II.12)
+- “an unmeaning farrago of garbled extracts from his work” (Nicholas Nickleby, ch. 48)
 
 ### [[books/580-mornings-like-this|Mornings Like This]]
 
@@ -536,17 +795,44 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “Every object can be transformed, every method imitated; there is no art that, by nature, escapes these two modes ofderivation which, in literature, define hypertextuality” (Epilogue, p. 224; OCR 'ofderivation')
 - “The ideological critic is insensitive to the “regime ludique” (Genette 1982, 452-53) of the rewrite transduction.” (Epilogue, n. 29)
 
+### [[books/9720-philosophy-of-history-after-hayden-white|Philosophy of History After Hayden White]]
+
+- “which White saw as the unacknowledged methodological principle behind Auerbach’s Mimesis” (Introduction, section on the ‘linguistic turn’)
+
+### [[books/5049-gunslinger|Gunslinger]]
+
+- “the emblem of the signifier tied narrowly to a single transcendental signified.” (Perloff, Introduction)
+
 ### [[books/12448-franketienne-and-rewriting-a-work-in-progress|Frankétienne and Rewriting: A Work in Progress]]
 
 - “Genette is the principal theorist on whom my ideas on rewriting are based.” (Introduction, p. 4)
 - “This image, in the quotation above, of a text as a hypertext, grafting itself palimpsestually onto a hypotext, an earlier text that it imitates or transforms, is one that is especially relevant to Frankétienne’s rewriting” (Introduction, p. 5)
 - “What is frustrating about Genette’s definitions of these particular terms is that many of these words are quickly designated “special cases,” about which he has almost nothing to say” (Introduction, p. 5)
 
+### [[books/9852-thinking-in-circles-an-essay-on-ring-composition|Thinking in Circles: An Essay on Ring Composition]]
+
+- “However, we note that both are ring structures, though he is comparing short with long rings.” (ch. on Genesis 22)
+
+### [[books/11838-gateways-to-knowledge-the-role-of-academic-librari|Gateways to Knowledge: The Role of Academic Libraries in Teaching, Learning, and Research]]
+
+- “It is very likely that this book has seen the light thanks precisely to the absence of a large research library.” (p. 187)
+
 ### [[books/5996-weaponising-speculation|Weaponising Speculation]]
 
 - “in his work Paratext, the literary theorist Gerard Ginette described them as the ‘mediocre attached to the beautiful’ [ii].” (‘MOUTH’, opening paragraph)
 - “Ginette actually says this in a footnote, and is quoting the French author Alain, who is in turn quoted in the Petit Robert dictionary” (‘MOUTH’, note ii)
 - “crumbly, not to say dust-like” (‘MOUTH’, opening paragraph)
+
+### [[books/10867-theory-in-the-post-era-a-vocabulary-for-the-21st-c|Theory in the Post Era: A Vocabulary for the 21st-Century Conceptual Commons]]
+
+- “And yet, one wonders, does the evolution of languages and literatures occur by increasing dissimilitude, as Moretti thinks in following Darwin, or, rather, by convergence such as in the alphabet and lingua franca?” (p. 46)
+- “If, in the evolution of living organisms, divergence occurs in the context of isolated ecosystems, convergence takes place where there are no obstacles to communication” (p. 47)
+
+### [[books/11358-i-judge-no-one-a-political-life-of-jesus|I Judge No One: A Political Life of Jesus]]
+
+- “Much of the latter part of Mark 14 is given to this inglorious figure, Peter—“a hero of such weakness” that, as Auerbach says, he “derives the highest force from his weakness”.” (p. 166)
+- “In Girard’s interpretation: “Peter makes Jesus his victim.”” (p. 167)
+- “Jesus’ prophetic life and political death are minor occurrences which become “world-revolutionary”, in Erich Auerbach’s words” (p. 215)
 
 ### [[books/6336-against-expression-an-anthology-of-conceptual-writ|Against Expression: An Anthology of Conceptual Writing]]
 
@@ -563,6 +849,17 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - "Those blank pages linked with the cosmos: space before creation." (Little Review reader, quoted ch. 1)
 - "The other five tracks are inconsequential, and the title track performance of 4'33" reveals the conductor doesn't take the tempi as marked; it clocks in a full 18 seconds too slow" (ch. 8, Further Listening)
 
+### [[books/3892-anglo-english-attitudes|Anglo-English Attitudes]]
+
+- “the libraries were not equipped for European studies” (essay on living abroad)
+- “what joy to go over to my shelves and check this reference!” (essay on living abroad)
+
+### [[books/7348-borges-between-history-and-eternity|Borges, Between History and Eternity]]
+
+- “In fact, deconstruction itself, by insisting that “there is nothing outside the text,” seemed to be in synch with Borges, who imagined the universe to be a library.” (Afterword, 'El vaivén')
+- “very much in spite of Borges himself, who loathed and scorned academic jargons, obscure neologisms, and the abuse of morphological licenses” (Afterword, 'El vaivén')
+- “This proverb not only applies literally to the sonnets on chess” (ch. 2, 'When fiction lives in fiction')
+
 ### [[books/1261-the-cambridge-history-of-latin-american-literature|The Cambridge History of Latin American Literature, Volume 1: Discovery to Modernism]]
 
 - “His most remembered literary judgment was also his least felicitous: a scathing criticism of Machado de Assis for having failed to create any memorable fictional personages” (Skidmore, p. 347)
@@ -577,6 +874,16 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “Taxonomies, he said, are not just ways of ordering, they are guides to action.” (p. 246)
 - “that double-damned beast that, as Lesson observed in 1839, had set itself athwart the path of taxonomy to prove its fallaciousness.” (p. 250)
 
+### [[books/6691-the-annotated-waste-land-with-eliot-s-contemporary|The Annotated Waste Land with Eliot's Contemporary Prose]]
+
+- “When Lil’s husband got demobbed, I said—” (Part II, line 139, p. 61)
+- “the most important personage in the poem, uniting all the rest” (Eliot's note to line 218, p. 72)
+- “pure Ellen Kellond” (editor's note to line 139, p. 95)
+
+### [[books/13790-the-ideal-of-culture-essays|The Ideal of Culture: Essays]]
+
+- “Part of the mythos of Mimesis has been that he wrote it without the aid of a serious library. This is somewhat exaggerated.” (essay on Auerbach)
+
 ### [[books/626-praise-of-folly|Praise of Folly]]
 
 - “It’s in praise of myself, namely, Folly.” (p. 11)
@@ -588,6 +895,22 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - Excerpt pp. 12–13 (refusal of definition)
 - “What shows such willingness to please as the way mules scratch each other?” (Folly's speech on flattery, before n. 87)
 - “A purblind man who takes a donkey for a mule or one who praises an ill-written poem as an excellent one certainly won’t be thought insane.” (Folly's speech on insanity)
+
+### [[books/9618-the-limits-of-critique|The Limits of Critique]]
+
+- “And yet the social makeup, buying power, and beliefs of audiences remain more salient to the equation than Moretti seems willing to concede.” (pp. 169–70; running head at page break removed)
+- “A text’s formal properties cannot single-handedly control its cross-temporal reach, which pivots on the interplay of numerous factors as well as a hefty dose of serendipity.” (p. 170)
+
+### [[books/12573-the-history-of-tom-jones|The History of Tom Jones]]
+
+- “every Occasion of interspersing through the whole sundry Similies, Descriptions, and other kind of poetical Embellishments” (IV.i, p. 137)
+- “this Heroic, Historical, Prosaic Poem” (IV.i, p. 138)
+- “I apprehend every amorous Widow on the Stage would run the Hazard of being condemned as a servile Imitation of Dido” (X.i, p. 460)
+
+### [[books/7078-parallax-the-dialectics-of-mind-and-world|Parallax: The Dialectics of Mind and World]]
+
+- “His famous statement (from his Grammatology) “Il n’y a pas de hors-texte” (“There is no outside-text”) is often mistranslated as “There is nothing outside the text,”” (ch. 8, p. 116)
+- “There is effectively a fundamental ambiguity that sticks to it” (ch. 8, p. 116)
 
 ### [[books/9808-the-midnight-disease-the-drive-to-write-writer-s-b|The Midnight Disease: The Drive to Write, Writer's Block, and the Creative Brain]]
 
@@ -608,6 +931,25 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “DICTIONARY: Scoff at it—is only for ignoramuses.” (Dictionary)
 - “BOOK: No matter which one, always too long.” (Dictionary)
 
+### [[books/15300-the-cambridge-companion-to-xenophon|The Cambridge Companion to Xenophon]]
+
+- “So the man able to do that seems to me worthy not of ridicule but of great praise. (13.5)” (Hobden, ch. 8)
+- “the aptitude of the ‘economic man’ (oikonomikos) for managing public affairs” (Hobden, ch. 8)
+
+### [[books/7680-effi-briest|Effi Briest]]
+
+- “but that, let’s call it that social something which tyrannizes us, takes no account of charm, or love, or time limits. I’ve no choice. I must.” (ch. 27, p. 173)
+- “Here history is over for the next thirty years, believe me” (ch. 15, p. 91)
+- “The role of Bismarck on the periphery of the narrative – mentioned and visited but not seen – is a central aspect of Fontane’s critique.” (Chambers, Introduction, pp. xi–xii)
+
+### [[books/403-aesthetics-method-and-epistemology-essential-works|Aesthetics, Method, and Epistemology: Essential Works of Foucault 1954-1984]]
+
+- “A pedagogy that teaches the pupil there is nothing outside the text, but that in it, in its gaps, its blanks and its silences, there reigns the reserve of the origin” (ch. 28, p. 416)
+- “the invention of voices behind texts to avoid having to analyze the modes of implication of the subject in discourses” (ch. 28, p. 416)
+- “Derrida is continuing the Cartesian exclusion.” (ch. 28, p. 412)
+- “not as you pretend in a prefatorial and almost marginal way” (ch. 28, p. 413)
+- “We know this is quite mistaken.” (ch. 28, n. 1, p. 417)
+
 ### [[books/11676-the-oxford-guide-to-literature-in-english-translat|The Oxford Guide to Literature in English Translation]]
 
 - “retains much of the original’s humour and bite.” (p. 444, Brazilian Literature)
@@ -621,6 +963,11 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - ‘I swear to be faithful to you and never to forget you. If I should break my oath, come to me after your death and drink all my heart’s blood!’ (A. K. Tolstoy, 'The Family of the Vourdalak'; Part Two §4)
 - One of my companions whispered to another the line from Burger’s ‘Lenore’: – Denn die Todten reiten schnell – (For the dead travel fast.) (Stoker, Dracula ch. 1; Part Two §6)
 - The quotation ‘the dead travel fast’ (from Bürger’s poem Lenore ) was at some stage removed from the Munich section of the novel (Frayling, headnote to §6)
+
+### [[books/4033-civilization-and-its-discontents|Civilization and Its Discontents]]
+
+- “With none of my writings have I had such a strong feeling as I have now that what I am describing is common knowledge, that I am using pen and paper, and shall soon be using the services of the compositor and the printer, to say things that are in fact self-evident.” (opening of VI)
+- “I can remember how I myself resisted the idea of a destructive drive when it first appeared in psychoanalytic literature, and how long it took me to become receptive to it.” (VI)
 
 ### [[books/6182-translations|Translations]]
 
@@ -698,6 +1045,10 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “one who really loves texts must wish from time to time to love (at least) two together.” (p. 399)
 - “Ruth Amossy and Elisheva Rosen, ‘La dame aux catleyas,’ Littérature 14 (May 1974).” (n. 6, p. 471)
 
+### [[books/11631-anti-heroes-in-the-works-of-easton-ellis-coe-marte|Anti-Heroes in the Works of Easton Ellis, Coe, Martel, and Tsiolkas.]]
+
+- “The deconstructive approach puts key concepts under erasure.” (Introduction, quoting Hall 1996)
+
 ### [[books/8067-ethics|Ethics]]
 
 - “It is the same as if two clocks agree precisely with each other and with the daily course of the Sun: when one chimes and tells the hours, the other also chimes and likewise indicates the hour; and all that without any causality in the sense of one having a causal effect on the other, but rather on account of mere dependence, inasmuch as both of them have been constructed with the same art and similar industry.” (Ann. to Tr. I, ch. II, sect. II, §2, Ann. 19, p. 232)
@@ -706,6 +1057,13 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “It is just like a baby laid in his cradle: if he wishes the cradle to rock it sometimes rocks, though not because he wishes it, but because his mother or nurse, sitting beside it, wills it” (Ann. 19, p. 232)
 - “the clock of my will and the clock of the world” (Ann. 48, p. 242)
 - “wherein you have no power, therein you should not will” (Ann. 3 to Tr. I, ch. I, §2, p. 178)
+
+### [[books/10311-clues-myths-and-the-historical-method|Clues, Myths, and the Historical Method]]
+
+- “In the following pages an attempt will be made to show the silent emergence of an epistemological model (a paradigm, if you prefer)” ('Clues', opening)
+- “But it is difficult to trace every piece to its real creator: we are frequently dealing with unsigned works which may have been touched up or are in a deteriorated condition.” ('Clues', §I)
+- “And Morelli’s comparisons suggest the series (of ears, of nails): in other words, morphology as the instrument of analysis.” (Preface to the 2013 Edition)
+- “the historian has to transform himself, at least temporarily, into a morphologist.” (Preface to the 2013 Edition)
 
 ### [[books/8264-job-the-victim-of-his-people|Job: The Victim of His People]]
 
@@ -747,6 +1105,11 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 
 - "The museum, by contrast, is a machine for making things last, making them immortal." (Groys, Introduction) | "And the state must become the museum of its population." (Groys, Introduction) | "Art, if it is the work of a rational being, must consist precisely in the resurrection of everything destroyed by blind force" (Fedorov, 'Astronomy and Architecture') | "For the arts (sculpture, painting) offer but to replace those bodies destroyed, with stone, with metal, with figurations not easily effaced" (Fedorov, 'Astronomy and Architecture') | "Being a cemetery, the Earth holds within it as many generations as there are worlds in the universe not ruled by reason" (Fedorov, 'Astronomy and Architecture') | "with resurrection being relegated to third place" (Svyatogor, 'The Doctrine of the Fathers and Anarchism-Biocosmism') | "“To burn at the stake! At the very least, it will be beautiful.”" (Bogdanov, 'Immortality Day', §6) | "Tongues of fire twisted around his body, hissing: “Everything repeats itself!”" (Bogdanov, 'Immortality Day', §6)
 
+### [[books/6595-schizoanalytic-cartographies|Schizoanalytic Cartographies]]
+
+- “It is the play of these ‘différances’ that generates the variety of stochastic incidences of bifurcation” (ch. 6, p. 140)
+- “the textual, deconstructive play of différance, for example.” (Translator’s Introduction, p. xxi)
+
 ### [[books/9870-structural-models-in-anthropology|Structural Models in Anthropology]]
 
 - “But classification according to structure is generally more important. And it is the same with ideas.” (epigraph, Peirce)
@@ -776,6 +1139,32 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “Bruno Latour is the first secular occasionalist” (ch. 5, p. 115)
 - “Custom is to Hume what God is to the occasionalists: the only genuine link between separate realities” (ch. 5, p. 115)
 
+### [[books/9379-the-oxford-book-of-american-detective-stories|The Oxford Book of American Detective Stories]]
+
+- “I tried one or two and found that I was right, although for some reason I was unable to open one to its fullest extent.” (Harte, PDF p. 35)
+- “a look which I may call an absolute concatenation of inductive and deductive ratiocination” (Harte, PDF p. 36)
+- “It was the missing cigar case!” (Harte, PDF p. 38)
+- “Read it backward, beginning with the ‘T’ signature and disregard the division into words” (Futrelle, PDF p. 63)
+- “The sun lay on it and against the wall where hung the weapon that had ejected the dead man out of life.” (Post, PDF p. 71)
+- “It is a law of the story-teller’s art that he does not tell a story. It is the listener who tells it.” (Post, PDF p. 75)
+- “It is the water bottle, full of Doomdorf’s liquor, focusing the sun” (Post, PDF p. 78)
+- “I acknowledge that that happy thought has not come to me yet, but sometimes I get it in what may seem to you a very odd way.” (Green, PDF p. 91)
+
+### [[books/5563-understanding-william-h-gass|Understanding William H. Gass]]
+
+- “with the deconstructionist mantra that “there is nothing outside the text” argues in favor of The Tunnel’s postmodernism” ('Twenty Questions on The Tunnel', p. 86)
+- “though it leans toward the view that there is nothing extratextual” ('Twenty Questions on The Tunnel', p. 87)
+
+### [[books/6637-affective-narratology-the-emotional-structure-of-s|Affective Narratology: The Emotional Structure of Stories]]
+
+- “I should stress that these are not the only genres, either within or across traditions of verbal art. However, romantic, heroic, and sacrificial tragicomedy are the genres that appear to govern a majority, or at least a plurality, of stories that achieve widespread and enduring importance in different traditions of verbal art.” (pp. 127–28)
+- “This possibility of convergent development is one of the things that opposes my approach to that of Franco Moretti.” (n. 4, p. 253)
+
+### [[books/10402-the-waste-land-a-biography-of-a-poem|The Waste Land: A Biography of a Poem]]
+
+- “for the poem was not to be a collage of various voices spliced together, but a single voice speaking variously” (p. 283)
+- “poems which were conceived in terms of one voice” (Eliot, quoted p. 283)
+
 ### [[books/2031-voyage-around-my-room|Voyage Around My Room]]
 
 - “a resonance that would be echoed throughout Europe and even in Latin America (from Goncharov to Machado de Assis); Sainte-Beuve detected even more of the grace souriante et sensible of Charles Lamb in these whimsical chapters” (Introduction, Richard Howard)
@@ -796,6 +1185,32 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “– Guga came up with the name “Quincas Borba,” Tânia told me.” (ch. 7)
 - “When he heard the click of my camera, Guga, who liked to quote left and right,” (ch. 7)
 - “Would I be capable of betraying a friend?” (ch. 11 'Quincas’s warning of danger')
+
+### [[books/2641-cultural-amnesia-necessary-memories-from-history-a|Cultural Amnesia: Necessary Memories From History and the Arts]]
+
+- “You need to have followed both characters through several novels of the sequence to see the perfection of the coincidence.” (‘Georg Christoph Lichtenberg’)
+
+### [[books/13813-modernism-and-close-reading|Modernism and Close Reading]]
+
+- “where the libraries are not well equipped for European studies” (chapter on Auerbach and Woolf)
+
+### [[books/3058-allegory-and-ideology|Allegory and Ideology]]
+
+- “The most formidable opponent any theorist of Dante’s allegorical structure has to face is Erich Auerbach” (ch. 7, p. 251)
+- “Auerbach’s figura is a mediatory concept rather than a structural one” (ch. 7, p. 252)
+- “correcting the conventional reading of Mimesis, which reads the opening juxtaposition of Homer and the Bible as one between hypotaxis and parataxis” (ch. 7, p. 273)
+
+### [[books/7770-the-oral-traditional-background-of-ancient-greek-l|The Oral Traditional Background of Ancient Greek Literature (de Jong, 'Eurykleia and Odysseus' Scar')]]
+
+- “In this article I shall argue for an interpretation of Odyssey 19.393-466 as a flash-back taking place in the mind of Eurykleia at the moment she recognises Odysseus’ scar.” (de Jong, opening)
+- “I submit that this interpretation of 19.393–466, together with the arguments given by Köhnken (see my note 3), forms a convincing refutation of Auerbach’s thesis concerning Homeric narration.” (de Jong, close)
+- “The point of departure for this interpretation is the repeated (ἐ)γν (both times with the scar as object), which introduces (392) and caps (468) the passage 19.393–466” (de Jong, note)
+- “With Odyssey 19.393–466 we are dealing with one of the rare long passages where the point of view of a character is represented in the narrative instead of being expressed directly by the character in the form of a speech.” (de Jong, note)
+- “I submit that this interpretation of 19.393–466, together with the arguments given by Köhnken (see my note 3), forms a convincing refutation of Auerbach’s thesis concerning Homeric narration.” (de Jong, note, close)
+
+### [[books/1268-ulysses|Ulysses]]
+
+- “She had outlived him. Lost her husband. More dead for her than for me. One must outlive the other. Wise men say.” (ch. 6, 'Hades')
 
 ### [[books/6355-the-book-of-beginnings|The Book of Beginnings]]
 
@@ -881,6 +1296,15 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - Excerpt: the youth at the mirror
 - Other: a misreading worth attempting (C… as film director)
 
+### [[books/4950-persistent-forms-explorations-in-historical-poetic|Persistent Forms: Explorations in Historical Poetics]]
+
+- “Whereas Auerbach’s opus magnum operates with a Hegelian, starkly teleological version of universal history that appears to stay immune to modernist notions of nonsynchronous time, Curtius’s emphasis on inherited forms is in some ways akin to Veselovsky’s” (Introduction)
+- “his notion of a European cultural unity harbors an ahistorical, politically tendentious agenda.” (Introduction)
+
+### [[books/2657-a-dictionary-of-the-avant-gardes|A Dictionary of the Avant-Gardes]]
+
+- “writing his grandly conceived Mimesis (1946) without footnotes, because useful libraries were far away” (Preface)
+
 ### [[books/7887-pensees|Pensees]]
 
 - “Man is only a reed, the weakest in nature, but he is a thinking reed.” (frag. 200)
@@ -920,6 +1344,11 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “spontaneity was the most fakable of signifieds” (p. 167)
 - “we look back on the modernist origin and watch it splintering into endless replication” (p. 170)
 
+### [[books/15249-the-voice-in-the-margin-native-american-literature|The Voice in the Margin: Native American Literature and the Canon]]
+
+- “like the actual Auerbach, to have worked predominantly with the standard canon of European literature, touching only a very few, if any, American books.” (p. 60)
+- “a persistent Eurocentrism in American institutions aided the New Criticism in its progress to a position of dominance” (p. 59)
+
 ### [[books/2912-arioflotga|Arioflotga]]
 
 - “I have only had glimpses of the life I would like to have had.” (epigraph)
@@ -931,6 +1360,21 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “No actual poem anywhere would begin like this” (under N)
 - “Zzzzz. No, no. Don’t wake me up. In fact,” (last line, under Z)
 - Excerpt: the compiler's bracketed note (front matter)
+
+### [[books/837-maldoror-and-poems|Maldoror and Poems]]
+
+- “This hybrid preface has been set out in a way which may not, perhaps, appear natural enough” (Sixth Canto, opening; letter-spaced OCR, stray spaces removed)
+- “the preface of the renegade with the dusky face” (Sixth Canto, opening; letter-spaced OCR, stray spaces removed)
+- “Also, "fundament" —a punning anal paradox to contrast with” (Notes, n. 85)
+
+### [[books/10644-new-global-realism-thinking-totality-in-the-contem|New Global Realism: Thinking Totality in the Contemporary Novel]]
+
+- “one need not sacrifice Eric Auerbach’s claim that realism’s ultimate objective is ‘the serious representation of contemporary everyday social reality against the background of a constant historical movement’ to argue for realism’s ability to register the unregistered” (Introduction, p. 12)
+- “Patterson’s comment implies also a questionable leveling gesture—one that erases the imbalances among regions of the Americas in the name of a kind of flattening expansion that ignores geopolitics and economic inequalities.” (ch. 4, p. 167)
+
+### [[books/3266-the-norton-anthology-of-theory-and-criticism|The Norton Anthology of Theory and Criticism]]
+
+- “without access to libraries, books, journals, or even reliable critical editions of the literary texts discussed” (Auerbach headnote, pp. 954–955)
 
 ### [[books/7480-a-perfect-vacuum|A Perfect Vacuum]]
 
@@ -965,9 +1409,38 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “A voice describes an unrealized work as if it had been completed: a pile of pipettes in the Sahel desert.” (#325)
 - “The reading ends when no one asks him to continue.” (#533)
 
+### [[books/10201-consciousness-and-the-novel|Consciousness and the Novel]]
+
+- “The world of objective facts has almost completely vanished, almost everything stated appears by way of reflection in the consciousness of the dramatis personae.” (‘Consciousness and the Novel’, III, p. 57, quoting Mimesis p. 534)
+- “the autobiographical narrator acts primarily as an observant reporter of other people’s lives, and is a kind of surrogate for the old omniscient authorial narrator of classic nineteenth-century fiction.” (‘Consciousness and the Novel’, III, p. 82)
+
+### [[books/3149-the-encyclopedia-of-the-novel|The Encyclopedia of the Novel]]
+
+- “Even Franco Moretti’s experimental, quantitative account of the rise and fall of the novel across a number of national traditions measures only the production of new novels, not reprinted ones (2005, Graphs, Maps, Trees).” ('Reprints', p. 676)
+- “From the late 1830s on, this welter was replaced by the relatively stable consensus of domestic realism that would dominate British fiction for the next fifty years.” ('British Isles (19th Century)', p. 120)
+- “The novel is in pieces here, less than the sum of its subgenres.” ('History of the Novel', p. 397)
+
+### [[books/11797-the-values-in-numbers-reading-japanese-literature|The Values in Numbers: Reading Japanese Literature in a Global Information Age]]
+
+- “The ‘facts’ of a discipline are at once the solid basis on which its sense of reality is built but are also a locus of values whose certainty is relativized at the point where these facts intermingle with those of other disciplines.” (Introduction, 'Uncertainty in Numbers'; inner quotation marks changed to single)
+- “It arrived with little warning, seemed to infect every young writer, and then just as quickly disappeared, leaving a few minor, embarrassing scars. Or so one story goes.” (ch. 4, opening)
+- “less formal compromise, more formal reengineering” (ch. 4, closing argument)
+
+### [[books/7185-the-singer-of-tales|The Singer of Tales]]
+
+- “They are not sacred, but they are useful.” (p. 34)
+- “Proteus was photographed” (p. 124)
+- “an insistent, conservative urge for preservation of an essential idea” (p. 120)
+
 ### [[books/3312-a-companion-to-the-works-of-elias-canetti|A Companion to the Works of Elias Canetti]]
 
 - 'Auto-da-Fé. Translated by C. V. Wedgwood. New York: Stein and Day, 1946; also as: The Tower of Babel. New York: Knopf, 1947).' (front matter) | 'who translated Die Blendung' (Reiss, p. 83)
+
+### [[books/8968-kalevala|Kalevala]]
+
+- “And again I will be needed.” (Runo 50.493)
+- “Someone says I’m out of rhythm” (Runo 50.589)
+- “That way now will run the future” (Runo 50.615)
 
 ### [[books/692-paratexts-thresholds-of-interpretation|Paratexts: Thresholds of Interpretation]]
 
@@ -989,6 +1462,9 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “In all of that there is something basically oblique, which Proust called the ‘insincere language of (prefaces and) dedications’” (ch. 6 ‘Dedications’, p. 135)
 - “About hypocrisy: this is the place to recall Proust’s famous line about ‘the insincere language of prefaces and dedications’ - but this line does not appear in a preface.” (ch. 9, p. 231)
 - “having been unable to find the source of the quotation, I don’t know whether it appears in a preface.” (ch. 9, p. 231 n. 33)
+- “"For a long time now people have been inveighing against the uselessness of prefaces - yet they keep on writing them," says Theophile Gautier.” (Dodges, p. 230)
+- “unable to find the source of the quotation, I don't know whether it appears in a preface.” (p. 230 n. 33)
+- “See the "Hors-livre" ["Outwork"] of Derrida's Dissemination, already mentioned, or the three prefaces of Barth's Friday Book, perfect illustrations of paratextual coyness” (Dodges, pp. 234–35)
 
 ### [[books/10207-and-their-children-after-them|And Their Children After Them]]
 
@@ -1008,6 +1484,12 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “Democracy is the mass’s tact.” (p. 118)
 - “The goal is the most intense darkness where the most people are gathered.” (p. 115, as quoted; Stewart: ‘This goal is the blackest spot where most people are gathered.’)
 
+### [[books/444-blindness-and-insight|Blindness and Insight]]
+
+- “struggle between sensory appearance and meaning (Kampf zwischen sinnlicher Erscheinung und Bedeutung) which pervades the Christian sense of reality from the beginning and, in truth, in its totality.” (‘Form and Intent in the American New Criticism’, p. 23)
+- “the study of the “sensory appearances” that is the field of stylistics can never lead to the real meaning of the themes” (p. 23)
+- “After such otherwise divergent studies as those of E. R. Curtius, of Erich Auerbach, of Walter Benjamin,6 and of H. -G. Gadamer, we can no longer consider the supremacy of the symbol as a ‘solution’ to the problem of metaphorical diction.” ('The Rhetoric of Temporality', p. 191; inner marks changed to single)
+
 ### [[books/1101-a-reader-on-reading|A Reader on Reading]]
 
 - “though it invades our cellars (the metaphor belongs to Machado de Assis) and then softly takes over the dining room, the living room, the whole house” (essay passage located by calibre get_passage)
@@ -1020,6 +1502,11 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “It is an old trick of Stupidity to become enamoured with other people’s houses, so that, when she takes one over, it is very difficult to throw her out.” (ch. 12 'May')
 - “For Machado de Assis, stupidity is the essence of the human condition.” (ch. 12 'May')
 - “I count on my shelves five editions of Brás Cubas (three in translation) and several biographical studies.” (ch. 12 'May', Thursday)
+
+### [[books/4238-the-lost-books-of-the-odyssey|The Lost Books of the Odyssey]]
+
+- “I have many scars, the largest one a long white slash on my thigh. I try to read them, hoping for a memory of some accident or battle, but they are illegible.” ('The Book of Winter')
+- “The allegorical possibilities are many, and the number of codes it could conceal are infinite” ('The Book of Winter')
 
 ### [[books/997-art-in-its-time-theories-and-practices-of-modern-a|Art in Its Time: Theories and Practices of Modern Aesthetics]]
 
@@ -1054,6 +1541,12 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “There is no single self. There are not ten selves. There is no self. SELF is but a point of equilibrium. … An averaged ‘self,’ a crowd movement. In the name of the many, I sign this book.” (Postface, 1938)
 - “not imposing enough or universal enough to assume outright allegorical significance” (Sieburth, Afterword)
 
+### [[books/9104-contagious-metaphor|Contagious Metaphor]]
+
+- “Metaphoricity is the logic of contamination and the contamination of logic.” (ch. 1, epigraph, p. 9)
+- “Derrida’s text in the original French is as follows: ‘La métaphoricité est la contamination de la logique et la logique de la contamination’.” (Notes, ch. 1, n. 1)
+- “‘Contamination’, with its connotations of ‘pollution’ and ‘infection’, is an apt metaphor for metaphor.” (ch. 1, p. 34)
+
 ### [[books/4670-up-in-the-old-hotel|Up in the Old Hotel]]
 
 - "Mr. Flood is not one man; combined in him are aspects of several old men who work or hang out in Fulton Fish Market, or who did in the past. I wanted these stories to be truthful rather than factual, but they are solidly based on facts." (Author's Note, Old Mr. Flood)
@@ -1061,6 +1554,45 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - "‘The history of a nation is not in parliaments and battlefields, but in what the people say to each other on fair days and high days, and in how they farm, and quarrel, and go on pilgrimage.’" (Joe Gould's Secret)
 - "And the Oral History doesn’t exist." (Joe Gould's Secret)
 - "But the truth is, I never actually wrote a word of it." (Joe Gould's Secret)
+
+### [[books/94-essays-of-montaigne-complete|Essays of Montaigne - Complete]]
+
+- “Others form man; I only report him” (III.2 'Of Repentance')
+
+### [[books/139-distant-reading|Distant Reading]]
+
+- “The preponderance of Romance materials in Mimesis is due to the fact that—on a European scale—Romance literatures are in the great majority of cases more representative than Germanic ones.” (ch. 1 'Modern European Literature: A Geographical Sketch')
+- “There’s no way around it, Curtius’s Europe really cannot accept the modern world, and even less the northern climate.” (ch. 1)
+- “I brought to my graduate seminar about twenty detective stories of Conan Doyle’s times; we combed them for clues” ('The Slaughterhouse of Literature', 'First Experiment')
+- “Holmes as Superman needs unintelligible clues to prove his superiority; decodable clues create a potential parity between him and the reader.” ('The Slaughterhouse of Literature')
+
+### [[books/471-graphs-maps-trees-abstract-models-for-a-literary-h|Graphs, Maps, Trees: Abstract Models for a Literary History]]
+
+- “Quantification poses the problem, then, and form offers the solution. But let me add: if you are lucky.” ('Graphs', §VIII)
+- “the novel is the system of its genres: the whole diagram, not one privileged part of it.” ('Graphs', §X)
+- “Instead of changing all the time and a little at a time, then, the system stands still for decades, and is then ‘punctuated’ by brief bursts of invention” ('Graphs', §V)
+- “Not that the map is itself an explanation, of course” ('Maps', §VII)
+- “you cannot map what is not there.” ('Maps', §VI)
+- “Reveals form as a diagram of forces; or perhaps, even, as nothing but force.” ('Maps', §X)
+- “It is a good illustration of what the literary market is like: ruthless competition—hinging on form.” ('Trees', §I)
+- “Devices and genres; not texts.” ('Trees', §II)
+- “In the graph of British novels between 1710 and 1850, for instance (figure 14)” ('Trees', §II)
+- “‘Theories are nets’, wrote Novalis, ‘and only he who casts will catch’.” ('Trees', §VIII)
+- “In order to avoid a circular argument, caution would also suggest that the selection of detective stories and that of clues should be not only as complete as possible, but also independent of each other.” (Afterword by Alberto Piazza, §13)
+- “the graph leaps from five–ten new titles per year, which means one new novel every month or two, to one new novel per week.” ('Graphs', §I)
+- “New novels per year, by 5-year average.” ('Graphs', fig. 1 caption)
+- “And I mention these names right away because quantitative work is truly cooperation” ('Graphs', §I)
+- “then, once the crisis is over, the flow returns to its pre-1857 levels.” ('Graphs', §III)
+- “‘Birth, labour, love, marriage, death’, wrote Bakhtin of this longue durée chronotope” ('Maps', §IV)
+- “Since so many writers had access to the same venue as Doyle, the ‘social privilege’ objection lost its force” ('Trees', §I)
+- “Sugar and coffee and salt” ('Maps', §IV, quoting Auerbach's Brigitta)
+- “all great theories of the novel have precisely reduced the novel to one basic form only (realism, the dialogic, romance, meta-novels …); and if the reduction has given them their elegance and power, it has also erased nine tenths of literary history. Too much.” ('Graphs', §X)
+- “When specialists disagreed, I always opted for the periodization arising out of the more convincing morphological argument” ('Graphs', n. 8)
+- “Here, too, cultural ‘interbreeding’ encountered a barrier that could not be passed.” ('Trees', §VI)
+- “presupposes that the various branches of the tree cannot exchange information” (Piazza, afterword, §13)
+- “Quantitative research provides a type of data which is ideally independent of interpretations, I said earlier, and that is of course also its limit: it provides data, not interpretation.” ('Graphs', §II)
+- “Because the asymmetry of a quantitative explanandum and a qualitative explanans leaves you often with a perfectly clear problem—and no idea of a solution.” ('Graphs', §VIII)
+- “Now, ‘temporary structures’ is also a good definition for—genres: morphological arrangements that last in time, but always only for some time.” ('Graphs', §V)
 
 ### [[books/5420-network-theory-plot-analysis-literary-lab-pamphlet|Network Theory, Plot Analysis (Literary Lab Pamphlet 2)]]
 
@@ -1071,6 +1603,13 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “Not for what is “in” it; not for its essence, but for its function in the stability of the network.” (p. 5)
 - “Horatio has a function in the play, but not a motivation.” (p. 7)
 - “The theory proper requires a level of mathematical intelligence which I unfortunately lack” (p. 2)
+
+### [[books/14811-science-fiction-by-gaslight-a-history-and-antholog|Science Fiction by Gaslight: A History and Anthology of Science Fiction in the Popular Magazines, 1891-1911]]
+
+- “But just at that instant I saw—or fancied I saw—the tassel of the blind move, as though the air had quivered.” (Meade and Eustace, 'Where the Air Quivered')
+- “the fascination of such stories did not rest in the crime itself, but in the mental exercise of deciding whether such a machine could really be built” (Moskowitz, headnote to 'Where the Air Quivered')
+- “They are the Morse code letters L and A” (Earle, 'In re State vs. Forbes')
+- “The author, who comes down to us from July 1906 as only a name” (Moskowitz, headnote to Earle)
 
 ### [[books/5096-sleeping-with-the-dictionary|Sleeping with the Dictionary]]
 
@@ -1109,6 +1648,12 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “In general poems are pathetic and diaries are pathetic. Really Literature is pathetic.” (Introduction)
 - “It’s a common belief that something exists when it’s part of a narrative.” (Excerpt from Great Expectations)
 
+### [[books/14737-collected-works|Collected Works]]
+
+- “The Autumn of the Patriarch (1975)” (contents)
+- “The General in His Labyrinth (1989)” (contents)
+- “At the age of forty-six General Simón Bolívar, who drove the Spanish from his lands and became the Liberator of South America, takes himself into exile.” (publisher's blurb, The General in His Labyrinth)
+
 ### [[books/2515-insomniac-dreams-experiments-with-time-by-vladimir|Insomniac Dreams: Experiments With Time by Vladimir Nabokov]]
 
 - "One hundred and eighteen handwritten Oxford cards, now held in the Berg Collection of the New York Public Library, bear sixty-four such records, many with relevant daytime episodes." (Part 1, Chronic Condition)
@@ -1131,6 +1676,11 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 
 - "The non-occurrence of the catastrophe was a catastrophe which ultimately made the world impossible to live in." (ch. 9) | "Truth always appears as a fiction and takes the form of a story. I am a storyteller." (ch. 1) | "The third was now dug out of its tomb: the Messiah could come again." (ch. 6) | "He died in Ulcinj on 30 September 1676. That was Yom Kippur." (ch. 6) | "When a good sleuth and God are finished, no further interpretation is possible, there’s only applause" (ch. 8) | "The Apocalypse had been a kind of solution, after all." (ch. 9) | "The Messiah will come only when he is no longer necessary; he will come only on the day after his arrival" (Kafka, epigraph)
 
+### [[books/9598-fate-nature-and-literary-form-the-politics-of-the|Fate, Nature, and Literary Form: The Politics of the Tragic in Japanese Literature]]
+
+- “The use of multiple perspectives in modernist writing is convincing at the beginning of the twentieth century, not because it answers an abstract philosophical question, but because it confronts us with a particular state of contradiction between personal and collective sense of reality at a particular time in history.” (ch. 8, p. 129)
+- “Erich Auerbach’s Mimesis, for instance, draws attention to the signif- icance of the intersection of multiple perspectives in Mrs Dalloway.” (ch. 8, p. 128)
+
 ### [[books/10410-bartlett-s-familiar-quotations|Bartlett's Familiar Quotations]]
 
 - “There is only one genuine misfortune: not to be born.” (Machado de Assis entry; Epitaph of a Small Winner [1881])
@@ -1146,6 +1696,16 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - 'in respect of cannibalism, an eyewitness account is particularly suspect since it taps fantasy, fascination, and latent desire' (p. 111)
 - 'what I read adds to my confusion as surely as it adds to Sahlins’s clarity.' (ch. 6, p. 168)
 
+### [[books/10089-memorial-a-version-of-homer-s-iliad|Memorial: A Version of Homer's Iliad]]
+
+- “This is a translation of the Iliad’s atmosphere, not its story.” (preface)
+- “which was never stable but always adapting itself to a new audience” (preface)
+
+### [[books/8252-rene-girard-s-mimetic-theory|René Girard's Mimetic Theory]]
+
+- “If one pursues Girard’s reference—found in a footnote in Things Hidden since the Foundation of the World—to Erich Auerbach’s essay “Figura,” one sees just how much the figural reading of the Bible resonates with central parts of the mimetic theory.” (section ‘Figura Christi’)
+- “This preservation of historicity corresponds fully to Girard’s adherence to facts.” (section ‘Figura Christi’)
+
 ### [[books/13526-pause-and-effect-an-introduction-to-the-history-of|Pause and Effect: An Introduction to the History of Punctuation in the West]]
 
 - “Its primary function is to resolve structural uncertainties in a text, and to signal nuances of semantic significance which might otherwise not be conveyed at all, or would at best be much more difficult for a reader to figure out.” (Introduction, p. 1)
@@ -1155,6 +1715,11 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “although every Reader hath a Right to point an ancient Author as he pleases, since the Art of Punctuation, if it may be so called, is of modern Invention, yet great Exactness is required when it is for public use.” (ch. 7, p. 91, quoting an 18th-c. editor of Horace)
 - “Laurence Sterne employs ‘elocutionary’ punctuation to enhance the intimacy between Yorick and the reader” (ch. 7, p. 92)
 - “A symbol developed from the letter C (for capitulum q.v.) with a vertical stroke, which largely replaced the paragraphus (q.v.) to indicate the beginning of a paragraph, proposition, stanza or section” (Glossary, paraph, p. 305)
+
+### [[books/6965-inner-workings-of-the-novel-studying-a-genre|Inner Workings of the Novel: Studying a Genre]]
+
+- “I suggest that a novel is simply a long prose fiction that is unified, coherent, and literary.” (p. 13)
+- “no harm comes from refusing verse epics the status of novel” (p. 23)
 
 ### [[books/773-life-a-user-s-manual|Life: A User's Manual]]
 
@@ -1177,6 +1742,28 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “I did succeed in painting my own portrait … I got my own face” (Part II, ≈88%)
 - “a painting cannot be a forgery and an authentic work of art at the same time” (Bellos, Introduction, ≈47%)
 
+### [[books/2843-the-satyricon|The Satyricon]]
+
+- “To get home-grown Attic honey, he ordered some bees from Athens – the Greek strain improved his own bees a bit at the same time.” (ch. 38)
+- “Fortunata is her name and she counts her money by the sackful.” (ch. 37)
+- “I wanted to go into business. Not to make a long story of it, I built five ships, I loaded them with wine – it was absolute gold at the time – and I sent them to Rome.” (ch. 76)
+- “Trimalchio held back his tears no longer.” (ch. 75)
+- “I’d rather hang the dead than kill the living.” (ch. 112, p. 101)
+- “Believe you that ashes or the buried ghosts can know?” (ch. 111, p. 100)
+- “Would you fight even a pleasing passion?” (ch. 112, p. 101)
+- “The sailors greeted the story with roars of laughter” (ch. 113, p. 101)
+
+### [[books/2257-promises-promises-essays-on-literature-and-psychoa|Promises, Promises: Essays on Literature and Psychoanalysis]]
+
+- “He seems, Donoghue writes, 'sentence by sentence, a textual self in the art of becoming'; and this makes him grist for the modern mill. There is nothing outside the text, certainly not a man who sits down to breakfast.” ('Appreciating Pater', p. 152)
+- “The paradox I am proposing is the notion of translation without there being anything like an original text there to translate.” ('On Translating a Person', p. 145)
+- “that there are just an unknowable series of translations of translations; preferred versions of ourselves, but not true ones.” ('On Translating a Person', p. 143)
+- “It would be a kind of Borgesian fable to imagine a world in which all the famous translations of classic texts had achieved this status by successfully disguising what texts they were actually translations of.” ('On Translating a Person', pp. 136–37)
+
+### [[books/863-enumerations-data-and-literary-study|Enumerations: Data and Literary Study]]
+
+- “Much recent work has been done to debunk Auerbach’s self-portrait as an isolated exile.” (Introduction, p. 6)
+
 ### [[books/6096-the-tacit-dimension|The Tacit Dimension]]
 
 - "I shall reconsider human knowledge by starting from the fact that we can know more than we can tell." (ch. 1, 'Tacit Knowing')
@@ -1197,6 +1784,20 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - "the most important things I had to offer were my ignorance and my desire to learn." (PDF 16 / p. 7)
 - "Much of the meaning is in the gaps and in the silences, to be extracted or filled in by the readers’ cooperation and imagination." (PDF 20 / p. 11)
 - Annie Napier: "They say sometimes something favorite of somebody’s, their spirit will attach to it, but, now, I don’t know if that’s true or not." (PDF 35 / p. 26)
+
+### [[books/9428-a-dance-to-the-music-of-time-catalogue-dance-to-th|A Dance to the Music of Time (catalogue: Dance to the Music of Time Volume 4; the file holds all twelve novels)]]
+
+- “The place was a hinterland where none of the ordinary rules seemed to apply and persons of every sort were to be encountered.” (At Lady Molly’s, ch. 4)
+- “I had not expected our conversation to take this unreservedly serious turn; especially as we had by then reached the bedroom, and were only delayed in our introduction to the ape by the concourse of people who surrounded him” (At Lady Molly’s, ch. 4)
+- “The legend itself was a kind of tribute to Molly’s strength” (At Lady Molly’s, ch. 4)
+- “while partners disappear only to reappear again, once more giving pattern to the spectacle: unable to control the melody, unable, perhaps, to control the steps of the dance.” (A Question of Upbringing, ch. 1)
+- “The way she brought it off was remarkable, almost sublime.” (Books Do Furnish a Room, ch. 2)
+- “I remembered Pamela Flitton, as a child bridesmaid, being sick in the font at Stringham’s wedding.” (Hearing Secret Harmonies, ch. 6)
+
+### [[books/13112-what-is-narrative-criticism-guides-to-biblical-sch|What Is Narrative Criticism? (Guides to Biblical Scholarship New Testament Series)]]
+
+- “One of Auerbach's conclusions was that biblical narrative can be studied according to the canons of general literary criticism.” (ch. 1, ‘The Bible and Literary Criticism’)
+- “This very night, before the cock crows twice, you will deny me three times.” (ch. 6, ‘Settings in the Gospel of Mark’, quoting Mark 14:30)
 
 ### [[books/2975-narratology-the-form-and-functioning-of-narrative|Narratology: The Form and Functioning of Narrative]]
 
@@ -1231,9 +1832,21 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “So it is pointless to try to cut short the ‘tunnel of the times’ and alight, today already, at some ‘central station’” (p. 34)
 - “The orchestra conductor’s movement retains the mystery in its place and warns the crowd about adoring itself in the new temple.” (p. 38)
 
+### [[books/9483-the-flesh-of-words-the-politics-of-writing|The Flesh of Words: The Politics of Writing]]
+
+- “Auerbach's analysis includes only one problematic presupposition.” (p. 74)
+- “The scene of Peter's denial does obey an explicit intention: it shows that the Messiah's word that foretold his denial to Peter was indeed fulfilled.” (p. 75)
+- “He splits the concept and use of the figure in two.” (p. 75)
+- “There must always be a body to prove Scripture. There must always be Scripture to prove that the body in question is indeed that body.” (p. 78)
+
 ### [[books/8939-the-ignorant-schoolmaster-five-lessons-in-intellec|The Ignorant Schoolmaster: Five Lessons in Intellectual Emancipation]]
 
 - "There is stultification whenever one intelligence is subordinated to another." (p. 13) | "There is no one on earth who hasn't learned something by himself and without a master explicator." (p. 16) | "Whoever teaches without emancipating stultifies." (p. 18) | "To teach what one doesn't know is simply to ask questions about what one doesn't know." (p. 30) | "Universal teaching is the poor's method. But it isn't a method of the poor." (p. 106) | "It's the disciple that makes the master." (p. 19) | Excerpt pp. 29–30 (Meno's slave)
+
+### [[books/11293-syncopations-the-stress-of-innovation-in-contempor|Syncopations: The Stress of Innovation in Contemporary American Poetry]]
+
+- “Monologism is not an efficacious observation about poetry, but a formula for paradox.” (p. 46)
+- “Example and counterexample can be marshalled to make heteroglossia appear native to poetry and prose alike.” (p. 46)
 
 ### [[books/5612-shift-linguals-cut-up-narratives-from-william-s-bu|Shift Linguals: Cut-Up Narratives From William S Burroughs to the Present]]
 
@@ -1251,6 +1864,10 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “The alternative to this ‘lived-in’ space is a depopulated or impersonal construction space, in which the artifact seems to come together without human intervention.” (p. 205)
 - “while there is indeed a Helping Hand in Greek mathematics, there seems not to be a Helping Imagination.” (p. 205, quoting Creese)
 
+### [[books/5877-a-literary-bible|A Literary Bible]]
+
+- “God tested Abraham speaking to him ‘Abraham’ ‘I am listening,’ he answered.” (Genesis 22:1; inner marks changed to single)
+
 ### [[books/772-impressions-of-africa|Impressions of Africa]]
 
 - “Manufactured in situ by an anomaly of this extraordinary machine, which was specially designed to perform for an attentive audience” (ch. VI)
@@ -1258,6 +1875,12 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “Despite the absence of an actual lens, the polished surface, owing to its extreme sensitivity, received extremely powerful impressions of light” (ch. IX)
 - “Louise watched joyfully over the operation of her machine, which so far had functioned without accident or error.” (ch. IX)
 - “The work must contain nothing real, no observations on the world or the mind, nothing but completely imaginary combinations.” (Janet, quoted in Polizzotti's Introduction)
+
+### [[books/12-the-princeton-encyclopedia-of-poetry-and-poetics-f|The Princeton Encyclopedia of Poetry and Poetics: Fourth Edition]]
+
+- “When Paul refers to the Jews as “typoi” (examples) for the Christians in 1 Cor. 10:6, the Vulgate translates the Gr. by using the Lat. “figura.”” (‘Figura’, p. 485)
+- “His essay “Figura” (1944) remains the most influential treatment of the subject.” (‘Figura’, p. 486)
+- “Auerbach admits that such a distinction is not always clear and, therefore, warns against oversimplifying the matter.” (‘Figura’, p. 486)
 
 ### [[books/4017-the-lamp-of-memory|The Lamp of Memory]]
 
@@ -1278,6 +1901,16 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - 'Captain Cook fell victim to the play of Hawaiian categories, or more precisely to their interplay with his own' (Intro, p. xiii)
 - 'Every actual use of cultural ideas is some reproduction of them, but every such reference is also a difference.' (ch. 5, p. 153)
 
+### [[books/2900-the-world-the-text-and-the-critic|The World, the Text, and the Critic]]
+
+- “Derrida's criticism moves us into the text, Foucault's in and out.” (ch. 9, p. 183)
+- “So I shall ignore the qualifiers and retain the obvious assertiveness of the statement.” (ch. 9, p. 184)
+- “It is a pedagogy teaching the student that there is nothing beyond the text” (ch. 9, p. 213)
+- “[The phrase une petite pedagogie is deliberately insulting.]” (ch. 9, p. 213)
+- “an ascesis of a very inhibiting and crippling sort” (ch. 9, p. 214)
+- “where the libraries are not equipped for European studies” (Secular Criticism, p. 5)
+- “And in so losing the authentic presence of the culture, as symbolized materially by libraries, research institutes, other books and scholars, the exiled European would become an exorbitantly disoriented outcast from sense, nation, and milieu.” (Secular Criticism, p. 6)
+
 ### [[books/14142-the-family-idiot-gustave-flaubert-1821-1857-volume|The Family Idiot: Gustave Flaubert, 1821-1857, Volume 1]]
 
 - “One could say that he seeks to merge with unnamable nature, fleeing the weight of nomination in the unnamed texture of things, in the irregular, indefinable movements of the foliage, of the waves.” (ch. 1, ‘Naïveté and Language’)
@@ -1290,6 +1923,11 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 
 - "To believe in an apostate messiah was to build one’s hope on foundations of paradox and absurdity, which could only lead to more paradoxes." (p. 690) | "The Sabbatian paradox, however, was not that of a saint who suffers and whose suffering is a mystery hidden with God, but of a saint who sins." (p. 691) | "adopt the dress of the people through whose land he passes, and to behave as they do, lest they notice that he is a spy" (p. 802) | "Readers of Paul’s letters can learn a great deal from these later Jewish writings, composed in a very similar psychological situation." (p. 803) | "And finally he [that is, the messiah] will restore [to holiness] his qelippah which is Jesus Christ." (p. 285) | "Neither Our Lord nor anything else was in the cave, but it was full of light." (p. 920) | "Return every man to his house. How long will you hold fast to me?" (p. 917) | "Enthusiasm and love know of no hopeless situations. They play with the impossible, and rather than despair, they violate reality." (Renan, quoted p. 689)
 
+### [[books/975-the-history-of-continental-philosophy|The History of Continental Philosophy]]
+
+- “He retranslates the phrase himself in the Afterword to Limited Inc.: “there is nothing outside context. In this form, which says exactly the same thing, the formula would doubtless have been less shocking” (“Afterword”, in Limited Inc., 136).” (vol. 6, p. 389, n. 8)
+- “translated by Gayatri Chakravorty Spivak as “there is nothing outside the text [there is no outside-text]”” (vol. 6, p. 389, n. 8)
+
 ### [[books/1275-the-novel-volume-1-history-geography-and-culture|The Novel, Volume 1: History, Geography, and Culture]]
 
 - “According to one adversary, Machado took refuge in philosophical and formalist affectations, and peculiarly English ones, in order to avert the battles of the Brazilian writer.” (p. 819)
@@ -1297,15 +1935,33 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “The idea that Brazilian reality did not pose universal problems, and vice versa, was common to both sides,” (p. 819)
 - “Machado comprehended the comic impasse inherent in this tonal disparity and, instead of avoiding it, made of it a central element in his literary art.” (p. 820)
 - “Machado’s classical borrowings are endless and have led critics to seek his merit in that domain, to our loss in comprehending the contemporary and advanced character of his experimentation.” (p. 839)
+- “While it is not our purpose to record the totality of titles and reprints published from 1843 to 1900—a total count of titles and reprints, even if possible, is both beyond our means and intention—we have gathered sufficient data to clearly distinguish tendencies and turning points in book production.” (Martí-López and Santana, p. 479)
+- “This period is characterized by a number of editions that oscillates between fifteen and fifty-four, and a number of titles that varies from five to twenty-six.” (Martí-López and Santana, p. 485)
+- “The civil war (1967–70) that followed, in which as many as a million people died, interrupted the rise of the Nigerian novel” (Griswold, p. 523)
+- “these amounts would increase greatly after the 1857 Mutiny, reaching a peak in 1863–64 of £328,024. However, the sharp decline of book imports beginning in 1866 is something of a conundrum” (Joshi, p. 496)
+- “One could say that the initial explosion of the novel should be situated in the year 1822, when in Milan nineteen titles were published, surpassing the five of the previous year.” (Ragone, p. 467)
 
 ### [[books/2643-the-quest-of-the-historical-jesus|The Quest of the Historical Jesus]]
 
 - "The whole history of “ Christianity ” down to the present day, that is to say, the real inner history of it, is based on the delay of the Parousia, the non-occurrence of the Parousia" (ch. XIX) | "lays hold of the wheel of the world to set it moving on that last revolution which is to bring all ordinary history to a close" (ch. XIX) | "So they stole the body of Jesus and hid it, and proclaimed to all the world that He would soon return." (ch. II) | "Accordingly, the main problem of primitive dogmatics was the delay of the Parousia." (ch. II) | "There is no historical task which so reveals a man’s true self as the writing of a Life of Jesus." (ch. I) | "He planned the work at Gaza" (ch. XIII, on Renan)
 
+### [[books/685-geometry-the-third-book-of-foundations|Geometry: The Third Book of Foundations]]
+
+- “Like the φάρμακον [pharmakon], poison and cure, the top constructs a contradictory deconstruction.” (74% through the text)
+
+### [[books/3732-the-encyclopedia-of-twentieth-century-fiction-3-vo|The Encyclopedia of Twentieth-Century Fiction, 3 Volume Set (entry 'Powell, Anthony' by Nicholas Birns)]]
+
+- “often reappearing in situations and places where we least expect them” (p. 313)
+- “It has been attacked for covering only one, upper-class, and/or bohemian stratum of society, although the seventh book, The Valley of Bones (1964), is set largely among middle-class bank clerks who join a Welsh regiment during the war.” (p. 314)
+
 ### [[books/2159-the-new-yale-book-of-quotations|The New Yale Book of Quotations]]
 
 - “Marcela loved me during fifteen months and three thousand dollars; nothing more.” (p. 510, Machado de Assis 1; ch. 17)
 - “It is better to fall from above the clouds than from the third floor.” (p. 510, Machado de Assis 2; ch. 119)
+
+### [[books/2294-theory-of-prose|Theory of Prose]]
+
+- “All works of art, and not only parodies, are created either as a parallel or an antithesis to some model. The new form makes its appearance not in orderto express a new content, but rather, to replace an old form that has already outlived its artistic usefulness.” (ch. 2, p. 20; 'orderto' as in the PDF)
 
 ### [[books/6773-the-politics-of-the-book-a-study-on-the-materialit|The Politics of the Book: A Study on the Materiality of Ideas]]
 
@@ -1313,6 +1969,24 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - ““a text to become a book and to be offered as such to its readers and, more generally, to the public” (McKenzie quoted in Genette 1997, 1)” (Introduction, ‘Paratexts’, p. 6)
 - “signifying simultaneously proximity and distance, similarity and difference, interiority and exteriority, a boundary, or both sides of the boundary line at once divided and connected by it (J. Miller 1979, 219)” (Introduction, ‘Paratexts’, p. 5)
 - “Lejeune, Philippe. 1975. Le pacte autobiographique. Paris: Seuil.” (Bibliography)
+
+### [[books/13018-atlas-s-bones-the-african-foundations-of-europe|Atlas's Bones: The African Foundations of Europe]]
+
+- “Like all allegory, Tertullian’s figura signifies something else” (ch. 5, PDF p. 225)
+- “Origen’s method of stitching together these Ethiopian figures depends on an aspect of Auerbach’s figura, a certain interest in the vestige of history.” (ch. 5, PDF p. 232)
+- “Allegory offers an absolution from history.” (ch. 5, PDF p. 227)
+- “(Auerbach himself propagated the story that he had a very limited library in Istanbul.)” (ch. 5, PDF p. 225)
+
+### [[books/7679-ghostly-demarcations-a-symposium-on-jacques-derrid|Ghostly Demarcations: A Symposium on Jacques Derrida's Specters of Marx]]
+
+- “there is nothing outside the text [il n’y a rien hors du texte], but that in it, in its interstices, in its lacunae and its silences, reigns the reserve of the origin” (ch. 4, p. 76)
+- “Much of this, particularly the subtle transposition of ‘il n’y a pas de hors-texte’ into ‘there is nothing outside the text’, appears to attribute to Derrida statements that are not to be found in his work” (ch. 4, p. 76)
+
+### [[books/4144-word-toys-poetry-and-technics|Word Toys: Poetry and Technics]]
+
+- “It is from this fund that dialectics draws its reserves. (172)” (ch. 3 ‘Pilots of the Pharmakon’, p. 86)
+- “Derrida famously revisited this concept in his essay ‘Plato’s Pharmacy,’ offering neither a defense nor condemnation of writing in relation to memory” (ch. 3, p. 86)
+- “For Derrida, language as pharmakon is a site that precedes linguistic indeterminacy” (ch. 3, p. 86)
 
 ### [[books/2372-after-babel-aspects-of-language-and-translation|After Babel: Aspects of Language and Translation]]
 
@@ -1322,6 +1996,15 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - "Obviously, we speak to communicate. But also to conceal, to leave unspoken." (Ch. 1)
 - "In the beginning the word was largely a pass-word, granting admission to a nucleus of like speakers." (Ch. 3)
 - "Streaming outward it thins, losing energy and pressure as it reaches an alien speaker." (Ch. 3)
+
+### [[books/2137-errata-an-examined-life|Errata: An Examined Life]]
+
+- “Hence, in my opinion, the falsehood of post-structuralist and deconstructionist claims that “there is nothing outside the text,” that discourse is an autonomous game continually effacing and emptying of referential validation its own possible intent and significance.” (ch. 2, p. 21)
+- “Pope’s ironic self-subversions can, indeed, be grist for a deconstructive mill.” (ch. 1, p. 7)
+- “But the assumptions underlying this non-reading, this dissemination into the void, are themselves arbitrary” (ch. 2, p. 23)
+- “the paternalistic, logocentric burden of textuality” (ch. 9, p. 148)
+- “The circus folk of deconstruction” (p. 157)
+- “are only pieces of mental-grammatological play.” (p. 184)
 
 ### [[books/4026-george-steiner-at-the-new-yorker|George Steiner at the New Yorker]]
 
@@ -1335,6 +2018,17 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 ### [[books/3587-lessons-of-the-masters|Lessons of the Masters]]
 
 - "Masters have destroyed their disciples both psychologically and, in rarer cases, physically." (Intro) | "The Master learns from the disciple and is modified by this interrelation in what becomes, ideally, a process of exchange." (Intro) | "Exemplary teaching is enactment and can be mute. Perhaps it ought to be." (Intro) | "One might say that whoever grasps Socrates's intention is made an autodidact, especially in ethics." (ch. 1) | "And it has been shown that the geometrical proof that Socrates elicits by his midwifery from the slave boy in Meno is unsound." (ch. 1) | "The very word 'Master' carries the stain of slavery." (ch. 5)
+
+### [[books/9624-routledge-philosophy-guidebook-to-derrida-on-decon|Routledge Philosophy Guidebook to Derrida on Deconstruction]]
+
+- “the achievements dreamed of, the conflagration achieved. (D 54)” (p. 160)
+- “which Derrida notes in Mallarmé” (p. 160)
+
+### [[books/13131-the-cambridge-companion-to-allegory|The Cambridge Companion to Allegory]]
+
+- “it restores a theological system for which the poetic texts, whatever the intentions of their actual human authors, provide evidence that is ancient and authoritative but not sui generis.” (Most, p. 29)
+- “Porphyry’s commentary runs for some twenty pages of detailed exposition on a proof text eleven lines long.” (Struck, p. 60)
+- “He signals a defensive position, offering a justification of allegorical explanation, where some critics, he worries, will see only forced reading.” (Struck, p. 60)
 
 ### [[books/7513-gulliver-s-travels|Gulliver's Travels]]
 
@@ -1356,6 +2050,13 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “Far from being able to anchor anything or anyone somewhere, the button point is unbuttoned.” (p. 22)
 - “A subject that one can thus think, in the image of Perekladin, as at once punctuated and punctuating” (p. 31)
 - “opinion itself is not a matter of opinion, far from it: It is a construction that is a matter of a technology of pointing and punctuation.” (p. 101)
+
+### [[books/13168-allegory|Allegory]]
+
+- “Auerbach differentiates between the typological, or the figural, and the allegorical, and he prefers the first two over the third term.” (ch. 2, pp. 34–35)
+- “With figura, a literal event’s validity is eliminated or diminished; rather, one event figures another to come.” (ch. 2, pp. 34–35)
+- “Auerbach wants to make allegorical and literal meanings fuse so that they cannot be separated.” (ch. 2, p. 36)
+- “Old Testament people are figures, types, patterns, and as used by St Paul, they yield typological or figural allegory” (Introduction, p. 16)
 
 ### [[books/1155-in-praise-of-shadows|In Praise of Shadows]]
 
@@ -1380,6 +2081,17 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “However, when the great Brazilian novelist, Machado de Assis, accused Eça of squandering his talents and of pandering to the worst excesses of realism and Zolaesque naturalism in the 1876 version of Father Amaro, and to a salacious public in Cousin Basílio, Eça was stung.” (Introduction)
 - “He acknowledged the influence of Balzac and Zola, but denied that his work was a mere imitation of such novels as La Faute de l’Abbé Mouret.” (Introduction)
 
+### [[books/378-applied-grammatology-post-e-pedagogy-from-jacques|Applied Grammatology: Post(e)-Pedagogy From Jacques Derrida to Joseph Beuys]]
+
+- “Dissemination, and grammatology, operate within a different mode in which knowing and knowledge are oriented not by the results as aftereffect” (pp. 152–53)
+- “This play will still be called literature or book only when it exhibits its negative, atheistic face (the insufficient but indispensable phase of reversal” (pp. 152–53; Derrida’s parenthesis left unclosed)
+
+### [[books/8579-the-history-of-reading-volume-2-evidence-from-the|The History of Reading, Volume 2: Evidence From the British Isles, C.1750-1950]]
+
+- “But whence came this huge audience of millions? The answer, so late in the century, was likely to be: from the Board schools.” (p. 67)
+- “More than one author remarked that a generation before, penny dreadfuls had been neither as numerous nor as directly targeted at boys.” (p. 68)
+- “Over the years these simple tales conditioned the thought of a whole generation of boys.” (pp. 80–81)
+
 ### [[books/5935-a-loeb-classical-library-reader|A Loeb Classical Library Reader]]
 
 - “Cynthia prima suis miserum me cepit ocellis,” (Propertius 1.1.1, p. 168)
@@ -1401,6 +2113,12 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - 'The problem with Salinger is that he had a certain tendency to repeat himself.' (note 31)
 - 'He had renounced writing for good and, with the strange gesture of his escape, announced the modern belief that all literature is the denial of itself.' (note 86)
 
+### [[books/12095-the-aeneid-in-the-complete-works-of-virgil|The Aeneid, in The Complete Works of Virgil]]
+
+- “he feigns hope on his face, and keeps his anguish hidden deep in his breast” (1.209, trans. Mackail)
+- “Happy pair! if my verse is aught of avail, no length of days shall ever blot you from the memory of time” (9.446–447, trans. Mackail)
+- “Was it well, O God, that nations destined to everlasting peace should clash in so vast a shock?” (12.503–504, trans. Mackail)
+
 ### [[books/13262-the-art-of-thought|The Art of Thought]]
 
 - "it is desirable not only that there should be an interval free from conscious thought on the particular problem concerned, but also that that interval should be so spent that nothing should interfere with the free working of the unconscious or partially conscious processes of the mind. In those cases, the stage of Incubation should include a large amount of actual mental relaxation." (ch. IV, PDF p. 103)
@@ -1408,6 +2126,11 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - "And yet a thinker of good health and naturally fertile mind may have to be told that mere industry is for him, as it was for Trollope in his later years, the worst temptation of the devil." (PDF p. 104)
 - "in that periphery or 'fringe' of consciousness which surrounds our 'focal' consciousness as the sun's 'corona' surrounds the disk of full luminosity." (PDF p. 111)
 - "Each was followed by a period of Verification, in which both the validity of the idea was tested, and the idea itself was reduced to exact form." (PDF p. 96)
+
+### [[books/12230-the-rise-of-the-novel-studies-in-defoe-richardson|The Rise of the Novel: Studies in Defoe, Richardson and Fielding]]
+
+- “In Protestant countries, however, the Stiltrennung never achieved such authority, especially in England where neoclassicism was confronted by the example of Shakespeare” (ch. III, p. 79)
+- “Richardson thus initiated the novel's radical departure from the Stiltrennung in the crucial area of sexual relations.” (ch. V, p. 166)
 
 ### [[books/995-gravity-and-grace|Gravity and Grace]]
 
@@ -1424,6 +2147,18 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 ### [[books/1070-insatiability|Insatiability]]
 
 - 'His Onlyness is absolutely inscrutable.' | 'His Onlyness did not need a name: he was, that sufficed.'
+
+### [[books/3691-complete-works-of-virginia-woolf-to-the-lighthouse|Complete Works of Virginia Woolf (To the Lighthouse)]]
+
+- “And Croom on the Mind and Bates on the Savage Customs of Polynesia” (To the Lighthouse, I.5)
+- “one must endow her with some freak of idiosyncrasy — she did not like admiration — or suppose some latent desire” (To the Lighthouse, I.5)
+
+### [[books/12068-the-complete-works-of-xenophon-oeconomicus|The Complete Works of Xenophon (Oeconomicus)]]
+
+- “She was not yet fifteen years old when she came to me, and up to that time she had lived in leading-strings, seeing, hearing and saying as little as possible.” (Oeconomicus 7.5)
+- “you will have to see that any servant who is ill is cared for.” (Oeconomicus 7.37)
+- “Yes, no serious man will smile when I claim that there is beauty in the order even of pots and pans set out in neat array, however much it may move the laughter of a wit.” (Oeconomicus 8.19)
+- “So anyone who can do that seems to me to deserve high praise rather than laughter.” (Oeconomicus 13.5)
 
 ### [[books/4214-jottings-under-lamplight|Jottings Under Lamplight]]
 

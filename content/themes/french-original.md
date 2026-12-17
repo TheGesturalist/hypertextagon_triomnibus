@@ -10,4 +10,5 @@ tags:
 
 ## Books
 
+- [[books/9104-contagious-metaphor|Contagious Metaphor]]
 - [[books/12448-franketienne-and-rewriting-a-work-in-progress|Frankétienne and Rewriting: A Work in Progress]]

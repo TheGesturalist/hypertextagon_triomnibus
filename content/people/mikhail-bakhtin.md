@@ -1,0 +1,12 @@
+---
+title: "Mikhail Bakhtin"
+tags:
+  - person
+  - role/author
+---
+
+## As author
+
+- [[books/891-problems-of-dostoevsky-s-poetics|Problems of Dostoevsky's Poetics]] — in [[sets/a-work-on-trial/2026-12-10-trial-moretti-graphs-maps-trees-day-2-the-footnote|Trial — Moretti, Graphs, Maps, Trees, day 2: The Footnotes Answer Back]]
+- [[books/1248-rabelais-and-his-world|Rabelais and His World]] — in [[sets/a-work-on-trial/2026-12-14-trial-bakhtin-the-dialogic-imagination-day-1-the-c|Trial — Bakhtin, The Dialogic Imagination, day 1: The Case for the Book]]
+- [[books/2316-the-dialogic-imagination-four-essays|The Dialogic Imagination: Four Essays]] — in [[sets/a-work-on-trial/2026-12-05-trial-auerbach-mimesis-day-5-the-cock-does-not-cro|Trial — Auerbach, Mimesis, day 5: The Cock Does Not Crow]], [[sets/a-work-on-trial/2026-12-10-trial-moretti-graphs-maps-trees-day-2-the-footnote|Trial — Moretti, Graphs, Maps, Trees, day 2: The Footnotes Answer Back]], [[sets/a-work-on-trial/2026-12-14-trial-bakhtin-the-dialogic-imagination-day-1-the-c|Trial — Bakhtin, The Dialogic Imagination, day 1: The Case for the Book]], [[sets/a-work-on-trial/2026-12-15-trial-bakhtin-the-dialogic-imagination-day-2-the-w|Trial — Bakhtin, The Dialogic Imagination, day 2: The Widow's Maid Quotes Virgil]], [[sets/a-work-on-trial/2026-12-16-trial-bakhtin-the-dialogic-imagination-day-3-the-b|Trial — Bakhtin, The Dialogic Imagination, day 3: The Barman Has No Quotation Marks]], [[sets/a-work-on-trial/2026-12-17-trial-bakhtin-the-dialogic-imagination-day-4-again|Trial — Bakhtin, The Dialogic Imagination, day 4: Again I Will Be Needed]]

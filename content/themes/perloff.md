@@ -10,4 +10,6 @@ tags:
 
 ## Books
 
+- [[books/4144-word-toys-poetry-and-technics|Word Toys: Poetry and Technics]]
+- [[books/5049-gunslinger|Gunslinger]]
 - [[books/11327-doubled-flowering-from-the-notebooks-of-araki-yasu|Doubled Flowering: From the Notebooks of Araki Yasusada]]

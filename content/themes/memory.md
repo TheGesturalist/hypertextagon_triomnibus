@@ -13,8 +13,11 @@ tags:
 ## Books
 
 - [[books/421-the-torch-in-my-ear|The Torch in My Ear]]
+- [[books/682-writing-and-difference|Writing and Difference]]
 - [[books/926-a-temple-of-texts|A Temple of Texts]]
 - [[books/1101-a-reader-on-reading|A Reader on Reading]]
+- [[books/2641-cultural-amnesia-necessary-memories-from-history-a|Cultural Amnesia: Necessary Memories From History and the Arts]]
+- [[books/2657-a-dictionary-of-the-avant-gardes|A Dictionary of the Avant-Gardes]]
 - [[books/3172-stream-system|Stream System]]
 - [[books/4017-the-lamp-of-memory|The Lamp of Memory]]
 - [[books/4197-travels-with-herodotus|Travels With Herodotus]]

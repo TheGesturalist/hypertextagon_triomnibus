@@ -13,10 +13,12 @@ tags:
 - [[triads/2026-10-09-the-probe-and-the-kestrel|The Probe and the Kestrel]] (2026-10-09)
 - [[triads/2026-10-21-the-ruled-thread|The Ruled Thread]] (2026-10-21)
 - [[shadows/2026-11-22-shadow-gerard-genette-day-7-the-old-analogy|Shadow — Gérard Genette, day 7: The Old Analogy]] (2026-11-22)
+- [[sets/a-work-on-trial/2026-12-14-trial-bakhtin-the-dialogic-imagination-day-1-the-c|Trial — Bakhtin, The Dialogic Imagination, day 1: The Case for the Book]] (2026-12-14)
 
 ## Books
 
 - [[books/1003-gesture-and-speech|Gesture and Speech]]
+- [[books/2316-the-dialogic-imagination-four-essays|The Dialogic Imagination: Four Essays]]
 - [[books/4209-remainder|Remainder]]
 - [[books/4214-jottings-under-lamplight|Jottings Under Lamplight]]
 - [[books/6534-figures-of-literary-discourse|Figures of Literary Discourse]]

@@ -12,7 +12,9 @@ tags:
 
 ## Books
 
+- [[books/2843-the-satyricon|The Satyricon]]
 - [[books/2912-arioflotga|Arioflotga]]
 - [[books/5541-poetic-revolutionaries-intertextuality-subversion|Poetic Revolutionaries: Intertextuality & Subversion]]
 - [[books/8381-cannibal-talk-the-man-eating-myth-and-human-sacrif|Cannibal Talk: The Man-Eating Myth and Human Sacrifice in the South Seas]]
+- [[books/9379-the-oxford-book-of-american-detective-stories|The Oxford Book of American Detective Stories]]
 - [[books/13739-borges-and-his-fiction-a-guide-to-his-mind-and-art|Borges and His Fiction: A Guide to His Mind and Art]]

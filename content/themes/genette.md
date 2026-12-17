@@ -8,6 +8,7 @@ tags:
 
 - [[triads/2026-10-12-rewarded-for-the-relics|Rewarded for the Relics]] (2026-10-12)
 - [[shadows/2026-11-15-shadow-machado-de-assis-day-7-name-kept-sentence-m|Shadow — Machado de Assis, day 7: Name Kept, Sentence Moved]] (2026-11-15)
+- [[shadows/2026-11-24-shadow-jacques-derrida-day-1-a-preface-bigger-than|Shadow — Jacques Derrida, day 1: A Preface Bigger Than the Book]] (2026-11-24)
 
 ## Books
 

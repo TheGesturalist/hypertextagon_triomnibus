@@ -5,4 +5,4 @@ tags:
   - shadow
 ---
 
-*Volume 2: An Author and Their Shadow · Week 8 · Status: Idea · 0 Scribrarium volumes mention New York School Poets.*
+*Volume 2: An Author and Their Shadow · Week 7 · Status: Idea · 0 Scribrarium volumes mention New York School Poets.*

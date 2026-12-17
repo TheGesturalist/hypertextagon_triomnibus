@@ -13,4 +13,7 @@ tags:
 
 - [[books/760-a-reading-diary|A Reading Diary]]
 - [[books/1138-the-alienist|The Alienist]]
+- [[books/2843-the-satyricon|The Satyricon]]
+- [[books/3691-complete-works-of-virginia-woolf-to-the-lighthouse|Complete Works of Virginia Woolf (To the Lighthouse)]]
+- [[books/13676-dictionary-of-the-avant-gardes|Dictionary of the Avant-Gardes]]
 - [[books/15092-posthumous-memoirs-of-bras-cubas-a-novel|Posthumous Memoirs of Brás Cubas: A Novel]]

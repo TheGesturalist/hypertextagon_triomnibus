@@ -5,7 +5,7 @@ tags:
   - shadow
 ---
 
-*Volume 2: An Author and Their Shadow · Week 11 · Status: Complete · Started 2026-11-09 · 152 Scribrarium volumes mention Machado de Assis.*
+*Volume 2: An Author and Their Shadow · Week 10 · Status: Complete · Started 2026-11-09 · 152 Scribrarium volumes mention Machado de Assis.*
 
 Subject page: [[people/machado-de-assis|Machado de Assis]].
 

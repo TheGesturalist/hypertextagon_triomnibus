@@ -5,7 +5,7 @@ tags:
   - shadow
 ---
 
-*Volume 2: An Author and Their Shadow · Week 10 · Status: Complete · Started 2026-11-02 · 265 Scribrarium volumes mention Kathy Acker.*
+*Volume 2: An Author and Their Shadow · Week 9 · Status: Complete · Started 2026-11-02 · 265 Scribrarium volumes mention Kathy Acker.*
 
 Subject page: [[people/kathy-acker|Kathy Acker]].
 

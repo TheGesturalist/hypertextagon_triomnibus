@@ -57,6 +57,23 @@ Readings ordered by difficulty, from the most visible connections to the most ob
 - [[shadows/2026-11-20-shadow-gerard-genette-day-5-gerard-ginette|Shadow — Gérard Genette, day 5: Gerard Ginette]] (2026-11-20) · *An author and their shadow*
 - [[shadows/2026-11-21-shadow-gerard-genette-day-6-people-off-to-the-side|Shadow — Gérard Genette, day 6: People Off to the Side]] (2026-11-21) · *An author and their shadow*
 - [[shadows/2026-11-22-shadow-gerard-genette-day-7-the-old-analogy|Shadow — Gérard Genette, day 7: The Old Analogy]] (2026-11-22) · *An author and their shadow*
+- [[shadows/2026-11-25-shadow-jacques-derrida-day-2-the-last-word-changes|Shadow — Jacques Derrida, day 2: The Last Word Changes]] (2026-11-25) · *An author and their shadow*
+- [[shadows/2026-11-28-shadow-jacques-derrida-day-5-a-man-who-sits-down-t|Shadow — Jacques Derrida, day 5: A Man Who Sits Down to Breakfast]] (2026-11-28) · *An author and their shadow*
+- [[sets/a-work-on-trial/2026-12-01-trial-auerbach-mimesis-day-1-the-case-for-the-book|Trial — Auerbach, Mimesis, day 1: The Case for the Book]] (2026-12-01) · *A work on trial*
+- [[sets/a-work-on-trial/2026-12-02-trial-auerbach-mimesis-day-2-the-gloss-in-the-brac|Trial — Auerbach, Mimesis, day 2: The Gloss in the Brackets]] (2026-12-02) · *A work on trial*
+- [[sets/a-work-on-trial/2026-12-03-trial-auerbach-mimesis-day-3-no-serious-man-will-s|Trial — Auerbach, Mimesis, day 3: No Serious Man Will Smile]] (2026-12-03) · *A work on trial*
+- [[sets/a-work-on-trial/2026-12-04-trial-auerbach-mimesis-day-4-the-social-something|Trial — Auerbach, Mimesis, day 4: The Social Something]] (2026-12-04) · *A work on trial*
+- [[sets/a-work-on-trial/2026-12-05-trial-auerbach-mimesis-day-5-the-cock-does-not-cro|Trial — Auerbach, Mimesis, day 5: The Cock Does Not Crow]] (2026-12-05) · *A work on trial*
+- [[sets/a-work-on-trial/2026-12-06-trial-auerbach-mimesis-day-6-an-unreservedly-serio|Trial — Auerbach, Mimesis, day 6: An Unreservedly Serious Turn]] (2026-12-06) · *A work on trial*
+- [[sets/a-work-on-trial/2026-12-09-trial-moretti-graphs-maps-trees-day-1-the-case-for|Trial — Moretti, Graphs, Maps, Trees, day 1: The Case for the Book]] (2026-12-09) · *A work on trial*
+- [[sets/a-work-on-trial/2026-12-10-trial-moretti-graphs-maps-trees-day-2-the-footnote|Trial — Moretti, Graphs, Maps, Trees, day 2: The Footnotes Answer Back]] (2026-12-10) · *A work on trial*
+- [[sets/a-work-on-trial/2026-12-11-trial-moretti-graphs-maps-trees-day-3-the-salt-in|Trial — Moretti, Graphs, Maps, Trees, day 3: The Salt in the Sugar-Basin]] (2026-12-11) · *A work on trial*
+- [[sets/a-work-on-trial/2026-12-12-trial-moretti-graphs-maps-trees-day-4-readers-who|Trial — Moretti, Graphs, Maps, Trees, day 4: Readers Who Answer Back]] (2026-12-12) · *A work on trial*
+- [[sets/a-work-on-trial/2026-12-13-trial-moretti-graphs-maps-trees-day-5-the-verdict|Trial — Moretti, Graphs, Maps, Trees, day 5: The Verdict]] (2026-12-13) · *A work on trial*
+- [[sets/a-work-on-trial/2026-12-14-trial-bakhtin-the-dialogic-imagination-day-1-the-c|Trial — Bakhtin, The Dialogic Imagination, day 1: The Case for the Book]] (2026-12-14) · *A work on trial*
+- [[sets/a-work-on-trial/2026-12-15-trial-bakhtin-the-dialogic-imagination-day-2-the-w|Trial — Bakhtin, The Dialogic Imagination, day 2: The Widow's Maid Quotes Virgil]] (2026-12-15) · *A work on trial*
+- [[sets/a-work-on-trial/2026-12-16-trial-bakhtin-the-dialogic-imagination-day-3-the-b|Trial — Bakhtin, The Dialogic Imagination, day 3: The Barman Has No Quotation Marks]] (2026-12-16) · *A work on trial*
+- [[sets/a-work-on-trial/2026-12-17-trial-bakhtin-the-dialogic-imagination-day-4-again|Trial — Bakhtin, The Dialogic Imagination, day 4: Again I Will Be Needed]] (2026-12-17) · *A work on trial*
 
 ## Difficulty 4
 
@@ -74,3 +91,10 @@ Readings ordered by difficulty, from the most visible connections to the most ob
 - [[triads/2026-10-19-except-in-sequence-repetition-omission|Except in Sequence, Repetition, Omission]] (2026-10-19)
 - [[triads/2026-10-20-the-chemists-shelf|The Chemist’s Shelf]] (2026-10-20)
 - [[triads/2026-10-23-the-person-who-waits|The Person Who Waits]] (2026-10-23)
+- [[shadows/2026-11-24-shadow-jacques-derrida-day-1-a-preface-bigger-than|Shadow — Jacques Derrida, day 1: A Preface Bigger Than the Book]] (2026-11-24) · *An author and their shadow*
+- [[shadows/2026-11-26-shadow-jacques-derrida-day-3-nothing-beyond-the-te|Shadow — Jacques Derrida, day 3: Nothing Beyond the Text]] (2026-11-26) · *An author and their shadow*
+- [[shadows/2026-11-27-shadow-jacques-derrida-day-4-the-translator-s-name|Shadow — Jacques Derrida, day 4: The Translator's Name]] (2026-11-27) · *An author and their shadow*
+- [[shadows/2026-11-29-shadow-jacques-derrida-day-6-the-quoter-quoted-bac|Shadow — Jacques Derrida, day 6: The Quoter Quoted Back]] (2026-11-29) · *An author and their shadow*
+- [[shadows/2026-11-30-shadow-jacques-derrida-day-7-the-page-that-isn-t-t|Shadow — Jacques Derrida, day 7: The Page That Isn't There]] (2026-11-30) · *An author and their shadow*
+- [[sets/a-work-on-trial/2026-12-07-trial-auerbach-mimesis-day-7-the-rival-who-agrees|Trial — Auerbach, Mimesis, day 7: The Rival Who Agrees]] (2026-12-07) · *A work on trial*
+- [[sets/a-work-on-trial/2026-12-08-trial-auerbach-mimesis-day-8-the-verdict|Trial — Auerbach, Mimesis, day 8: The Verdict]] (2026-12-08) · *A work on trial*

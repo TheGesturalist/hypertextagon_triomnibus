@@ -3,14 +3,14 @@
     "id": 1,
     "fields": {
       "Name": "Triads",
-      "Status": "On hand",
+      "Status": "Substitute",
       "Summary": "Three books sharing a connection that can be named precisely, read from their own files, with verified quotations, a constellation diagram, notebook prompts, rabbit holes, a Lexicon term and a line to carry. Volume 1 of the Scribrarium (32 triads, 96 books).",
-      "Procedure": "The full instructions of the daily scheduled task as run on 2026-10-25 are kept in the Triomnibus repository at method/triads_prompt_v1.md. Outline: preflight on the Mac (Scribrarium mounted read-only); load the Calibre catalogue; avoid repeats via the Books table; read the Lexicon; draw ~150 random candidates and hunt two companions by targeted searches; state the link in two sentences and rate difficulty 1-5; read each book from its own file and verify every quotation by substring check with a location; write up (Thread, constellation, three book sections with at least two elements each, Where this sends you, From the Lexicon, To carry); deliver PDF to Drive, Google Doc, Grist Sets/Books rows and the Lexicon update; verify.",
+      "Procedure": "The full instructions of the daily scheduled task as run on 2026-10-25 are kept in the Triomnibus repository at method/triads_prompt_v1.md. Outline: preflight on the Mac (Scribrarium mounted read-only); load the Calibre catalogue; avoid repeats via the Books table; read the Lexicon; draw ~150 random candidates and hunt two companions by targeted searches; state the link in two sentences and rate difficulty 1-5; read each book from its own file and verify every quotation by substring check with a location; write up (Thread, constellation, three book sections with at least two elements each, Where this sends you, From the Lexicon, To carry); deliver PDF to Drive, Google Doc, Grist Sets/Books rows and the Lexicon update; verify.\n\nAS A SUBSTITUTE (1 day, added 2026-11-29): one triad exactly as outlined above. If the Pivot note names a book or theme, build the triad from it; if a work week is paused, the triad may lean toward its subject but must not use the week's planned books. Books never used before as primary books (check Books). Constellation diagram with matplotlib. Records: Sets (Method = this row, Week_Day 1), Books.",
       "Version": "1 (as run 2026-09-24 to 2026-10-25)",
       "Started": 1790208000,
       "Ended": 1792972800,
       "Sources": "Commonplace-book practice: Ann Blair, Too Much to Know (Calibre 5817).",
-      "Notes": "Retired for now on 2026-10-26, not abandoned; can be rotated back in."
+      "Notes": "Retired for now on 2026-10-26, not abandoned; can be rotated back in. 2026-11-29: pre-approved by Johnny as a 1-day substitute."
     }
   },
   {
@@ -45,9 +45,9 @@
     "id": 4,
     "fields": {
       "Name": "News oracle",
-      "Status": "On hand",
+      "Status": "Substitute",
       "Summary": "One concrete phrase from the previous day's news, searched across the library's full text; the book chosen is the one that illuminates it from the greatest distance in time or field, not the one that merely mentions it.",
-      "Procedure": "",
+      "Procedure": "1 day. Take one concrete phrase (a name, coinage, image or two-to-four-word expression, not a generic word) from the previous day's news: from the Pivot note if given, otherwise from a WebSearch of yesterday's arts, books, science and world news (date-checked by WebFetch). Search the library's full text for it (quoted phrase, then variants). Choose the ONE book that illuminates it from the greatest distance in time or field, not the one that merely mentions it; read the passage and its surroundings from the book's own file. Write-up: the news item (dated, linked, in our words), the passage (verified, located), what the distance shows that the news cannot, and two nearer hits for contrast. If no hit is worth the day, pick a second phrase; never force a weak one. Records: Sets (Method = this row, Week_Day 1), Books.",
       "Version": "",
       "Started": null,
       "Ended": null,
@@ -59,9 +59,9 @@
     "id": 5,
     "fields": {
       "Name": "Margin and Lexicon",
-      "Status": "On hand",
+      "Status": "Substitute",
       "Summary": "Start from one of Johnny's Calibre highlights or a Lexicon term and trace its occurrences through the library with verified quotations; verified finds can be written back to the Lexicon as checked attestations.",
-      "Procedure": "",
+      "Procedure": "1-2 days. Start from a Lexicon term (Grist doc jZT77mQfrBpwsy5Fkcn5AS, not Status 'Inbox'; prefer never-resurfaced terms, or the one named in the Pivot note) or from one of Johnny's Calibre highlights (calibre get_annotations). Trace its occurrences through the library's full text (quoted phrase and variants; substring-check), sort by date, and read 4-6 occurrences that use it differently, each verified and located. Write-up: a dated concordance (derived list), the shift in sense across the occurrences, what Johnny's own definition (My_Definition, if any) gains or loses against them. Write verified finds back to the Lexicon only as new Sources rows linked from the term, never into Attestations, My_Definition or Johnny_Notes; list them in the message so Johnny can promote them. Day 2, if used: the earliest and the latest occurrence read side by side at length. Records: Sets (Method = this row), Books.",
       "Version": "",
       "Started": null,
       "Ended": null,
@@ -73,9 +73,9 @@
     "id": 6,
     "fields": {
       "Name": "Mnemosyne panel",
-      "Status": "On hand",
+      "Status": "Substitute",
       "Summary": "Five to nine short passages from as many books sharing a gesture or form, arranged without a stated thesis, plus one line naming the gesture. Variant: deformance (reading backwards, nouns only, WordNet substitutions).",
-      "Procedure": "",
+      "Procedure": "1 day. Choose a gesture or form (from the Pivot note, else from the paused week's subject, else from a Lexicon term): e.g. the hand raised to the face, the unfinished list, the letter never sent, the book within the book. Find five to nine short passages (each under ~120 words) from as many books, across periods and fields, by full-text searches; read each in context from its own file; verify and locate every passage. Arrange them as a panel without a stated thesis (Warburg's Mnemosyne as the model): order, adjacency and one line naming the gesture are the only argument. Add a short coda (one paragraph) saying how the order was chosen and what it risks. Variant (deformance), allowed when the Pivot note asks for it: one passage read backwards, nouns only, or with WordNet substitutions, and what that shows. Records: Sets (Method = this row, Week_Day 1), Books (one row per passage's book, Role_in_Set 'panel').",
       "Version": "",
       "Started": null,
       "Ended": null,
@@ -213,7 +213,7 @@
     "id": 16,
     "fields": {
       "Name": "A school: precursors to afterlives",
-      "Status": "",
+      "Status": "Active",
       "Summary": "One school, movement or group per cycle, read in time order from its precursors to those it influenced. Each day adds one facet to a working definition of what makes this a movement rather than a list of names. The last day draws the lineage and states the definition, facet by facet, with the places where it doesn't hold.",
       "Procedure": "One school per 7-day cycle, in time order from precursors to those it influenced. Subjects are Author_Weeks rows with Kind 'School' and Method = this row (currently 11 Black Mountain Poets, 12 New York School Poets); they share the Idea → Planned queue with the authors. Each day ends with one sentence, the day's FACET (Sets.Facet); day 7 assembles them.\nDay 1 — Precursors. Two lineages kept distinct: CLAIMED (ancestors the members themselves name, from their own texts) and ASSIGNED (ancestors the library's other books attach to the school, by full-text search). Read one precursor text the school cites. Facet: lineage claimed vs. lineage assigned, and the gap. Day 1 also runs the Mentions capture for the school's name and its core members, and records day-7 search terms.\nDay 2 — The founding statement: manifesto, essay, letter or anthology preface (e.g. Olson, 'Projective Verse'; O'Hara, 'Personism'). Facet: the programme in its own words.\nDay 3 — Place and apparatus: the college, city, magazine, press, gallery or anthology that held it together. Facet: the infrastructure the movement needed.\nDay 4 — Membership: who cites, dedicates to, collaborates with or reviews whom inside the group; who sits at the margins (associates, students, women often written out). Facet: where the boundary is drawn, and by whom.\nDay 5 — Opponents and neighbours: rival schools, hostile critics, the anthology wars. Facet: definition by opposition.\nDay 6 — Naming and canon: who coined the label, when, and how handbooks, encyclopedias and syllabi fixed it. Facet: the name as a later act.\nDay 7 — Afterlives and the map. Heirs, again two lists kept distinct: DECLARED (later writers who name the school as theirs) and SUSPECTED (books that use its terms or procedures without naming it, recorded as suspicion with evidence). Then the lineage graph (precursors → members → heirs, with rivals and the margins) and a closing essay: what constitutes this movement, facet by facet, and where each facet fails.\nRecords: Sets (with Facet), Books, Mentions, Shadow_Edges (relations: Precursor of (claimed/assigned), Founding statement, Published by / gathered in, Member of, At the margin of, Opposes, Names/canonises, Heir of (declared/suspected), plus the shadow relations). Same reading rules, reading notes, write-up and delivery as the shadow method.",
       "Version": "0.2 (2026-11-21): decisions taken with Johnny; run instructions written into the daily scheduled task (v0.7). Not live until Johnny sets Status 'Active'.",
@@ -221,6 +221,62 @@
       "Ended": null,
       "Sources": "Johnny's concept, 2026-11-21: 'read from the precursors through to the post-influenced — each day should contribute toward a nuanced and multifaceted idea of what constitutes a movement/school'. Library: 4649, 6361 (Black Mountain); 12890, 12847, 8914, 11673 (New York School).",
       "Notes": "Draft only. The routine will not run it until it has a final Procedure, run instructions, and Johnny sets it Active."
+    }
+  },
+  {
+    "id": 17,
+    "fields": {
+      "Name": "The Oxford/Camebridge/Routledge Handbook",
+      "Status": "On hand",
+      "Summary": "",
+      "Procedure": "For this resurfacing exercise the subject matter will be decided by pulling froim titles that exisit within the Calibre Library already.  The rule is that it must have a Routledge/Cambridge/Oxford Companion Edition of some sort. These come with a variety of variats, it can be any of these configurations but must contain contemporary perspectives on the subject matter from rerputable field scholar.",
+      "Version": "",
+      "Started": null,
+      "Ended": null,
+      "Sources": "",
+      "Notes": ""
+    }
+  },
+  {
+    "id": 18,
+    "fields": {
+      "Name": "A work on trial",
+      "Status": "Active",
+      "Summary": "One work of theory or scholarship per cycle (5-9 days), treated as a set of claims to be tested against the Scribrarium rather than an authority. A claims ledger (Grist table Claims) records each claim and its fate: Held, Qualified, Failed or Untestable here. The cycle ends with a verdict and a champion card for the Day-100 battle royale.",
+      "Procedure": "Subjects: Author_Weeks rows with Kind 'Work' and Method = this row; Author = 'Surname, Short title'; Own_Works = the work's Calibre ID(s) (first = the copy to read); Planned_Days = cycle length (empty = 7).\nDAY 1 — The case for the book. Read the introduction/first chapter, the conclusion and the table of contents, plus at least one core chapter, from the book's own file. Lay out the argument: theses, the evidence it offers, its canon of examples. Write 6-12 claims into Claims (Claim_No, Claim in our words, Core true for the 3-5 the book stands or falls on, Kind, Location, a verified Quote, Status 'Untested'). Run the Mentions capture (STEP 1c) on the work: '\"<Title>\" AND <Surname>' and the author's name, partitioned as usual. Propose Planned_Days (5-9; rule of thumb: two core claims per testing day, the verdict on the last day) and write a Day_Plan assigning claims to days; Johnny may change it. Record search terms (the book's coinages, its key examples) in Notes.\nDAY 2 — Its sources. Check the book's quotations and cited sources against copies in the library (as in the Derrida week): which it quotes exactly, which it cuts, which it gets wrong; and what share of its cited works the library owns (the footnote audit, briefly). Claims about sources go to Held/Qualified/Failed.\nMIDDLE DAYS (from Day_Plan, in this order, each 1-2 days): (a) Counterexamples: full-text searches for books the theory should explain and does not — later work, other literatures, writers outside its canon; (b) Reception: who in the library quotes, argues with, extends or corrects the book (Shadow_Edges relations as in the shadow method); (c) The procedure on new ground: apply the book's own method to one library book it never discussed; say what the method finds and what it misses; (d) The best rival: the strongest opposing account in the library, argued at full strength.\nEach testing day updates Claims: Status, Evidence (dated entry with Calibre IDs and locations, appended, never overwritten), Tested_In_Sets, Updated_On. A claim moves only on today's verified evidence; say where evidence is thin. If a claim proves untestable with these shelves, say so and mark it 'Untestable here'.\nLAST DAY — Verdict. A chart of the ledger (claims by status, core claims marked) with matplotlib; a closing essay that takes the core claims one by one; then the CHAMPION CARD in Author_Weeks.Closing_Summary: the book's three strongest surviving claims, its worst failure, its method in one sentence, and the rival it most needs to face. Set Status 'Complete'.\nLength: Johnny may change Planned_Days at any time; a run extends or shortens the Day_Plan accordingly and never pads a day. Records: Sets (Method = this row, Author_Week, Week_Day), Books, Claims, Shadow_Edges (reception), Mentions. Same reading rules, reading notes, write-up and delivery as the shadow method.",
+      "Version": "0.1",
+      "Started": 1796083200,
+      "Ended": null,
+      "Sources": "Moretti, 'Conjectures on World Literature', NLR 1 (2000): https://newleftreview.org/issues/ii1/articles/franco-moretti-conjectures-on-world-literature",
+      "Notes": "Set up 2026-11-29 with Johnny (live). December 2026 queue: Auerbach, Mimesis; Moretti, Graphs, Maps, Trees; Bakhtin, The Dialogic Imagination; Kittler, Discourse Networks 1800/1900. Runs until Set 100 (expected 2 January 2027), when the battle royale format (to be designed) takes over. Curtius deferred: Johnny has not read it yet."
+    }
+  },
+  {
+    "id": 19,
+    "fields": {
+      "Name": "Footnote audit",
+      "Status": "Substitute",
+      "Summary": "One scholarly book's bibliography and notes checked against the Scribrarium: what share of the works it cites Johnny owns, which of them it quotes, and whether the quotations hold. 1-2 days.",
+      "Procedure": "1-2 days. Choose a book (from the Pivot note, else a queued Candidate with notes, else a Gestext-flagged book of criticism with a bibliography not used before). Extract its bibliography or notes from its own file; parse the cited works (author, title, year) into a derived list. Match each against the catalogue (metadata.db: title and author, fuzzy, then check by eye); report coverage (owned / not owned) by decade and by field. Pick the 2-4 owned sources the book quotes most and check those quotations against the library copies (verbatim, location). Write-up: the coverage chart (matplotlib), the checked quotations, what the gaps say about the library and about the book, and a short wish list of missing sources with links (publisher, archive.org, Gutenberg). Day 2, if used: read the most important owned source against the book. Records: Sets (Method = this row, Week_Day 1-2), Books (the audited book and each source read), no Shadow_Edges unless a quotation relation is verified.",
+      "Version": "0.1",
+      "Started": 1796083200,
+      "Ended": null,
+      "Sources": "",
+      "Notes": ""
+    }
+  },
+  {
+    "id": 20,
+    "fields": {
+      "Name": "The Legacy of The Editor",
+      "Status": "",
+      "Summary": "Can we read an editors cannon with an eye for certain stylistic conceits, an ear for cadences, motifs, motives?  How much did the editor play a role in the formation of great books vs. great authors?",
+      "Procedure": "",
+      "Version": "",
+      "Started": null,
+      "Ended": null,
+      "Sources": "",
+      "Notes": ""
     }
   }
 ]

@@ -208,7 +208,7 @@ Edges 58–83: 26 to date (today’s 8 in bold). Mentions promoted today: 734 (O
 
 **WordNet.** Absent (checked today: ”’transclude’ is not in WordNet”). WordNet does carry *alienist*: ”a psychiatrist and specialist in the legal aspects of mental illness”: the dictionary defines the 1882 word by the 1963 one.
 
-**Relations / lineage.** Ted Nelson; Computer Science; Web Technologies. Boundary tension recorded in the entry: Nelson separates transclusion from *transquotation* (a quotation kept connected to its origin) and *transdelivery*; ordinary web usage merges all three as ”embed-ding”.
+**Relations / lineage.** Ted Nelson; Computer Science; Web Technologies. Boundary tension recorded in the entry: Nelson separates transclusion from *transquotation* (a quotation kept connected to its origin) and *transdelivery*; ordinary web usage merges all three as ”embedding”.
 
 **Portable axiom.** None recorded.
 

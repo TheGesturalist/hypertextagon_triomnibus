@@ -10,4 +10,5 @@ tags:
 
 ## Books
 
+- [[books/9598-fate-nature-and-literary-form-the-politics-of-the|Fate, Nature, and Literary Form: The Politics of the Tragic in Japanese Literature]]
 - [[books/13682-narrative-perspective-in-fiction-a-phenomenologica|Narrative Perspective in Fiction: A Phenomenological Mediation of Reader, Text, and World]]

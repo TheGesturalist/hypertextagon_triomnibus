@@ -10,4 +10,5 @@ tags:
 
 ## Books
 
+- [[books/4144-word-toys-poetry-and-technics|Word Toys: Poetry and Technics]]
 - [[books/4416-no-medium|No Medium]]

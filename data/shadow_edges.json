@@ -1978,5 +1978,1505 @@
       "Evidence": "Inward. The introducer defines the palimpsest literally for English readers, quotes Introduction à l'architexte on transtextuality and points to hypertextuality (1982) — the English volume already frames the 1961 essay as a forerunner of Palimpsests. Logan also places Genette beside Derrida (p. xvii: 'like Jacques Derrida, Genette rereads the great philosophical works'), as do Culler (5343) and Macksey (692). Verified in pdftotext of 6534.",
       "Verified": true
     }
+  },
+  {
+    "id": 133,
+    "fields": {
+      "Week": 9,
+      "Set": 61,
+      "Citing_Calibre_ID": 606,
+      "Citing_Title": "Dissemination (Translator's Introduction)",
+      "Citing_Author": "Barbara Johnson",
+      "Relation": "Edits/introduces",
+      "Quote": "In writing a preface that deals with the simultaneous impossibility and necessity of prefacing, Derrida has raised the prefatory double bind to a higher degree.",
+      "Location": "Translator's Introduction, p. xxxii (EPUB page marker 29); TARGET Derrida, 'Hors livre, préfaces', La Dissémination (1972)",
+      "Evidence": "Inward. Johnson's 30-page introduction is itself a preface to a book whose preface refuses prefaces. It also carries the most-cited Derrida sentence on the shelves into this book: p. xiv quotes Of Grammatology (Spivak, pp. 158–59) 'There is nothing outside of the text [il n'y a pas de hors-texte]' and glosses it: 'Rousseau's life does not become a text through his writing'. Outwork itself never uses the slogan in that form (see p. 35 'no absolute outside of the text'; p. 43 'There is nothing but text, there is nothing but extratext'). Substring-checked in the EPUB (OCR) and the Calibre index.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 134,
+    "fields": {
+      "Week": 9,
+      "Set": 61,
+      "Citing_Calibre_ID": 606,
+      "Citing_Title": "Dissemination (translator's notes)",
+      "Citing_Author": "Barbara Johnson",
+      "Relation": "Translates",
+      "Quote": "Derrida is here both inviting and warning against such a procedure",
+      "Location": "Outwork, p. 25, TN 24; TARGET the list of undecidables on p. 25 ('differance', 'gramme', 'trace', 'pharmakon', 'supplement', 'hymen'...)",
+      "Evidence": "Inward. TN 24 says translators and other prefacers are tempted to build a 'lexicon' of Derrida's terms and that he both invites and warns against it; Johnson's own TNs are such a lexicon (TN 1 logocentric, TN 2 sublation, TN 3 differance, TN 9 restance, TN 10 futur antérieur, TN 12 magic slate). She renders the two-word title 'Hors livre' with seven English titles (p. 1; explained p. xix). TN 26 prints the French of the paragraph she calls 'most untranslatable'. Checked in the OCR EPUB.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 135,
+    "fields": {
+      "Week": 9,
+      "Set": 61,
+      "Citing_Calibre_ID": 606,
+      "Citing_Title": "Dissemination ('Outwork, prefacing')",
+      "Citing_Author": "Jacques Derrida",
+      "Relation": "Rewrites",
+      "Quote": "The preface would thus occupy the entire location and duration of the book.",
+      "Location": "Outwork, p. 13 (EPUB page 44); TARGET Hegel, Preface to Phenomenology of Spirit (Miller trans., pp. 1–4, 22–30) and Introduction to Science of Logic",
+      "Evidence": "Outward. Outwork is built by long quotation of Hegel's prefaces (pp. 9–31, 47–49) turned against their own claim ('Hegel thus disqualifies the preface', p. 9); note 48 proposes publishing 'all of Hegel's prefaces together in a separate volume, like James's in The Art of the Novel'. The library has no Phenomenology itself; nearest: Hegel 10062 (Encyclopaedia), Jameson, The Hegel Variations 13464, Hyppolite 9991. Recorded as Rewrites (Derrida's method is rewriting by quotation).",
+      "Verified": true
+    }
+  },
+  {
+    "id": 136,
+    "fields": {
+      "Week": 9,
+      "Set": 61,
+      "Citing_Calibre_ID": 606,
+      "Citing_Title": "Dissemination ('Outwork, prefacing')",
+      "Citing_Author": "Jacques Derrida",
+      "Relation": "Quotes",
+      "Quote": "This hybrid preface has been set out in a fashion which will not perhaps appear natural enough",
+      "Location": "Outwork, p. 38 (EPUB page 69), Knight's Penguin translation 'slightly modified' (TN 36); TARGET Lautréamont, Les Chants de Maldoror VI; library copy 837 (Lykiard trans., Exact Change 1994)",
+      "Evidence": "Outward. Derrida reads the sixth Song as a preface that turns the first five into a preface. The library's English is Lykiard's: 'This hybrid preface has been set out in a way which may not, perhaps, appear natural enough' (837, Sixth Canto; letter-spaced OCR, checked space-insensitively). Knight's 'fuliginous renegade' is Lykiard's 'renegade with the dusky face'. Lykiard note 85 on 'le fondement' (Knight/Johnson 'the foundation of the structure', Lykiard 'the base'): 'Also, \"fundament\" —a punning anal paradox' — a pun Outwork does not mention, though it reads the preface as excrement (pp. 11, 29). Link to the Genette week: Palimpsests ch. 1 files 'plagiarism (in Lautréamont, for instance)' under intertextuality.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 137,
+    "fields": {
+      "Week": 9,
+      "Set": 61,
+      "Citing_Calibre_ID": 692,
+      "Citing_Title": "Paratexts: Thresholds of Interpretation",
+      "Citing_Author": "Gérard Genette (trans. Jane E. Lewin)",
+      "Relation": "Quotes",
+      "Quote": "\"For a long time now people have been inveighing against the uselessness of prefaces - yet they keep on writing them,\" says Theophile Gautier.",
+      "Location": "ch. 'The functions of the original preface' (Dodges), p. 230 and n. 33; TARGET Dissemination p. 27 n. 27 (Fr. p. 33)",
+      "Evidence": "Inward, a relay. Genette's note 33: 'Quoted by Derrida, La Dissemination, 33 [Dissemination, 27]; having been unable to find the source of the quotation, I don't know whether it appears in a preface.' Lewin's English is word for word Johnson's ('Witness Theophile Gautier’s exclamation: “For a long time now people have been inveighing against the uselessness of prefaces—yet they keep on writing them.”', 606 p. 27), so the English Genette quotes the English Derrida (probable; the bracketed page ref suggests the translator looked it up). Source still unlocated by either; a probable candidate is the preface to Gautier's Les Jeunes-France (1833), not verified (Gutenberg 63244 could not be fetched). Index text of 692 checked.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 138,
+    "fields": {
+      "Week": 9,
+      "Set": 61,
+      "Citing_Calibre_ID": 692,
+      "Citing_Title": "Paratexts: Thresholds of Interpretation",
+      "Citing_Author": "Gérard Genette (trans. Jane E. Lewin)",
+      "Relation": "Mentions",
+      "Quote": "See the \"Hors-livre\" [\"Outwork\"] of Derrida's Dissemination, already mentioned, or the three prefaces of Barth's Friday Book, perfect illustrations of paratextual coyness",
+      "Location": "ch. 'The functions of the original preface' / 'Dodges', pp. 234–35 (page from OCR running head); Genette also cites Dissemination pp. 8 and 17 (Fr. 14, 23) in two notes (one on p. 196)",
+      "Evidence": "Inward, evaluative. Genette uses Outwork twice as a source (definitions of the preface) and once as a specimen, grouped with John Barth under 'paratextual coyness'. A mention with a verdict, not an argument; day 3 may decide whether it counts as 'Argues with'. The English bracket [\"Outwork\"] is Lewin's use of Johnson's title.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 139,
+    "fields": {
+      "Week": 9,
+      "Set": 62,
+      "Citing_Calibre_ID": 11827,
+      "Citing_Title": "Mosaic of Juxtaposition: William S. Burroughs’ Narrative Revolution",
+      "Citing_Author": "Micheal Sean Bolton",
+      "Relation": "Quotes",
+      "Quote": "As Jacques Derrida advises: The adventurous excess of a writing that is no longer directed by any knowledge does not abandon itself to improvisation. The accident or throw of dice that “opens” such a text does not contradict the rigorous necessity of its formal assemblage.",
+      "Location": "ch. I, p. 12, n. 12; also ch. IV p. 135 n. 85; TARGET Outwork pp. 54 and 4 (606)",
+      "Evidence": "Exact against 606 p. 54, but two of the paragraph's four sentences; Derrida closes it 'Such are Mallarmé’s programmatic notes in view of the Book.' Bolton's 'advises' makes Mallarmé's programme Derrida's counsel. Same book p. 135 quotes Outwork p. 4 'caught – both seized and entangled – in a binary opposition' (exact) without the rest of the parenthesis ('one of the terms retains its old name so as to destroy the opposition'). Compare Ulmer (edge 145), Stocker (edge 144).",
+      "Verified": true
+    }
+  },
+  {
+    "id": 140,
+    "fields": {
+      "Week": 9,
+      "Set": 62,
+      "Citing_Calibre_ID": 11827,
+      "Citing_Title": "Mosaic of Juxtaposition: William S. Burroughs’ Narrative Revolution",
+      "Citing_Author": "Micheal Sean Bolton",
+      "Relation": "Quotes",
+      "Quote": "When a word inscribes itself as the citation of another sense of the same word, when the textual center-stage of the word pharmakon, even while it means remedy, cites, re-cites, and makes legible that which in the same word signifies, in another spot and on a different level of the stage, poison.",
+      "Location": "ch. I 'Making a Language of Independence', p. 25, nn. 52–54; ch. II 'Pharmakon and Pharmakeus', p. 65 n. 107; TARGET Plato's Pharmacy pp. 98, 127, 119, 130 (606)",
+      "Evidence": "p. 98: Bolton ends at 'poison' with a full stop; in Johnson the 'When' clause is subordinate and the main clause follows: 'the choice of only one of these renditions by the translator has as its first effect the neutralization of the citational play'. pp. 127 and 119 exact. p. 130 (n. 107): '[…]' removes '(which Plato uses)', and 'these are the two major senses of the character and of the ritual' becomes 'these are two major senses of the character and the ritual'; the note's gloss 'Derrida uses the terms pharmakeus and pharmakos somewhat synonymously' depends on the elision. Page refs match Chicago pagination.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 141,
+    "fields": {
+      "Week": 9,
+      "Set": 62,
+      "Citing_Calibre_ID": 11827,
+      "Citing_Title": "Mosaic of Juxtaposition: William S. Burroughs’ Narrative Revolution",
+      "Citing_Author": "Micheal Sean Bolton",
+      "Relation": "Quotes",
+      "Quote": "There is at any rate no tenable place for [the reader] opposite the text, outside the text, no spot where he might get away with not writing what, in reading, would seem to him to be given, past; no spot, in other words, where he would stand before an already written text.",
+      "Location": "ch. V 'Cross the Wounded Galaxies', p. 144, n. 5; TARGET 'Dissemination' p. 290 (606), on Sollers's Nombres",
+      "Evidence": "A third form of the hors-texte line (cf. day 1: Johnson p. xiv, Outwork pp. 35, 43). '[the reader]' for 'him', 'in reading' for 'in the reading'. Bolton's note says the statement concerns Nombres; Derrida's next sentences extend it to 'the text in general'. In the library copy the passage sits at the 289/290 page boundary (running heads).",
+      "Verified": true
+    }
+  },
+  {
+    "id": 142,
+    "fields": {
+      "Week": 9,
+      "Set": 62,
+      "Citing_Calibre_ID": 4144,
+      "Citing_Title": "Word Toys: Poetry and Technics",
+      "Citing_Author": "Brian Kim Stefans",
+      "Relation": "Quotes",
+      "Quote": "Already inhabited by différance, this reserve, even though it “precedes” the opposition between different effects, even though it preexists differences as effects, does not have the punctual simplicity of a coincidentia oppositorum. It is from this fund that dialectics draws its reserves. (172)",
+      "Location": "ch. 3 'Pilots of the Pharmakon', p. 86; TARGET Plato's Pharmacy p. 127 (606)",
+      "Evidence": "Johnson: 'It is from this fund that dialectics draws its philosophemes.' Stefans introduces the passage as writing 'in an undecided state, that is, in reserve' and his quotation ends on 'reserves'. Page 172 for 127 (digits transposed; his bibliography lists only Chicago 1981). Also: 'différance' accented (Johnson 'differance'), and the sentence 'It is on the basis of this play or movement that the opposites or differences are stopped by Plato' dropped with an ellipsis.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 143,
+    "fields": {
+      "Week": 9,
+      "Set": 62,
+      "Citing_Calibre_ID": 9104,
+      "Citing_Title": "Contagious Metaphor",
+      "Citing_Author": "Peta Mitchell",
+      "Relation": "Quotes",
+      "Quote": "Metaphoricity is the logic of contamination and the contamination of logic.",
+      "Location": "ch. 1, epigraph (p. 9 by index) and p. 34; Notes ch. 1 n. 1; TARGET Plato's Pharmacy p. 149 (606)",
+      "Evidence": "Exact against 606 p. 149, page correct. Note 1 gives permissions (Chicago) and the French: '‘La métaphoricité est la contamination de la logique et la logique de la contamination’' — the reverse of Johnson's order. Not verifiable here (no French Dissémination in the library); either Johnson or Mitchell's French inverts the chiasmus. Other carriers of the sentence (FTS 'logic of contamination', 11 books): Rasula 11315, Burke 9137, Gasché 13766 (paraphrase), all in Johnson's order.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 144,
+    "fields": {
+      "Week": 9,
+      "Set": 62,
+      "Citing_Calibre_ID": 9624,
+      "Citing_Title": "Routledge Philosophy Guidebook to Derrida on Deconstruction",
+      "Citing_Author": "Barry Stocker",
+      "Relation": "Quotes",
+      "Quote": "This play will still be called literature or book only when it exhibits its negative, atheistic face (the insufficient but indispensable phase of reversal), the final clause of that age-old project, which is henceforth located along the edge of the closed book: the achievements dreamed of, the conflagration achieved. (D 54)",
+      "Location": "p. 160 (between printed 159 and 161); TARGET Outwork p. 54 (606)",
+      "Evidence": "All four sentences of the paragraph (only the attribution omitted), framed before and after by Mallarmé ('which Derrida notes in Mallarmé'). One change: 'achievements' for 'achievement'. Cross-check found by FTS 'adventurous excess of a writing'.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 145,
+    "fields": {
+      "Week": 9,
+      "Set": 62,
+      "Citing_Calibre_ID": 378,
+      "Citing_Title": "Applied Grammatology: Post(e)-Pedagogy From Jacques Derrida to Joseph Beuys",
+      "Citing_Author": "Gregory L. Ulmer",
+      "Relation": "Quotes",
+      "Quote": "The adventurous excess of a writing that is no longer directed by any knowledge does not abandon itself to improvisation.",
+      "Location": "pp. 152–53 (by PDF duplicate 10962); TARGET Outwork p. 54 (606)",
+      "Evidence": "Three sentences and part of the fourth, ending inside Derrida's parenthesis ('phase of reversal” (Dissemination, 54)'), unclosed in both records 378 and 10962. Framed as the mode in which 'Dissemination, and grammatology, operate'; no Mallarmé. Bolton (2014) does not cite Ulmer or Stocker (0 occurrences): independent cuts.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 146,
+    "fields": {
+      "Week": 9,
+      "Set": 63,
+      "Citing_Calibre_ID": 403,
+      "Citing_Title": "Aesthetics, Method, and Epistemology ('My Body, This Paper, This Fire')",
+      "Citing_Author": "Michel Foucault (tr. Geoffrey Bennington)",
+      "Relation": "Argues with",
+      "Quote": "A pedagogy that teaches the pupil there is nothing outside the text, but that in it, in its gaps, its blanks and its silences, there reigns the reserve of the origin; that it is therefore unnecessary to search elsewhere, but that here, not in the words, certainly, but in the words under erasure, in their grid, the “sense of being” is said.",
+      "Location": "ch. 28, pp. 393–417 (climax p. 416; charges p. 412); TARGET Derrida, 'Cogito and the History of Madness', Writing and Difference (682), pp. 31–63",
+      "Evidence": "Whole essay against one reading; charges of omission, elision, invented voices (pp. 412, 415–16); dispute over whether the madness passage is prefatory (p. 413). Read whole from EPUB; substring-verified.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 147,
+    "fields": {
+      "Week": 9,
+      "Set": 63,
+      "Citing_Calibre_ID": 403,
+      "Citing_Title": "Aesthetics, Method, and Epistemology ('My Body, This Paper, This Fire')",
+      "Citing_Author": "Michel Foucault (tr. Geoffrey Bennington)",
+      "Relation": "Quotes",
+      "Quote": "It is in the case of sleep, and not in that of extravagance, that the absolute totality of ideas of sensory origin becomes suspect",
+      "Location": "ch. 28, pp. 394–95 (625-word block) and note a p. 417; TARGET 682 pp. 50–52 (Bass: 'not in that of insanity', p. 51); Derrida's note 15 (682 p. 308) moved into the body in brackets",
+      "Evidence": "Word-level diff against Bass: ~20 differing segments; editor's note a: 'Translations of the passages quoted from Derrida are taken, with some modifications, from the version by Alan Bass'.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 148,
+    "fields": {
+      "Week": 9,
+      "Set": 63,
+      "Citing_Calibre_ID": 2900,
+      "Citing_Title": "The World, the Text, and the Critic",
+      "Citing_Author": "Edward W. Said",
+      "Relation": "Argues with",
+      "Quote": "Yet his work embodies an extremely pronounced self-limitation, an ascesis of a very inhibiting and crippling sort.",
+      "Location": "ch. 9 'Criticism Between Culture and System', pp. 183–84, 211–14 (PDF pp. 192–93, 220–23); TARGET Derrida's textuality (606, 682) and Foucault's reply (Histoire de la folie 1972 p. 602)",
+      "Evidence": "Sides with Foucault; translates Foucault's climax as 'nothing beyond the text' (p. 213); claims Derrida used 'a French translation that adds words' (p. 212), not supported by the library's English Foucault (unverified against French). OCR text; verified ignoring spacing.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 149,
+    "fields": {
+      "Week": 9,
+      "Set": 63,
+      "Citing_Calibre_ID": 2900,
+      "Citing_Title": "The World, the Text, and the Critic",
+      "Citing_Author": "Edward W. Said",
+      "Relation": "Quotes",
+      "Quote": "A text is not a text unless it hides from the first comer, from the first glance, the law of its composition and the rules of its game.",
+      "Location": "ch. 9, p. 184 n. 6 and p. 190 n. 15; TARGET Dissemination (606) p. 63 and Writing and Difference (682) p. 55",
+      "Evidence": "Both exact. The p. 63 quotation stops one sentence before 'And hence, perpetually and essentially, they run the risk of being definitively lost.'; Said then: 'So I shall ignore the qualifiers'.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 150,
+    "fields": {
+      "Week": 9,
+      "Set": 64,
+      "Citing_Calibre_ID": 13010,
+      "Citing_Title": "Derrida Translating",
+      "Citing_Author": "Kathryn Batchelor",
+      "Relation": "Translates",
+      "Quote": "You will have noticed that we are using an established [consecrated] translation of Plato, the one published by Guillaume Budé, which is authoritative. […] We will continue to do so",
+      "Location": "ch. 2 'Plato's Pharmacy, 1972', p. 61; TARGET La Dissémination p. 88 (Johnson 606 p. 71)",
+      "Evidence": "Her own English (unreferenced = hers). Restores 'consacrée' which Johnson folds into 'authoritative'. Her first ellipsis sits where Johnson has 'In the case of the Phaedrus, the translation is by Léon Robin.' Robin is named nowhere in her book (only 'Robinson', a blurb). That the ellipsis covers the Robin sentence is inferred from Johnson's order; French not in library.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 151,
+    "fields": {
+      "Week": 9,
+      "Set": 64,
+      "Citing_Calibre_ID": 13010,
+      "Citing_Title": "Derrida Translating",
+      "Citing_Author": "Kathryn Batchelor",
+      "Relation": "Argues with",
+      "Quote": "Overall, Derrida has nothing positive to say about translation in ‘Plato’s Pharmacy’, concluding in damning, generalising terms",
+      "Location": "ch. 2, pp. 60–67 (quote p. 62; 'no hint of this instability', p. 66); TARGET Plato's Pharmacy (606) pp. 71–72, 98–99",
+      "Evidence": "Quotes 'dispersed, masked, obliterated, and rendered almost unreadable' and stops; omitted in 606: 'but without mistranslation' (p. 71), 'not only by the imprudence or empiricism of the translators, but first and foremost by the redoubtable, irreducible difficulty of translation' and 'in the tradition between Greek and Greek' (p. 72). Second quotation ends at 'impotent' before 'leaving it untouched in its reserve. The translation by “remedy” can thus be neither accepted nor simply rejected.' (p. 99). English drops 'most importantly' while her French keeps 'surtout' (p. 98). Her pages cite the 2016 reissue (75 vs 71–72; 67 vs 64): unverified repagination. Her point that Derrida reads the Greek, not the French, stands.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 152,
+    "fields": {
+      "Week": 9,
+      "Set": 64,
+      "Citing_Calibre_ID": 13010,
+      "Citing_Title": "Derrida Translating",
+      "Citing_Author": "Kathryn Batchelor",
+      "Relation": "Quotes",
+      "Quote": "Many of the word plays [in Derrida’s version], alas, have been lost […]",
+      "Location": "ch. 2, p. 65 (cited Johnson 2016, xxi); TARGET Johnson, Translator's Introduction, Dissemination (606) p. xix",
+      "Evidence": "Exact apart from the added bracket and ellipses; page xxi vs xix in 606 (1981). She does not quote Johnson p. xxv, where Johnson quotes the whole pp. 71–72 passage and concludes 'Plato's “original” text is thus itself already the battlefield of an impossible process of translation.'",
+      "Verified": true
+    }
+  },
+  {
+    "id": 153,
+    "fields": {
+      "Week": 9,
+      "Set": 64,
+      "Citing_Calibre_ID": 6679,
+      "Citing_Title": "Derridabase & Circumfession (Derridabase)",
+      "Citing_Author": "Geoffrey Bennington",
+      "Relation": "Edits/introduces",
+      "Quote": "translation involves everything that is at stake in the passage to philosophy",
+      "Location": "Derridabase, contract p. 1 and 'Translation' p. 166 (reference D, 72; EO, 120); TARGET Dissemination 606 p. 72",
+      "Evidence": "An introduction contracted to do 'without any quotation' (p. 1). His paraphrase keeps the last clause of the 606 pp. 71–72 paragraph ('nothing less than the problem of the very passage into philosophy'), the one Batchelor's quotation does not reach. Also cites the slogan to D, 35-6 (p. 19), the day-1 page. OCR 'goes to far' kept.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 154,
+    "fields": {
+      "Week": 9,
+      "Set": 64,
+      "Citing_Calibre_ID": 6679,
+      "Citing_Title": "Derridabase & Circumfession",
+      "Citing_Author": "Geoffrey Bennington",
+      "Relation": "Translates",
+      "Quote": "(how will I translate this term if ever I translate my text into English?)",
+      "Location": "Derridabase, 'Babel', p. 178; title page ('Translated by Geoffrey Bennington'); TARGET Jacques Derrida (Seuil 1991), both Derridabase and Circumfession",
+      "Evidence": "Bennington translated his own exposition and the text written to escape it. The parenthesis, about 'double bind', was written for French readers and survives his English. Line-break hyphen ('En glish') joined.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 155,
+    "fields": {
+      "Week": 9,
+      "Set": 64,
+      "Citing_Calibre_ID": 6679,
+      "Citing_Title": "Derridabase & Circumfession (Circumfession)",
+      "Citing_Author": "Jacques Derrida",
+      "Relation": "Rewrites",
+      "Quote": "I slip the alliance G. talks about on the other side to make it fall into the depths of my childhood",
+      "Location": "Circumfession §34, p. 176; TARGET Derridabase (G. B.)",
+      "Evidence": "By contract Derrida writes beneath Bennington's system to surprise it; here he takes G.'s word 'alliance' and moves it to the Jewish school on rue Bab Azoun. The subject rewriting his introducer.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 156,
+    "fields": {
+      "Week": 9,
+      "Set": 65,
+      "Citing_Calibre_ID": 2257,
+      "Citing_Title": "Promises, Promises ('Appreciating Pater')",
+      "Citing_Author": "Adam Phillips",
+      "Relation": "Uses without credit (suspected)",
+      "Quote": "He seems, Donoghue writes, 'sentence by sentence, a textual self in the art of becoming'; and this makes him grist for the modern mill. There is nothing outside the text, certainly not a man who sits down to breakfast.",
+      "Location": "'Appreciating Pater', p. 152 (first in LRB 17.16, 1995, 'Provocation'); TARGET the hors-texte slogan (Of Grammatology; Outwork 606 pp. 35, 43)",
+      "Evidence": "SUSPICION, as allusion not theft. No quotation marks, no name, no note; credited to 'the modern mill'. 'derrid' 0 in the whole book. Seventh English form of the slogan this week, the first without an author. Same sentence in the LRB text (checked online). Weak further suspicion, not counted: 'On Translating a Person' pp. 143–45 (translation without an original) credits Laplanche, Marx, Williams; Rorty named elsewhere (pp. 218, 221).",
+      "Verified": true
+    }
+  },
+  {
+    "id": 157,
+    "fields": {
+      "Week": 9,
+      "Set": 65,
+      "Citing_Calibre_ID": 2137,
+      "Citing_Title": "Errata: An Examined Life",
+      "Citing_Author": "George Steiner",
+      "Relation": "Argues with",
+      "Quote": "Hence, in my opinion, the falsehood of post-structuralist and deconstructionist claims that “there is nothing outside the text,” that discourse is an autonomous game continually effacing and emptying of referential validation its own possible intent and significance.",
+      "Location": "ch. 2, p. 21; TARGET the slogan; cf. Steiner, Real Presences (2916, names Derrida 11 times)",
+      "Evidence": "An argument whose opponent is never named: 'derrid' 0 in Errata; 'deconstruct' 12. Counter-thesis: 'Context ... is the world' (p. 21). The paraphrase after the slogan is the reading Outwork refuses ('nothing but extratext', p. 43).",
+      "Verified": true
+    }
+  },
+  {
+    "id": 158,
+    "fields": {
+      "Week": 9,
+      "Set": 65,
+      "Citing_Calibre_ID": 2137,
+      "Citing_Title": "Errata: An Examined Life",
+      "Citing_Author": "George Steiner",
+      "Relation": "Uses without credit (suspected)",
+      "Quote": "the paternalistic, logocentric burden of textuality",
+      "Location": "p. 148 (also 'this dissemination into the void', p. 23; 'these grammatologies of emancipation', p. 95; 'grammatological speculation', p. 166; 'mental-grammatological play', p. 184); TARGET logocentrism, Dissemination, Of Grammatology",
+      "Evidence": "SUSPICION, deliberate: Derrida's coinages used as Steiner's own vocabulary, often in contempt, in a memoir that names Real Presences but not the opponent. Read as refusal of the name, not concealment. All verified in the index; pages from pdftotext.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 159,
+    "fields": {
+      "Week": 9,
+      "Set": 65,
+      "Citing_Calibre_ID": 7348,
+      "Citing_Title": "Borges, Between History and Eternity (Afterword 'El vaivén')",
+      "Citing_Author": "Hernán Díaz",
+      "Relation": "Uses without credit (suspected)",
+      "Quote": "In fact, deconstruction itself, by insisting that “there is nothing outside the text,” seemed to be in synch with Borges, who imagined the universe to be a library.",
+      "Location": "Afterword 'El vaivén'; TARGET the slogan",
+      "Evidence": "SUSPICION, weak. Slogan quoted, credited to 'deconstruction itself'; Paul de Man named and dated two sentences earlier; Derrida in neither Works Cited nor index; 'derrid' 0. Gestext-flagged book.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 160,
+    "fields": {
+      "Week": 9,
+      "Set": 65,
+      "Citing_Calibre_ID": 5563,
+      "Citing_Title": "Understanding William H. Gass",
+      "Citing_Author": "H. L. Hix",
+      "Relation": "Uses without credit (suspected)",
+      "Quote": "with the deconstructionist mantra that “there is nothing outside the text” argues in favor of The Tunnel’s postmodernism",
+      "Location": "'Twenty Questions on The Tunnel', p. 86, n. 22; TARGET the slogan",
+      "Evidence": "SUSPICION, weak. 'mantra' credits a creed; n. 22 cites Gass on deconstruction, not the source. 'nothing extratextual' (p. 87) is close to Outwork's 'nothing but extratext' (606 p. 43), very likely accidental. 'derrid' 0.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 161,
+    "fields": {
+      "Week": 9,
+      "Set": 65,
+      "Citing_Calibre_ID": 6595,
+      "Citing_Title": "Schizoanalytic Cartographies",
+      "Citing_Author": "Félix Guattari (tr. Andrew Goffey)",
+      "Relation": "Uses without credit (suspected)",
+      "Quote": "It is the play of these ‘différances’ that generates the variety of stochastic incidences of bifurcation",
+      "Location": "ch. 6, p. 140; translator's introduction p. xxi; TARGET différance",
+      "Evidence": "SUSPICION, moderate. Preceded by 'deferred' and '‘delaying’' (Derrida's double sense); scare quotes and French plural mark the borrowing; no name in the book ('derrid' 0); translator likewise writes 'the textual, deconstructive play of différance' unnamed. French (Galilée 1989) not in the library: whose quotation marks is unverified.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 162,
+    "fields": {
+      "Week": 9,
+      "Set": 65,
+      "Citing_Calibre_ID": 5618,
+      "Citing_Title": "Baroque Fictions: Revisioning the Classical in Marguerite Yourcenar",
+      "Citing_Author": "Margaret Elizabeth Colvin",
+      "Relation": "Uses without credit (suspected)",
+      "Quote": "Cixous coined the term “phallogocentrism” to describe this patriarchal language.",
+      "Location": "ch. on Zénon, n. 25; TARGET phallogocentrism; cf. Crockett 11730 'Derrida coined the word'",
+      "Evidence": "MISATTRIBUTION suspected: coinage credited to Cixous; Crockett (11730, 77%) credits Derrida (verified). Dates of first use not verified in the library. 'derrid' 0.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 163,
+    "fields": {
+      "Week": 9,
+      "Set": 65,
+      "Citing_Calibre_ID": 12627,
+      "Citing_Title": "Inside the World’s Haunted Libraries",
+      "Citing_Author": "Courtney M. Block",
+      "Relation": "Uses without credit (suspected)",
+      "Quote": "The sociological concept of hauntology might help us explain this idea of liminality.",
+      "Location": "Introduction (note 4 not traced); TARGET hauntology (Specters of Marx, 10348)",
+      "Evidence": "SUSPICION, weak. Hauntology assigned to sociology; definition ('past forces impact the present') loses the pun on ontologie. Note 4 not read: its source may credit Derrida. 'derrid' 0.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 164,
+    "fields": {
+      "Week": 9,
+      "Set": 66,
+      "Citing_Calibre_ID": 595,
+      "Citing_Title": "Archive Fever: A Freudian Impression (Foreword)",
+      "Citing_Author": "Jacques Derrida (tr. Eric Prenowitz)",
+      "Relation": "Quotes",
+      "Quote": "(though it is no less so than others that pretend to be) [this will be a magnificent and luminous reading]",
+      "Location": "Foreword, p. 56 (also p. 64 '[i.e., archived]'; p. 73 three brackets in the Malachi passage); TARGET Yerushalmi, Freud's Moses (1991) pp. 70, 85, 95",
+      "Evidence": "Seven commentaries inside quotation marks, all in Yerushalmi's text, flagged by square brackets; 11 'my emphasis' markers (italics not visible in OCR). Freud's Moses not in the library: underlying quotations unverified.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 165,
+    "fields": {
+      "Week": 9,
+      "Set": 66,
+      "Citing_Calibre_ID": 595,
+      "Citing_Title": "Archive Fever: A Freudian Impression (Foreword)",
+      "Citing_Author": "Jacques Derrida (tr. Eric Prenowitz)",
+      "Relation": "Argues with",
+      "Quote": "Judging it to be legitimately beyond the domain of his remarks, he cuts just before it.",
+      "Location": "Foreword, p. 58 (also n. 8, p. 49, on the French translation of Yerushalmi; p. 57 on Ariès 'more than problematic'); TARGET Yerushalmi, Freud's Moses p. 77 citing An Autobiographical Study SE 20: 8",
+      "Evidence": "Derrida audits his source's cut as day 4 audited Batchelor's. The omitted sentence (on Darwin) cannot be checked: An Autobiographical Study not in library.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 166,
+    "fields": {
+      "Week": 9,
+      "Set": 66,
+      "Citing_Calibre_ID": 595,
+      "Citing_Title": "Archive Fever: A Freudian Impression (Exergue)",
+      "Citing_Author": "Jacques Derrida (tr. Eric Prenowitz)",
+      "Relation": "Quotes",
+      "Quote": "In 1966, I noted the following (forgive me for this long citation, I will not allow myself any others):",
+      "Location": "Exergue, p. 14; TARGET Writing and Difference (682) 227–28, 'Freud and the Scene of Writing'",
+      "Evidence": "Diff against Bass (682): exact except '[T]he' for 'Henceforth, the' and typography; stops before 'It founds memory.' No second self-quotation in the book; 10 titled references and 7 'elsewhere'.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 167,
+    "fields": {
+      "Week": 9,
+      "Set": 66,
+      "Citing_Calibre_ID": 595,
+      "Citing_Title": "Archive Fever: A Freudian Impression (Exergue)",
+      "Citing_Author": "Jacques Derrida (tr. Eric Prenowitz)",
+      "Relation": "Quotes",
+      "Quote": "and that I am using up paper and ink [Papier und Tinte] and, in due course, the compositor's and printer's work and material",
+      "Location": "Exergue, pp. 8–10; TARGET Freud, Civilization and Its Discontents, SE 21: 117, 120 (Strachey); cf. McLintock 4033 opening of VI",
+      "Evidence": "29 German brackets restored into Strachey's English across the book. McLintock (4033): 'using pen and paper', 'to say', 'I myself resisted' — the ink, the narrative verb and Abwehr all lost; Derrida's reading ('a lot of ink and paper for nothing') depends on them.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 168,
+    "fields": {
+      "Week": 9,
+      "Set": 66,
+      "Citing_Calibre_ID": 595,
+      "Citing_Title": "Archive Fever (Exergue, n. 3)",
+      "Citing_Author": "Yosef Hayim Yerushalmi (reported by Derrida)",
+      "Relation": "Argues with",
+      "Quote": "I decided I should make this prudent addition (\"at least by figure\") after a friendly talk with Yerushalmi, who, several months later in New York, correctly warned me",
+      "Location": "Exergue, n. 3, p. 22; TARGET Derrida's reading of circumcision in Jakob Freud's dedication",
+      "Evidence": "The quoted author corrects the quoter and the correction is printed with thanks. Also n. 20 (Dany Nobus, p. 92).",
+      "Verified": true
+    }
+  },
+  {
+    "id": 169,
+    "fields": {
+      "Week": 9,
+      "Set": 66,
+      "Citing_Calibre_ID": 595,
+      "Citing_Title": "Archive Fever (Foreword, n. 15)",
+      "Citing_Author": "Geoffrey Bennington (reported by Derrida)",
+      "Relation": "Argues with",
+      "Quote": "Bennington remarked to me that by underlining, and first by bringing into play, such an untranslatability, I risked repeating the gesture I seemed to put into question in the hands of the other, namely, the affirmation of the unique or of the idiom.",
+      "Location": "Foreword, n. 15, pp. 78–79; TARGET 'L'Un se garde de l'autre' (p. 78)",
+      "Evidence": "Objection made at the end of the lecture; Derrida answers in three points. Bennington was day 4's introducer/translator (6679).",
+      "Verified": true
+    }
+  },
+  {
+    "id": 170,
+    "fields": {
+      "Week": 9,
+      "Set": 66,
+      "Citing_Calibre_ID": 595,
+      "Citing_Title": "Archive Fever (Translator's Note)",
+      "Citing_Author": "Eric Prenowitz",
+      "Relation": "Translates",
+      "Quote": "And yet translation is so eminently plausible; what's more it happens all the time.",
+      "Location": "Translator's Note, pp. 103–10",
+      "Evidence": "All eleven page references checked are correct; one misquotation of his own translation: p. 18 quoted 'before the division between printed and printer' for 'between the printed and the printer'. Admits his rendering of 'dramatic evidence' 'falsifies the role and motivation' of Derrida's French chain.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 171,
+    "fields": {
+      "Week": 9,
+      "Set": 66,
+      "Citing_Calibre_ID": 10348,
+      "Citing_Title": "Specters of Marx",
+      "Citing_Author": "Jacques Derrida (tr. Peggy Kamuf)",
+      "Relation": "Quotes",
+      "Quote": "Thou art a Scholler; speake to it Horatio. . . . Question it.",
+      "Location": "ch. 5, p. 221 (also p. 12 dash form ×2; last line modern spelling); TARGET Hamlet I.i; cf. Archive Fever pp. 39, 60",
+      "Evidence": "Five forms of the line across AF and Specters. Gutenberg #2265 (Folio-based composite): 'Thou art a Scholler; speake to it Horatio' = Specters p. 221. Not checked against a facsimile.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 172,
+    "fields": {
+      "Week": 9,
+      "Set": 67,
+      "Citing_Calibre_ID": 5544,
+      "Citing_Title": "Not Half No End ('The Limits Of My Language')",
+      "Citing_Author": "Geoffrey Bennington",
+      "Relation": "Translates",
+      "Quote": "There is no outside-the-text. [Il n’y a pas de hors-texte].",
+      "Location": "p. 95, n. 26 (De la grammatologie pp. 227–8), notes p. 99; TARGET Of Grammatology (not in library)",
+      "Evidence": "Own translation from the Minuit text, not Spivak. Four brackets inside the quotation, incl. a comment '[I think that this last is often presented as though it were Derrida’s own position . . . ]' and a gloss '[i.e. the arguments about the trace that I have been rehearsing]' — the device of Archive Fever (day 6). 'have no means to do otherwise' vs Spivak 'neither any means of altering this'.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 173,
+    "fields": {
+      "Week": 9,
+      "Set": 67,
+      "Citing_Calibre_ID": 5544,
+      "Citing_Title": "Not Half No End ('The Limits Of My Language')",
+      "Citing_Author": "Geoffrey Bennington",
+      "Relation": "Quotes",
+      "Quote": "‘If there is nothing outside the text, this implies with the transformation of the concept of text in general, that text no longer be the comfortable inside of an interiority or self-identity ( . . . ) but a different set-up of effects of opening and closing’",
+      "Location": "pp. 95–96, nn. 27–29 (La dissémination pp. 42, 50); TARGET Outwork, Dissemination 606 pp. 35–36 (Johnson)",
+      "Evidence": "His own English against Johnson's ('the snug airtight inside of an interiority or an identity-to-itself', 'a different placement of the effects of opening and closing'); '( . . . )' marks the cut of Johnson's 'outside or bust' parenthesis. Cites 'il n’y a pas de hors-texte absolu' 'my emphasis' (n. 27; emphasis invisible in text layer) and the Lautréamont formula (n. 29; cf. edge 136).",
+      "Verified": true
+    }
+  },
+  {
+    "id": 174,
+    "fields": {
+      "Week": 9,
+      "Set": 67,
+      "Citing_Calibre_ID": 5375,
+      "Citing_Title": "The Ethics of Deconstruction",
+      "Citing_Author": "Simon Critchley",
+      "Relation": "Quotes",
+      "Quote": "The axial proposition of Of Grammatology is ‘Il n’y a pas de hors-texte’ (‘There is no outside-text’) (G 227/OG 158), or again, ‘Il n’y a rien hors du texte’",
+      "Location": "ch. 1, p. 25; TARGET Of Grammatology G 227/OG 158 and G 233/OG 163 (not in library)",
+      "Evidence": "Two French sentences. If G 233 is right, 'nothing outside of the text' translates a sentence Derrida wrote, and Foucault's 'rien hors du texte' (edge 175) may be a quotation. Unverified: neither French nor English OG in library.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 175,
+    "fields": {
+      "Week": 9,
+      "Set": 67,
+      "Citing_Calibre_ID": 7679,
+      "Citing_Title": "Ghostly Demarcations ('Spirits Armed and Unarmed')",
+      "Citing_Author": "Warren Montag",
+      "Relation": "Argues with",
+      "Quote": "Much of this, particularly the subtle transposition of ‘il n’y a pas de hors-texte’ into ‘there is nothing outside the text’, appears to attribute to Derrida statements that are not to be found in his work",
+      "Location": "ch. 4, p. 76; TARGET Foucault, 'My Body, This Paper, This Fire' (OLR 4.1, 1979, p. 27; cf. 403 p. 416, edge 146)",
+      "Evidence": "Argues with Foucault on Derrida's behalf. Quotes Foucault's French bracket 'il n’y a rien hors du texte'; his English (OLR 1979: 'student', 'interstices', 'lacunae') differs from 403 (1998 'slightly amended': 'pupil', 'gaps', 'blanks'). Says Foucault's formulation reached English readers through Said, 'among others' (day 3). Contradicted by Critchley's G 233 (edge 174) if that reference holds.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 176,
+    "fields": {
+      "Week": 9,
+      "Set": 67,
+      "Citing_Calibre_ID": 975,
+      "Citing_Title": "The History of Continental Philosophy, vol. 6 ('Deconstruction and the Yale School of Literary Theory')",
+      "Citing_Author": "Jeffrey T. Nealon",
+      "Relation": "Quotes",
+      "Quote": "He retranslates the phrase himself in the Afterword to Limited Inc.: “there is nothing outside context. In this form, which says exactly the same thing, the formula would doubtless have been less shocking” (“Afterword”, in Limited Inc., 136).",
+      "Location": "vol. 6, ch. 16, p. 389, n. 8; TARGET Limited Inc, Afterword p. 136 (not in library)",
+      "Evidence": "Derrida's own retranslation of the slogan, reached only through quoters (also 5375, 9255, 10783, 4517). Nealon's Spivak in the same note drops 'of' and the French.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 177,
+    "fields": {
+      "Week": 9,
+      "Set": 67,
+      "Citing_Calibre_ID": 7078,
+      "Citing_Title": "Parallax: The Dialectics of Mind and World (ch. 8 'The Parallax of Ontology')",
+      "Citing_Author": "Slavoj Žižek",
+      "Relation": "Argues with",
+      "Quote": "His famous statement (from his Grammatology) “Il n’y a pas de hors-texte” (“There is no outside-text”) is often mistranslated as “There is nothing outside the text,”",
+      "Location": "ch. 8, p. 116 (EPUB duplicate 14085; same sentence in Sex and the Failed Absolute 7099, snippet); TARGET the received English of OG 158",
+      "Evidence": "Argues with the received translation, using Spivak's own bracket; drops 'of'. Same charge in Key Essays 750 n. 9 and Postmodern Narrative Theory 1197. None notes Spivak printed both forms.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 178,
+    "fields": {
+      "Week": 9,
+      "Set": 67,
+      "Citing_Calibre_ID": 9137,
+      "Citing_Title": "The Death and Return of the Author",
+      "Citing_Author": "Seán Burke",
+      "Relation": "Quotes",
+      "Quote": "There is nothing outside the text [there is no outside-text; il n’y a pas de horstexte].",
+      "Location": "ch. 3 'Misread Intentions', p. 122 (3rd edn 2008); TARGET Of Grammatology pp. 158–59 (Spivak)",
+      "Evidence": "Drops 'of' and Spivak's comma after 'life'; his anthology 9164 (1995) reprints the page with 'of'. 'horstexte' = index join across hyphen.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 179,
+    "fields": {
+      "Week": 9,
+      "Set": 67,
+      "Citing_Calibre_ID": 606,
+      "Citing_Title": "Dissemination (Translator's Introduction)",
+      "Citing_Author": "Barbara Johnson",
+      "Relation": "Quotes",
+      "Quote": "There is nothing outside of the text {il n'y a pas de hors-texte}.",
+      "Location": "Translator's Introduction, p. xiv; TARGET Of Grammatology p. 158 (Spivak 1976)",
+      "Evidence": "Drops Spivak's bracketed alternative 'there is no outside-text;' and keeps the French ('{' is OCR for '['). The week's first book already carries the shortened slogan (1981).",
+      "Verified": true
+    }
+  },
+  {
+    "id": 180,
+    "fields": {
+      "Week": 13,
+      "Set": 68,
+      "Citing_Calibre_ID": 467,
+      "Citing_Title": "Mimesis (50th-anniversary ed., 2003): Introduction by Edward W. Said",
+      "Citing_Author": "Edward W. Said",
+      "Relation": "Edits/introduces",
+      "Quote": "“As opposed to this,” he says near the end, “I see the possibility of success and profit in a method which consists in letting myself be guided by a few motifs which I have worked out gradually and without a specific purpose … which have become familiar and vital to me in the course of my philological activity” (548).",
+      "Location": "Introduction, p. xxxi; TARGET Mimesis ch. 20, p. 548",
+      "Evidence": "Checked against p. 548: the ellipsis removes 'and in trying them out on a series of texts'; after the cut 'which have become familiar and vital' attaches to the motifs instead of the texts, and the testing clause disappears. Said's p. 549 quotations (same page) also drop 'the' before 'order' and 'interpretation' with an ellipsis. Bears on claim 8.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 181,
+    "fields": {
+      "Week": 13,
+      "Set": 69,
+      "Citing_Calibre_ID": 467,
+      "Citing_Title": "Mimesis (50th-anniversary ed., 2003): Introduction by Edward W. Said",
+      "Citing_Author": "Edward W. Said",
+      "Relation": "Edits/introduces",
+      "Quote": "connected together without lacunae in a perpetual foreground [which technically speaking is parataxis, words and phrases added on rather than subordinated to each other]",
+      "Location": "Introduction, p. xviii; TARGET Mimesis ch. 1, p. 11",
+      "Evidence": "Said's bracketed gloss assigns parataxis to the Homeric style. Mimesis assigns Homer 'a large number of conjunctions, adverbs, particles, and other syntactical tools' (p. 6) and gives rudimentary syntax to Genesis (p. 9) and parataxis to the Bible (p. 71, p. 75); no use of paratactic/parataxis in Auerbach's ch. 1. Also p. xxv bracket '[in Dante's style and vision]' reassigns p. 192's 'tremendous concentration' from the damned souls to Dante's style. Of Said's 24 page-referenced quotations, 19 exact, 5 altered. Bears on claim 1.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 182,
+    "fields": {
+      "Week": 13,
+      "Set": 69,
+      "Citing_Calibre_ID": 2900,
+      "Citing_Title": "The World, the Text, and the Critic",
+      "Citing_Author": "Edward W. Said",
+      "Relation": "Quotes",
+      "Quote": "where the libraries are not equipped for European studies",
+      "Location": "'Secular Criticism', p. 5; TARGET Mimesis Epilogue, p. 557",
+      "Evidence": "No 'well' (2003 text: 'not well equipped'). Said then adds the drama of exile (p. 6) and says so ('adds yet another dose of drama'). Claim 9.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 183,
+    "fields": {
+      "Week": 13,
+      "Set": 69,
+      "Citing_Calibre_ID": 3892,
+      "Citing_Title": "Anglo-English Attitudes",
+      "Citing_Author": "Geoff Dyer",
+      "Relation": "Quotes",
+      "Quote": "‘the libraries were not equipped for European studies’",
+      "Location": "essay on living abroad; TARGET Mimesis Epilogue, p. 557",
+      "Evidence": "'were' for 'are'; no 'well' (agrees with Said 1983). Dyer says he checked the reference on his own shelves. Second pre-2003 witness. Claim 9.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 184,
+    "fields": {
+      "Week": 13,
+      "Set": 69,
+      "Citing_Calibre_ID": 13813,
+      "Citing_Title": "Modernism and Close Reading",
+      "Citing_Author": "David James (ed.)",
+      "Relation": "Quotes",
+      "Quote": "‘written during the war and at Istanbul, where the libraries are not well equipped for European studies’",
+      "Location": "chapter on Auerbach and Woolf (n. 37); TARGET Mimesis Epilogue, p. 557",
+      "Evidence": "Matches the 2003 text, 'well' included. Edition cited in n. 37 not checked. Claim 9.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 185,
+    "fields": {
+      "Week": 13,
+      "Set": 69,
+      "Citing_Calibre_ID": 11838,
+      "Citing_Title": "Gateways to Knowledge",
+      "Citing_Author": "L. Dowler (ed.)",
+      "Relation": "Quotes",
+      "Quote": "It is very likely that this book has seen the light thanks precisely to the absence of a large research library.",
+      "Location": "p. 187; TARGET Mimesis Epilogue, p. 557 (cited as 'Auerbach 1988, p. 518')",
+      "Evidence": "A fresh translation, apparently from a German edition: 'very likely' where Trask has 'quite possible'. German not on the shelves. Claim 9.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 186,
+    "fields": {
+      "Week": 13,
+      "Set": 69,
+      "Citing_Calibre_ID": 3266,
+      "Citing_Title": "The Norton Anthology of Theory and Criticism (Auerbach headnote)",
+      "Citing_Author": "Vincent B. Leitch (ed.)",
+      "Relation": "Edits/introduces",
+      "Quote": "without access to libraries, books, journals, or even reliable critical editions of the literary texts discussed",
+      "Location": "Auerbach headnote, pp. 954–955; TARGET Mimesis Epilogue, p. 557",
+      "Evidence": "Auerbach: 'almost all periodicals' and 'in some cases' reliable editions. The headnote drops both qualifiers and adds 'libraries, books'. Its bibliography cites Konuk, who argues the other way. Claim 9.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 187,
+    "fields": {
+      "Week": 13,
+      "Set": 69,
+      "Citing_Calibre_ID": 2657,
+      "Citing_Title": "A Dictionary of the Avant-Gardes",
+      "Citing_Author": "Richard Kostelanetz",
+      "Relation": "Mentions",
+      "Quote": "writing his grandly conceived Mimesis (1946) without footnotes, because useful libraries were far away",
+      "Location": "Preface; TARGET Mimesis Epilogue, p. 557",
+      "Evidence": "Uses the Istanbul story as a model for writing from memory. The other record (13676, with Carlin, p. xi) has the same sentence with 'mostly from memory' added. Edition order not verified. Claim 9.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 188,
+    "fields": {
+      "Week": 13,
+      "Set": 69,
+      "Citing_Calibre_ID": 13790,
+      "Citing_Title": "The Ideal of Culture: Essays",
+      "Citing_Author": "Joseph Epstein",
+      "Relation": "Argues with",
+      "Quote": "Part of the mythos of Mimesis has been that he wrote it without the aid of a serious library. This is somewhat exaggerated.",
+      "Location": "essay on Auerbach; TARGET Mimesis Epilogue, p. 557",
+      "Evidence": "Adds that Auerbach was 'in touch with friends who could send him such literary materials as he required'; unsourced in the passage. Claim 9.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 189,
+    "fields": {
+      "Week": 13,
+      "Set": 69,
+      "Citing_Calibre_ID": 863,
+      "Citing_Title": "Enumerations: Data and Literary Study",
+      "Citing_Author": "Andrew Piper",
+      "Relation": "Argues with",
+      "Quote": "Much recent work has been done to debunk Auerbach’s self-portrait as an isolated exile.",
+      "Location": "Introduction, p. 6 (n. 19 not read); TARGET Mimesis Epilogue, p. 557",
+      "Evidence": "Also argues that close reading cannot show how representative its passages are (bears on claims 8, 11). Claim 9.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 190,
+    "fields": {
+      "Week": 13,
+      "Set": 69,
+      "Citing_Calibre_ID": 7770,
+      "Citing_Title": "The Oral Traditional Background of Ancient Greek Literature (de Jong, 'Eurykleia and Odysseus' Scar', CQ 1985)",
+      "Citing_Author": "Irene J. F. de Jong (in Gregory Nagy, ed.)",
+      "Relation": "Argues with",
+      "Quote": "I submit that this interpretation of 19.393–466, together with the arguments given by Köhnken (see my note 3), forms a convincing refutation of Auerbach’s thesis concerning Homeric narration.",
+      "Location": "de Jong's note, close; TARGET Mimesis ch. 1, pp. 3–7",
+      "Evidence": "Reads the scar digression as Eurykleia's flashback (lines 401, 463–4), i.e. background through a character's perspective, which Auerbach calls 'entirely foreign to the Homeric style' (p. 7). Claim 1 (day 4).",
+      "Verified": true
+    }
+  },
+  {
+    "id": 191,
+    "fields": {
+      "Week": 13,
+      "Set": 69,
+      "Citing_Calibre_ID": 15230,
+      "Citing_Title": "Para-Narratives in the Odyssey: Stories in the Frame",
+      "Citing_Author": "Maureen Alden",
+      "Relation": "Argues with",
+      "Quote": "The flaws in Auerbach’s thesis are well exposed by Lynn-George (1988: 8–27) and C. Segal (1994: 6–9).",
+      "Location": "n. 52; TARGET Mimesis ch. 1, pp. 3–23",
+      "Evidence": "Also cites Köhnken 2009 and de Jong 2004 against Auerbach's 'only and actual present'. Claim 1.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 192,
+    "fields": {
+      "Week": 13,
+      "Set": 69,
+      "Citing_Calibre_ID": 9852,
+      "Citing_Title": "Thinking in Circles: An Essay on Ring Composition",
+      "Citing_Author": "Mary Douglas",
+      "Relation": "Argues with",
+      "Quote": "However, we note that both are ring structures, though he is comparing short with long rings.",
+      "Location": "chapter on Genesis 22; TARGET Mimesis ch. 1, p. 9",
+      "Evidence": "Her quotation 'only rudimentary syntax' is not Trask's wording (p. 9: 'whose syntactical connection is of the most rudimentary sort'). Ring form as the 'syntax' of Genesis 22. Claim 1 (day 4).",
+      "Verified": true
+    }
+  },
+  {
+    "id": 193,
+    "fields": {
+      "Week": 13,
+      "Set": 70,
+      "Citing_Calibre_ID": 12303,
+      "Citing_Title": "Inventing the Novel: Bakhtin and Petronius Face to Face",
+      "Citing_Author": "R. Bracht Branham",
+      "Relation": "Argues with",
+      "Quote": "In retrospect, Auerbach’s tendency to reduce the classical hierarchy of styles and genres to ‘the role of the separation of styles’—and his one-dimensional conception of the comic that ‘denies meaning to wit’—led him to underestimate the possibilities inherent in disrupting that hierarchy through the deliberate combination of incompatible styles and generic perspectives",
+      "Location": "ch. 4 'Fortunata's Voice', p. 129 (note numbers 116–117 omitted; inner marks changed to single); TARGET Mimesis ch. 2, pp. 22, 27–31",
+      "Evidence": "Claim 2 (and 8). Trimalchio's own speech fits Auerbach's p. 31 list better; the seriocomic disrupts the hierarchy without being 'serious'; the 'random' milieu is composed (p. 131, Bodel). Misquotes 'role' for 'rule' (Mimesis p. 22) and 'a random contemporary milieu' for 'a random, everyday, contemporary milieu' (p. 30). 'Denies meaning to wit' quotes Brown (1972), not Auerbach. n. 114 'Satyrica 34.3–5' does not match Sullivan (ch. 34 is narration; cut is in ch. 38).",
+      "Verified": true
+    }
+  },
+  {
+    "id": 194,
+    "fields": {
+      "Week": 13,
+      "Set": 70,
+      "Citing_Calibre_ID": 13131,
+      "Citing_Title": "The Cambridge Companion to Allegory",
+      "Citing_Author": "Peter Heath (ch. on Islamic allegory), in Copeland and Struck (eds)",
+      "Relation": "Mentions",
+      "Quote": "On simultaneity of historical perception and ﬁguration, see E. Auerbach, Mimesis: The Representation of Reality in Western Literature, trans. W. Trask (Princeton: Princeton University Press, 1953), pp. 16–18",
+      "Location": "p. 84, n. 3; TARGET Mimesis ch. 1, pp. 16–18",
+      "Evidence": "Uses the Old Testament half of ch. 1 to describe the Qur'an. The same volume's chapters by Most (p. 29) and Struck (p. 60) supply the evidence against claim 10 but do not name Auerbach.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 195,
+    "fields": {
+      "Week": 13,
+      "Set": 71,
+      "Citing_Calibre_ID": 12230,
+      "Citing_Title": "The Rise of the Novel: Studies in Defoe, Richardson and Fielding",
+      "Citing_Author": "Ian Watt",
+      "Relation": "Quotes",
+      "Quote": "In Mimesis, a brilliant panorama of realistic representation in literature from Homer to Virginia Woolf, Erich Auerbach has demonstrated the general connection between the Christian view of man and the serious literary portrayal of ordinary people and of common life.",
+      "Location": "ch. III, p. 79 (OCR stray '76' omitted), footnote 1; TARGET Mimesis pp. 41–49, 72–73, 148–173, 184–202, 312–320, 387, 431–433, 466, 491",
+      "Evidence": "Summarises and extends Mimesis to England: 'In Protestant countries, however, the Stiltrennung never achieved such authority' (p. 79); 'Richardson thus initiated the novel's radical departure from the Stiltrennung' (p. 166). Cites p. 491 (Auerbach's English concession). Footnote: 'Momesis', 'Trans. Trask (Princeton, 1952)'; translates Stiltrennung 'segregation of styles' from the Bern ed. Claims 5, 12.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 196,
+    "fields": {
+      "Week": 13,
+      "Set": 71,
+      "Citing_Calibre_ID": 9598,
+      "Citing_Title": "Fate, Nature, and Literary Form: The Politics of the Tragic in Japanese Literature",
+      "Citing_Author": "Kinya Nishi",
+      "Relation": "Quotes",
+      "Quote": "Erich Auerbach’s Mimesis, for instance, draws attention to the signif- icance of the intersection of multiple perspectives in Mrs Dalloway. Despite not focusing on the multitemporal components of the novel, Auerbach writes about Woolf’s “design of a close approach to genuine, objective reality by means of numerous individuals (and at various times).",
+      "Location": "ch. 8 'Narrative after Fukushima', p. 128, n. 12 (cites Trask 2013, p. 536); TARGET Mimesis ch. 20, p. 536",
+      "Evidence": "Misquotation. Mimesis p. 536: 'The design of a close approach to objective reality by means of numerous subjective impressions received by various individuals (and at various times)'. Adds 'genuine'; cuts 'subjective impressions received by various' unmarked; attributes to Mrs Dalloway (ch. 20 is To the Lighthouse; 'Dalloway' absent from 467); n. 12 'wirkliche Mrs. Rumsay'. Argues p. 129 that multiple perspective answers a historical contradiction; p. 130 finds 'shared temporality' in Ōe 2013. Claim 7.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 197,
+    "fields": {
+      "Week": 13,
+      "Set": 71,
+      "Citing_Calibre_ID": 10644,
+      "Citing_Title": "New Global Realism: Thinking Totality in the Contemporary Novel",
+      "Citing_Author": "Gabriele Lazzari",
+      "Relation": "Quotes",
+      "Quote": "one need not sacrifice Eric Auerbach’s claim that realism’s ultimate objective is “the serious representation of contemporary everyday social reality against the background of a constant historical movement” to argue for realism’s ability to register the unregistered",
+      "Location": "Introduction, p. 12, n. 48 (Trask 1991, p. 518); TARGET Mimesis ch. 19, p. 518",
+      "Evidence": "Auerbach: 'a serious representation'; the sentence is a verdict that no German writer 1840–1890 achieved it. 'Eric' for Erich. Elsewhere (ch. 4, p. 167, Bolaño) Lazzari calls a character's hemispheric fellowship 'a questionable leveling gesture', against the leveling prophesied on Mimesis p. 552 (connection mine). Claims 5, 7.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 198,
+    "fields": {
+      "Week": 13,
+      "Set": 71,
+      "Citing_Calibre_ID": 15249,
+      "Citing_Title": "The Voice in the Margin: Native American Literature and the Canon",
+      "Citing_Author": "Arnold Krupat",
+      "Relation": "Mentions",
+      "Quote": "like the actual Auerbach, to have worked predominantly with the standard canon of European literature, touching only a very few, if any, American books.",
+      "Location": "p. 60, with n. 2 (Mimesis copyright page: Berne 1946, 'Written in Istanbul between May 1942 and April 1945'); TARGET Mimesis as a whole",
+      "Evidence": "Auerbach's canon as an absence for American literature; answers R. K. Meiners's question about an American Auerbach. Claim 12 widened (Europe vs what 'Western' omits).",
+      "Verified": true
+    }
+  },
+  {
+    "id": 199,
+    "fields": {
+      "Week": 13,
+      "Set": 72,
+      "Citing_Calibre_ID": 9483,
+      "Citing_Title": "The Flesh of Words: The Politics of Writing ('The Body of the Letter: Bible, Epic, Novel')",
+      "Citing_Author": "Jacques Rancière",
+      "Relation": "Argues with",
+      "Quote": "“But to maintain this position Auerbach must forget what he nonetheless knows better than anyone: the 'events' in question are not simply facts recorded by a witness; they are events that were announced in advance” (inner marks changed to single)",
+      "Location": "pp. 74–78; TARGET Mimesis ch. 2, pp. 41, 47–49 (claims 3, 4)",
+      "Evidence": "Against 'not dictated by an artistic purpose' (p. 41): the denial scene fulfils the prediction of Mark 14:30 (fulfilled 14:72, which Auerbach's retelling omits); Auerbach 'splits the concept and use of the figure in two' (p. 75). Error: attributes Mark 14:27's 'strike the shepherd' (Zechariah 13:7) to Ezekiel (p. 75); translator's or author's, unresolved. Quotes Mimesis through French (Gallimard p. 59; translator gives Trask p. 41 for a 1957 Doubleday printing; Princeton 2003 p. 47).",
+      "Verified": true
+    }
+  },
+  {
+    "id": 200,
+    "fields": {
+      "Week": 13,
+      "Set": 72,
+      "Citing_Calibre_ID": 3058,
+      "Citing_Title": "Allegory and Ideology",
+      "Citing_Author": "Fredric Jameson",
+      "Relation": "Argues with",
+      "Quote": "“what I want to argue in the following pages is that Auerbach’s figura is a mediatory concept rather than a structural one”",
+      "Location": "ch. 7 'Epic: Dante and Space', pp. 251–253, 273–275; TARGET Mimesis ch. 8 and Epilogue p. 555 (claim 4)",
+      "Evidence": "Figura cannot stand against allegory; Commedia has both 'allegorical flourishes' and vivid realism (p. 253). Attributes 'kreatürliche Realismus' to Auerbach's Dante figura (p. 251); in Mimesis 'creatural' begins at p. 247 (ch. 10) and is set apart from Dante (p. 261); Jameson's sources are the 'Figura' essay and the 1929 Dante book. p. 273 rejects the hypotaxis/parataxis reading of ch. 1 (cf. day 2, Said p. xviii).",
+      "Verified": true
+    }
+  },
+  {
+    "id": 201,
+    "fields": {
+      "Week": 13,
+      "Set": 72,
+      "Citing_Calibre_ID": 2316,
+      "Citing_Title": "The Dialogic Imagination: Four Essays (Introduction by Michael Holquist)",
+      "Citing_Author": "Michael Holquist (ed.)",
+      "Relation": "Argues with",
+      "Quote": "“the Bible could never represent the novel in a contrast with epic, since both, Bible and epic, would share a presumption of authority, a claim to absolute language”",
+      "Location": "Introduction, pp. xxxii–xxxiii; TARGET Mimesis chs. 1–2 (claim 3)",
+      "Evidence": "Holquist's gloss of Bakhtin's difference from Auerbach; Bakhtin's four essays do not name Auerbach ('auerbach' 4 hits, all introduction and index).",
+      "Verified": true
+    }
+  },
+  {
+    "id": 202,
+    "fields": {
+      "Week": 13,
+      "Set": 72,
+      "Citing_Calibre_ID": 11358,
+      "Citing_Title": "I Judge No One: A Political Life of Jesus",
+      "Citing_Author": "David Lloyd Dusenbury",
+      "Relation": "Quotes",
+      "Quote": "“Much of the latter part of Mark 14 is given to this inglorious figure, Peter—“a hero of such weakness” that, as Auerbach says, he “derives the highest force from his weakness”.”",
+      "Location": "pp. 59, 166–167, 215 (notes cite Princeton 2003 pp. 40, 41–43, 151, 562 n. 6); TARGET Mimesis ch. 2, pp. 41–43 (claim 3)",
+      "Evidence": "Uses Auerbach as evidence of the Gospels' realism. Quotations exact except 'very' dropped (Mimesis p. 42: 'from his very weakness').",
+      "Verified": true
+    }
+  },
+  {
+    "id": 203,
+    "fields": {
+      "Week": 13,
+      "Set": 72,
+      "Citing_Calibre_ID": 444,
+      "Citing_Title": "Blindness and Insight ('Form and Intent in the American New Criticism')",
+      "Citing_Author": "Paul de Man",
+      "Relation": "Quotes",
+      "Quote": "“struggle between sensory appearance and meaning (Kampf zwischen sinnlicher Erscheinung und Bedeutung) which pervades the Christian sense of reality from the beginning and, in truth, in its totality.”",
+      "Location": "p. 23, n. 2 (Mimesis, Bern 1946, ch. II, p. 55); TARGET Mimesis ch. 2, p. 49 (claims 3, 4)",
+      "Evidence": "De Man's own translation; Trask p. 49 'antagonism ... permeates the early, and indeed the whole, Christian view of reality'. Used against stylistics.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 204,
+    "fields": {
+      "Week": 13,
+      "Set": 72,
+      "Citing_Calibre_ID": 8252,
+      "Citing_Title": "René Girard's Mimetic Theory",
+      "Citing_Author": "Wolfgang Palaver",
+      "Relation": "Quotes",
+      "Quote": "“If one pursues Girard’s reference—found in a footnote in Things Hidden since the Foundation of the World—to Erich Auerbach’s essay “Figura,” one sees just how much the figural reading of the Bible resonates with central parts of the mimetic theory.”",
+      "Location": "section 'Figura Christi: The Imitation of Divine Truth' (no page numbers); TARGET Mimesis ch. 3, pp. 73–74 and the 'Figura' essay (claim 4)",
+      "Evidence": "Quotes the Figura essay (Manheim wording; Mimesis p. 73 has Trask's) and Mimesis on Isaac/Christ; extends figura to mimetic theory. Endnotes not located.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 205,
+    "fields": {
+      "Week": 13,
+      "Set": 72,
+      "Citing_Calibre_ID": 9720,
+      "Citing_Title": "Philosophy of History After Hayden White (Doran's introduction)",
+      "Citing_Author": "Robert Doran (ed.)",
+      "Relation": "Mentions",
+      "Quote": "“which White saw as the unacknowledged methodological principle behind Auerbach’s Mimesis”",
+      "Location": "Introduction, section on the 'linguistic turn' (no page numbers); TARGET Mimesis as a whole (claims 4, 8)",
+      "Evidence": "Reports White's 'Auerbach's Literary History: Figural Causation and Modernist Historicism' (not on the shelves).",
+      "Verified": true
+    }
+  },
+  {
+    "id": 206,
+    "fields": {
+      "Week": 13,
+      "Set": 72,
+      "Citing_Calibre_ID": 13112,
+      "Citing_Title": "What Is Narrative Criticism?",
+      "Citing_Author": "Mark Allan Powell",
+      "Relation": "Mentions",
+      "Quote": "“One of Auerbach's conclusions was that biblical narrative can be studied according to the canons of general literary criticism.”",
+      "Location": "ch. 1 'Scripture as Story', section 'The Bible and Literary Criticism', n. 11 (Trask, Doubleday 1957); TARGET Mimesis as a whole (claim 3)",
+      "Evidence": "Narrative criticism of the Gospels claims Mimesis as origin: the opposite inference from 'not dictated by an artistic purpose'. Also quotes Mark 14:30 (ch. 6), the prediction Auerbach's retelling omits.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 207,
+    "fields": {
+      "Week": 13,
+      "Set": 73,
+      "Citing_Calibre_ID": 10201,
+      "Citing_Title": "Consciousness and the Novel ('Consciousness and the Novel', III 'Surface and Depth')",
+      "Citing_Author": "David Lodge",
+      "Relation": "Quotes",
+      "Quote": "“The world of objective facts has almost completely vanished, almost everything stated appears by way of reflection in the consciousness of the dramatis personae.”",
+      "Location": "p. 57 (per Lodge's index; n. 40: Princeton 1953, p. 534); TARGET Mimesis ch. 20, p. 534 (claims 7, 8)",
+      "Evidence": "Misquotation: Auerbach 'The writer as narrator of objective facts has almost completely vanished;'. Same pagination as the 2003 copy. Lodge's next sentence builds on the altered version ('reality inheres not in the common phenomenal world'); later in the section (p. 66) he sets Waugh and Powell against Woolf, and (p. 82) calls Powell's narrator an 'observant reporter'.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 208,
+    "fields": {
+      "Week": 13,
+      "Set": 74,
+      "Citing_Calibre_ID": 5722,
+      "Citing_Title": "European Literature and the Latin Middle Ages",
+      "Citing_Author": "Ernst Robert Curtius",
+      "Relation": "Argues with",
+      "Quote": "“Biblical and Virgilian allegoresis meet and mingle in the Middle Ages. The result is that allegory becomes the basis of all textual interpretation whatsoever.”",
+      "Location": "ch. 11, pp. 204–205 (also ch. 3, pp. 73–74 on Augustine); TARGET Mimesis claim 4 (pp. 555, 568–569)",
+      "Evidence": "Rival genealogy: Homeric allegoresis → Philo → Church Fathers. Does not name Auerbach (unnamed opposition). Auerbach quotes the p. 74 sentence exactly in the Epilegomena p. 569 and calls it 'misleading and substantially incorrect'. ELLMA hardly treats typology ('typolog' 2, neither about Scripture).",
+      "Verified": true
+    }
+  },
+  {
+    "id": 209,
+    "fields": {
+      "Week": 13,
+      "Set": 74,
+      "Citing_Calibre_ID": 5722,
+      "Citing_Title": "European Literature and the Latin Middle Ages (Excursus IV 'Jest and Earnest in Medieval Literature')",
+      "Citing_Author": "Ernst Robert Curtius",
+      "Relation": "Argues with",
+      "Quote": "“The influence of rhetoric also contributed toward obliterating the boundaries between jest and earnest.”",
+      "Location": "Excursus IV, p. 418 (also pp. 417, 419, 425–426); TARGET Mimesis claims 2, 3 (pp. 31, 41–49; Epilegomena pp. 563–566)",
+      "Evidence": "Mixture as a constant from Homer, the spoudogeloion, mime, rhetoric, to Prudentius's Lawrence ('grotesque humor within a sacred poetic genre', p. 425). Auerbach dismisses 'Jest and Earnest' and 'Kitchen Humor' by name (p. 563) and defends the prepon (p. 565). The two talk past each other: mixture vs serious treatment of the everyday.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 210,
+    "fields": {
+      "Week": 13,
+      "Set": 74,
+      "Citing_Calibre_ID": 5722,
+      "Citing_Title": "European Literature and the Latin Middle Ages (Colin Burrow, introduction)",
+      "Citing_Author": "Colin Burrow",
+      "Relation": "Mentions",
+      "Quote": "“European Literature and the Latin Middle Ages belongs with Frank Kermode’s Sense of an Ending and Erich Auerbach’s Mimesis as one of the three most inspiring works of literary criticism written in the twentieth century.”",
+      "Location": "Introduction, p. xii (also n. 19, p. xx: Auerbach's 1950 review); TARGET Mimesis as a whole",
+      "Evidence": "All 8 occurrences of 'Auerbach' in 5722 are in Burrow's introduction and notes; none in Curtius's text.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 211,
+    "fields": {
+      "Week": 13,
+      "Set": 74,
+      "Citing_Calibre_ID": 4950,
+      "Citing_Title": "Persistent Forms: Explorations in Historical Poetics (Introduction)",
+      "Citing_Author": "Ilya Kliger & Boris Maslov",
+      "Relation": "Argues with",
+      "Quote": "“Whereas Auerbach’s opus magnum operates with a Hegelian, starkly teleological version of universal history that appears to stay immune to modernist notions of nonsynchronous time, Curtius’s emphasis on inherited forms is in some ways akin to Veselovsky’s”",
+      "Location": "Introduction 'Introducing Historical Poetics' (EPUB, no page markers); TARGET Mimesis as a whole (claims 7, 8)",
+      "Evidence": "Places both as 'the last flowering of German literary Geistesgeschichte'; faults Auerbach for teleology and Curtius for 'an ahistorical, politically tendentious agenda'.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 212,
+    "fields": {
+      "Week": 13,
+      "Set": 74,
+      "Citing_Calibre_ID": 139,
+      "Citing_Title": "Distant Reading ('Modern European Literature: A Geographical Sketch')",
+      "Citing_Author": "Franco Moretti",
+      "Relation": "Quotes",
+      "Quote": "“The preponderance of Romance materials in Mimesis is due to the fact that—on a European scale—Romance literatures are in the great majority of cases more representative than Germanic ones.”",
+      "Location": "ch. 1, n. 22 (RF 1954 pp. 13–14, own translation); TARGET Mimesis Epilegomena p. 570 (claim 12)",
+      "Evidence": "Against the 2003 translation (467 p. 570) Moretti's version lacks 'not only because of the fact that I am a Romanist' and turns 'the greater part of the eighteenth, partly still in the nineteenth' into 'the following century and for the nineteenth century as well'; omissions unmarked; German not on shelves. Sets Curtius (p. 387 German = Trask p. 383) beside it.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 213,
+    "fields": {
+      "Week": 13,
+      "Set": 74,
+      "Citing_Calibre_ID": 444,
+      "Citing_Title": "Blindness and Insight ('The Rhetoric of Temporality')",
+      "Citing_Author": "Paul de Man",
+      "Relation": "Mentions",
+      "Quote": "“After such otherwise divergent studies as those of E. R. Curtius, of Erich Auerbach, of Walter Benjamin,6 and of H. -G. Gadamer, we can no longer consider the supremacy of the symbol as a ‘solution’ to the problem of metaphorical diction.”",
+      "Location": "p. 191 (inner marks changed to single); TARGET Mimesis as a whole (claim 4)",
+      "Evidence": "Rival and defendant named as allies against the romantic symbol.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 214,
+    "fields": {
+      "Week": 13,
+      "Set": 75,
+      "Citing_Calibre_ID": 13168,
+      "Citing_Title": "Allegory (The New Critical Idiom)",
+      "Citing_Author": "Jeremy Tambling",
+      "Relation": "Quotes",
+      "Quote": "“Auerbach differentiates between the typological, or the figural, and the allegorical, and he prefers the first two over the third term.”",
+      "Location": "ch. 2 'Medieval Allegory', pp. 34–35 (bracketed from EPUB index anchors); TARGET Mimesis ch. 1, pp. 13–14; Epilogue p. 555 (claims 4, 10)",
+      "Evidence": "Quotes Mimesis p. 13 ('Homer can be analyzed … but he cannot be interpreted', ellipsis removes 'as we have essayed to do here'; cited as 1957:11) and p. 14 ('orientated towards truth' for Trask's 'oriented toward truth'). In the next sentence inverts the distinction: 'With figura, a literal event’s validity is eliminated or diminished' (Mimesis p. 555 says the opposite). Dates 'Figura' 1944 (p. 33) and 1946 (p. 18); Mimesis p. 567 gives 1938. Repeats claim 10 as received.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 215,
+    "fields": {
+      "Week": 13,
+      "Set": 75,
+      "Citing_Calibre_ID": 13018,
+      "Citing_Title": "Atlas's Bones: The African Foundations of Europe (ch. 5 'Allegory of Two African Cities')",
+      "Citing_Author": "D. Vance Smith",
+      "Relation": "Argues with",
+      "Quote": "“Origen’s method of stitching together these Ethiopian figures depends on an aspect of Auerbach’s figura, a certain interest in the vestige of history. But in this passage, as elsewhere in Origen, the figura is literally an obstacle to understanding.”",
+      "Location": "ch. 5, PDF p. 232 (calibre PDF; chapter PDF pp. 224–245); TARGET Mimesis Epilogue p. 555 and the 'Figura' essay (claim 4)",
+      "Evidence": "Accepts figura and reads the figura/allegory opposition as Carthage (Tertullian) vs Alexandria (Philo, Origen) and as a politics (the historicity of the Hebrew Bible against Marcion, Harnack, Nazi theology). Shows the Alexandrian Origen using figura, and Augustine allegorising (PDF p. 237): the opposition is one of degree. 'Like all allegory, Tertullian’s figura signifies something else' (PDF p. 225).",
+      "Verified": true
+    }
+  },
+  {
+    "id": 216,
+    "fields": {
+      "Week": 13,
+      "Set": 75,
+      "Citing_Calibre_ID": 13018,
+      "Citing_Title": "Atlas's Bones: The African Foundations of Europe (ch. 5)",
+      "Citing_Author": "D. Vance Smith",
+      "Relation": "Quotes",
+      "Quote": "“In Mimesis Auerbach turns to the departure from Egypt as the moment in which literary history—and implicitly modernity itself—emerged from both the rigid hierarchies of the classical world and the “patriarchal condition” of the earlier Old Testament world in which “nothing pushes up from below” (21).”",
+      "Location": "ch. 5, PDF p. 238 (also PDF pp. 224–225); TARGET Mimesis ch. 1, p. 21; Epilogue p. 555; Epilegomena p. 567 (claims 4, 9)",
+      "Evidence": "Misattribution: on p. 21 'nothing ever pushes up from below' is said of the Homeric world; the early Old Testament is the contrast ('class distinctions are not felt'). 'also signifies itself' (PDF p. 225) is a paraphrase of p. 555 inside quotation marks. Exact: the Epilogue parenthesis on 'Figura' (p. 555), the long p. 21 quotation ('As soon as the people completely emerges ...'), p. 194 (Hegel). n. 4 gives Archivum Romanicum 22 (1938): 436–89, matching Mimesis p. 567. Claim 9: 'Auerbach himself propagated the story that he had a very limited library in Istanbul' (PDF p. 225).",
+      "Verified": true
+    }
+  },
+  {
+    "id": 217,
+    "fields": {
+      "Week": 13,
+      "Set": 75,
+      "Citing_Calibre_ID": 12,
+      "Citing_Title": "The Princeton Encyclopedia of Poetry and Poetics, 4th ed. (entry 'Figura', F. M. Aresu and D. Marno)",
+      "Citing_Author": "Stephen Cushman et al. (eds.)",
+      "Relation": "Mentions",
+      "Quote": "“In order to uncover the significance of figura, Auerbach insisted on distinguishing it from *allegory: while allegory is a “spiritual” mode of *interpretation in that it denies reality from the sign itself, figura is a sign that signifies both itself and its own fulfillment.” (asterisks are the encyclopedia's cross-reference marks)",
+      "Location": "'Figura', p. 486 (pages from the book's index); TARGET Mimesis as a whole and the 'Figura' essay (claim 4)",
+      "Evidence": "The received account: holds the distinction and concedes that 'the rhetorical and the exegetical senses soon merged' (p. 486). Dates 'Figura' 1944 (the Istanbul reprint; Mimesis p. 567 gives 1938). Its claim that Auerbach 'admits that such a distinction is not always clear' could not be found in Mimesis (searched).",
+      "Verified": true
+    }
+  },
+  {
+    "id": 218,
+    "fields": {
+      "Week": 14,
+      "Set": 76,
+      "Citing_Calibre_ID": 471,
+      "Citing_Title": "Graphs, Maps, Trees (Afterword: 'Evolution at Close Range')",
+      "Citing_Author": "Alberto Piazza",
+      "Relation": "Argues with",
+      "Quote": "“In order to avoid a circular argument, caution would also suggest that the selection of detective stories and that of clues should be not only as complete as possible, but also independent of each other.”",
+      "Location": "Afterword, §13 (inside Calibre 471; EPUB, no page numbers)",
+      "Evidence": "The geneticist whose linguistic tree Moretti reproduces (fig. 29) qualifies the clue tree (figs 30–31, claim 10): topology is fine, but the sample of stories and the choice of trait must be independent. Moretti does not answer it in the book. Day 3 reruns the clue test with the sample fixed first.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 219,
+    "fields": {
+      "Week": 14,
+      "Set": 77,
+      "Citing_Calibre_ID": 3149,
+      "Citing_Title": "The Encyclopedia of the Novel ('Reprints')",
+      "Citing_Author": "Peter Melville Logan (ed.)",
+      "Relation": "Argues with",
+      "Quote": "“Even Franco Moretti’s experimental, quantitative account of the rise and fall of the novel across a number of national traditions measures only the production of new novels, not reprinted ones (2005, Graphs, Maps, Trees).”",
+      "Location": "'Reprints', p. 676 (page from running heads); TARGET GMT 'Graphs' §I, fig. 1 (claim 1)",
+      "Evidence": "Argues that reprints, not first editions, carried readers' purchase (print runs of 500–750, citing Raven). Bears on claim 1. Against 1275 pp. 484–485, Moretti's Spanish curve (~42/yr c. 1860) matches total editions (15–54), not new titles (5–26): if so, the entry's description is true of four of five curves (inference).",
+      "Verified": true
+    }
+  },
+  {
+    "id": 220,
+    "fields": {
+      "Week": 14,
+      "Set": 77,
+      "Citing_Calibre_ID": 3149,
+      "Citing_Title": "The Encyclopedia of the Novel ('History of the Novel')",
+      "Citing_Author": "Peter Melville Logan (ed.)",
+      "Relation": "Mentions",
+      "Quote": "“The novel is in pieces here, less than the sum of its subgenres.”",
+      "Location": "'History of the Novel', section 'New Histories', p. 397; TARGET GMT 'Graphs' §X (claim 5)",
+      "Evidence": "Restates claim 5 (the novel as the system of its genres) and draws a consequence for the novel's survival. For day 4 (reception).",
+      "Verified": true
+    }
+  },
+  {
+    "id": 221,
+    "fields": {
+      "Week": 14,
+      "Set": 79,
+      "Citing_Calibre_ID": 11797,
+      "Citing_Title": "The Values in Numbers",
+      "Citing_Author": "Hoyt Long",
+      "Relation": "Argues with",
+      "Quote": "“This story challenges the wave model of world literature by drawing attention to local forms, rather than local content, as critical receptors for foreign ones. It also recognizes the portability of forms as a process of selection and recombination rather than of straightforward transference or imitation; less formal compromise, more formal reengineering.”",
+      "Location": "ch. 4 'Influence and Judgment', closing argument (EPUB)",
+      "Evidence": "Bears on claim 12: Japanese stream of consciousness changes on moving (consistent) by recombination with local forms (against 'Trees' §VI's barrier and Piazza §13's no-exchange condition) and fails to take root (no divergent branch). Long's model not checked.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 222,
+    "fields": {
+      "Week": 14,
+      "Set": 79,
+      "Citing_Calibre_ID": 10867,
+      "Citing_Title": "Theory in the Post Era (ch. 1, Dumitru, 'Constructalism')",
+      "Citing_Author": "Teodora Dumitru (in Moraru, Terian, Matei, eds)",
+      "Relation": "Argues with",
+      "Quote": "“And yet, one wonders, does the evolution of languages and literatures occur by increasing dissimilitude, as Moretti thinks in following Darwin, or, rather, by convergence such as in the alphabet and lingua franca?”",
+      "Location": "ch. 1, p. 46",
+      "Evidence": "Claim 12 and the tree as law: divergence where ecosystems are isolated, convergence where not (p. 47). Conceptual; no case offered.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 223,
+    "fields": {
+      "Week": 14,
+      "Set": 79,
+      "Citing_Calibre_ID": 6637,
+      "Citing_Title": "Affective Narratology",
+      "Citing_Author": "Patrick Colm Hogan",
+      "Relation": "Argues with",
+      "Quote": "“This possibility of convergent development is one of the things that opposes my approach to that of Franco Moretti.”",
+      "Location": "Notes to the introduction, n. 4, p. 253",
+      "Evidence": "Rival for claim 5 (three prototypes scoped to enduring stories, pp. 127–28) and for the divergence of 'Trees'. Hogan cites Moretti's 'Evolution, World-Systems, Weltliteratur' (2006), not GMT.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 224,
+    "fields": {
+      "Week": 14,
+      "Set": 79,
+      "Citing_Calibre_ID": 9618,
+      "Citing_Title": "The Limits of Critique",
+      "Citing_Author": "Rita Felski",
+      "Relation": "Argues with",
+      "Quote": "“And yet the social makeup, buying power, and beliefs of audiences remain more salient to the equation than Moretti seems willing to concede.”",
+      "Location": "ch. 5 '\"Context Stinks!\"', pp. 169–70 (running head at page break removed)",
+      "Evidence": "Against 'Slaughterhouse'/'Trees' (form decides survival); bears on claims 4 and 10. Argument, no data.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 225,
+    "fields": {
+      "Week": 15,
+      "Set": 82,
+      "Citing_Calibre_ID": 7223,
+      "Citing_Title": "Carnivalizing Difference: Bakhtin and the Other (ch. 5, 'The Tomb of Epic')",
+      "Citing_Author": "Daniel B. McGlathery (in Barta and others, eds)",
+      "Relation": "Argues with",
+      "Quote": "“Strangely, however, Bakhtin does not apply to this particular tale the theories he elsewhere elucidates about the folkloric zone of the public square and the novelistic parody of ‘lofty’ genres.”",
+      "Location": "p. 120 (inner quotation marks changed to single)",
+      "Evidence": "Claim 5: the maid in the Widow of Ephesus quotes the Aeneid and Bakhtin does not notice. Also bears on claim 3 (epic monologism 'too rigid', same page). Transcribed from the page image because the OCR is poor.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 226,
+    "fields": {
+      "Week": 15,
+      "Set": 83,
+      "Citing_Calibre_ID": 11293,
+      "Citing_Title": "Syncopations: The Stress of Innovation in Contemporary American Poetry",
+      "Citing_Author": "Jed Rasula",
+      "Relation": "Argues with",
+      "Quote": "“Monologism is not an efficacious observation about poetry, but a formula for paradox.”",
+      "Location": "ch. 2, p. 46",
+      "Evidence": "Claim 9. Quotes Bakhtin pp. 285–286 accurately, then rejects the poetry/novel divide. A garbled ligature in 'efficacious' normalised.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 227,
+    "fields": {
+      "Week": 15,
+      "Set": 83,
+      "Citing_Calibre_ID": 4715,
+      "Citing_Title": "The Material of Poetry: Sketches for a Philosophical Poetics",
+      "Citing_Author": "Gerald L. Bruns",
+      "Relation": "Argues with",
+      "Quote": "“Bernstein wants to turn Bakhtin’s idea inside out.”",
+      "Location": "ch. 1, p. 35",
+      "Evidence": "Claim 9. Cites Bakhtin p. 296; argues through Charles Bernstein. Also says Mark Strand 'conforms exactly' to the theory, which supports Bakhtin.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 228,
+    "fields": {
+      "Week": 15,
+      "Set": 83,
+      "Citing_Calibre_ID": 493,
+      "Citing_Title": "Wittgenstein's Ladder: Poetic Language and the Strangeness of the Ordinary",
+      "Citing_Author": "Marjorie Perloff",
+      "Relation": "Argues with",
+      "Quote": "“has begun to give way to a poetics that does accommodate the ‘extraliterary social dialects’ Bakhtin took to be the exclusive province of prose fiction”",
+      "Location": "ch. 6, p. 183 (inner quotation marks changed to single)",
+      "Evidence": "Claim 9. Historical objection: true of mainstream lyric, no longer of recent poetry. Cites pp. 285 and 287; drops 'in' from 'speaks in his own language'.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 229,
+    "fields": {
+      "Week": 15,
+      "Set": 83,
+      "Citing_Calibre_ID": 6368,
+      "Citing_Title": "Pitch of Poetry",
+      "Citing_Author": "Charles Bernstein",
+      "Relation": "Argues with",
+      "Quote": "“In this sense Bakhtin got it wrong when he wrote that poetry is monologic and the novel dialogic”",
+      "Location": "'Echopoetics', p. 250",
+      "Evidence": "Claim 9. A poet's statement about his own work; he adds 'the kind of poetry I want (one kind of it)'.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 230,
+    "fields": {
+      "Week": 15,
+      "Set": 84,
+      "Citing_Calibre_ID": 7223,
+      "Citing_Title": "Carnivalizing Difference: Bakhtin and the Other (ch. 4, 'Degenerate Neoptolemus: Praise Poetry and the Novelization of the Aeneid')",
+      "Citing_Author": "Jeffrey S. Carnes (in Barta and others, eds)",
+      "Relation": "Argues with",
+      "Quote": "“While this generalization is useful in delineating the difference between novel and epic, it is notoriously reductive, particularly as regards the Aeneid”",
+      "Location": "p. 99",
+      "Evidence": "Claims 3, 4. Argues with the definition of epic by extending 'novelization' to Virgil; leaves the Iliad to Bakhtin. Transcribed from the page image because the OCR is poor.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 231,
+    "fields": {
+      "Week": 15,
+      "Set": 84,
+      "Citing_Calibre_ID": 8804,
+      "Citing_Title": "Nobody's Nation: Reading Derek Walcott",
+      "Citing_Author": "Paul Breslin (reporting Joseph Farrell)",
+      "Relation": "Argues with",
+      "Quote": "“The epic, in this view, was never the font of orthodox authority that critical accounts from Hegel through Bakhtin claim it was.”",
+      "Location": "ch. 9, p. 244",
+      "Evidence": "Claim 3. The view is Farrell's, reported; Breslin is only partially convinced. On p. 51 Breslin himself uses Bakhtin's 'novelized' with approval (claim 4).",
+      "Verified": true
+    }
+  },
+  {
+    "id": 232,
+    "fields": {
+      "Week": 15,
+      "Set": 84,
+      "Citing_Calibre_ID": 6965,
+      "Citing_Title": "Inner Workings of the Novel: Studying a Genre",
+      "Citing_Author": "Allan H. Pasco",
+      "Relation": "Mentions",
+      "Quote": "“The hope of contriving a definition of the novel that will be discrete and remain useful until the end of time will be possible only when the novel dies as a genre.”",
+      "Location": "p. 13, with note 32 (p. 169)",
+      "Evidence": "Claim 1. The note calls this one of Bakhtin's points in 'Epic and Novel'; Pasco then offers a definition all the same.",
+      "Verified": true
+    }
   }
 ]

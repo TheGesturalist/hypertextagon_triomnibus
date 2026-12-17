@@ -12,7 +12,12 @@
       "Language": "Ancient Greek",
       "Category": 0,
       "Gravity": 0,
-      "Lineages": null,
+      "Lineages": [
+        "L",
+        252,
+        111,
+        253
+      ],
       "Bastardization_Op": "transposed",
       "Projects": [
         "L",
@@ -41,7 +46,11 @@
       "Language": "Ancient Greek",
       "Category": 0,
       "Gravity": 0,
-      "Lineages": null,
+      "Lineages": [
+        "L",
+        107,
+        111
+      ],
       "Bastardization_Op": "faithful",
       "Projects": [
         "L",
@@ -69,7 +78,12 @@
       "Language": "Ancient Greek",
       "Category": 0,
       "Gravity": 0,
-      "Lineages": null,
+      "Lineages": [
+        "L",
+        95,
+        99,
+        73
+      ],
       "Bastardization_Op": "restaged",
       "Projects": [
         "L",
@@ -98,7 +112,11 @@
       "Language": "French/English",
       "Category": 0,
       "Gravity": 0,
-      "Lineages": null,
+      "Lineages": [
+        "L",
+        251,
+        56
+      ],
       "Bastardization_Op": "transposed",
       "Projects": [
         "L",
@@ -127,7 +145,11 @@
       "Language": "German/English",
       "Category": 0,
       "Gravity": 0,
-      "Lineages": null,
+      "Lineages": [
+        "L",
+        8,
+        73
+      ],
       "Bastardization_Op": "restaged",
       "Projects": [
         "L",
@@ -156,7 +178,12 @@
       "Language": "Ancient Greek",
       "Category": 0,
       "Gravity": 0,
-      "Lineages": null,
+      "Lineages": [
+        "L",
+        86,
+        97,
+        118
+      ],
       "Bastardization_Op": "restaged",
       "Projects": [
         "L",
@@ -420,7 +447,7 @@
       "Gravity": 0.95,
       "Lineages": [
         "L",
-        21,
+        18,
         22,
         15
       ],
@@ -517,7 +544,7 @@
       "Gravity": 1,
       "Lineages": [
         "L",
-        25,
+        17,
         7,
         26
       ],
@@ -649,7 +676,7 @@
       "Lineages": [
         "L",
         33,
-        34
+        7
       ],
       "Bastardization_Op": "faithful",
       "Projects": [
@@ -712,7 +739,7 @@
       "Gravity": 0.9,
       "Lineages": [
         "L",
-        21,
+        18,
         36,
         15
       ],
@@ -1692,34 +1719,6 @@
     }
   },
   {
-    "id": 56,
-    "fields": {
-      "Term": "onomastic",
-      "Status": "Auto",
-      "My_Definition": "",
-      "Received_Definition": "Of or relating to names and naming, or to onomastics, the branch of lexicology that studies the forms, origins and use of proper names.",
-      "Etymology": "From French onomastique (17c.), Greek onomastikos (of naming), from onomazein (to name), onoma (name); PIE *no-men-. English 1716; onomastics by 1930.",
-      "Original_Script": "",
-      "Pronunciation": "/ˌɒn.əˈmæs.tɪk/",
-      "Language": "",
-      "Category": 9,
-      "Gravity": 0.05,
-      "Lineages": [
-        "L",
-        80
-      ],
-      "Bastardization_Op": "faithful",
-      "Projects": null,
-      "Portable_Axiom": "",
-      "Boundary_Tensions": "",
-      "WN_Status": "Present",
-      "WN_Synset": "oewn-02781985-a",
-      "WN_Lexname": "adj.pert",
-      "WN_Gloss": "of or related to onomastics",
-      "WN_Hypernyms": ""
-    }
-  },
-  {
     "id": 57,
     "fields": {
       "Term": "prodigal",
@@ -1788,7 +1787,12 @@
       "Language": "",
       "Category": 9,
       "Gravity": 0,
-      "Lineages": null,
+      "Lineages": [
+        "L",
+        111,
+        137,
+        252
+      ],
       "Bastardization_Op": "faithful",
       "Projects": null,
       "Portable_Axiom": "",
@@ -2101,7 +2105,10 @@
       "Language": "",
       "Category": 0,
       "Gravity": 0,
-      "Lineages": null,
+      "Lineages": [
+        "L",
+        238
+      ],
       "Bastardization_Op": "faithful",
       "Projects": null,
       "Portable_Axiom": "",
@@ -2270,7 +2277,7 @@
     "fields": {
       "Term": "cimaruta",
       "Status": "Auto",
-      "My_Definition": " cimaruta (\"chee-mah-roo-tah\"; plural cimarute) is an Italian folk charm, a type traditionally worn around the neck or hung above an infant's bed to ward off the evil eye (Italian: mal'occhio). Commonly made of silver, the amulet itself consists of several small apotropaic charms (some of which draw upon Christian symbolism), with each individual piece attached to what is supposed to represent a branch of rue—the flowering medicinal herb for which the whole talisman is named, \"cimaruta\" being a Neapolitan form of cima di ruta: Italian for \"sprig of rue\".[1]",
+      "My_Definition": "",
       "Received_Definition": "A Neapolitan silver amulet in the form of a sprig of rue whose three branches end in small apotropaic charms (hand, crescent moon, key, serpent, heart, fish, cock, eagle, blossoms and others), worn by or hung over infants against the evil eye (jettatura). Frederick Thomas Elworthy's The Evil Eye (1895) gives the standard description and reads its parts as a compound of older pagan and Christian protective symbols.",
       "Etymology": "Neapolitan cimaruta, from Italian cima di ruta, 'top/sprig of rue' (cima 'top, tip' + ruta 'rue', from Latin ruta). Named for the rue sprig that forms the charm's armature.",
       "Original_Script": "",
@@ -2357,7 +2364,7 @@
     "fields": {
       "Term": "livre",
       "Status": "Auto",
-      "My_Definition": "The livre was the currency of Kingdom of France and its predecessor states of Francia and West Francia from 781 to 1794. Several different livres existed, some concurrently. The livre was the name of coins and of units of account.",
+      "My_Definition": "",
       "Received_Definition": "The money of account (and, at times, coin) of France from Charlemagne's reform (c. 781) until 1794, nominally a pound of silver divided into 20 sous of 12 deniers (240 deniers). The livre tournois displaced the livre parisis (abolished 1667); the franc replaced the livre in 1795.",
       "Etymology": "French livre 'pound' (weight and money, Old French from 10th c.), from Latin libra 'pound; balance, scales'. In English from the 1550s. Cognate with lira and the £ sign (L for libra). Unrelated to French livre 'book' (from Latin liber, librum).",
       "Original_Script": "",
@@ -2386,7 +2393,7 @@
     "fields": {
       "Term": "taciturn",
       "Status": "Auto",
-      "My_Definition": "habitually reserved and uncommunicative",
+      "My_Definition": "",
       "Received_Definition": "Habitually silent or reserved in speech; disposed to say little. Describes a settled disposition, not a single episode of silence.",
       "Etymology": "From French taciturne (15c.) or back-formed from taciturnity (mid-15c., from Latin taciturnitas), ultimately Latin taciturnus 'disposed to be silent', from tacitus 'silent' (whence also tacit). Adjective attested in English from the 1650s.",
       "Original_Script": "",
@@ -2411,7 +2418,7 @@
     "fields": {
       "Term": "agnatic",
       "Status": "Auto",
-      "My_Definition": "ag·nate  (ăg′nāt′)\nadj.\n1. Related on or descended from the father's or male side.\n2. Coming from a common source; akin.\nn.\nA relative on the father's or male side only.\n[Latin agnātus, past participle of agnāscī, to become an agnate : ad-, ad- + nāscī, to be born; see genə- in Indo-European roots.]\nag·nat′ic (ăg-năt′ĭk) adj.\nag·nat′i·cal·ly adv.\nag·na′tion n.",
+      "My_Definition": "",
       "Received_Definition": "Related through the male line: descended from a common male ancestor by links that pass only through males. Originally a technical category of Roman civil law (agnatio), defining family membership and inheritance through the paterfamilias; by extension, loosely, 'akin'.",
       "Etymology": "From agnate + -ic. Agnate (first recorded 1450–1500) from Latin agnatus 'paternal kinsman', past participle of agnasci 'to be born in addition', from ad- 'to' + (g)nasci 'to be born' (PIE *ǵenh₁- 'to beget').",
       "Original_Script": "",
@@ -2478,7 +2485,13 @@
       "Language": "Hebrew (Lurianic Kabbalah)",
       "Category": 0,
       "Gravity": 0,
-      "Lineages": null,
+      "Lineages": [
+        "L",
+        114,
+        165,
+        115,
+        171
+      ],
       "Bastardization_Op": "transposed",
       "Projects": [
         "L",
@@ -2499,7 +2512,7 @@
     "fields": {
       "Term": "reshimu",
       "Status": "Auto",
-      "My_Definition": "In Lurianic Kabbalah, Reshimu is the residual impression or trace of infinite Divine light that remained in the vacated space after God initiated the process of tzimtzum (contraction). Derived from a root meaning to mark or inscribe, it acts as a cosmic memory or blueprint that serves as the background allowing for independent, finite creation.\n",
+      "My_Definition": "",
       "Received_Definition": "In Lurianic Kabbalah, the trace or impression (reshimu min ha-or) of the infinite light that remains in the vacated space (chalal) after tzimtzum, and from which the kav, the thin line of renewed emanation, is drawn. Absent from Chaim Vital's Etz Chayim account, it was introduced as a qualifying clause by Moshe Zacuto (the void is not wholly empty) and became the linchpin of Schneur Zalman of Liadi's reading of tzimtzum, who likened it to the trace on a builder's blueprint.",
       "Etymology": "Hebrew, from the root r-sh-m (ר-שׁ-ם) 'to inscribe, mark, record'; cognate with Aramaic resham 'to inscribe, sign' (Daniel 5–6) and modern Hebrew reshima 'list, note'. The cosmogonic sense is a post-Lurianic technical usage.",
       "Original_Script": "רשימו",
@@ -2528,7 +2541,7 @@
     "fields": {
       "Term": "kenosis",
       "Status": "Auto",
-      "My_Definition": "kenosis (kɪˈnəʊsɪs)\nn\n(Ecclesiastical Terms) Christianity Christ's voluntary renunciation of certain divine attributes, in order to identify himself with mankind (Philippians 2:6–7)\n[C19: from Greek: an emptying, from kenoun to empty from kenos empty]\nkenotic adj, n\n",
+      "My_Definition": "",
       "Received_Definition": "In Christian theology, Christ's 'self-emptying' in the Incarnation, from Paul's ekenosen ('he emptied himself') in Philippians 2:7, where he takes 'the form of a servant'. Kenotic Christology, first expounded by name by Gottfried Thomasius and later associated with Charles Gore, disputes how far this emptying went: renunciation of all divine attributes, only relative ones, or only their exercise. In mystical and Orthodox usage it extends to the believer's emptying of self-will to receive God (John of the Cross).",
       "Etymology": "From Greek kenōsis (κένωσις) 'an emptying', from kenoō 'to empty', from kenos 'empty' (PIE *ken-). Pauline source: ekenosen, Phil. 2:7. In English as a theological term from 1873 (etymonline).",
       "Original_Script": "κένωσις",
@@ -2828,7 +2841,7 @@
     "fields": {
       "Term": "ossuary",
       "Status": "Auto",
-      "My_Definition": "ossuary\n\nnoun\nany receptacle for the burial of human bones\nhypernym\nreceptacle\n\nOssuary\n\n\nOssuary at the Gallipoli battlefield; contains the remains of French soldiers\nAn ossuary is a chest, box, building, well, or site made to serve as the final resting place of human skeletal remains. They are frequently used where burial space is scarce. A body is first buried in a temporary grave, then after some years the skeletal remains are removed and placed in an ossuary (\"os\" is \"bone\" in Latin[1]). The greatly reduced space taken up by an ossuary means that it is possible to store the remains of many more people in a single tomb than possible in coffins. The practice is sometimes known as grave recycling",
+      "My_Definition": "",
       "Received_Definition": "A chest, box, urn, building or site that serves as the final resting place of human skeletal remains, typically after a body has first decomposed in a temporary grave; used especially where burial space is scarce.",
       "Etymology": "From Late Latin ossuarium ('charnel house, receptacle for bones'), neuter of ossuarius ('of bones'), from os, pl. ossua ('bone'), PIE *ost-; formed on the model of mortuarium. English from the 1650s.",
       "Original_Script": "",
@@ -3009,7 +3022,7 @@
     "fields": {
       "Term": "chthonic",
       "Status": "Auto",
-      "My_Definition": "related to the ancient greek underworld - basis of chthulu mythology",
+      "My_Definition": "",
       "Received_Definition": "Of, relating to, or dwelling in or under the earth; in Greek religion, said of deities and spirits of the underworld (Hades, Persephone, the Erinyes), usually tied to death or fertility, and of the rites offered them (night sacrifice in pits or low altars, holocaust of dark animals, honey libations), as against ouranic or Olympian cult.",
       "Etymology": "From Greek khthonios 'of the earth, in the earth', from khthōn 'earth, ground' (chiefly poetic), from PIE *dhghem- 'earth'; English -ic adjective attested 1882. Variant chthonian.",
       "Original_Script": "χθόνιος",
@@ -3158,7 +3171,7 @@
     "fields": {
       "Term": "samekh",
       "Status": "Auto",
-      "My_Definition": "sa•mekh or sa•mech (ˈsɑ məx)\n\nn.\nthe 15th letter of the Hebrew alphabet.\n[1820–30; < Hebrew sāmekh, akin to sāmakh he supported]",
+      "My_Definition": "",
       "Received_Definition": "The fifteenth letter of the Hebrew alphabet (ס), representing /s/ and carrying the numerical value 60. It continues Phoenician sāmek, which also gave rise to Greek xi (Ξ); it is the only letter of the Semitic abjad with no surviving descendant in the Arabic alphabet.",
       "Etymology": "From Hebrew sāmekh, akin to sāmakh 'he supported' (root s-m-k, 'support, lean on'). Phoenician sāmek; the glyph is possibly based on a sign for a tent peg or support (the Egyptian djed 'pillar' has also been proposed). In English from 1820–30.",
       "Original_Script": "ס",
@@ -3216,7 +3229,7 @@
     "fields": {
       "Term": "dandiprat",
       "Status": "Auto",
-      "My_Definition": "dandiprat (ˈdændɪˌpræt) or dandyprat\nn\n1. (Historical Terms) a small English coin minted in the 16th century\n2. archaic\na. a small boy\nb. an insignificant person",
+      "My_Definition": "",
       "Received_Definition": "A small English silver coin of the early 16th century (reign of Henry VII), worth about two pence; by transfer, archaically, a small boy, a dwarfish person, or an insignificant, childish fellow.",
       "Etymology": "Origin uncertain. First recorded 1510–20. Also spelled dandyprat; Camden has 'Dandëprat'.",
       "Original_Script": "",
@@ -3244,7 +3257,7 @@
     "fields": {
       "Term": "emphyteusis",
       "Status": "Auto",
-      "My_Definition": "emphyteusis (ˌɛmfɪˈtjuːsɪs)\nn\n(Law) property law a continual right in a property that belongs to another",
+      "My_Definition": "",
       "Received_Definition": "In Roman and civil law, a perpetual (or long-term), heritable and alienable right to use and enjoy another's land as if one's own, on condition of cultivating or improving it and paying a fixed annual rent (canon) to the owner; the holder is the emphyteuta. Zeno fixed it as a distinct contract (contractus emphyteuticarius), and Justinian assimilated it to the older ager vectigalis.",
       "Etymology": "Late Latin emphyteusis, from Greek ἐμφύτευσις 'an implanting', from ἐμφυτεύειν 'to plant in' (en- 'in' + phyteuein 'to plant', phyton 'plant'). The term first appears in the Digest.",
       "Original_Script": "ἐμφύτευσις",
@@ -3299,7 +3312,7 @@
   {
     "id": 111,
     "fields": {
-      "Term": "bib·li·o·man·cy (bĭb′lē-ə-măn′sē) n. pl",
+      "Term": "bibliomancy",
       "Status": "Auto",
       "My_Definition": "",
       "Received_Definition": "Divination by opening a book held to contain truth (classically the Bible, Homer or Virgil; in Persianate cultures the Quran or the Divān of Hafez) at random and reading the first passage the eye or finger lands on as an answer or omen. Historically a branch of sortilege: the Roman sortes became sortes Homericae, sortes Virgilianae and sortes Sanctorum.",
@@ -3415,7 +3428,7 @@
     "fields": {
       "Term": "sodalities",
       "Status": "Auto",
-      "My_Definition": "In social anthropology, a sodality is a non-kin group organized for a specific purpose (economic, cultural, or other), frequently spanning villages or towns.\nThe Latin word sodalis means \"companion\", a sodality being an organization of companions or friends.",
+      "My_Definition": "",
       "Received_Definition": "In social anthropology, a non-kin association formed for a specific purpose (economic, ritual, military, cultural) that cuts across bands, villages or towns, often recruited by age or gender (examples in the literature: Crow and Cheyenne military societies, Maasai war camps). Elman Service gave the term this sense in his band–tribe–chiefdom–state model, for the cross-band institutions that integrate a tribe. In missiology, Ralph D. Winter's 'The Two Structures of God's Redemptive Mission' opposes sodalities (specialised, voluntary mission bodies such as orders and monasteries) to modalities (the local church or denomination). Older English sense: a fellowship, especially a Catholic lay confraternity.",
       "Etymology": "From French sodalité or directly from Latin sodalitas 'fellowship', from sodalis 'companion' (possibly originally 'one's own, relative'), from the PIE reflexive pronoun root (cf. Latin suescere 'to accustom'). In English from c. 1600 as 'companionship, fellowship'; later a religious guild; the anthropological sense dates from Service.",
       "Original_Script": "",
@@ -3476,7 +3489,7 @@
     "fields": {
       "Term": "homo economicus",
       "Status": "Auto",
-      "My_Definition": "homo economicus (ˌɛkəˈnɒmɪkəs)\nn\na theoretical human being who rationally calculates the costs and benefits of every action before making a decision, used as the basis for a number of economic theories and models",
+      "My_Definition": "",
       "Received_Definition": "'Economic man': the model of the human agent as consistently rational and narrowly self-interested, pursuing given ends as efficiently as possible; the rationality is one of means, not of the wisdom of the ends. It descends from J. S. Mill's abstraction of man as 'a being who desires to possess wealth' (1836) and underlies neoclassical and rational-choice economics.",
       "Etymology": "New Latin homo 'man, human being' + oeconomicus 'economic' (from Greek oikonomikos, oikos 'house' + nomos 'law, management'). The English 'economic man' arose in the late 19th c. among critics of Mill (J. K. Ingram, A History of Political Economy, 1888); the Latin form appears in C. S. Devas, The Groundwork of Economics (1883), and is often traced to Pareto (1906).",
       "Original_Script": "",
@@ -3533,7 +3546,7 @@
   {
     "id": 119,
     "fields": {
-      "Term": "apἀρυximos",
+      "Term": "apokēryximos",
       "Status": "Auto",
       "My_Definition": "",
       "Received_Definition": "Ancient Greek adjective (ἀποκηρύξιμος, -ον), \"to be sold by public auction\"; LSJ records it under ἀποκήρυκτος with an epigraphic citation (IG 2.476). It belongs to the ἀποκηρύσσω family, whose senses split between selling by herald's proclamation (auction) and publicly renouncing or disowning (a son, a claim).",
@@ -3564,7 +3577,7 @@
     "fields": {
       "Term": "mutagenicity",
       "Status": "Auto",
-      "My_Definition": "mu·ta·gen  (myo͞o′tə-jən, -jĕn′)\nn.\nAn agent, such as a chemical, ultraviolet light, or a radioactive element, that can induce or increase the frequency of mutation in an organism.",
+      "My_Definition": "",
       "Received_Definition": "The capacity of a physical, chemical or biological agent to induce permanent, transmissible changes in the amount or structure of an organism's genetic material, or to raise the rate of such mutation. Measured in toxicology by assays such as the bacterial Ames test (OECD 471).",
       "Etymology": "mutagen (1946, 'agent that causes mutation': mutation, from Latin mutare 'to change', + -gen, via French -gène from Greek -genēs 'born, produced') + -ic + -ity.",
       "Original_Script": "",
@@ -3661,7 +3674,8 @@
       "Lineages": [
         "L",
         152,
-        26
+        26,
+        209
       ],
       "Bastardization_Op": "faithful",
       "Projects": null,
@@ -3972,7 +3986,10 @@
       "Language": "Scots",
       "Category": 0,
       "Gravity": 0.02,
-      "Lineages": null,
+      "Lineages": [
+        "L",
+        208
+      ],
       "Bastardization_Op": "faithful",
       "Projects": null,
       "Portable_Axiom": "",
@@ -3997,7 +4014,10 @@
       "Language": "",
       "Category": 7,
       "Gravity": 0.05,
-      "Lineages": null,
+      "Lineages": [
+        "L",
+        80
+      ],
       "Bastardization_Op": "faithful",
       "Projects": null,
       "Portable_Axiom": "",
@@ -4102,7 +4122,7 @@
     "fields": {
       "Term": "ratiocinate",
       "Status": "Auto",
-      "My_Definition": "to use ones rational abilities to arrive at an outcome",
+      "My_Definition": "",
       "Received_Definition": "To reason formally and methodically, passing from premises to a conclusion; classically, to infer a third judgment from two given ones. Most writers treat it as a synonym for reasoning, though J. S. Mill and others restricted it to necessary (deductive) reasoning. Now rare outside elevated or ironic use.",
       "Etymology": "From Latin ratiocinatus, past participle of ratiocinari (to reckon, compute; to reason, infer), from ratio (reckoning, reason) + -cinari, probably related to conari (to endeavor). Verb attested in English 1640s; the noun ratiocination is earlier (1520s).",
       "Original_Script": "",
@@ -4395,7 +4415,7 @@
     "fields": {
       "Term": "xaipe",
       "Status": "Auto",
-      "My_Definition": "Greek for \"rejoice\", title of a book of poetry by e.e. cummings",
+      "My_Definition": "",
       "Received_Definition": "Ancient Greek imperative \"rejoice!\" / \"be glad!\", used as the everyday salutation both on meeting (\"hail\", \"hello\") and on parting (\"farewell\"). In English it is chiefly known as the title of E. E. Cummings's XAIPE: Seventy-One Poems (Oxford University Press, 1950), set in Greek capitals.",
       "Etymology": "Ancient Greek χαῖρε (khaîre), 2nd-person singular present active imperative of χαίρω (khaírō, \"rejoice, be glad\"), from Proto-Hellenic *kʰəřřō, from PIE *ǵʰer- (\"yearn\"). The imperative hardened into a greeting and a farewell. Cummings used it in capitals, XAIPE, as a book title (1950).",
       "Original_Script": "χαῖρε (ΧΑΙΡΕ)",
@@ -4452,7 +4472,7 @@
     "fields": {
       "Term": "clinamen",
       "Status": "Auto",
-      "My_Definition": "Clinamen is the unpredictable swerve of atoms in the atomistic doctrine of Epicurus. This swerving, according to Lucretius, provides the \"free will which living things throughout the world have\". Lucretius never gives the primary cause of the deflections.",
+      "My_Definition": "",
       "Received_Definition": "In Epicurean atomism as presented by Lucretius (De rerum natura II.216–224, 251), the minimal, unpredictable swerve of atoms from their straight downward fall 'at no fixed place or time'. Without it atoms would never collide and nature would produce nothing; Lucretius also makes it the ground of free will in living things. Harold Bloom (The Anxiety of Influence, 1973) repurposed it as the first revisionary ratio: a poet's corrective swerve, or misprision, away from a precursor.",
       "Etymology": "Latin clinamen, from clinare 'to incline'; plural clinamina. Lucretius's term (1st c. BCE) for the Epicurean atomic swerve, which is known mainly from his account rather than from Epicurus's surviving writings. Carried into literary theory by Harold Bloom (1973).",
       "Original_Script": "",
@@ -4888,7 +4908,7 @@
     "fields": {
       "Term": "monstration",
       "Status": "Auto",
-      "My_Definition": "imperative of showing something",
+      "My_Definition": "",
       "Received_Definition": "The act of showing or pointing out; in English an obsolete equivalent of 'demonstration' (proof, exhibition). In film narratology, André Gaudreault's term (Du littéraire au filmique, 1988; Eng. From Plato to Lumière, 2009) for narrative that proceeds by showing events in the present of performance rather than recounting them, the mode of the 'monstrator', opposed to narration and traced back to Plato's mimesis/diegesis distinction.",
       "Etymology": "From Latin monstratio (a showing, direction, indication; attested only in Terence, Adelphoe, and Vitruvius), from monstrare (to show, point out), itself from monstrum (portent, sign). Latin demonstrare is de- + monstrare, so monstration is the base form, not a back-formation from demonstration.",
       "Original_Script": "",
@@ -4917,7 +4937,7 @@
     "fields": {
       "Term": "quincunx",
       "Status": "Auto",
-      "My_Definition": "Square with a fifth node in the center - should produce 4 identical triangles.",
+      "My_Definition": "",
       "Received_Definition": "An arrangement of five things, four at the corners of a square or rectangle and one at its centre, as the five on a die or a playing card. Thomas Browne's The Garden of Cyrus (1658) made it the governing figure of a meditation on pattern in ancient plantations and in nature; in orcharding, trees set out by repeating this unit. Other senses: an astrological aspect of 150° (five signs apart), Galton's board, and a Roman coin worth five-twelfths of an as.",
       "Etymology": "From Latin quincunx 'five twelfths', from quinque (five) + uncia (a twelfth; source of 'ounce' and 'inch'). In Rome the name for five-twelfths of an as, and of a bronze coin of that value (Second Punic War), sometimes marked with five dots in this pattern. In English from the 1640s (astrological aspect); the five-point arrangement from the 1650s, popularised by Browne's The Garden of Cyrus (1658); the planting sense from the 1660s (John Evelyn).",
       "Original_Script": "",
@@ -5012,7 +5032,10 @@
       "Language": "",
       "Category": 9,
       "Gravity": 0.02,
-      "Lineages": null,
+      "Lineages": [
+        "L",
+        80
+      ],
       "Bastardization_Op": "faithful",
       "Projects": null,
       "Portable_Axiom": "",
@@ -5058,7 +5081,7 @@
     "fields": {
       "Term": "crucible",
       "Status": "Auto",
-      "My_Definition": "original usage: \"vessel or melting pot for chemical purposes, so tempered as to endure extreme heat,\" from Medieval Latin crucibulum \"melting pot for metals,\" originally \"night lamp.\"",
+      "My_Definition": "",
       "Received_Definition": "A vessel of heat-resistant material (clay, graphite, porcelain, later metal) in which metals or other substances are melted or brought to very high temperatures, in metallurgy, alchemy and chemistry. Figuratively, since the 1640s, a severe test or trial.",
       "Etymology": "First element might be Middle High German kruse \"earthen pot.\" Or perhaps it is from Latin crux on some fancied resemblance to a cross. Used figuratively of any severe test or trial since 1640s.",
       "Original_Script": "",
@@ -5291,7 +5314,7 @@
     "fields": {
       "Term": "labrys",
       "Status": "Auto",
-      "My_Definition": "noun a double-headed ax in Minoan mythology",
+      "My_Definition": "",
       "Received_Definition": "A double-bitted axe, a sacred symbol in Minoan Cretan religion, where it accompanies goddesses; later the attribute of the Carian storm god Zeus Labraundos and a recurrent emblem in Greek and Thracian cult. In modern use it is also an emblem of lesbian feminism and of some neo-pagan movements.",
       "Etymology": "From Ancient Greek λάβρυς (lábrys), which Plutarch reports as the Lydian word for the double axe (Lydian lapryš per Wiktionary). The traditional derivation of labyrinth from it ('house of the double axe', argued by Arthur Evans) is regarded as speculative by Beekes, who compares laura 'narrow passage'.",
       "Original_Script": "λάβρυς",
@@ -5379,7 +5402,7 @@
     "fields": {
       "Term": "extispicy",
       "Status": "Auto",
-      "My_Definition": "divination using entrails",
+      "My_Definition": "",
       "Received_Definition": "Divination by reading the organs of sacrificed animals, or a single act of such divination; a synonym of haruspicy, used especially in scholarship on Mesopotamian omen practice (e.g. at Mari and in Assyria).",
       "Etymology": "From Latin extispicium, from extispex 'diviner of entrails', from exta 'entrails' + -spex 'one who looks' (specere 'to look at', PIE *spek-), + -ium forming abstract nouns.",
       "Original_Script": "",
@@ -5436,7 +5459,7 @@
     "fields": {
       "Term": "Ecbatic",
       "Status": "Auto",
-      "My_Definition": "grammar - indicating result or consequence without intention",
+      "My_Definition": "",
       "Received_Definition": "In grammar, denoting mere result or consequence, as opposed to telic, which denotes intention or purpose; used chiefly of New Testament Greek ἵνα clauses, read ecbatically as 'so that' rather than telically as 'in order that' (Webster's 1913). A wider sense, 'drawn from the relation of cause and effect', especially of arguments, is recorded from 1836.",
       "Etymology": "From ecbasis, Latin ecbasis, Greek ekbasis 'a going out, issue, event', from ek- 'out' + basis 'a step', from bainein 'to go' (PIE *gwa-). English from 1836 (Online Etymology Dictionary).",
       "Original_Script": "",
@@ -5465,7 +5488,7 @@
     "fields": {
       "Term": "apophenia",
       "Status": "Auto",
-      "My_Definition": "the spontaneous perception of connections and\n      meaningfulness of unrelated phenomena.",
+      "My_Definition": "",
       "Received_Definition": "The tendency to perceive meaningful connections between unrelated things. Coined as Apophänie by the psychiatrist Klaus Conrad in Die beginnende Schizophrenie (1958), where it named an \"unmotivated seeing of connections\" accompanied by a specific feeling of abnormal, self-referential meaningfulness in the onset of delusion; it has since broadened into a name for an ordinary human propensity (seeing patterns in gambling outcomes, or a type I error in statistics).",
       "Etymology": "From German Apophänie, coined by Klaus Conrad in Die beginnende Schizophrenie: Versuch einer Gestaltanalyse des Wahns (1958), from Greek apophainein (to show, make known, declare), from apo- (from, away) + phainein (to show, make appear). English apophenia attested 1961; an instance is an apophany, formed against epiphany.",
       "Original_Script": "",
@@ -5517,6 +5540,1744 @@
       "WN_Lexname": "",
       "WN_Gloss": "",
       "WN_Hypernyms": ""
+    }
+  },
+  {
+    "id": 190,
+    "fields": {
+      "Term": "monotonic",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "In mathematics, said of a function or sequence that preserves or reverses order throughout its domain: it never decreases (monotonically increasing) or never increases (monotonically decreasing). It arose in calculus and was generalized in order theory to order-preserving (isotone) and order-reversing (antitone) maps; strictly monotonic functions are one-to-one and invertible.",
+      "Etymology": "From Greek monotonos 'of one tone' (mono- 'single' + tonos 'tension, pitch') + -ic. First recorded in English in 1797 in the musical sense 'of a single, unvarying note'; the mathematical sense, 'moving in one direction only', is a later transfer of 'one tone' to 'one tendency'.",
+      "Original_Script": "",
+      "Pronunciation": "/ˌmɒnəˈtɒnɪk/",
+      "Language": "",
+      "Category": 3,
+      "Gravity": 0.6,
+      "Lineages": [
+        "L",
+        213,
+        214
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Usage wavers between weak (non-decreasing) and strict (increasing) senses, and 'monotone' is often misused to mean increasing only. Fowler (1926) kept 'monotonic' for the primary sense 'of one pitch' against 'monotonous' (tedious); in Greek orthography it names the single-accent system that replaced the polytonic in 1982.",
+      "WN_Status": "Present",
+      "WN_Synset": "oewn-01551387-a",
+      "WN_Lexname": "adj.all",
+      "WN_Gloss": "of a sequence or function; consistently increasing and never decreasing or consistently decreasing and never increasing in value",
+      "WN_Hypernyms": ""
+    }
+  },
+  {
+    "id": 191,
+    "fields": {
+      "Term": "ganzfeld",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "A ganzfeld is a uniform, unstructured perceptual field; prolonged exposure produces the ganzfeld effect (loss of vision, then hallucinatory imagery), first studied by Wolfgang Metzger in 1930. In parapsychology, the ganzfeld experiment puts a 'receiver' in mild sensory deprivation (halved ping-pong balls over the eyes under red light, white or pink noise in headphones) while a 'sender' attends to a randomly chosen target, then scores the receiver's choice among usually four candidates against a 25% chance rate. Adapted by Charles Honorton (with William Braud), first full study Honorton and Harper (1974).",
+      "Etymology": "From German Ganzfeld 'whole, complete field' (ganz 'whole, entire' + Feld 'field'). Introduced into experimental psychology by Wolfgang Metzger, 'Optische Untersuchungen am Ganzfeld', Psychologische Forschung 13 (1930); taken into parapsychology in the early 1970s by Honorton and Braud.",
+      "Original_Script": "Ganzfeld",
+      "Pronunciation": "/ˈɡɑːnsˌfɛld/, /ˈɡænsˌfɛld/",
+      "Language": "German",
+      "Category": 8,
+      "Gravity": 0.3,
+      "Lineages": [
+        "L",
+        215,
+        216,
+        217
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Two senses share the word: the perceptual phenomenon (Metzger, uncontested) and the psi procedure, whose results remain disputed (Hyman–Honorton exchanges; independent replication not accepted by mainstream science). In German the word is a transparent compound (ganz + Feld), so it would read as Compound there; in English it is held by perceptual psychology and parapsychology.",
+      "WN_Status": "Absent",
+      "WN_Synset": "",
+      "WN_Lexname": "",
+      "WN_Gloss": "",
+      "WN_Hypernyms": ""
+    }
+  },
+  {
+    "id": 192,
+    "fields": {
+      "Term": "propaedeutic",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "Preliminary instruction: the knowledge or introductory course needed before, and as a condition of, the study of an art or science, though not sufficient for proficiency in it. Used as noun and as adjective ('preparatory'). Kant calls the Critique of Pure Reason, an examination of reason's sources and limits, 'the propaedeutic to the system of pure reason'; in medicine, propedeutics is the preliminary clinical examination of a patient (observation, palpation) before specialized diagnostics.",
+      "Etymology": "From Greek propaideuein (προπαιδεύω) 'to teach beforehand', from pro 'before' + paideuein 'to teach', from pais (genitive paidos) 'child'. English noun 1798, adjective by 1849; current in German academic use (Propädeutik) as the name for introductory university courses.",
+      "Original_Script": "",
+      "Pronunciation": "/ˌpɹoʊpiːˈdjuːtɪk/",
+      "Language": "",
+      "Category": 7,
+      "Gravity": 0.1,
+      "Lineages": [
+        "L",
+        202,
+        218
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Kant's propaedeutic is not an introduction that leads into the system but a critique that fixes its limits; its use is 'only negative'. The medical sense (preliminary clinical examination) is held by a discipline and would read as Field rather than Compound.",
+      "WN_Status": "Present",
+      "WN_Synset": "oewn-00893322-n",
+      "WN_Lexname": "noun.act",
+      "WN_Gloss": "a course that provides an introduction to an art or science (or to more advanced study generally)",
+      "WN_Hypernyms": "course"
+    }
+  },
+  {
+    "id": 193,
+    "fields": {
+      "Term": "vagabond",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "A person who wanders from place to place without a fixed home, and usually without a settled means of livelihood. In Middle English often simply one without a settled home, not necessarily in a bad sense; the sense of an idle, disreputable person without livelihood or habitation predominated from the 17th century. Also an adjective ('wandering, without fixed abode') and, rarely, a verb ('to roam').",
+      "Etymology": "From Old French vagabond, vacabond 'wandering, unsteady' (14th c.), from Late Latin vagabundus 'wandering, strolling about', from Latin vagari 'to wander' (from vagus 'wandering, undecided'; cf. vague) + the suffix -bundus (cf. moribund). English adjective early 15th c. (earlier vacabond, c. 1400); noun c. 1400, earlier wagabund, first found in a criminal indictment of 1311. Disreputable sense dominant from the 17th c.; vagabondage from 1813.",
+      "Original_Script": "",
+      "Pronunciation": "/ˈvæɡ.ə.bɒnd/",
+      "Language": "",
+      "Category": 9,
+      "Gravity": 0.02,
+      "Lineages": [
+        "L",
+        80
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "The word moved from neutral ('without a settled home') to pejorative ('idle, disreputable') by the 17th century; Wiktionary's first sense, a traveler of indeterminate destination, carries no stigma, so the word invokes either the wanderer or the outcast depending on the reading.",
+      "WN_Status": "Present",
+      "WN_Synset": "oewn-10764201-n",
+      "WN_Lexname": "noun.person",
+      "WN_Gloss": "a wanderer who has no established residence or visible means of support",
+      "WN_Hypernyms": "wanderer; poor person"
+    }
+  },
+  {
+    "id": 194,
+    "fields": {
+      "Term": "prosopography",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "The collective study of a defined group of people (their origins, careers, kinship, offices and connections) by putting the same set of questions to every member, so that patterns invisible in single lives become visible; counted among the auxiliary sciences of history. Used by German classical scholars for the Prosopographia Imperii Romani (from 1897) and brought to general attention by Lawrence Stone's essay 'Prosopography' (Daedalus, 1971).",
+      "Etymology": "From German Prosopographie, from New Latin prosopographia 'description of a person's appearance', from Greek prosōpon (πρόσωπον, 'face, mask, role, person') + -graphia ('writing, description'). Verboven et al. derive prosōpon from proshoraō 'to behold': 'that which is beheld'. English first known use 1896 (Merriam-Webster).",
+      "Original_Script": "",
+      "Pronunciation": "/ˌprɒsəˈpɒɡrəfi/",
+      "Language": "",
+      "Category": 7,
+      "Gravity": 0.3,
+      "Lineages": [
+        "L",
+        219,
+        220,
+        3
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Not the plural of biography: single lives matter as data for the group's patterns, not for their own sake. Read as the historian's method it is held by a discipline (Field); the parts still spell the older New Latin sense, a description of one person's appearance. Wikipedia's derivation from prosopopoeia is flagged there as needing clarification; the two share only prosōpon.",
+      "WN_Status": "Absent",
+      "WN_Synset": "",
+      "WN_Lexname": "",
+      "WN_Gloss": "",
+      "WN_Hypernyms": ""
+    }
+  },
+  {
+    "id": 195,
+    "fields": {
+      "Term": "Stichomythia",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "A technique of verse drama in which two characters speak in alternating single lines (sometimes half-lines or couplets), typically in a quick exchange of altercation or dispute. Characteristic of classical Greek tragedy (Aeschylus, Sophocles), carried through Seneca into Elizabethan drama (e.g. Richard III IV.iv, Hamlet III.iv).",
+      "Etymology": "From Greek στιχομυθία, from stichomythein (to speak dialogue in alternate lines), from stichos (row, line of verse) + mythos (speech, talk). Merriam-Webster gives 1861 as first known English use. Variant: stichomythy.",
+      "Original_Script": "στιχομυθία",
+      "Pronunciation": "/stɪkəˈmɪθɪə/",
+      "Language": "Ancient Greek",
+      "Category": 8,
+      "Gravity": 0.05,
+      "Lineages": [
+        "L",
+        221,
+        156
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "The mythos in the word is 'speech', not 'myth'. In modern criticism the term is stretched to any rapid line-by-line exchange (film, comedy), well beyond the verse-line unit it names.",
+      "WN_Status": "Absent",
+      "WN_Synset": "",
+      "WN_Lexname": "",
+      "WN_Gloss": "",
+      "WN_Hypernyms": ""
+    }
+  },
+  {
+    "id": 196,
+    "fields": {
+      "Term": "stasimon",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "In Greek tragedy, one of the regular choral odes sung between two episodes, as distinct from the parodos (the chorus's entrance song). Aristotle, Poetics 12 (1452b), defines it as a song of the chorus without anapaests or trochees.",
+      "Etymology": "From Greek στάσιμον, neuter of stasimos (standing, stationary), from the stem of histanai (to cause to stand). The Suda glosses it as a song the chorus sang while stationary. Plural stasima.",
+      "Original_Script": "στάσιμον",
+      "Pronunciation": "/ˈstæsəˌmɒn/",
+      "Language": "Ancient Greek",
+      "Category": 8,
+      "Gravity": 0.03,
+      "Lineages": [
+        "L",
+        221,
+        86,
+        156
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Why 'stationary' is uncertain: sung after the chorus took its station in the orchestra, or sung standing (Merriam-Webster: 'possibly'). The Suda also records stasimon as 'causing disturbance', via stasis (civil strife): the same root of standing, turned political.",
+      "WN_Status": "Absent",
+      "WN_Synset": "",
+      "WN_Lexname": "",
+      "WN_Gloss": "",
+      "WN_Hypernyms": ""
+    }
+  },
+  {
+    "id": 197,
+    "fields": {
+      "Term": "Effusive",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "Expressing feeling (praise, gratitude, pleasure, affection) freely and without restraint, often to the point of excess; gushing, demonstrative. Archaic: pouring out freely. In geology, of a volcanic eruption or rock: marked by or formed from a non-explosive outpouring of lava.",
+      "Etymology": "From Latin effūsus, past participle of effundere 'pour out, pour forth; lavish, squander' (ex- 'out' + fundere 'pour', from PIE *gheu- 'to pour'), + -ive; Merriam-Webster gives Medieval Latin effūsīvus 'lavish' as the immediate source. In English from the 17th century (Etymonline: 1660s, 'flowing profusely', especially of words; Merriam-Webster: c. 1687). Etymonline dates 'with extravagant display of feeling' to 1863; the geological sense was adopted in the 1800s.",
+      "Original_Script": "",
+      "Pronunciation": "/ɪˈfjuːsɪv/",
+      "Language": "",
+      "Category": 9,
+      "Gravity": 0.05,
+      "Lineages": null,
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "The sources disagree on order: Merriam-Webster treats the emotional sense as the oldest (c. 1687), Etymonline dates it to 1863 after 'flowing profusely'. The geological sense (effusive vs explosive eruption) is held by a discipline and would read as Field rather than ::.",
+      "WN_Status": "Present",
+      "WN_Synset": "oewn-00723968-s",
+      "WN_Lexname": "adj.all",
+      "WN_Gloss": "extravagantly demonstrative",
+      "WN_Hypernyms": ""
+    }
+  },
+  {
+    "id": 198,
+    "fields": {
+      "Term": "hieroglyphic",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "Of, belonging to, or written in a writing system made chiefly of pictorial characters, above all the sacred monumental script of ancient Egypt; also, inscribed with such characters. Figuratively, as hard to decipher as that script. As a noun, a hieroglyph, or (often plural) the Egyptian script itself.",
+      "Etymology": "From Late Latin hieroglyphicus, from Greek hieroglyphikos, from hieros (sacred) + glyphē (carving), from glyphein (to carve; PIE *gleubh-, to tear apart, cleave). English adjective 1580s, 'of the nature of Egyptian monumental writing'; noun use also 1580s. Plutarch began using the Greek adjective (ta hieroglyphika) as a noun for the Egyptian script.",
+      "Original_Script": "",
+      "Pronunciation": "/ˌhaɪɹəˈɡlɪfɪk/",
+      "Language": "",
+      "Category": 5,
+      "Gravity": 0.4,
+      "Lineages": [
+        "L",
+        222,
+        163,
+        32,
+        30
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "The figurative sense (merely hard to decipher, illegible) points to no carved sign and would read as :: rather than Mark. The Greek parts (sacred + carving) are also visible, so Compound is a close second.",
+      "WN_Status": "Present",
+      "WN_Synset": "oewn-02752960-a",
+      "WN_Lexname": "adj.pert",
+      "WN_Gloss": "written in or belonging to a writing system using pictorial symbols",
+      "WN_Hypernyms": ""
+    }
+  },
+  {
+    "id": 199,
+    "fields": {
+      "Term": "bollocks",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "Vulgar British and Irish slang. Literally the testicles; in the now dominant figurative use, nonsense or rubbish, as a noun ('a load of bollocks') or as an exclamation of contemptuous disbelief. In Irish use also a contemptible or foolish person.",
+      "Etymology": "Variant of ballocks, from Middle English ballokes, Old English beallucas 'testicles' (diminutive of ball), from Proto-Germanic *ball-, PIE *bhel- 'to blow, swell'. The spelling bollocks is attested from 1744; the exclamation 'nonsense!' from 1919 (Etymonline).",
+      "Original_Script": "",
+      "Pronunciation": "/ˈbɒləks/",
+      "Language": "",
+      "Category": 9,
+      "Gravity": 0,
+      "Lineages": [
+        "L",
+        137
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "The anatomical sense is the root, but the slang 'nonsense' sense now governs usage. WordNet lists 'bollocks' only as a verb (to botch) and has the literal sense only under singular 'bollock'; it does not record 'nonsense'.",
+      "WN_Status": "Present",
+      "WN_Synset": "oewn-05532266-n",
+      "WN_Lexname": "noun.body",
+      "WN_Gloss": "one of the two male reproductive glands that produce spermatozoa and secrete androgens",
+      "WN_Hypernyms": "male reproductive gland; gonad"
+    }
+  },
+  {
+    "id": 200,
+    "fields": {
+      "Term": "waste book",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "In bookkeeping, a merchant's rough book in which every transaction was entered daily, as it occurred and without order, to be transcribed later into the journal and then the ledger; once transcribed it was no longer needed. By transfer, a scholar's or writer's rough notebook in the commonplace tradition: Isaac Newton's Waste Book, and Georg Christoph Lichtenberg's Sudelbücher, which he modelled explicitly on the merchant's waste book, journal and ledger (Notebook E, 1775–76).",
+      "Etymology": "English waste + book: named for its temporary use, since once its entries were transferred to the journal the book could be discarded. German equivalents Sudelbuch, Klitterbuch (Lichtenberg's terms).",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 3,
+      "Gravity": 0.15,
+      "Lineages": [
+        "L",
+        223,
+        73
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Not a daybook: a single waste book took every transaction, where daybooks were kept per category. Read in its bookkeeping sense alone the term is held by a discipline and would be Field; Translatio is for the transferred, note-taking sense Lichtenberg made explicit.",
+      "WN_Status": "Partial",
+      "WN_Synset": "oewn-13425421-n  (head: book)",
+      "WN_Lexname": "noun.possession",
+      "WN_Gloss": "a record in which commercial accounts are recorded",
+      "WN_Hypernyms": "record"
+    }
+  },
+  {
+    "id": 201,
+    "fields": {
+      "Term": "phallogocentrism",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "In deconstruction, Jacques Derrida's term for the joint privileging of the masculine (the phallus) and of the logos (speech, presence, determinate meaning) in the way Western thought constructs meaning; the blend insists that phallocentrism and logocentrism are one system. Taken up by écriture féminine (Cixous and Clément, The Newly Born Woman, 1975) and by Judith Butler, whose 1990 preface to Gender Trouble names phallogocentrism and compulsory heterosexuality as the institutions to be decentred.",
+      "Etymology": "Neologism. From French phallogocentrisme, coined by Jacques Derrida: phallo- (Greek phallos) + logocentrisme (Greek logos, word, reason + centre). A blend of phallocentrism and logocentrism.",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 2,
+      "Gravity": 0.05,
+      "Lineages": [
+        "L",
+        157,
+        5,
+        4
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Not simply phallocentrism (masculine privilege) or logocentrism (privilege of logos and presence): the coinage claims the two cannot be separated. Derrida and others treat phonocentrism, the priority of speech over writing, as part of it.",
+      "WN_Status": "Absent",
+      "WN_Synset": "",
+      "WN_Lexname": "",
+      "WN_Gloss": "",
+      "WN_Hypernyms": ""
+    }
+  },
+  {
+    "id": 202,
+    "fields": {
+      "Term": "Vulgate",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "The Latin translation of the Bible made chiefly by St Jerome from Hebrew and Greek at the end of the 4th century (completed c. 405), which became the Bible of the Latin Church; as revised in 1592 it was adopted as the official text of the Roman Catholic Church.",
+      "Etymology": "From Medieval Latin Vulgata, from Late Latin vulgata (in vulgata editio, 'popular edition'), feminine past participle of vulgare 'to make common or public, spread among the multitude', from vulgus 'the common people'. English c. 1600.",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 8,
+      "Gravity": 0.02,
+      "Lineages": [
+        "L",
+        224,
+        81,
+        83,
+        123
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "The name says 'made common', yet the 1592 revision made it the authorised text: the popular edition became the official one. Its root vulgus is the same as vulgar.",
+      "WN_Status": "Present",
+      "WN_Synset": "oewn-06460264-n",
+      "WN_Lexname": "noun.communication",
+      "WN_Gloss": "the Latin edition of the Bible translated from Hebrew and Greek mainly by St. Jerome at the end of the 4th century; as revised in 1592 it was adopted as the official text for the Roman Catholic Church",
+      "WN_Hypernyms": "Bible"
+    }
+  },
+  {
+    "id": 203,
+    "fields": {
+      "Term": "asotos",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "Ancient Greek adjective: literally 'not saved', abandoned; hence debauched, dissolute; profligate, a spendthrift. Its adverb asōtōs occurs in the New Testament only at Luke 15:13, where the younger son squanders his substance zōn asōtōs, 'living prodigally' (KJV 'riotous living'). The noun asōtia names prodigality both there and in Aristotle's Nicomachean Ethics, a shared word that shaped early modern readings of the parable.",
+      "Etymology": "Verbal adjective from a- (privative, 'not') + sōzein ('to save'): 'unsaved'. Adverb asōtōs, noun asōtia. Modern Greek άσωτος (ásotos).",
+      "Original_Script": "ἄσωτος",
+      "Pronunciation": "/á.sɔː.tos/ (Attic); /ˈa.so.tos/ (Koine)",
+      "Language": "Ancient Greek",
+      "Category": 1,
+      "Gravity": 0.02,
+      "Lineages": [
+        "L",
+        81,
+        86
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "English prodigal (Latin prodigus, wasteful) carries only the spending; the Greek root says 'unsaved', a sense lost in the Vulgate's luxuriose and the KJV's 'riotous'.",
+      "WN_Status": "Absent",
+      "WN_Synset": "",
+      "WN_Lexname": "",
+      "WN_Gloss": "",
+      "WN_Hypernyms": ""
+    }
+  },
+  {
+    "id": 204,
+    "fields": {
+      "Term": "khōra",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "In Plato's Timaeus, the 'third kind' (triton genos, 48e) beside the intelligible Forms and their sensible copies: the receptacle that gives a place to everything that comes to be, itself void of all forms, 'the Mother and Receptacle' of the generated world (51a), and apprehended only 'by a sort of bastard reckoning' (logismos nothos, 52b). In ordinary Greek, place, land, country. Derrida's essay 'Khōra' (1993) reads it as what defies naming and either/or logic.",
+      "Etymology": "Ancient Greek khōrā (Ionic khōrē): place, spot; one's place; land, country. Origin uncertain: Beekes compares khēra 'widow', from PIE *ǵʰeh₁- 'to leave behind' (original sense 'unoccupied space'), but this is far from certain; older theories posit a Pre-Greek substrate.",
+      "Original_Script": "χώρα",
+      "Pronunciation": "/kʰɔ̌ː.raː/ (Attic)",
+      "Language": "Ancient Greek",
+      "Category": 1,
+      "Gravity": 0.2,
+      "Lineages": [
+        "L",
+        97,
+        86,
+        157
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Aristotle (Physics IV) identified Plato's khōra with matter and place; the Timaeus resists this, making it neither Form nor sensible thing. Grasped by logismos nothos, it is the Lexicon's own case of reading 2 of bastardy.",
+      "WN_Status": "Absent",
+      "WN_Synset": "",
+      "WN_Lexname": "",
+      "WN_Gloss": "",
+      "WN_Hypernyms": ""
+    }
+  },
+  {
+    "id": 205,
+    "fields": {
+      "Term": "dissipavit",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "Latin, 'he scattered, squandered': third-person singular perfect active indicative of dissipō (to scatter, disperse; to squander; to demolish, ruin). In the Vulgate's parable of the prodigal son, Luke 15:13: 'et ibi dissipavit substantiam suam vivendo luxuriose', 'and there wasted his substance, living riotously' (Douay-Rheims), where luxuriose renders the Greek asōtōs.",
+      "Etymology": "Perfect of dissipō (dissipāre, dissipāvī, dissipātum; also dissupō), by surface analysis dis- + supō.",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "Latin",
+      "Category": 1,
+      "Gravity": 0.02,
+      "Lineages": [
+        "L",
+        81,
+        224
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "The verb's first sense is scattering, not spending: the son disperses his substance the way corrupt men 'dissipant civitatem', bring a city to ruin (Vulgate, Prov. 29:8).",
+      "WN_Status": "Absent",
+      "WN_Synset": "",
+      "WN_Lexname": "",
+      "WN_Gloss": "",
+      "WN_Hypernyms": ""
+    }
+  },
+  {
+    "id": 206,
+    "fields": {
+      "Term": "animus",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "Ill will or hostility, usually toward a particular person or thing (in English from 1820, first as 'temper', usually in a hostile sense). Separately, in Jung's analytical psychology (from 1923), the masculine component of a woman's personality, counterpart of the anima.",
+      "Etymology": "From Latin animus 'rational soul, mind, life, consciousness; courage, desire', related to anima 'living being, soul, breath', from PIE *ane- 'to breathe'. English 1820; the Jungian sense 1923. No plural in English.",
+      "Original_Script": "",
+      "Pronunciation": "/ˈæ.nɪ.məs/",
+      "Language": "",
+      "Category": 9,
+      "Gravity": 0.01,
+      "Lineages": [
+        "L",
+        151
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Adam Phillips's 'So much animus spells some complicity' (on Pater's detractors, LRB 1995) uses the hostile sense. The Jungian animus shares only the Latin word, whose root sense (mind, spirit, courage) carries no hostility.",
+      "WN_Status": "Present",
+      "WN_Synset": "oewn-07563566-n",
+      "WN_Lexname": "noun.feeling",
+      "WN_Gloss": "a feeling of ill will arousing active hostility",
+      "WN_Hypernyms": "hostility"
+    }
+  },
+  {
+    "id": 208,
+    "fields": {
+      "Term": "lacunae",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "Plural of lacuna: a gap or missing part, especially a blank or lost portion in a manuscript or text; by extension a gap in knowledge, coverage or argument. In anatomy, botany and zoology, a small cavity or space. Lydia Davis asks forgiveness for 'any lacunae' in her essay on the Stoics (LRB, 2026).",
+      "Etymology": "From Latin lacuna 'hole, pit', figuratively 'a gap, void, want', diminutive of lacus 'pond, lake; hollow, opening' (PIE *laku-). English 1660s in the manuscript sense; from c. 1700 in the literal sense in the natural sciences. Latin plural lacunae.",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 9,
+      "Gravity": 0.15,
+      "Lineages": [
+        "L",
+        123
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "In textual criticism a lacuna is a physical loss in a witness, held by that discipline (Field); in common use it is any gap. The adjectives have divided the territory: lacunal for manuscripts, lacunary in mathematics, lacunar in architecture.",
+      "WN_Status": "Present",
+      "WN_Synset": "oewn-03637480-n",
+      "WN_Lexname": "noun.artifact",
+      "WN_Gloss": "a blank gap or missing part",
+      "WN_Hypernyms": "gap"
+    }
+  },
+  {
+    "id": 209,
+    "fields": {
+      "Term": "ataraxia",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "Freedom from disturbance: the untroubled, unperturbed state of mind that Hellenistic philosophy set as a mark of the good life; a term used by Stoics and Skeptics, and in Epicurus the tranquillity in which pleasure itself consists. Moses Hadas rendered it 'unruffledness' (cited by Lydia Davis).",
+      "Etymology": "From Greek ataraxia 'impassiveness', from a- (privative, 'not') + tarassein (Attic tarattein) 'to disturb, confuse' (PIE *dhrehgh-). English c. 1600, often as ataraxy; regarded as a neologism when ataraxia reappeared in print in 1858. Related: ataractic (1906; of drugs, 1955).",
+      "Original_Script": "ἀταραξία",
+      "Pronunciation": "/ætəˈɹæksiə/",
+      "Language": "Ancient Greek",
+      "Category": 1,
+      "Gravity": 0.02,
+      "Lineages": [
+        "L",
+        169,
+        99
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Not indifference or the absence of feeling: in Johnny's steer it is steadiness through the coming and going of pleasure and pain. Read through its visible parts (a- + tarassein) it would be Compound, a close second.",
+      "WN_Status": "Present",
+      "WN_Synset": "oewn-04911737-n",
+      "WN_Lexname": "noun.attribute",
+      "WN_Gloss": "peace of mind",
+      "WN_Hypernyms": "repose"
+    }
+  },
+  {
+    "id": 210,
+    "fields": {
+      "Term": "Epilegomena",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "Remarks set after a work: concluding or supplementary observations, the counterpart of prolegomena (a preliminary discussion). Best known from Jane Ellen Harrison's Epilegomena to the Study of Greek Religion (Cambridge, 1921), which answers her earlier Prolegomena to the Study of Greek Religion.",
+      "Etymology": "From Greek epilegomena, 'things said in addition', neuter plural present passive participle of epilegein (ἐπιλέγω) 'to say in addition, add further' (also 'to choose', 'to read'), from epi- 'on, onto' + legein 'to choose, to say'. Formed on the model of prolegomena (prolegomenon, 'that which is said beforehand').",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 7,
+      "Gravity": 0.05,
+      "Lineages": [
+        "L",
+        225,
+        73
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Not an epilogue, which closes a narrative from inside; epilegomena stand outside the work as commentary on it. Far rarer than prolegomena.",
+      "WN_Status": "Absent",
+      "WN_Synset": "",
+      "WN_Lexname": "",
+      "WN_Gloss": "",
+      "WN_Hypernyms": ""
+    }
+  },
+  {
+    "id": 211,
+    "fields": {
+      "Term": "Dipinti",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "In archaeology and epigraphy, inscriptions painted or written with brush or ink on a surface (as opposed to engraved or scratched): on walls, amphorae, ostraca, coffins and the like. Amphora dipinti (Latin tituli picti) record shippers, origin, contents, weights and customs controls.",
+      "Etymology": "Borrowed from Italian dipinto 'painted; a painting', plural dipinti, past participle of dipingere 'to paint' (possibly from Vulgar Latin *dēpinctus for Latin dēpictus). Latin equivalent titulus pictus.",
+      "Original_Script": "",
+      "Pronunciation": "/diˈpin.ti/",
+      "Language": "Italian",
+      "Category": 5,
+      "Gravity": 0.3,
+      "Lineages": [
+        "L",
+        222,
+        148,
+        226
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "The line against graffiti (scratched) and incised inscriptions is the medium, not the content. Painted inscriptions are fragile, often lost to unsuitable soils or careless cleaning after excavation (RIB).",
+      "WN_Status": "Absent",
+      "WN_Synset": "",
+      "WN_Lexname": "",
+      "WN_Gloss": "",
+      "WN_Hypernyms": ""
+    }
+  },
+  {
+    "id": 212,
+    "fields": {
+      "Term": "heretic",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "One who holds a doctrine or opinion at variance with established or dominant standards: originally in religion, one who professes the faith but maintains doctrines the Church condemns; by transfer (from the late 14th century), a dissenter from orthodoxy in any field.",
+      "Etymology": "Mid-14c., from Old French eretique, from Church Latin haereticus, from Greek hairetikos 'able to choose' (in the New Testament 'heretical'), verbal adjective of hairein 'to take, choose'. Cognate hairesis: 'a choosing; a philosophical sect, school', which Church writers used of the Sadducees, the Pharisees and the Christians themselves.",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 9,
+      "Gravity": 0.02,
+      "Lineages": [
+        "L",
+        83,
+        134
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Not an unbeliever: 'the heretic is not an unbeliever (far from it) but rather a man who emphasizes some point of doctrine too strongly' (Russell Kirk). The Greek root names choice without blame; the pejorative is the Church's.",
+      "WN_Status": "Present",
+      "WN_Synset": "oewn-10191625-n",
+      "WN_Lexname": "noun.person",
+      "WN_Gloss": "a person who holds unorthodox opinions in any field (not merely religion)",
+      "WN_Hypernyms": "nonconformist"
+    }
+  },
+  {
+    "id": 213,
+    "fields": {
+      "Term": "lamda",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "Nonstandard spelling of lambda (Λ, λ), the eleventh letter of the Greek alphabet, representing /l/ and with the numeral value 30. It derives from Phoenician lamed and gave rise to Latin L and Cyrillic El. The spelling 'lamda' is the one used in Unicode character names and follows Modern Greek λάμδα.",
+      "Etymology": "Greek lambda, a Semitic loan akin to Hebrew lamedh. Classical grammarians called the letter labda (λάβδα); Modern Greek has lamda (λάμδα), and the spelling lambda (λάμβδα) belongs to the long transition between them. 'Lamda' is the spelling adopted by Unicode (U+039B, U+03BB).",
+      "Original_Script": "Λ λ (λάμδα)",
+      "Pronunciation": "/ˈlæmdə/",
+      "Language": "Greek",
+      "Category": 5,
+      "Gravity": 0.05,
+      "Lineages": [
+        "L",
+        148,
+        135
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Wiktionary marks 'lamda' as nonstandard or a misspelling despite its Unicode standing. If the Lexicon means lambda as a symbol in use (Church's lambda calculus, the cosmological constant, eigenvalues), the meaning is held by that discipline and the category would read as Field; the capitalised acronyms LaMDA and LAMDA are different words.",
+      "WN_Status": "Partial",
+      "WN_Synset": "oewn-06848256-n  (head: lambda)",
+      "WN_Lexname": "noun.communication",
+      "WN_Gloss": "the 11th letter of the Greek alphabet",
+      "WN_Hypernyms": "letter"
+    }
+  },
+  {
+    "id": 214,
+    "fields": {
+      "Term": "aubade",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "A poem or song welcoming or lamenting the arrival of dawn, classically one in which lovers part at daybreak. The form comes out of medieval Occitan and French lyric (the troubadour alba); Donne's 'The Sun Rising' is a standard English example. Also, in music, a morning concert, especially outdoors.",
+      "Etymology": "From French aubade (15th c.), from Provençal/Occitan aubada, from auba 'dawn', from Latin alba, fem. of albus 'white'; PIE *albho- 'white'. In English from the 1670s, first as a morning open-air song or musical announcement of dawn (Etymonline). Wiktionary routes it instead through Old Spanish albada.",
+      "Original_Script": "",
+      "Pronunciation": "/oʊˈbɑːd/",
+      "Language": "French",
+      "Category": 9,
+      "Gravity": 0.02,
+      "Lineages": [
+        "L",
+        227
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Contrasted with the serenade and nocturne (evening songs). The narrow genre sense (lovers parting at dawn) and the broad one (any dawn poem) are both current; under the narrow sense poetics holds the word and Field would be arguable.",
+      "WN_Status": "Absent",
+      "WN_Synset": "",
+      "WN_Lexname": "",
+      "WN_Gloss": "",
+      "WN_Hypernyms": ""
+    }
+  },
+  {
+    "id": 215,
+    "fields": {
+      "Term": "farrago",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "A confused mixture; a hodgepodge, usually said with contempt of a jumble of ideas, statements or materials ('a farrago of lies').",
+      "Etymology": "From Latin farrago 'mixed fodder, a mix of grains for animal feed', from far (genitive farris) 'emmer, grain'; doublet of farro. Already figurative in Latin: Juvenal calls the matter of his satires 'nostri farrago libelli' (Satire 1.86). In English from the 1630s.",
+      "Original_Script": "",
+      "Pronunciation": "/fəˈrɑːɡoʊ/",
+      "Language": "",
+      "Category": 3,
+      "Gravity": 0.05,
+      "Lineages": [
+        "L",
+        228
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "The transfer from cattle feed to a book's contents happened in Latin; English borrowed the word already figurative, so the agricultural sense is etymology, not current use.",
+      "WN_Status": "Present",
+      "WN_Synset": "oewn-08416934-n",
+      "WN_Lexname": "noun.group",
+      "WN_Gloss": "a motley assortment of things",
+      "WN_Hypernyms": "assortment"
+    }
+  },
+  {
+    "id": 216,
+    "fields": {
+      "Term": "vesania",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "Madness, insanity: an old medical and philosophical name for mental derangement. In eighteenth-century nosology it named the disorders of judgment: a class (Vesaniae) in Sauvages, and in William Cullen's Synopsis nosologiae methodicae (1769) an order of the Neuroses, disorders of judgment without fever or coma, comprising amentia, melancholia, mania and oneirodynia. In Kant's Anthropology (1798) vesania (Aberwitz) is the fourth form of derangement, 'the sickness of a deranged reason', which overleaps the whole ladder of experience to grasp at principles exempt from its touchstone.",
+      "Etymology": "Learned borrowing from Latin vēsānia 'madness, insanity', from vēsānus 'mad, insane' (vē- privative + sānus 'sound, healthy') + -ia. Already a classical Latin word; in English used chiefly as a technical term of 18th–19th-century nosology (Linnaeus, Sauvages, Cullen, Kant, later Kahlbaum). Survives as a literary word in Italian and Spanish.",
+      "Original_Script": "",
+      "Pronunciation": "Classical Latin [weːˈsaː.ni.a]",
+      "Language": "Latin",
+      "Category": 8,
+      "Gravity": 0.02,
+      "Lineages": [
+        "L",
+        229,
+        202,
+        211
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Not one sense across its users: for Cullen the vesaniae are a whole order of disorders of judgment, for Kant vesania is specifically derangement of reason (distinct from amentia, dementia and insania), and Kahlbaum later set the vesaniae (total insanities) against the vecordiae (partial ones). In Italian and Spanish it is still ordinary literary vocabulary ('madness', also 'rage'); read there, the category would be ::, not Field.",
+      "WN_Status": "Absent",
+      "WN_Synset": "",
+      "WN_Lexname": "",
+      "WN_Gloss": "",
+      "WN_Hypernyms": ""
+    }
+  },
+  {
+    "id": 217,
+    "fields": {
+      "Term": "oneirodynia",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "A violent or troubled imagination during sleep, taking nightmare and sleepwalking together as one disorder. A genus in William Cullen's Synopsis nosologiae methodicae (1769), placed in the order Vesaniae and defined as 'a violent or troublesome imagination in time of sleep', with somnambulism among its species. John Polidori, later Byron's physician, wrote his Edinburgh medical dissertation on it (1815).",
+      "Etymology": "Modern (medical) Latin, from Greek oneiros 'dream' + odynē 'pain' (as in -odynia): literally 'dream-pain', i.e. nightmare. Cullen extended it to cover somnambulism. Who coined it, and when, not established this run.",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 0,
+      "Gravity": 0.02,
+      "Lineages": [
+        "L",
+        229,
+        211
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "The literal sense (painful dream, nightmare) and Cullen's nosological sense (any troubled imagination in sleep, sleepwalking included) diverge. Category left open: if Cullen coined it, Coinage; if he took over an existing Greek medical compound, Compound.",
+      "WN_Status": "Absent",
+      "WN_Synset": "",
+      "WN_Lexname": "",
+      "WN_Gloss": "",
+      "WN_Hypernyms": ""
+    }
+  },
+  {
+    "id": 218,
+    "fields": {
+      "Term": "chorea",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "Brief, irregular, purposeless involuntary movements, chiefly rapid movements of the limbs, that give a dance-like look; also the name of diseases marked by them (Sydenham's chorea, the acute childhood form described in 1686; Huntington's chorea, the hereditary adult form described by George Huntington in 1872). Paracelsus is credited with first using the word for a movement disorder, sorting the medieval dancing manias into chorea imaginativa, chorea lasciva and chorea naturalis.",
+      "Etymology": "Modern Latin chorea, from Latin chorea 'a dance', from Greek khoreia 'choral dance' (khoros 'round dance; band of dancers'). Medical use begins with chorea Sancti Viti, 'St Vitus' dance' (Etymonline dates the Modern Latin phrase to the 1620s; histories of neurology credit Paracelsus, early 16th c.). English sense 'nervous disease marked by irregular and involuntary motions' from 1806.",
+      "Original_Script": "χορεία",
+      "Pronunciation": "/kəˈriːə/",
+      "Language": "",
+      "Category": 3,
+      "Gravity": 0.03,
+      "Lineages": [
+        "L",
+        230,
+        231
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "'St Vitus' dance' first named the psychogenic dancing manias; Sydenham reused it for an organic disorder, a confusion that persisted into the 18th century (James's Medicinal Dictionary listed both together). Not athetosis, tic or myoclonus, from which chorea was separated only late.",
+      "WN_Status": "Present",
+      "WN_Synset": "oewn-14118363-n",
+      "WN_Lexname": "noun.state",
+      "WN_Gloss": "any of several degenerative nervous disorders characterized by spasmodic movements of the body and limbs",
+      "WN_Hypernyms": "nervous disorder; degenerative disorder"
+    }
+  },
+  {
+    "id": 219,
+    "fields": {
+      "Term": "Genius",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "Exceptional, original creative or intellectual power, and a person who has it. The word first named the Roman tutelary spirit allotted to each person at birth (and to families and places). Kant's Critique of Judgment (1790, §46) fixes the aesthetic sense: genius is 'the talent (natural gift) that gives the rule to art', the inborn productive disposition (ingenium) through which nature gives art its rule.",
+      "Etymology": "From Latin genius 'guardian spirit watching over a person from birth; inborn nature; wit, talent', originally 'generative power', from the PIE root *gene- 'give birth, beget' (cf. gignere, gens, genus). In English late 14c. as a tutelary spirit; 'characteristic disposition' 1580s; 'person of natural intelligence or talent' and 'exalted natural mental ability' by the 1640s. French génie, used to render Arabic jinni, gave the 'genie' sense (English 1748).",
+      "Original_Script": "",
+      "Pronunciation": "/ˈdʒiː.nɪəs/",
+      "Language": "",
+      "Category": 4,
+      "Gravity": 0.05,
+      "Lineages": [
+        "L",
+        232,
+        202
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "The Roman genius is a spirit one has; the modern genius is what one is, or who one is ('a genius'), so possession has turned into identity. Read only in the modern ordinary sense, where the figure no longer shows, the category would be ::.",
+      "WN_Status": "Present",
+      "WN_Synset": "oewn-05633156-n",
+      "WN_Lexname": "noun.cognition",
+      "WN_Gloss": "exceptional creative ability",
+      "WN_Hypernyms": "creativity"
+    }
+  },
+  {
+    "id": 220,
+    "fields": {
+      "Term": "iotacism",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "The convergence of several Greek vowels and diphthongs (η, υ, ει, οι, υι) on the sound of iota, [i], in post-classical and Modern Greek; by extension, any pronunciation of another vowel as [i]. Textual critics also use the word (usually as 'itacism') for manuscript misspellings caused by these mergers.",
+      "Etymology": "From Ancient Greek ἰωτακισμός (iōtakismós), after the letter iota; analyzable in English as iota + -cism. Variant 'itacism' comes from the post-shift pronunciation of eta as [ˈita]. Erasmus, Dialogus de recta Latini Graecique sermonis pronuntiatione (1528), argued that η had been [e] in ancient Greek, against the iotacist (Reuchlinian) pronunciation.",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 7,
+      "Gravity": 0.05,
+      "Lineages": [
+        "L",
+        137,
+        123,
+        233
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "'Itacism' and 'iotacism' name the same merger from opposite letters (eta vs iota); in the Erasmian–Reuchlinian dispute the labels 'etacism' and 'itacism' marked rival reconstructions of Greek pronunciation. In textual criticism 'itacism' stretches loosely to any vowel misspelling.",
+      "WN_Status": "Absent",
+      "WN_Synset": "",
+      "WN_Lexname": "",
+      "WN_Gloss": "",
+      "WN_Hypernyms": ""
+    }
+  },
+  {
+    "id": 221,
+    "fields": {
+      "Term": "cataphora",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "In linguistics, reference in which an expression (the cataphor, typically a pronoun) points forward to a later, more specific expression (the postcedent) that fixes its meaning, as in 'When he arrived home, John went to sleep.' It is the converse of anaphora; both are kinds of endophora.",
+      "Etymology": "From Ancient Greek καταφορά (kataphorá, 'a downward motion'), from κατά (katá, 'down') + φέρω (phérō, 'I carry'). The linguistic sense (forward reference) is not readable from the Greek gloss.",
+      "Original_Script": "",
+      "Pronunciation": "/kætəˈfɔɹə/",
+      "Language": "",
+      "Category": 8,
+      "Gravity": 0.1,
+      "Lineages": [
+        "L",
+        234
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Strict cataphora requires a pronoun as the forward-pointing element; broader usage counts any general noun phrase that co-refers with a later, more specific one ('a little girl, Jessica'). Not to be confused with rhetorical anaphora (repetition of an opening word).",
+      "WN_Status": "Absent",
+      "WN_Synset": "",
+      "WN_Lexname": "",
+      "WN_Gloss": "",
+      "WN_Hypernyms": ""
+    }
+  },
+  {
+    "id": 222,
+    "fields": {
+      "Term": "hyponoia",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "Ancient Greek for an 'under-meaning': the hidden or deeper sense taken to lie beneath the literal surface of a text, especially of Homer and the myths. It was the classical Athenian word for what later came to be called allegory; Plato uses it at Republic 378d when barring stories told 'with or without hyponoiai' from the education of the young, and Plutarch (How the Young Man Should Study Poetry 19e) notes that what used to be called hyponoiai are now called allegoriai.",
+      "Etymology": "From Greek ὑπόνοια, from ὑπονοέω (to suspect, guess at, think covertly), from ὑπό (under) + νοέω (to think, perceive; cf. νόος, mind). Attested in classical Attic (Plato, Xenophon); displaced as the term for figurative meaning by allēgoria (allos 'other' + agoreuein 'to speak') by the early centuries CE.",
+      "Original_Script": "ὑπόνοια",
+      "Pronunciation": "/hy.pó.noi̯.a/ (Attic); English /haɪˈpɒnɔɪə/",
+      "Language": "Ancient Greek",
+      "Category": 1,
+      "Gravity": 0.15,
+      "Lineages": [
+        "L",
+        97,
+        163,
+        235
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "In ordinary Greek the word also means suspicion or conjecture (the 'evil surmisings' of 1 Timothy 6:4); the hermeneutic sense is a specialization. It is not a synonym for allegory: as Brljak notes, a hyponoia is something a work contains, whereas allēgoria can name the work, the compositional practice and the rhetorical figure.",
+      "WN_Status": "Absent",
+      "WN_Synset": "",
+      "WN_Lexname": "",
+      "WN_Gloss": "",
+      "WN_Hypernyms": ""
+    }
+  },
+  {
+    "id": 223,
+    "fields": {
+      "Term": "Diagrammatology",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "The systematic study of diagrams and of diagrammatic reasoning: how relations among elements are represented, manipulated and interpreted through graphic constructions, and what role diagrams play in thought and knowledge. W. J. T. Mitchell called for 'something like a diagrammatology' in a 1981 Critical Inquiry essay; Frederik Stjernfelt's Diagrammatology (2007) built it into a Peircean, realist semiotics in which the diagram, as an icon that can be manipulated to learn more about its object, is a centrepiece of epistemology.",
+      "Etymology": "diagram (Greek diagramma, 'figure, drawing', from diagraphein 'to mark out by lines') + -ology (Greek -logia, 'study, discourse'), on the pattern of Derrida's grammatology. Credited to W. J. T. Mitchell, 'Diagrammatology', Critical Inquiry (1981); taken up as a book title by Frederik Stjernfelt (2007).",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 2,
+      "Gravity": 0.95,
+      "Lineages": [
+        "L",
+        236,
+        237,
+        238,
+        119
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "dataviz"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Often used interchangeably with 'diagrammatics', which is more common in mathematics, logic and computer science; 'diagrammatology' is the humanities' preferred term. Read off its parts it would be a plain Compound; the category records the coinage that gives it its programme.",
+      "WN_Status": "Absent",
+      "WN_Synset": "",
+      "WN_Lexname": "",
+      "WN_Gloss": "",
+      "WN_Hypernyms": ""
+    }
+  },
+  {
+    "id": 224,
+    "fields": {
+      "Term": "memetics",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "The study of memes, units of culture (ideas, tunes, catchphrases, practices) treated as replicators that are copied, varied and selected by analogy with genes in biological evolution. Built on Richard Dawkins's coinage 'meme' in The Selfish Gene (1976) and developed by Douglas Hofstadter, Daniel Dennett and Susan Blackmore (The Meme Machine, 1999); the Journal of Memetics ran 1997–2005.",
+      "Etymology": "meme + -etics, by analogy with genetics. 'Meme' was coined by Richard Dawkins in The Selfish Gene (1976), abbreviated from 'mimeme' (Greek mim-, 'imitate') to rhyme with 'gene'. The disciplinary name 'memetics' is credited to Arel Lucas, reported in Douglas Hofstadter's 'Metamagical Themas' column, Scientific American (January 1983).",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 2,
+      "Gravity": 0.1,
+      "Lineages": [
+        "L",
+        239,
+        240,
+        242,
+        241,
+        149
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Contested as a science: critics hold that memes cannot be specified as units, that the gene analogy fails, and that culture is reconstructed rather than copied (Sperber); Gould called it a 'meaningless metaphor'. Dual inheritance theory (Boyd and Richerson) shares the evolutionary frame but rejects memes as replicators. The internet 'meme' is a popular descendant, not the theory.",
+      "WN_Status": "Present",
+      "WN_Synset": "oewn-92440977-n",
+      "WN_Lexname": "noun.cognition",
+      "WN_Gloss": "a theory of mental content based on an analogy with Darwinian evolution",
+      "WN_Hypernyms": "scientific theory"
+    }
+  },
+  {
+    "id": 225,
+    "fields": {
+      "Term": "Mytheme",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "In Claude Lévi-Strauss's structural analysis of myth, the minimal constituent unit of a myth: a short relation, typically a character bound to an event, that signifies only in combination with other such units, as a phoneme signifies only by contrast within a system. Lévi-Strauss drew the parallel explicitly between mytheme and phoneme, not mytheme and word.",
+      "Etymology": "From French mythème: mythe (from Greek mythos, word, story) + -ème, the suffix abstracted from phonème and morphème in structural linguistics. Lévi-Strauss's 1955 essay 'The Structural Study of Myth' calls these units 'gross constituent units'; the word mythème appears in the French version, 'La structure des mythes', in Anthropologie structurale (1958).",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 2,
+      "Gravity": 0.1,
+      "Lineages": [
+        "L",
+        243,
+        56,
+        197,
+        55
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Lévi-Strauss's unit is relational and phoneme-like; later users loosen it into a minimal theme or motif (José Manuel Losada's cultural myth criticism; Lev Manovich in The Language of New Media), which is a different claim. Not to be confused with Propp's functions, whose unit of analysis is the whole tale.",
+      "WN_Status": "Absent",
+      "WN_Synset": "",
+      "WN_Lexname": "",
+      "WN_Gloss": "",
+      "WN_Hypernyms": ""
+    }
+  },
+  {
+    "id": 226,
+    "fields": {
+      "Term": "Chereme",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "In William C. Stokoe's analysis of American Sign Language, a minimal contrastive, meaningless unit of sign formation: the signed counterpart of the phoneme. Stokoe grouped cheremes into three simultaneous aspects of a sign: location (tab), handshape (dez) and movement (sig); their study he called cherology.",
+      "Etymology": "From Greek χείρ (kheir, hand) + -eme, on the model of phoneme. Coined by William C. Stokoe in Sign Language Structure (1960, Studies in Linguistics: Occasional Papers 8), together with cherology and the aspect names tab, dez and sig.",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 2,
+      "Gravity": 0.2,
+      "Lineages": [
+        "L",
+        244,
+        245
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Largely retired: sign language linguists now say 'phoneme' and 'phonology' for signed languages, a choice that itself asserts the modality-independence of phonology. 'Chereme' survives mainly as a historical marker of Stokoe's claim that signs have sublexical structure.",
+      "WN_Status": "Absent",
+      "WN_Synset": "",
+      "WN_Lexname": "",
+      "WN_Gloss": "",
+      "WN_Hypernyms": ""
+    }
+  },
+  {
+    "id": 227,
+    "fields": {
+      "Term": "dichotomous key",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "An identification key in which every step offers exactly two mutually exclusive statements (leads, printed as a couplet); choosing one sends the user to the next couplet or to a name, so an unknown specimen is narrowed down by successive either/or decisions. A kind of single-access key; keys with more than two leads per step are polytomous.",
+      "Etymology": "Dichotomous from Greek dikho- (in two) + temnein (to cut); English dichotomy from c. 1600 (etymonline). Key here in the sense of an aid to identification. Lamarck's Flore françoise (1778) is conventionally credited with the first analytical key; Lawrence Griffing (American Journal of Botany, 2011) argues for Richard Waller's image-based key, shown to the Royal Society in 1689.",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 7,
+      "Gravity": 0.35,
+      "Lineages": [
+        "L",
+        246,
+        247,
+        248
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Strictly, 'dichotomous key' names one type, but it is often used loosely for any identification key (Lawrence 1951). The priority claim is contested: Lamarck for the first text-based key, Waller (1689) for an earlier image-based one. 'Key' read as the thing that unlocks would push the category toward Translatio.",
+      "WN_Status": "Absent",
+      "WN_Synset": "",
+      "WN_Lexname": "",
+      "WN_Gloss": "Not in this sense. WordNet has no noun 'key' for an identification aid; nearest is the verb (oewn-00654017-v: identify as in botany or biology, for example).",
+      "WN_Hypernyms": ""
+    }
+  },
+  {
+    "id": 228,
+    "fields": {
+      "Term": "binary decision tree",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "A rooted tree in which each internal node tests one variable or condition and has exactly two outgoing branches (0/1, yes/no), and each leaf gives an outcome; for a Boolean function the leaves are labelled 0 or 1. Reducing it by merging isomorphic subtrees yields a binary decision diagram (C. Y. Lee 1959; Akers 1978; Bryant 1986). In machine learning the phrase also names classification or regression trees whose splits are all binary.",
+      "Etymology": "Binary from Late Latin binarius (consisting of two), from bini (two apiece); English from the mid-15th century, computing sense ('binary code') by 1952 (etymonline). Decision + tree, tree in the graph-theoretic sense of a branching figure from a single root. C. Y. Lee's 'binary-decision programs' (Bell System Technical Journal, 1959) is the early formal source.",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 7,
+      "Gravity": 0.5,
+      "Lineages": [
+        "L",
+        249,
+        15,
+        35
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Two communities use the phrase: logic and circuit design (a representation of a Boolean function, the unreduced form of a BDD) and machine learning (a learned classifier with binary splits). 'Tree' is itself a figure carried over from botany, so a reading that stresses the transfer would give Translatio.",
+      "WN_Status": "Partial",
+      "WN_Synset": "oewn-13935275-n  (head: tree)",
+      "WN_Lexname": "noun.shape",
+      "WN_Gloss": "a figure that branches from a single root",
+      "WN_Hypernyms": "plane figure"
+    }
+  },
+  {
+    "id": 229,
+    "fields": {
+      "Term": "paratextuality",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "In Gérard Genette's poetics, one of the five types of transtextuality set out in Palimpsestes (1982): the relation between a text proper and its paratext, the liminal material that presents it, such as title, subtitle, intertitles, prefaces, postfaces, notes, epigraphs, illustrations, blurbs and covers. Genette treats the paratext at length in Seuils (1987; English Paratexts: Thresholds of Interpretation, 1997).",
+      "Etymology": "From French paratextualité: Greek para (beside, near; also beyond, contrary to) + text (Latin textus, 'thing woven', from texere, to weave) + -uality. Coined by Gérard Genette in Palimpsestes (1982). In Introduction à l'architexte (1979) he had used 'paratextual' for the relations he later called hypertextual.",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 2,
+      "Gravity": 0.3,
+      "Lineages": [
+        "L",
+        251,
+        56,
+        73
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Genette shifted the label: in 1979 'paratextual' named imitation and transformation (later hypertextuality), so older citations may mean something else. Unlike architextuality, the paratext is declared and visible on or around the book; whether digital interfaces and metadata count as paratext is an open extension of the term.",
+      "WN_Status": "Absent",
+      "WN_Synset": "",
+      "WN_Lexname": "",
+      "WN_Gloss": "",
+      "WN_Hypernyms": ""
+    }
+  },
+  {
+    "id": 230,
+    "fields": {
+      "Term": "canboulay",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "A night-time festival and torch-lit procession of Trinidad, with drumming, singing, calinda dancing and stick-fighting, kept by the formerly enslaved after Emancipation (1834) and folded into Carnival. Police suppression led to the Canboulay riots of 1881 in Port of Spain, and the Peace Preservation Act of 1884 banned its torches, drums and stick-fighting; J'ouvert descends from it.",
+      "Etymology": "Trinidadian French Creole spelling of French cannes brûlées, 'burnt cane'. The reference is uncertain: enslaved gangs mustered to fight cane fires, pre-harvest burning, or cane-burning as sabotage.",
+      "Original_Script": "cannes brûlées",
+      "Pronunciation": "",
+      "Language": "Trinidadian French Creole",
+      "Category": 1,
+      "Gravity": 0.02,
+      "Lineages": [
+        "L",
+        254,
+        255,
+        178
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Before Emancipation the white French Creole elite staged representations of canboulay in their own Carnival, stripped of its rebellious charge (Murphy 2024); the same word names a plantation labour regime, its mockery, and its reclamation. Read through its French parts ('burnt cane') the word would land in Compound, but the gloss does not carry the festival.",
+      "WN_Status": "Absent",
+      "WN_Synset": "",
+      "WN_Lexname": "",
+      "WN_Gloss": "",
+      "WN_Hypernyms": ""
+    }
+  },
+  {
+    "id": 231,
+    "fields": {
+      "Term": "quixotic",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "Like Don Quixote, Cervantes's knight who takes the world for the romances he has read: extravagantly chivalrous and romantic, earnestly pursuing ideals that practical reality will not support. In general use, striving for an unattainable or impractical ideal.",
+      "Etymology": "From Don Quixote, hero of Miguel de Cervantes's Don Quixote de la Mancha (1605; English translation by 1620) + -ic. 'Don Quixote' as a type of the impractical idealist from the 1670s; 'quixotic' from 1791 (etymonline). The name is from Spanish quijote, 'thigh' or the cuisse (thigh armour), from Latin coxa, 'hip'.",
+      "Original_Script": "",
+      "Pronunciation": "/kwɪkˈsɒtɪk/",
+      "Language": "",
+      "Category": 4,
+      "Gravity": 0.08,
+      "Lineages": [
+        "L",
+        256,
+        257,
+        95
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Everyday use stresses impracticality and drops the sincerity and the reading; the literary sense is a hermeneutic one. Foucault (Les Mots et les choses, 1966) makes Quixote the figure of the break between resemblance and representation, the reader who must stay 'faithful to the book' while language 'breaks off its old kinship with things'.",
+      "WN_Status": "Present",
+      "WN_Synset": "oewn-01842899-s",
+      "WN_Lexname": "adj.all",
+      "WN_Gloss": "not sensible about practical matters; idealistic and unrealistic",
+      "WN_Hypernyms": ""
+    }
+  },
+  {
+    "id": 232,
+    "fields": {
+      "Term": "Technocene",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "A proposed name for the present epoch that places the cause of planetary crisis in industrial technology and its social relations rather than in 'humanity' as a species. In Alf Hornborg's usage ('The Political Ecology of the Technocene', 2015), technology is itself a product of ecologically unequal exchange between core and periphery of the world-system; later writers (Hermínio Martins; López-Corona and Magallanes-Guijón 2020) use it for humanity's deep coupling with technical systems.",
+      "Etymology": "techno- + -cene, on the model of Anthropocene. Associated with Alf Hornborg (Globaia's Anthropocene lexicon dates his proposal to 2001); in print in his 2015 chapter in The Anthropocene and the Global Environmental Crisis.",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 7,
+      "Gravity": 0.05,
+      "Lineages": [
+        "L",
+        258,
+        259
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "One of several rival renamings of the Anthropocene (Capitalocene and others). Hornborg's Technocene is a critique of machine-centred progress; López-Corona's is an Earth-systems concept that explicitly refuses to 'demonize technology'. Priority of coinage is unsettled, which is why the category is Compound rather than Coinage.",
+      "WN_Status": "Absent",
+      "WN_Synset": "",
+      "WN_Lexname": "",
+      "WN_Gloss": "",
+      "WN_Hypernyms": ""
+    }
+  },
+  {
+    "id": 233,
+    "fields": {
+      "Term": "dividual",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "A person or entity understood as divisible rather than indivisible. In Gilles Deleuze's 'Postscript on the Societies of Control' (1990), individuals become 'dividuals': samples, data, codes and 'banks' split across the networks that modulate access and conduct. In anthropology (McKim Marriott on South Asia; Marilyn Strathern on Melanesia), dividual personhood is composed of, and partible through, exchanged substances and relations.",
+      "Etymology": "Formed from individual by dropping the negative prefix: Latin individuus 'indivisible' is in- (not) + dividuus 'divisible', from dividere 'to divide' (etymonline). Dividual thus restores the divisibility that individual denies.",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 7,
+      "Gravity": 0.3,
+      "Lineages": [
+        "L",
+        26,
+        263,
+        264,
+        141
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Two lineages that rarely cite each other: the anthropological dividual (relational, often a cultural alternative to Western individualism) and Deleuze's (a product of control societies and data). Read as Deleuze's stamp, the word would be Coinage; it was in anthropological use before 1990.",
+      "WN_Status": "Absent",
+      "WN_Synset": "",
+      "WN_Lexname": "",
+      "WN_Gloss": "",
+      "WN_Hypernyms": ""
+    }
+  },
+  {
+    "id": 234,
+    "fields": {
+      "Term": "exosomatization",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "The process by which humans live through organs produced outside the body (tools, technics, writing, machines, digital systems), as against the endosomatic organs of biology. In Bernard Stiegler's general organology it names the co-evolution of bodily, technical and social organs, with technical organs serving as external memory.",
+      "Etymology": "Greek exo- (outside) + soma (body) + -ization. Built on Alfred Lotka's 'exosomatic' instruments (1945), taken up by Nicholas Georgescu-Roegen (1971); developed as a process noun by Bernard Stiegler from around 2015.",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 7,
+      "Gravity": 0.2,
+      "Lineages": [
+        "L",
+        260,
+        261,
+        262
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "For Lotka and Georgescu-Roegen 'exosomatic' is a bioeconomic term about energy and low entropy; Stiegler turns it toward memory and the articulation of bodily, technical and social organs. Stiegler credits Marx and Engels as the first to describe exosomatization.",
+      "WN_Status": "Absent",
+      "WN_Synset": "",
+      "WN_Lexname": "",
+      "WN_Gloss": "",
+      "WN_Hypernyms": ""
+    }
+  },
+  {
+    "id": 235,
+    "fields": {
+      "Term": "Pandect",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "Usually plural, the Pandects: the fifty-book digest of Roman jurists' writings compiled in the 6th century CE under the emperor Justinian I (also called the Digest). By extension, any complete body of laws, and figuratively a comprehensive treatise on a subject; in Christian usage, a manuscript containing the whole Bible.",
+      "Etymology": "From Latin pandectes, from Greek pandektes, 'all-receiver' (an encyclopedia): pan- (all) + dektes (receiver), from dechomai (to receive). The plural for Justinian's digest is from Late Latin pandectae, after Byzantine Greek pandektai (Wiktionary).",
+      "Original_Script": "πανδέκτης",
+      "Pronunciation": "/ˈpændɛkt/",
+      "Language": "Ancient Greek / Latin",
+      "Category": 3,
+      "Gravity": 0.1,
+      "Lineages": [
+        "L",
+        265,
+        110
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Pandect versus digest: the same compilation under its Greek and Latin names. Taken as the proper name of Justinian's compilation, the word would sit under Field (Roman law); the category records the transferred sense of an all-containing book.",
+      "WN_Status": "Absent",
+      "WN_Synset": "",
+      "WN_Lexname": "",
+      "WN_Gloss": "",
+      "WN_Hypernyms": ""
+    }
+  },
+  {
+    "id": 236,
+    "fields": {
+      "Term": "collectanea",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "Collected passages or writings, especially excerpts gathered from various sources into one compilation; a miscellany or anthology of extracts.",
+      "Etymology": "From Medieval Latin collectanea, noun use of the neuter plural of Latin collectaneus 'assembled from various sources', from collectus, past participle of colligere 'to gather together', + -aneus. First known English use 1649 (Merriam-Webster).",
+      "Original_Script": "",
+      "Pronunciation": "/ˌkɑːlɛkˈteɪniə/",
+      "Language": "Latin",
+      "Category": 9,
+      "Gravity": 0.1,
+      "Lineages": [
+        "L",
+        73
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Close to florilegium and commonplace book but less specific: it names the gathered result, not a method of heading or ordering.",
+      "WN_Status": "Absent",
+      "WN_Synset": "",
+      "WN_Lexname": "",
+      "WN_Gloss": "",
+      "WN_Hypernyms": ""
+    }
+  },
+  {
+    "id": 237,
+    "fields": {
+      "Term": "akousma",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "One of the Pythagorean akousmata ('things heard'): short oral precepts and taboos handed down as rules for living, kept by the akousmatikoi, who in the reported split of the school stood against the mathematikoi devoted to mathematics and natural inquiry. Iamblichus (On the Pythagorean Life 82–86) is the main source.",
+      "Etymology": "From Ancient Greek ἄκουσμα, 'a thing heard' (music; a rumour, tale) (Middle Liddell); in Pythagorean use, oral instruction (Wiktionary). Plural akousmata, Latinized acusmata.",
+      "Original_Script": "ἄκουσμα",
+      "Pronunciation": "",
+      "Language": "Ancient Greek",
+      "Category": 1,
+      "Gravity": 0.02,
+      "Lineages": [
+        "L",
+        266,
+        267,
+        86
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "The maxims were earlier called symbola; Zhmud argues that both the akousmatikoi/mathematikoi split and the word akousmata are later inventions first attested in Iamblichus, against the consensus (Burkert) that traces the account to Aristotle.",
+      "WN_Status": "Absent",
+      "WN_Synset": "",
+      "WN_Lexname": "",
+      "WN_Gloss": "",
+      "WN_Hypernyms": ""
+    }
+  },
+  {
+    "id": 238,
+    "fields": {
+      "Term": "axiogenesis",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "In metaphysics, a form of optimism or 'optimalism': the view that the actual state of affairs is, of all possible ones, the most favourable to the development of intelligence and the interests of intelligent beings (Wiktionary). Its book-length treatment is Nicholas Rescher's Axiogenesis: An Essay in Metaphysical Optimalism (2010). In cosmology the same word names a mechanism (Co and Harigaya, 2020) by which the rotation of the QCD axion produces the excess of baryons over antibaryons.",
+      "Etymology": "Greek axia (worth, value) + genesis (production, generation): 'generation according to value' (Wiktionary). The cosmological sense is read instead as axion + genesis.",
+      "Original_Script": "",
+      "Pronunciation": "/ˌæksɪəˈdʒɛnɪsɪs/",
+      "Language": "",
+      "Category": 7,
+      "Gravity": 0.02,
+      "Lineages": [
+        "L",
+        268,
+        152
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Two unrelated homographs: value-metaphysics and particle cosmology. A third, in biology, is a variant spelling of axogenesis (axon growth). In the physics sense the word would read as Coinage (a named mechanism in a single paper).",
+      "WN_Status": "Absent",
+      "WN_Synset": "",
+      "WN_Lexname": "",
+      "WN_Gloss": "",
+      "WN_Hypernyms": ""
+    }
+  },
+  {
+    "id": 239,
+    "fields": {
+      "Term": "factoid",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "In factoid prosopography, the data model developed at King's College London from the mid-1990s: 'a spot in a source that says something about a person or persons', recorded as a structured assertion that links a source passage to persons, places, possessions and classifications without deciding whether it is true. In general use (after Norman Mailer, 1973), a statement taken as fact because it appeared in print; later, a small, isolated, often trivial fact.",
+      "Etymology": "fact + -oid (like, resembling). Explained, if not coined, by Norman Mailer in Marilyn (1973) for facts that exist only once printed in a magazine or newspaper; by 1988 also 'a small bit of true information', nearly the reverse (etymonline). The prosopographical sense arose with the Prosopography of the Byzantine Empire (Gordon Gallacher and Dion Smythe), described in Bradley and Short (2005).",
+      "Original_Script": "",
+      "Pronunciation": "/ˈfæktɔɪd/",
+      "Language": "",
+      "Category": 3,
+      "Gravity": 0.35,
+      "Lineages": [
+        "L",
+        270,
+        3,
+        269,
+        20
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Three senses pull apart: Mailer's manufactured pseudo-fact, the trivia nugget, and the prosopographer's neutral source-claim, which keeps the -oid as a mark of unverified status rather than of falsehood. Under Mailer's sense the category would be Coinage.",
+      "WN_Status": "Absent",
+      "WN_Synset": "",
+      "WN_Lexname": "",
+      "WN_Gloss": "Not in this sense. WordNet has only the journalistic senses (oewn-06496690-n: something resembling a fact; unverified (often invented) information that is given credibility because it appeared in print; oewn-06496576-n: a brief (usually one sentence and usually trivial) news item).",
+      "WN_Hypernyms": ""
+    }
+  },
+  {
+    "id": 240,
+    "fields": {
+      "Term": "epitrope",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "A figure of rhetoric in which the speaker turns a matter over to the hearers, granting permission or conceding a point, whether in deference, in pathos, or in biting irony ('Go ahead, make my day'); a specific form is the apparent admission of a wrong in order to make one's point. Latin concessio or permissio.",
+      "Etymology": "Greek epitrope (also epitropis), from epi (upon) + trope (turn), glossed as 'to yield' (Silva Rhetoricae).",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "Ancient Greek",
+      "Category": 8,
+      "Gravity": 0.02,
+      "Lineages": [
+        "L",
+        72
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Overlaps with paralipsis when the speaker suggests what is left unstated, and with irony when the permission is a dare. Read as 'a turning-over' through its visible Greek parts, the term would lean toward Compound.",
+      "WN_Status": "Absent",
+      "WN_Synset": "",
+      "WN_Lexname": "",
+      "WN_Gloss": "",
+      "WN_Hypernyms": ""
+    }
+  },
+  {
+    "id": 241,
+    "fields": {
+      "Term": "polyonymous",
+      "Status": "Auto",
+      "My_Definition": "(narrative) refusal to appropriate singular name as a means of drawing distinctions between conceptions of selfhood in long form creative work -symbolic refusal of finality",
+      "Received_Definition": "Having or known by many names. In Greek, polyonymos was said of gods worshipped under many names (Homeric Hymns, Sophocles) and also meant 'of great name, famous'; the English example is often a deity with many epithets, such as Shiva.",
+      "Etymology": "From Greek polyōnymos: poly- (many) + onoma/onyma (name). The root is shared with anonymous, pseudonym, eponym and patronymic (Merriam-Webster).",
+      "Original_Script": "πολυώνυμος",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 7,
+      "Gravity": 0.02,
+      "Lineages": [
+        "L",
+        158,
+        221
+      ],
+      "Bastardization_Op": "xeroxed",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "The received sense is cultic and honorific: many names multiply one figure's presence. The Lexicon's sense turns this into a refusal of a final name, closer to heteronymy; it can still be read off poly- + onym, hence Compound, but a reading that stresses the move from cult to narrative would give Translatio.",
+      "WN_Status": "Absent",
+      "WN_Synset": "",
+      "WN_Lexname": "",
+      "WN_Gloss": "",
+      "WN_Hypernyms": ""
+    }
+  },
+  {
+    "id": 242,
+    "fields": {
+      "Term": "quodlibet",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "In medieval scholasticism, a question proposed for university disputation on any topic the audience chose, and the disputation itself (usually theological); also, a fine point or subtlety. Giorgio Agamben (The Coming Community) reads quodlibet in the formula quodlibet ens est unum, verum, bonum seu perfectum not as 'it does not matter which' but as 'being such that it always matters', a 'whatever' bound to desire through libet.",
+      "Etymology": "Medieval Latin, literally 'what you will, what pleases': quod (what) + libet (it pleases). In English from the late 14th century, first 'a nicety, subtlety', then a question for disputation (etymonline).",
+      "Original_Script": "quodlibet",
+      "Pronunciation": "",
+      "Language": "Medieval Latin",
+      "Category": 1,
+      "Gravity": 0.02,
+      "Lineages": [
+        "L",
+        271,
+        272
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "The usual English 'whatever' (indifference) is the reading Agamben rejects; his 'whatever singularity' turns the word against its own translation. The scholastic noun (a disputation) and the adjective in the transcendentals formula are different uses.",
+      "WN_Status": "Present",
+      "WN_Synset": "oewn-05823538-n",
+      "WN_Lexname": "noun.cognition",
+      "WN_Gloss": "an issue that is presented for formal disputation",
+      "WN_Hypernyms": "issue"
+    }
+  },
+  {
+    "id": 243,
+    "fields": {
+      "Term": "Haussmannization",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "The large-scale rebuilding of a city on the model of Georges-Eugène Haussmann's renovation of Paris under Napoleon III (from 1853): medieval quarters cleared for straight boulevards, uniform façades, parks, sewers and water supply, with the poor displaced outward. In Walter Benjamin's reading ('Haussmann or the Barricades') its real aim was 'the securing of the city against civil war', making barricades impossible, and it estranged Parisians from their own city.",
+      "Etymology": "From the surname of Baron Georges-Eugène Haussmann (prefect of the Seine from 1853) + -ization. Contemporaries called the works l'embellissement stratégique ('strategic beautification'); Haussmann styled himself artiste démolisseur.",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 4,
+      "Gravity": 0.15,
+      "Lineages": [
+        "L",
+        274,
+        273,
+        275
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "The counter-insurgency reading (Benjamin, and Haussmann's own talk of gutting 'the quarter of riots and barricades') is disputed: historians such as Patrice de Moncan call it reductive, and the boulevards played little part in the 1871 Commune. Now used generically for any top-down, displacing urban renewal.",
+      "WN_Status": "Absent",
+      "WN_Synset": "",
+      "WN_Lexname": "",
+      "WN_Gloss": "",
+      "WN_Hypernyms": ""
+    }
+  },
+  {
+    "id": 244,
+    "fields": {
+      "Term": "allopathy",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "Treatment of disease with remedies that produce effects different from or opposite to the symptoms. The word was made by the homeopath Samuel Hahnemann, and homeopaths applied it to the conventional medicine they opposed; it is still used, often loosely, for mainstream biomedicine.",
+      "Etymology": "From German Allopathie (Hahnemann), from Greek allos (other) + -patheia (suffering, disease, feeling). In English by 1836. Etymonline calls it malformed: the Greek compound existed with a different, grammatical sense.",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 2,
+      "Gravity": 0.01,
+      "Lineages": [
+        "L",
+        276,
+        277
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "A name given from outside: homeopaths' label for their opponents rather than a name physicians chose for themselves.",
+      "WN_Status": "Present",
+      "WN_Synset": "oewn-00711945-n",
+      "WN_Lexname": "noun.act",
+      "WN_Gloss": "the usual method of treating disease with remedies that produce effects differing from those produced by the disease itself",
+      "WN_Hypernyms": "medical care"
+    }
+  },
+  {
+    "id": 245,
+    "fields": {
+      "Term": "imago",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "Two technical senses of Latin 'image': in entomology, the final, adult stage of an insect after metamorphosis; in psychoanalysis, an unconscious prototype of a figure (usually a parent), formed from early real and fantasied relations, that shapes how the subject apprehends others. The psychoanalytic sense was introduced by C. G. Jung (1912) and taken up by Lacan (1938) as 'the constitutive element of the complex'.",
+      "Etymology": "Latin imago, 'image, likeness', from the stem of imitari (to copy). Entomological sense in English from 1797: the insect has shed its larval 'mask or disguise' and become a true image of its species (Century Dictionary, via etymonline). Jung borrowed the psychoanalytic term from Carl Spitteler's novel Imago (1906); Freud named his 1912 journal Imago.",
+      "Original_Script": "",
+      "Pronunciation": "/ɪˈmeɪɡəʊ/",
+      "Language": "Latin",
+      "Category": 3,
+      "Gravity": 0.15,
+      "Lineages": [
+        "L",
+        151,
+        125,
+        278,
+        279
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "The two senses run opposite ways: in entomology the imago is the true, finished form behind the mask; in psychoanalysis it is an idealized image that stands in front of the real person. In Jungian psychology it largely replaced 'complex'.",
+      "WN_Status": "Present",
+      "WN_Synset": "oewn-05946732-n",
+      "WN_Lexname": "noun.cognition",
+      "WN_Gloss": "(psychoanalysis) an idealized image of someone (usually a parent) formed in childhood",
+      "WN_Hypernyms": "prototype"
+    }
+  },
+  {
+    "id": 246,
+    "fields": {
+      "Term": "cryptonymy",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "In Nicolas Abraham and Maria Torok's psychoanalysis (The Wolf Man's Magic Word: A Cryptonymy; English 1986), the process by which a forbidden word is hidden inside other words, through homonyms, allosemes (other meanings of the same word), translation across languages, anagrams and puns, so that the unspeakable is kept in a psychic 'crypt' and still finds speech. Their reading of Freud's Wolf Man traces such hidden words (for example Russian tieret, 'to rub') across Russian, German and English.",
+      "Etymology": "Greek kryptos (hidden, concealed, secret) + onyma (name) + -y: 'hidden naming'. Cryptonymy is the subtitle of Abraham and Torok's book, which carries Jacques Derrida's foreword 'Fors: The Anglish Words of Nicolas Abraham and Maria Torok'.",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 7,
+      "Gravity": 0.05,
+      "Lineages": [
+        "L",
+        280,
+        281,
+        157
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "The crypt is 'purely linguistic, and explicitly non-topographical' (Dragon, on Abraham and Torok), not a place in the psyche. Its relation to deconstruction is disputed: Nicholas Rand calls cryptonymy 'neither for nor against deconstruction', and Dragon argues Derrida's foreword departs from Abraham's method.",
+      "WN_Status": "Absent",
+      "WN_Synset": "",
+      "WN_Lexname": "",
+      "WN_Gloss": "",
+      "WN_Hypernyms": ""
+    }
+  },
+  {
+    "id": 247,
+    "fields": {
+      "Term": "florilegium",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "A compilation of excerpts or sententiae drawn from other writings, chiefly the Church Fathers but also classical authors and philosophers, arranged to illustrate topics, doctrines or themes; an offshoot of commonplacing (e.g. Thomas of Ireland's Manipulus florum, early 14th century). Dogmatic florilegia were wielded in the Christological councils from Ephesus (431) onward. The word also names books of ornamental plants, which flourished in the 17th century; today chiefly collections of botanically accurate plant paintings.",
+      "Etymology": "Medieval Latin, from flos (flower) + legere (to gather): 'a gathering of flowers'. Modelled on Greek anthologia, of the same meaning.",
+      "Original_Script": "",
+      "Pronunciation": "/ˌflɔɹəˈliːdʒi.əm/",
+      "Language": "Medieval Latin",
+      "Category": 3,
+      "Gravity": 0.2,
+      "Lineages": [
+        "L",
+        282,
+        73,
+        83
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "The botanical sense turns the metaphor back into literal flowers, and from text to image. Polemical florilegia (rival collections at the Sixth Council, 680) show the form was an instrument of argument, not a neutral anthology.",
+      "WN_Status": "Present",
+      "WN_Synset": "oewn-06604903-n",
+      "WN_Lexname": "noun.communication",
+      "WN_Gloss": "an anthology of short literary pieces and poems and ballads etc.",
+      "WN_Hypernyms": "anthology"
+    }
+  },
+  {
+    "id": 248,
+    "fields": {
+      "Term": "autochthonous",
+      "Status": "Auto",
+      "My_Definition": "primordial rootedness",
+      "Received_Definition": "Native to the place where it is found; indigenous, aboriginal. In Greek usage an autochthon was 'sprung from the land itself', the claim classical Athenians made for their ancestors (Erichthonius born from the earth), which served their civic and democratic ideology. In geology, of rocks or deposits formed where they are now found.",
+      "Etymology": "From autochthon (English 1640s) + -ous; adjective from 1805. Greek autokhthon, from autos (self) + khthon (land, earth, soil), PIE *dhghem- 'earth' (etymonline). Opposite: allochthonous.",
+      "Original_Script": "αὐτόχθων",
+      "Pronunciation": "/ɔːˈtɒkθənəs/",
+      "Language": "",
+      "Category": 7,
+      "Gravity": 0.02,
+      "Lineages": [
+        "L",
+        87,
+        283
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Rootedness as political myth: for Loraux, Athenian autochthony made all citizens 'born equally from the earth' while leaving no category of female citizen; Rosivach argues both the earth-born claim and the claim of continuous habitation are later developments than usually assumed. The everyday sense ('native') carries none of this and would read as ::.",
+      "WN_Status": "Present",
+      "WN_Synset": "oewn-01040065-s",
+      "WN_Lexname": "adj.all",
+      "WN_Gloss": "originating where it is found",
+      "WN_Hypernyms": ""
+    }
+  },
+  {
+    "id": 249,
+    "fields": {
+      "Term": "Trichotillomania",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "A mental disorder marked by a long-term, recurrent urge to pull out one's own hair, causing hair loss, often in a trance-like state and despite repeated attempts to stop. Named by the French dermatologist François Henri Hallopeau in 1889; in psychiatric nosology since DSM-III-R (1987), and often placed on the obsessive-compulsive spectrum.",
+      "Etymology": "From French trichotillomanie (Hallopeau, 1889): Greek thrix, trich- (hair) + tillein (to pull, pluck) + mania (madness). In English by 1905 (etymonline).",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 2,
+      "Gravity": 0,
+      "Lineages": [
+        "L",
+        284,
+        285,
+        211
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "The -mania is old nosology: the condition is a compulsion, not mania in the modern psychiatric sense, which is why plainer names (hair-pulling disorder, trichotillosis) circulate beside it. Its place on the obsessive-compulsive spectrum is a matter of classification rather than settled fact.",
+      "WN_Status": "Present",
+      "WN_Synset": "oewn-09205928-n",
+      "WN_Lexname": "noun.motive",
+      "WN_Gloss": "an irresistible urge to pull out your own hair",
+      "WN_Hypernyms": "mania"
     }
   }
 ]

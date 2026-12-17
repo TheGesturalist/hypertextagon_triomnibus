@@ -75,9 +75,9 @@
     "id": 9,
     "fields": {
       "Author": "Jacques Derrida",
-      "Start": null,
-      "Status": "Idea",
-      "Closing_Summary": ""
+      "Start": 1795478400,
+      "Status": "Complete",
+      "Closing_Summary": "Week complete 2026-11-30 (days 1–7 run on consecutive days, 24–30 Nov). 7 sets (61–67; day 7 = 67). Shadow_Edges 133–179 (47): Quotes 21, Argues with 9, Uses without credit (suspected) 7, Translates 5, Edits/introduces 2, Rewrites 2, Mentions 1; recorded in 26 citing books. Into his books: Dissemination 17, Of Grammatology 12 (not in library), Writing and Difference 3, Archive Fever 3, Specters 1, Circumfession 1, Limited Inc 1 (not in library); 8 outward (Hegel, Lautréamont, Yerushalmi ×2, Freud, Hamlet, Derridabase, W&D); 2 between readers (152 Batchelor→Johnson, 175 Montag→Foucault). Mentions: footprint 3,107 books (CSV); Grist 822 rows, 33 own, 26 promoted = 3.3% of 789 non-own (Genette 1.6%, Machado 13.3%, Acker 3.4%, Canetti 2.7%). FINDINGS by day: (1) Dissemination: a preface against prefaces made of prefaces; Johnson's introduction carries the slogan in; (2) quoted exactly in words, loosely in sentences; (3) Foucault and Said charge him with his quoters' omissions; Said's 'beyond'; (4) Batchelor cuts the clause that clears translators; Bennington translates himself and Derrida; (5) null for copying: the name replaced (school, age, neighbour, discipline), slogan as proverb (Phillips); (6) Archive Fever: Derrida marks every cut, brackets his comments, keeps his objectors (Yerushalmi, Bennington, Nobus); 'No archive without outside'; (7) the slogan's source is absent; 15 witnesses collate Spivak p. 158: 10 whole, 5 shortened (Johnson drops the bracket, Burke/Nealon drop 'of', Žižek keeps only the bracket and calls the rest a mistranslation); Critchley's two French sentences (G 227/233) vs Montag's 'not to be found in his work'; Bennington's own translation with bracketed comments; Derrida's 'nothing outside context' (LI p. 136) only via quoters. ESSAY: the shelves' Derrida is a quoted Derrida (a preface and a sentence, not Of Grammatology); the cuts remove qualifications; his reading practice survives in his translators (Bennington in four roles, Johnson in three), not his critics or popularisers; every argument with him turns on how one French sentence went into English; limits: no French originals, Glas unread, 47 edges in 26 of 3,107 books. Graph: resurfacing-2026-11-30-shadow.png. Reading notes: 35 files with a Derrida-week section. NEXT: Auerbach, Mimesis (row 13, Planned, Queue 1, 'A work on trial')."
     }
   },
   {
@@ -104,6 +104,33 @@
       "Author": "New York School Poets",
       "Start": null,
       "Status": "Idea",
+      "Closing_Summary": ""
+    }
+  },
+  {
+    "id": 13,
+    "fields": {
+      "Author": "Auerbach, Mimesis",
+      "Start": 1796083200,
+      "Status": "Complete",
+      "Closing_Summary": "CHAMPION CARD — Auerbach, Mimesis (trial 1–8 December 2026, Sets 68–75). Ledger: 0 Held, 11 Qualified, 1 Failed, 0 Untestable here; core claims 1–5 all Qualified.\nVerdict in one line: every core claim survives as a description of what the texts do and fails, or becomes circular, as a causal or exclusive history.\nThree strongest surviving claims: (1) Claim 4 as practice: late antique and medieval Christians read events as figures, real in themselves and signifying their fulfilment; every reader on the shelves accepts and extends it (Palaver 8252, White via Doran 9720, Jameson 3058, Smith 13018, Tambling 13168, Princeton Encyclopedia 12); only its boundary with allegory is contested. (2) Claim 3 as description: Mark's denial scene mixes the everyday and 'the highest and most sublime tragedy' (p. 555); no reader denies it; only the cause ('not dictated by an artistic purpose', p. 41) fails (Rancière 9483; Curtius's Prudentius). (3) Claim 5 as a French event: the 'sharp break between 1780 and 1830' (p. 491) holds for France; England earlier and gradual by Auerbach's own concession (p. 491; Watt 12230).\nWorst failure: claim 10, 'Homer can be analyzed, as we have essayed to do here, but he cannot be interpreted' (p. 13): Stoic and Neoplatonist allegoresis of Homer did become doctrine (Most, Struck in 13131). Structural weakness: claims 2, 5 and 8 survive only on 'serious, problematic, or tragic' (p. 561), a criterion measured by the Passion scene of claim 3.\nMethod in one sentence: take a short passage from a text familiar to the reader, read how its style ranks everyday reality, and let a few motifs (separation and mixture of styles; figural against causal connection) join the readings into a history.\nRival it most needs to face: Bakhtin, The Dialogic Imagination (2316): the seriocomic and the novel's many voices dissolve the comic/serious line on which claims 2, 5 and 8 depend (Branham 12303, Holquist 2316). Curtius (5722) mostly talked past it on these shelves.\nThe shelves' own finding: the book was misquoted more often than refuted (Said, Lodge, Nishi, Branham, Dowler, Smith, Tambling); its famous claims reached the library in a stronger form than Auerbach wrote them."
+    }
+  },
+  {
+    "id": 14,
+    "fields": {
+      "Author": "Moretti, Graphs, Maps, Trees",
+      "Start": 1796774400,
+      "Status": "Complete",
+      "Closing_Summary": "CHAMPION CARD — Moretti, Graphs, Maps, Trees (trial 2026-12-09 to 12-13, Sets 76–80). Final ledger: 0 Held, 10 Qualified, 0 Failed, 2 Untestable here (6, 9); core claims 1, 3, 5, 8, 10 all Qualified. Pattern: each core claim survives as a description of a shape and is qualified as the explanation of it, by a reader who supplies a second cause (institution, audience, local form, chosen sample).\nTHREE STRONGEST SURVIVING CLAIMS: (1) Claim 3, genres as 'temporary structures': 27 of 44 genres last 23–35 years; independent dating (3149) agrees in 2 of 3 checks; even the Literary Lab's PCA sorted novels by generation (5417, p. 10). (2) Claim 10 as description: stories without visible clues were forgotten (Earle; Meade & Eustace, day-3 rerun on a sample fixed in advance). (3) Claim 7 in its hedged form: numbers pose problems that reading does not see, and form explains them only 'if you are lucky' ('Graphs' §VIII); the lab's Pamphlet 1 is the case where luck did not come ('classify so well, and explain so little', p. 24).\nWORST FAILURE: no claim Failed outright. Single worst: claim 1's headline, 'one new novel every week', reached by no curve in fig. 1 (peaks ~26–42/yr), with the Spanish curve apparently counting editions as new titles (1275, pp. 480–485). Structural: the sample — clue-tree rivals from Hugh Greene's 1970s anthologies (139, n. 10), and the lab's own admission that 'The idea of a random sample, for instance, never really crossed our minds...' (5417, p. 4), Piazza's condition (afterword §13) conceded.\nMETHOD IN ONE SENTENCE: Turn many texts into a figure (a count over time, a map of narrative space, a tree of devices), find a shape no single reading would show, and ask form to explain the shape.\nRIVAL IT MOST NEEDS TO FACE: Patrick Colm Hogan, Affective Narratology (6637): convergence against divergence; prototypes scoped to stories 'that achieve widespread and enduring importance' (pp. 127–28) against a census of the forgotten; Hogan names the opposition (n. 4, p. 253). Bakhtin (2316, next on the queue) is the 'dialogic' reduction of claim 5 and will test that charge from the other side.\nWHAT THE SHELVES SAY: the library owns ~15 of ~103 works cited (5 Moretti's own) and none of the ~30 genre studies, so the book was tried mostly by proxy; its most damaging witness was its author's own laboratory."
+    }
+  },
+  {
+    "id": 15,
+    "fields": {
+      "Author": "Bakhtin, The Dialogic Imagination",
+      "Start": 1797206400,
+      "Status": "In progress",
       "Closing_Summary": ""
     }
   }

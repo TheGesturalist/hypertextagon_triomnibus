@@ -11,3 +11,4 @@ tags:
 ## Books
 
 - [[books/6534-figures-of-literary-discourse|Figures of Literary Discourse]]
+- [[books/6679-derridabase-circumfession|Derridabase & Circumfession]]

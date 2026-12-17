@@ -21,17 +21,40 @@ tags:
 - [[shadows/2026-11-18-shadow-gerard-genette-day-3-a-game-of-chance-like|Shadow — Gérard Genette, day 3: A Game of Chance, Like Roulette]] (2026-11-18)
 - [[shadows/2026-11-19-shadow-gerard-genette-day-4-the-right-to-be-unfait|Shadow — Gérard Genette, day 4: The Right to Be Unfaithful]] (2026-11-19)
 - [[shadows/2026-11-20-shadow-gerard-genette-day-5-gerard-ginette|Shadow — Gérard Genette, day 5: Gerard Ginette]] (2026-11-20)
+- [[shadows/2026-11-25-shadow-jacques-derrida-day-2-the-last-word-changes|Shadow — Jacques Derrida, day 2: The Last Word Changes]] (2026-11-25)
+- [[shadows/2026-11-26-shadow-jacques-derrida-day-3-nothing-beyond-the-te|Shadow — Jacques Derrida, day 3: Nothing Beyond the Text]] (2026-11-26)
+- [[shadows/2026-11-27-shadow-jacques-derrida-day-4-the-translator-s-name|Shadow — Jacques Derrida, day 4: The Translator's Name]] (2026-11-27)
+- [[shadows/2026-11-29-shadow-jacques-derrida-day-6-the-quoter-quoted-bac|Shadow — Jacques Derrida, day 6: The Quoter Quoted Back]] (2026-11-29)
+- [[sets/a-work-on-trial/2026-12-14-trial-bakhtin-the-dialogic-imagination-day-1-the-c|Trial — Bakhtin, The Dialogic Imagination, day 1: The Case for the Book]] (2026-12-14)
+- [[sets/a-work-on-trial/2026-12-15-trial-bakhtin-the-dialogic-imagination-day-2-the-w|Trial — Bakhtin, The Dialogic Imagination, day 2: The Widow's Maid Quotes Virgil]] (2026-12-15)
 
 ## Books
 
+- [[books/94-essays-of-montaigne-complete|Essays of Montaigne - Complete]]
+- [[books/403-aesthetics-method-and-epistemology-essential-works|Aesthetics, Method, and Epistemology: Essential Works of Foucault 1954-1984]]
+- [[books/444-blindness-and-insight|Blindness and Insight]]
+- [[books/595-archive-fever-a-freudian-impression|Archive Fever: A Freudian Impression]]
+- [[books/606-dissemination|Dissemination]]
+- [[books/682-writing-and-difference|Writing and Difference]]
+- [[books/692-paratexts-thresholds-of-interpretation|Paratexts: Thresholds of Interpretation]]
+- [[books/837-maldoror-and-poems|Maldoror and Poems]]
 - [[books/1035-dom-casmurro|Dom Casmurro]]
+- [[books/2316-the-dialogic-imagination-four-essays|The Dialogic Imagination: Four Essays]]
 - [[books/2356-palimpsests-literature-in-the-second-degree|Palimpsests: Literature in the Second Degree]]
 - [[books/2483-the-collected-stories-of-machado-de-assis|The Collected Stories of Machado de Assis]]
+- [[books/2900-the-world-the-text-and-the-critic|The World, the Text, and the Critic]]
 - [[books/3312-a-companion-to-the-works-of-elias-canetti|A Companion to the Works of Elias Canetti]]
 - [[books/4026-george-steiner-at-the-new-yorker|George Steiner at the New Yorker]]
+- [[books/4033-civilization-and-its-discontents|Civilization and Its Discontents]]
 - [[books/4753-the-psychiatrist-other-stories|The Psychiatrist & Other Stories]]
+- [[books/5544-not-half-no-end-militantly-melancholic-essays-in-m|Not Half No End: Militantly Melancholic Essays in Memory of Jacques Derrida]]
+- [[books/5877-a-literary-bible|A Literary Bible]]
 - [[books/5935-a-loeb-classical-library-reader|A Loeb Classical Library Reader]]
+- [[books/6595-schizoanalytic-cartographies|Schizoanalytic Cartographies]]
 - [[books/6729-heterocosmica-fiction-and-possible-worlds|Heterocosmica: Fiction and Possible Worlds]]
 - [[books/8496-complete-works-of-thomas-de-quincey-with-illustrat|Complete Works of Thomas De Quincey (With Illustrations)]]
+- [[books/10089-memorial-a-version-of-homer-s-iliad|Memorial: A Version of Homer's Iliad]]
 - [[books/10153-how-to-do-things-with-forms-the-oulipo-and-its-inv|How to Do Things With Forms: The Oulipo and Its Inventions]]
+- [[books/11838-gateways-to-knowledge-the-role-of-academic-librari|Gateways to Knowledge: The Role of Academic Libraries in Teaching, Learning, and Research]]
+- [[books/13010-derrida-translating-reconceptualising-literary-and|Derrida Translating: Reconceptualising Literary and Philosophical Translation]]
 - [[books/14962-auto-da-fe|Auto-Da-Fé]]

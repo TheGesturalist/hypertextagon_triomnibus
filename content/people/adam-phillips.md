@@ -1,0 +1,10 @@
+---
+title: "Adam Phillips"
+tags:
+  - person
+  - role/author
+---
+
+## As author
+
+- [[books/2257-promises-promises-essays-on-literature-and-psychoa|Promises, Promises: Essays on Literature and Psychoanalysis]] — in [[shadows/2026-11-28-shadow-jacques-derrida-day-5-a-man-who-sits-down-t|Shadow — Jacques Derrida, day 5: A Man Who Sits Down to Breakfast]]

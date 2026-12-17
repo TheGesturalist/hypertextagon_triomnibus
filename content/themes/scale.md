@@ -11,3 +11,4 @@ tags:
 ## Books
 
 - [[books/7513-gulliver-s-travels|Gulliver's Travels]]
+- [[books/10644-new-global-realism-thinking-totality-in-the-contem|New Global Realism: Thinking Totality in the Contemporary Novel]]

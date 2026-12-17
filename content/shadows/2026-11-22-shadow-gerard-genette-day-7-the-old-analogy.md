@@ -287,4 +287,4 @@ occurs in none of today’s books (FTS on 6534, 8496, 7517, 1101, 5343, 692, 436
 ---
 
 Previous: [[shadows/2026-11-21-shadow-gerard-genette-day-6-people-off-to-the-side|Shadow — Gérard Genette, day 6: People Off to the Side]]  
-Next: —
+Next: [[shadows/2026-11-24-shadow-jacques-derrida-day-1-a-preface-bigger-than|Shadow — Jacques Derrida, day 1: A Preface Bigger Than the Book]]

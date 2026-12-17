@@ -13,6 +13,7 @@ tags:
 ## Books
 
 - [[books/415-notes-from-hampstead-the-writer-s-notes-19541971|Notes From Hampstead: The Writer's Notes: 1954–1971]]
+- [[books/975-the-history-of-continental-philosophy|The History of Continental Philosophy]]
 - [[books/2483-the-collected-stories-of-machado-de-assis|The Collected Stories of Machado de Assis]]
 - [[books/3123-dostoyevsky-reads-hegel-in-siberia-and-bursts-into|Dostoyevsky Reads Hegel in Siberia and Bursts Into Tears]]
 - [[books/6272-franz-kafka-the-necessity-of-form|Franz Kafka: The Necessity of Form]]

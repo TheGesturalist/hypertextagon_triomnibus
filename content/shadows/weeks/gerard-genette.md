@@ -5,7 +5,7 @@ tags:
   - shadow
 ---
 
-*Volume 2: An Author and Their Shadow · Week 12 · Status: Complete · Started 2026-11-16 · 753 Scribrarium volumes mention Gérard Genette.*
+*Volume 2: An Author and Their Shadow · Week 11 · Status: Complete · Started 2026-11-16 · 753 Scribrarium volumes mention Gérard Genette.*
 
 Subject page: [[people/gerard-genette|Gérard Genette]].
 

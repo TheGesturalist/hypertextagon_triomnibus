@@ -12,21 +12,29 @@ Authors, editors, translators and contributors credited across the Triomnibus.
 - [[people/james-agee|James Agee]] — author
 - [[people/cesar-aira|César Aira]] — author
 - [[people/miguel-molina-alarcon|Miguel Molina Alarcón]] — editor
+- [[people/maureen-alden|Maureen Alden]] — author
 - [[people/philip-s-alexander|Philip S. Alexander]] — editor
 - [[people/sharon-lubkemann-allen|Sharon Lubkemann Allen]] — translator
 - [[people/graham-allen|Graham Allen]] — author
+- [[people/sarah-allison|Sarah Allison]] — author
 - [[people/joao-guimaraes-rosa-foreword-by-jorge-amado|João Guimarães Rosa; foreword by Jorge Amado]] — author
+- [[people/sherwood-anderson|Sherwood Anderson]] — author
 - [[people/chris-andrews|Chris Andrews]] — author, translator
 - [[people/anonymous|Anonymous]] — author
 - [[people/hannah-arendt|Hannah Arendt]] — translator
 - [[people/louis-armand|Louis Armand]] — author
 - [[people/joaquim-maria-machado-de-assis|Joaquim Maria Machado de Assis]] — author
 - [[people/machado-de-assis|Machado de Assis]] — author
+- [[people/erich-auerbach|Erich Auerbach]] — author
 - [[people/arseny-avraamov|Arseny Avraamov]] — author
+- [[people/mikhail-bakhtin|Mikhail Bakhtin]] — author
 - [[people/mieke-bal|Mieke Bal]] — author
+- [[people/ann-banfield|Ann Banfield]] — author
 - [[people/gennady-barabtarlo|Gennady Barabtarlo]] — editor
 - [[people/meyer-barash|Meyer Barash]] — translator
+- [[people/peter-i-barta|Peter I. Barta]] — author
 - [[people/roland-barthes|Roland Barthes]] — author
+- [[people/alan-bass|Alan Bass]] — translator
 - [[people/georges-bataille|Georges Bataille]] — author
 - [[people/kathryn-batchelor|Kathryn Batchelor]] — author
 - [[people/ibn-battuta|Ibn Battuta]] — author
@@ -38,22 +46,32 @@ Authors, editors, translators and contributors credited across the Triomnibus.
 - [[people/gene-h-bell-villada|Gene H. Bell-Villada]] — author
 - [[people/david-bellos|David Bellos]] — translator
 - [[people/walter-benjamin|Walter Benjamin]] — author
+- [[people/geoffrey-bennington|Geoffrey Bennington]] — author, translator
 - [[people/anna-bostock-berger|Anna Bostock Berger]] — translator
+- [[people/mei-mei-berssenbrugge|Mei-mei Berssenbrugge]] — author
 - [[people/vincenzo-binetti|Vincenzo Binetti]] — translator
 - [[people/maurice-blanchot|Maurice Blanchot]] — author
+- [[people/courtney-m-block|Courtney M. Block]] — author
 - [[people/roberto-bolano|Roberto Bolaño]] — author, contributor
 - [[people/lucia-boldrini|Lucia Boldrini]] — editor
+- [[people/micheal-sean-bolton|Micheal Sean Bolton]] — author
 - [[people/marcus-boon|Marcus Boon]] — contributor
 - [[people/wayne-c-booth|Wayne C. Booth]] — author
 - [[people/jorge-luis-borges|Jorge Luis Borges]] — author
+- [[people/gabriel-borrud|Gabriel Borrud]] — translator
+- [[people/geoff-boucher|Geoff Boucher]] — author
 - [[people/robert-boyers|Robert Boyers]] — editor
+- [[people/r-bracht-branham|R. Bracht Branham]] — author
 - [[people/joe-bray|Joe Bray]] — editor
 - [[people/katharine-breen|Katharine Breen]] — author
+- [[people/paul-breslin|Paul Breslin]] — author
 - [[people/fred-bridgham|Fred Bridgham]] — translator
 - [[people/max-brod|Max Brod]] — editor
 - [[people/christine-brooke-rose|Christine Brooke-Rose]] — author
 - [[people/alastair-brotchie|Alastair Brotchie]] — editor
 - [[people/sir-thomas-browne|Sir Thomas Browne]] — author
+- [[people/gerald-l-bruns|Gerald L. Bruns]] — author
+- [[people/sean-burke|Seán Burke]] — author, editor
 - [[people/robert-burton|Robert Burton]] — author
 - [[people/heimrad-backer|Heimrad Bäcker]] — author
 - [[people/helen-caldwell|Helen Caldwell]] — translator
@@ -61,13 +79,17 @@ Authors, editors, translators and contributors credited across the Triomnibus.
 - [[people/marion-may-campbell|Marion May Campbell]] — author
 - [[people/elias-canetti|Elias Canetti]] — author
 - [[people/john-carey|John Carey]] — author
+- [[people/richard-kostelanetz-richard-carlin|Richard Kostelanetz; Richard Carlin]] — author
 - [[people/leonora-carrington|Leonora Carrington]] — author
 - [[people/cesare-casarino|Cesare Casarino]] — translator
 - [[people/jodey-castricano|Jodey Castricano]] — author
 - [[people/margaret-cavendish|Margaret Cavendish]] — author
 - [[people/daniel-frank-chamberlain|Daniel Frank Chamberlain]] — author
+- [[people/robert-chandler|Robert Chandler]] — author
 - [[people/eileen-j-cheng|Eileen J. Cheng]] — editor
+- [[people/g-k-chesterton|G. K. Chesterton]] — author
 - [[people/curt-cloninger|Curt Cloninger]] — author
+- [[people/margaret-elizabeth-colvin|Margaret Elizabeth Colvin]] — author
 - [[people/james-cook|James Cook]] — author
 - [[people/steven-corcoran|Steven Corcoran]] — translator
 - [[people/stanley-corngold|Stanley Corngold]] — author
@@ -76,47 +98,75 @@ Authors, editors, translators and contributors credited across the Triomnibus.
 - [[people/intro-margaret-jull-costa|intro. Margaret Jull Costa]] — author
 - [[people/margaret-jull-costa|Margaret Jull Costa]] — translator
 - [[people/joaquim-maria-machado-de-assis-tr-margaret-jull-costa|Joaquim Maria Machado de Assis; tr. Margaret Jull Costa]] — author
+- [[people/cotton|Cotton]] — translator
 - [[people/emma-crawford|Emma Crawford]] — translator
 - [[people/harry-crews|Harry Crews]] — author
+- [[people/simon-critchley|Simon Critchley]] — author
 - [[people/michael-j-curley|Michael J. Curley]] — translator
+- [[people/ernst-robert-curtius|Ernst Robert Curtius]] — author
+- [[people/theo-d-haen|Theo D'haen]] — editor
 - [[people/nicholas-dames|Nicholas Dames]] — author
 - [[people/kirk-a-denton|Kirk A. Denton]] — editor
+- [[people/jacques-derrida|Jacques Derrida]] — author
 - [[people/charles-dickens|Charles Dickens]] — author
 - [[people/annie-dillard|Annie Dillard]] — author
 - [[people/lubomir-dolezel|Lubomír Doležel]] — author
+- [[people/robert-doran|Robert Doran]] — editor
+- [[people/edward-dorn|Edward Dorn]] — author
 - [[people/claude-doubinsky|Claude Doubinsky]] — translator
 - [[people/rachel-douglas|Rachel Douglas]] — author
+- [[people/mary-douglas|Mary Douglas]] — author
+- [[people/l-dowler|L. Dowler]] — editor
 - [[people/caoimhe-doyle|Caoimhe Doyle]] — author
+- [[people/boris-dralyuk|Boris Dralyuk]] — author
+- [[people/christian-moraru-andrei-terian-alexandru-matei-eds-ch-1-by-t|Christian Moraru; Andrei Terian; Alexandru Matei (eds); ch. 1 by Teodora Dumitru]] — author
 - [[people/jonathan-dunne|Jonathan Dunne]] — translator
+- [[people/david-lloyd-dusenbury|David Lloyd Dusenbury]] — author
 - [[people/craig-dworkin|Craig Dworkin]] — author, editor
+- [[people/geoff-dyer|Geoff Dyer]] — author
+- [[people/hernan-diaz|Hernán Díaz]] — author
 - [[people/roberto-gonzalez-echevarria|Roberto González Echevarría]] — author
 - [[people/umberto-eco|Umberto Eco]] — author
 - [[people/william-edgerton|William Edgerton]] — translator
 - [[people/philip-edwards|Philip Edwards]] — editor
 - [[people/howard-eiland|Howard Eiland]] — translator
+- [[people/t-s-eliot|T. S. Eliot]] — author
+- [[people/caryl-emerson|Caryl Emerson]] — translator
+- [[people/joseph-epstein|Joseph Epstein]] — author
 - [[people/desiderius-erasmus|Desiderius Erasmus]] — author
 - [[people/walker-evans|Walker Evans]] — contributor
+- [[people/rita-felski|Rita Felski]] — author
+- [[people/henry-fielding|Henry Fielding]] — author
+- [[people/slavoj-zizek-ch-8-eds-finkelde|Slavoj Žižek (ch. 8); eds Finkelde]] — author
 - [[people/will-firth|Will Firth]] — translator
 - [[people/alice-w-flaherty|Alice W. Flaherty]] — author
 - [[people/gustave-flaubert|Gustave Flaubert]] — author
+- [[people/michael-a-flower|Michael A. Flower]] — editor
+- [[people/theodor-fontane|Theodor Fontane]] — author
+- [[people/michel-foucault|Michel Foucault]] — author
 - [[people/peter-france|Peter France]] — editor
 - [[people/jonathan-franzen|Jonathan Franzen]] — translator
 - [[people/christopher-frayling|Christopher Frayling]] — editor
 - [[people/yvonne-freccero|Yvonne Freccero]] — translator
+- [[people/sigmund-freud|Sigmund Freud]] — author
+- [[people/eino-friberg|Eino Friberg]] — translator
 - [[people/brian-friel|Brian Friel]] — author
 - [[people/laszlo-f-foldenyi|László F. Földényi]] — author
 - [[people/mark-foster-gage|Mark Foster Gage]] — editor
 - [[people/marina-galletti|Marina Galletti]] — editor
 - [[people/william-h-gass|William H. Gass]] — author
 - [[people/gerard-genette|Gérard Genette]] — author
+- [[people/panos-gerakis|Panos Gerakis]] — author
 - [[people/arnold-geulincx|Arnold Geulincx]] — author
 - [[people/alison-gibbons|Alison Gibbons]] — editor
+- [[people/carlo-ginzburg|Carlo Ginzburg]] — author
 - [[people/rene-girard|René Girard]] — author
 - [[people/jody-gladding|Jody Gladding]] — translator
 - [[people/loren-glass|Loren Glass]] — author
 - [[people/john-gledson|John Gledson]] — translator
 - [[people/klara-glowczewska|Klara Glowczewska]] — translator
 - [[people/johann-wolfgang-von-goethe|Johann Wolfgang von Goethe]] — author
+- [[people/andrew-goffey|Andrew Goffey]] — translator
 - [[people/kenneth-goldsmith|Kenneth Goldsmith]] — editor
 - [[people/e-h-gombrich|E. H. Gombrich]] — author
 - [[people/patrick-greaney|Patrick Greaney]] — translator
@@ -125,24 +175,40 @@ Authors, editors, translators and contributors credited across the Triomnibus.
 - [[people/patrick-gregory|Patrick Gregory]] — translator
 - [[people/william-l-grossman|William L. Grossman]] — translator
 - [[people/boris-groys|Boris Groys]] — editor
+- [[people/felix-guattari|Félix Guattari]] — author
 - [[people/per-hage|Per Hage]] — author
 - [[people/micheal-o-haodha|Mícheál Ó hAodha]] — author
 - [[people/frank-harary|Frank Harary]] — author
 - [[people/john-hargraves|John Hargraves]] — translator
 - [[people/graham-harman|Graham Harman]] — author
 - [[people/john-harman|John Harman]] — translator
+- [[people/tony-hillerman-rosemary-herbert|Tony Hillerman; Rosemary Herbert]] — author
+- [[people/ryan-heuser|Ryan Heuser]] — author
 - [[people/ian-higgins|Ian Higgins]] — contributor
+- [[people/h-l-hix|H. L. Hix]] — author
 - [[people/john-hodgson|John Hodgson]] — translator
+- [[people/patrick-colm-hogan|Patrick Colm Hogan]] — author
+- [[people/matthew-hollis|Matthew Hollis]] — author
+- [[people/michael-holquist|Michael Holquist]] — editor, translator
 - [[people/richard-howard|Richard Howard]] — translator
 - [[people/xavier-de-maistre-intro-richard-howard|Xavier de Maistre; intro. Richard Howard]] — author
 - [[people/suzanne-p-hudson|Suzanne P. Hudson]] — author
 - [[people/andrew-hurley|Andrew Hurley]] — translator
 - [[people/tim-ingold|Tim Ingold]] — author
+- [[people/helene-iswolsky|Hélène Iswolsky]] — translator
 - [[people/joao-almino-elizabeth-jackson|João Almino; Elizabeth Jackson]] — author
+- [[people/david-james|David James]] — editor
+- [[people/clive-james|Clive James]] — author
+- [[people/fredric-jameson|Fredric Jameson]] — author
+- [[people/matthew-jockers|Matthew Jockers]] — author
 - [[people/kent-johnson|Kent Johnson]] — contributor
+- [[people/barbara-johnson|Barbara Johnson]] — translator
+- [[people/gregory-nagy-ed-irene-j-f-de-jong|Gregory Nagy (ed.); Irene J. F. de Jong]] — author
+- [[people/james-joyce|James Joyce]] — author
 - [[people/francois-jullien|François Jullien]] — author
 - [[people/ismail-kadare|Ismail Kadare]] — author
 - [[people/franz-kafka|Franz Kafka]] — author
+- [[people/peggy-kamuf|Peggy Kamuf]] — translator
 - [[people/michael-kandel|Michael Kandel]] — translator
 - [[people/ryszard-kapuscinski|Ryszard Kapuściński]] — author
 - [[people/daniel-kehlmann|Daniel Kehlmann]] — contributor
@@ -150,7 +216,9 @@ Authors, editors, translators and contributors credited across the Triomnibus.
 - [[people/edith-kern|Edith Kern]] — author
 - [[people/peter-kingsley|Peter Kingsley]] — author
 - [[people/heinrich-von-kleist|Heinrich von Kleist]] — author
+- [[people/ilya-kliger|Ilya Kliger]] — editor
 - [[people/vincent-kling|Vincent Kling]] — translator
+- [[people/richard-kostelanetz|Richard Kostelanetz]] — author
 - [[people/adam-kotsko|Adam Kotsko]] — translator
 - [[people/blaise-pascal-tr-a-j-krailsheimer|Blaise Pascal; tr. A. J. Krailsheimer]] — author
 - [[people/markus-krajewski|Markus Krajewski]] — author
@@ -158,102 +226,156 @@ Authors, editors, translators and contributors credited across the Triomnibus.
 - [[people/karl-kraus|Karl Kraus]] — author
 - [[people/rosalind-e-krauss|Rosalind E. Krauss]] — author
 - [[people/joseph-kresh|Joseph Kresh]] — translator
+- [[people/arnold-krupat|Arnold Krupat]] — author
 - [[people/frank-kuppner|Frank Kuppner]] — author
 - [[people/okura-kyojin|Okura Kyojin]] — translator
 - [[people/armin-lange|Armin Lange]] — editor
+- [[people/comte-de-lautreamont|Comte de Lautréamont]] — author
+- [[people/gabriele-lazzari|Gabriele Lazzari]] — author
 - [[people/samuel-lee|Samuel Lee]] — translator
 - [[people/natasha-lehrer|Natasha Lehrer]] — translator
+- [[people/vincent-b-leitch|Vincent B. Leitch]] — editor
 - [[people/stanisaw-lem|Stanisław Lem]] — author
 - [[people/andre-leroi-gourhan|André Leroi-Gourhan]] — author
 - [[people/nikolai-leskov|Nikolai Leskov]] — author
 - [[people/edouard-leve|Édouard Levé]] — author
 - [[people/jane-e-lewin|Jane E. Lewin]] — translator
+- [[people/david-lodge|David Lodge]] — author
+- [[people/peter-melville-logan|Peter Melville Logan]] — editor
+- [[people/hoyt-long|Hoyt Long]] — author
+- [[people/albert-bates-lord|Albert Bates Lord]] — author
 - [[people/dagmar-c-g-lorenz|Dagmar C. G. Lorenz]] — editor
+- [[people/alexis-lykiard|Alexis Lykiard]] — translator
 - [[people/nathalie-leger|Nathalie Léger]] — editor
+- [[people/elias-lonnrot|Elias Lönnrot]] — author
+- [[people/j-w-mackail|J. W. Mackail]] — translator
 - [[people/gerard-genette-tr-jane-e-lewin-foreword-richard-macksey|Gérard Genette; tr. Jane E. Lewin; foreword Richard Macksey]] — author
 - [[people/dale-maharidge|Dale Maharidge]] — author
 - [[people/catherine-malabou|Catherine Malabou]] — author
+- [[people/paul-de-man|Paul de Man]] — author
 - [[people/charlotte-mandell|Charlotte Mandell]] — translator
 - [[people/alberto-manguel|Alberto Manguel]] — author
 - [[people/ralph-manheim|Ralph Manheim]] — translator
+- [[people/irina-mashinski|Irina Mashinski]] — author
+- [[people/boris-maslov|Boris Maslov]] — editor
+- [[people/zachary-mason|Zachary Mason]] — author
 - [[people/paul-mattick|Paul Mattick]] — author
 - [[people/tom-mccarthy|Tom McCarthy]] — author
 - [[people/alastair-mcewen|Alastair McEwen]] — translator
+- [[people/others-eds-chapter-by-daniel-b-mcglathery|others (eds.); chapter by Daniel B. McGlathery]] — author
 - [[people/brian-mchale|Brian McHale]] — editor
+- [[people/david-mclintock|David McLintock]] — translator
+- [[people/menke|Menke]] — author
 - [[people/henri-michaux|Henri Michaux]] — author
 - [[people/christopher-middleton|Christopher Middleton]] — translator
 - [[people/joseph-mitchell|Joseph Mitchell]] — author
+- [[people/peta-mitchell|Peta Mitchell]] — author
 - [[people/massaud-moises|Massaud Moisés]] — author
+- [[people/michel-de-montaigne|Michel de Montaigne]] — author
 - [[people/w-montgomery|W. Montgomery]] — translator
-- [[people/franco-moretti|Franco Moretti]] — author
+- [[people/franco-moretti|Franco Moretti]] — author, editor
+- [[people/sam-moskowitz|Sam Moskowitz]] — editor
 - [[people/tosa-motokiyu|Tosa Motokiyu]] — translator
 - [[people/harryette-mullen|Harryette Mullen]] — author
 - [[people/ottilie-mulzet|Ottilie Mulzet]] — translator
 - [[people/iris-murdoch|Iris Murdoch]] — author
 - [[people/gerald-murnane|Gerald Murnane]] — author
 - [[people/eileen-myles|Eileen Myles]] — editor
+- [[people/gabriel-garcia-marquez|Gabriel García Márquez]] — author
 - [[people/vladimir-nabokov|Vladimir Nabokov]] — author
 - [[people/joachim-neugroschel|Joachim Neugroschel]] — translator
 - [[people/channa-newman|Channa Newman]] — translator
 - [[people/bran-nicol|Bran Nicol]] — author
 - [[people/andrej-nikolaidis|Andrej Nikolaidis]] — author
+- [[people/kinya-nishi|Kinya Nishi]] — author
 - [[people/ojiu-norinaga|Ojiu Norinaga]] — translator
 - [[people/julia-novak|Julia Novak]] — editor
 - [[people/geoffrey-o-brien|Geoffrey O'Brien]] — editor
 - [[people/gananath-obeyesekere|Gananath Obeyesekere]] — author
+- [[people/alice-oswald|Alice Oswald]] — author
+- [[people/others|others]] — translator
+- [[people/wolfgang-palaver|Wolfgang Palaver]] — author
 - [[people/m-b-parkes|M. B. Parkes]] — author
+- [[people/allan-h-pasco|Allan H. Pasco]] — author
 - [[people/robin-patterson|Robin Patterson]] — author, translator
 - [[people/georges-perec|Georges Perec]] — author
+- [[people/marjorie-perloff|Marjorie Perloff]] — contributor
+- [[people/petronius|Petronius]] — author
+- [[people/adam-phillips|Adam Phillips]] — author
 - [[people/renate-j-pillinger|Renate J. Pillinger]] — editor
+- [[people/andrew-piper|Andrew Piper]] — author
 - [[people/jan-plug|Jan Plug]] — translator
 - [[people/michael-polanyi|Michael Polanyi]] — author
 - [[people/mark-polizzotti|Mark Polizzotti]] — author, translator
 - [[people/alessandro-portelli|Alessandro Portelli]] — author
+- [[people/mark-allan-powell|Mark Allan Powell]] — author
+- [[people/anthony-powell|Anthony Powell]] — author
+- [[people/eric-prenowitz|Eric Prenowitz]] — translator
 - [[people/gerald-prince|Gerald Prince]] — author
 - [[people/thomas-de-quincey|Thomas De Quincey]] — author
 - [[people/paul-rabinow|Paul Rabinow]] — author
 - [[people/scott-abbott-zarko-radakovic|Scott Abbott; Žarko Radaković]] — author
 - [[people/betty-radice|Betty Radice]] — translator
 - [[people/desiderius-erasmus-tr-betty-radice|Desiderius Erasmus; tr. Betty Radice]] — author
+- [[people/lawrence-rainey|Lawrence Rainey]] — editor
 - [[people/jacques-ranciere|Jacques Rancière]] — author
+- [[people/jed-rasula|Jed Rasula]] — author
 - [[people/paul-reitter|Paul Reitter]] — contributor
 - [[people/edward-s-robinson|Edward S. Robinson]] — author
 - [[people/courtney-roby|Courtney Roby]] — author
+- [[people/david-rosenberg|David Rosenberg]] — author
 - [[people/kristin-ross|Kristin Ross]] — translator
 - [[people/jon-rothschild|Jon Rothschild]] — translator
 - [[people/raymond-roussel|Raymond Roussel]] — author
+- [[people/stephen-cushman-clare-cavanagh-jahan-ramazani-paul-rouzer|Stephen Cushman; Clare Cavanagh; Jahan Ramazani; Paul Rouzer]] — editor
 - [[people/mario-von-der-ruhr|Mario von der Ruhr]] — translator
 - [[people/john-ruskin|John Ruskin]] — author
 - [[people/marshall-sahlins|Marshall Sahlins]] — author
+- [[people/edward-w-said|Edward W. Said]] — author
 - [[people/g-b-sansom|G. B. Sansom]] — translator
 - [[people/jean-paul-sartre|Jean-Paul Sartre]] — author
 - [[people/gershom-scholem|Gershom Scholem]] — author
+- [[people/jeffrey-t-nealon-vol-6-ch-16-gen-ed-alan-d-schrift|Jeffrey T. Nealon (vol. 6 ch. 16); gen. ed. Alan D. Schrift]] — author
 - [[people/franco-moretti-ed-chapter-by-roberto-schwarz|Franco Moretti (ed.); chapter by Roberto Schwarz]] — author
 - [[people/albert-schweitzer|Albert Schweitzer]] — author
 - [[people/r-l-scott-buccleuch|R. L. Scott-Buccleuch]] — translator
 - [[people/amartya-sen|Amartya Sen]] — contributor
+- [[people/michel-serres|Michel Serres]] — author
+- [[people/brian-w-shaffer|Brian W. Shaffer]] — editor
 - [[people/fred-r-shapiro|Fred R. Shapiro]] — editor
 - [[people/alan-sheridan|Alan Sheridan]] — translator
+- [[people/victor-shklovsky|Victor Shklovsky]] — author
 - [[people/richard-sieburth|Richard Sieburth]] — translator
 - [[people/filipe-carreira-da-silva|Filipe Carreira da Silva]] — author
 - [[people/enrique-pupo-walker-eds-chapters-by-thomas-e-skidmore|Enrique Pupo-Walker (eds.); chapters by Thomas E. Skidmore]] — author
+- [[people/d-vance-smith|D. Vance Smith]] — author
+- [[people/warren-montag-ch-4-ed-michael-sprinker|Warren Montag (ch. 4); ed. Michael Sprinker]] — author
 - [[people/gregory-starr|Gregory Starr]] — translator
+- [[people/brian-kim-stefans|Brian Kim Stefans]] — author
 - [[people/george-steiner|George Steiner]] — author
 - [[people/carol-stewart|Carol Stewart]] — translator
 - [[people/jan-steyn|Jan Steyn]] — translator
+- [[people/barry-stocker|Barry Stocker]] — author
+- [[people/rita-copeland-peter-t-struck|Rita Copeland; Peter T. Struck]] — author
+- [[people/j-p-sullivan|J. P. Sullivan]] — translator
 - [[people/jonathan-swift|Jonathan Swift]] — author
 - [[people/peter-szendy|Peter Szendy]] — author
+- [[people/jeremy-tambling|Jeremy Tambling]] — author
 - [[people/jun-ichiro-tanizaki|Jun'ichirō Tanizaki]] — author
 - [[people/donald-s-taylor|Donald S. Taylor]] — author
 - [[people/gustave-thibon|Gustave Thibon]] — editor
 - [[people/edward-timms|Edward Timms]] — translator
 - [[people/eca-de-queiros-tr|Eça de Queirós; tr.]] — author
+- [[people/gregory-l-ulmer|Gregory L. Ulmer]] — author
+- [[people/k-halsey-w-owens-eds-ch-4-by-anna-vaninskaya|K. Halsey; W. Owens (eds); ch. 4 by Anna Vaninskaya]] — author
 - [[people/various|Various]] — author
 - [[people/monica-brito-vieira|Mónica Brito Vieira]] — author
 - [[people/enrique-vila-matas|Enrique Vila-Matas]] — author
+- [[people/virgil|Virgil]] — author
 - [[people/graham-wallas|Graham Wallas]] — author
 - [[people/marina-warner|Marina Warner]] — contributor
 - [[people/dashiell-wasserman|Dashiell Wasserman]] — translator
+- [[people/ian-watt|Ian Watt]] — author
 - [[people/william-weaver|William Weaver]] — translator
 - [[people/simone-weil|Simone Weil]] — author
 - [[people/r-j-zwi-werblowsky|R. J. Zwi Werblowsky]] — translator
@@ -263,10 +385,14 @@ Authors, editors, translators and contributors credited across the Triomnibus.
 - [[people/michael-williamson|Michael Williamson]] — contributor
 - [[people/martin-wilson|Martin Wilson]] — translator
 - [[people/stanislaw-ignacy-witkiewicz|Stanislaw Ignacy Witkiewicz]] — author
+- [[people/michael-witmore|Michael Witmore]] — author
 - [[people/richard-woodfield|Richard Woodfield]] — editor
+- [[people/virginia-woolf|Virginia Woolf]] — author
 - [[people/peter-wortsman|Peter Wortsman]] — translator
+- [[people/xenophon|Xenophon]] — author
 - [[people/lu-xun|Lu Xun]] — author
 - [[people/carla-yanni|Carla Yanni]] — author
 - [[people/araki-yasusada|Araki Yasusada]] — author
 - [[people/arseny-zhilyaev|Arseny Zhilyaev]] — editor
 - [[people/stefan-zweig|Stefan Zweig]] — author
+- [[people/zizek|Žižek]] — author
