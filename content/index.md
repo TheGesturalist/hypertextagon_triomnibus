@@ -4,7 +4,7 @@ title: "The Hypertext Triomnibus"
 
 *Scribrarium — Daily Resurfacings from a Thirteen-Thousand-Volume Library.*
 
-84 days and 293 distinct books resurfaced from one private library and read from their own files for what passes between them. Volume 1 (*Triads*) reads three books at a time across shared forms, motifs, genealogies, and conflicts; Volume 2 (*An Author and Their Shadow*) tracks a single writer per week across the library's full-text index.
+85 days and 298 distinct books resurfaced from one private library and read from their own files for what passes between them. Volume 1 (*Triads*) reads three books at a time across shared forms, motifs, genealogies, and conflicts; Volume 2 (*An Author and Their Shadow*) tracks a single writer per week across the library's full-text index.
 
 ## Ways in
 
@@ -88,6 +88,7 @@ title: "The Hypertext Triomnibus"
 15. 2026-12-15 — [[sets/a-work-on-trial/2026-12-15-trial-bakhtin-the-dialogic-imagination-day-2-the-w|Trial — Bakhtin, The Dialogic Imagination, day 2: The Widow's Maid Quotes Virgil]] (*A work on trial*)
 16. 2026-12-16 — [[sets/a-work-on-trial/2026-12-16-trial-bakhtin-the-dialogic-imagination-day-3-the-b|Trial — Bakhtin, The Dialogic Imagination, day 3: The Barman Has No Quotation Marks]] (*A work on trial*)
 17. 2026-12-17 — [[sets/a-work-on-trial/2026-12-17-trial-bakhtin-the-dialogic-imagination-day-4-again|Trial — Bakhtin, The Dialogic Imagination, day 4: Again I Will Be Needed]] (*A work on trial*)
+18. 2026-12-18 — [[sets/a-work-on-trial/2026-12-18-trial-bakhtin-the-dialogic-imagination-day-5-every|Trial — Bakhtin, The Dialogic Imagination, day 5: Everyday Balzacs]] (*A work on trial*)
 
 ## Volume 1: The Triads
 

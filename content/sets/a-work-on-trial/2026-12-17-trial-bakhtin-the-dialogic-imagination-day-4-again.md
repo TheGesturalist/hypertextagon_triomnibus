@@ -225,4 +225,4 @@ Reading notes: 2316 — Bakhtin — The Dialogic Imagination.md ; 7223 — Barta
 ---
 
 Previous: [[sets/a-work-on-trial/2026-12-16-trial-bakhtin-the-dialogic-imagination-day-3-the-b|Trial — Bakhtin, The Dialogic Imagination, day 3: The Barman Has No Quotation Marks]]  
-Next: —
+Next: [[sets/a-work-on-trial/2026-12-18-trial-bakhtin-the-dialogic-imagination-day-5-every|Trial — Bakhtin, The Dialogic Imagination, day 5: Everyday Balzacs]]

@@ -252,6 +252,10 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “letting myself be guided by a few motifs which I have worked out gradually and without a specific purpose, and in trying them out on a series of texts which have become familiar and vital to me in the course of my philological activity” (ch. 20, p. 548)
 - “which in the mirror of the Vulgate become” (ch. 3, p. 70)
 
+### [[books/7220-art-and-answerability-early-philosophical-essays|Art and Answerability: Early Philosophical Essays]]
+
+- “The words of a loving human being are the first and the most authoritative words about him” (‘Author and Hero in Aesthetic Activity’, p. 49)
+
 ### [[books/891-problems-of-dostoevsky-s-poetics|Problems of Dostoevsky's Poetics]]
 
 - “He does not think about phenomena, he speaks with them.” (ch. 5, iii, p. 237)
@@ -287,6 +291,9 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “There are no loopholes in it through which we glimpse the future” ('Epic and Novel', p. 16)
 - “it does not touch the reader and his real time” ('Epic and Novel', p. 31)
 - “He has already become everything that he could become” ('Epic and Novel', p. 34)
+- “Heteroglossia-in-itself becomes, in the novel and thanks to the novel, heteroglossia-for-itself” (‘Discourse in the Novel’, p. 400)
+- “But such unity is rarely a given” (‘Discourse in the Novel’, p. 342)
+- “The novel is the expression of a Galilean perception of language” (‘Discourse in the Novel’, p. 366)
 
 ### [[books/9197-narratology-introduction-to-the-theory-of-narrativ|Narratology: Introduction to the Theory of Narrative]]
 
@@ -460,6 +467,7 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 
 - “In retrospect, Auerbach’s tendency to reduce the classical hierarchy of styles and genres to ‘the role of the separation of styles’—and his one-dimensional conception of the comic that ‘denies meaning to wit’—led him to underestimate the possibilities inherent in disrupting that hierarchy” (ch. 4, p. 129)
 - “Trimalchio’s party is no more random in structure than is Plato’s Symposium” (ch. 4, p. 131)
+- “it applies much more neatly if for ‘novel’ we read ‘Roman novel,’ or Petronius.” (p. 40) [inner quotation marks changed to single]
 
 ### [[books/708-the-routledge-companion-to-experimental-literature|The Routledge Companion to Experimental Literature]]
 
@@ -880,6 +888,11 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “the most important personage in the poem, uniting all the rest” (Eliot's note to line 218, p. 72)
 - “pure Ellen Kellond” (editor's note to line 139, p. 95)
 
+### [[books/7255-the-first-hundred-years-of-mikhail-bakhtin|The First Hundred Years of Mikhail Bakhtin]]
+
+- “many of them were interested in the sort of individuation that occurs through submission to larger imperatives and social structures” (ch. 1, p. 48; OCR spacing normalised)
+- “in a loose bundle that had something of the feel of a prison about it.” (ch. 5, p. 243; OCR spacing normalised)
+
 ### [[books/13790-the-ideal-of-culture-essays|The Ideal of Culture: Essays]]
 
 - “Part of the mythos of Mimesis has been that he wrote it without the aid of a serious library. This is somewhat exaggerated.” (essay on Auerbach)
@@ -1150,6 +1163,12 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “It is the water bottle, full of Doomdorf’s liquor, focusing the sun” (Post, PDF p. 78)
 - “I acknowledge that that happy thought has not come to me yet, but sometimes I get it in what may seem to you a very odd way.” (Green, PDF p. 91)
 
+### [[books/7257-the-cambridge-introduction-to-mikhail-bakhtin|The Cambridge Introduction to Mikhail Bakhtin]]
+
+- “The simple answer is: of course not.” (ch. 4, ‘The Force of the Novel’)
+- “It’s therefore fair to think Bakhtin has engaged in some sleight-of-hand in his argument.” (ch. 4, ‘Heteroglossia: Novelistic or Everyday?’)
+- “Heteroglossia doesn’t just exist in the language, as the product of everyday Balzacs, Turgenevs, and Dickenses.” (ch. 4, ‘Heteroglossia: Novelistic or Everyday?’)
+
 ### [[books/5563-understanding-william-h-gass|Understanding William H. Gass]]
 
 - “with the deconstructionist mantra that “there is nothing outside the text” argues in favor of The Tunnel’s postmodernism” ('Twenty Questions on The Tunnel', p. 86)
@@ -1164,6 +1183,10 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 
 - “for the poem was not to be a collage of various voices spliced together, but a single voice speaking variously” (p. 283)
 - “poems which were conceived in terms of one voice” (Eliot, quoted p. 283)
+
+### [[books/6177-dialogism-bakhtin-and-his-world|Dialogism: Bakhtin and His World]]
+
+- “[her words] are the first and most authoritative words the child hears about himself” (ch. 4, p. 81)
 
 ### [[books/2031-voyage-around-my-room|Voyage Around My Room]]
 
@@ -1343,6 +1366,12 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “the modernist grid is, like the Rodin casts, logically multiple: a system of reproductions without an original” (p. 162)
 - “spontaneity was the most fakable of signifieds” (p. 167)
 - “we look back on the modernist origin and watch it splintering into endless replication” (p. 170)
+
+### [[books/730-desire-in-language-a-semiotic-approach-to-literatu|Desire in Language: A Semiotic Approach to Literature and Art]]
+
+- “any text is constructed as a mosaic of quotations; any text is the absorption and transformation of another.” (‘Word, Dialogue, and Novel’, p. 66)
+- “The epic and the carnivalesque are the two currents that formed European narrative, one taking precedence over the other according to the times and the writer.” (‘Word, Dialogue, and Novel’, p. 80)
+- “monological narratives, known as realistic, that censor all carnivalesque and Menippean elements, whose structures were assembled at the time of the Renaissance.” (‘Word, Dialogue, and Novel’, p. 85)
 
 ### [[books/15249-the-voice-in-the-margin-native-american-literature|The Voice in the Margin: Native American Literature and the Canon]]
 

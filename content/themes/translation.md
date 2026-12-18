@@ -50,6 +50,7 @@ tags:
 - [[books/5544-not-half-no-end-militantly-melancholic-essays-in-m|Not Half No End: Militantly Melancholic Essays in Memory of Jacques Derrida]]
 - [[books/5877-a-literary-bible|A Literary Bible]]
 - [[books/5935-a-loeb-classical-library-reader|A Loeb Classical Library Reader]]
+- [[books/6177-dialogism-bakhtin-and-his-world|Dialogism: Bakhtin and His World]]
 - [[books/6595-schizoanalytic-cartographies|Schizoanalytic Cartographies]]
 - [[books/6729-heterocosmica-fiction-and-possible-worlds|Heterocosmica: Fiction and Possible Worlds]]
 - [[books/8496-complete-works-of-thomas-de-quincey-with-illustrat|Complete Works of Thomas De Quincey (With Illustrations)]]

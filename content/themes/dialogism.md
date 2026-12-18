@@ -10,4 +10,5 @@ tags:
 
 ## Books
 
+- [[books/730-desire-in-language-a-semiotic-approach-to-literatu|Desire in Language: A Semiotic Approach to Literature and Art]]
 - [[books/891-problems-of-dostoevsky-s-poetics|Problems of Dostoevsky's Poetics]]

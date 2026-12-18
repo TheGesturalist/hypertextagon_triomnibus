@@ -28,6 +28,7 @@ Authors, editors, translators and contributors credited across the Triomnibus.
 - [[people/erich-auerbach|Erich Auerbach]] — author
 - [[people/arseny-avraamov|Arseny Avraamov]] — author
 - [[people/mikhail-bakhtin|Mikhail Bakhtin]] — author
+- [[people/m-m-bakhtin|M. M. Bakhtin]] — author
 - [[people/mieke-bal|Mieke Bal]] — author
 - [[people/ann-banfield|Ann Banfield]] — author
 - [[people/gennady-barabtarlo|Gennady Barabtarlo]] — editor
@@ -131,7 +132,7 @@ Authors, editors, translators and contributors credited across the Triomnibus.
 - [[people/philip-edwards|Philip Edwards]] — editor
 - [[people/howard-eiland|Howard Eiland]] — translator
 - [[people/t-s-eliot|T. S. Eliot]] — author
-- [[people/caryl-emerson|Caryl Emerson]] — translator
+- [[people/caryl-emerson|Caryl Emerson]] — author, translator
 - [[people/joseph-epstein|Joseph Epstein]] — author
 - [[people/desiderius-erasmus|Desiderius Erasmus]] — author
 - [[people/walker-evans|Walker Evans]] — contributor
@@ -185,11 +186,12 @@ Authors, editors, translators and contributors credited across the Triomnibus.
 - [[people/tony-hillerman-rosemary-herbert|Tony Hillerman; Rosemary Herbert]] — author
 - [[people/ryan-heuser|Ryan Heuser]] — author
 - [[people/ian-higgins|Ian Higgins]] — contributor
+- [[people/ken-hirschkop|Ken Hirschkop]] — author
 - [[people/h-l-hix|H. L. Hix]] — author
 - [[people/john-hodgson|John Hodgson]] — translator
 - [[people/patrick-colm-hogan|Patrick Colm Hogan]] — author
 - [[people/matthew-hollis|Matthew Hollis]] — author
-- [[people/michael-holquist|Michael Holquist]] — editor, translator
+- [[people/michael-holquist|Michael Holquist]] — author, editor, translator
 - [[people/richard-howard|Richard Howard]] — translator
 - [[people/xavier-de-maistre-intro-richard-howard|Xavier de Maistre; intro. Richard Howard]] — author
 - [[people/suzanne-p-hudson|Suzanne P. Hudson]] — author
@@ -226,6 +228,7 @@ Authors, editors, translators and contributors credited across the Triomnibus.
 - [[people/karl-kraus|Karl Kraus]] — author
 - [[people/rosalind-e-krauss|Rosalind E. Krauss]] — author
 - [[people/joseph-kresh|Joseph Kresh]] — translator
+- [[people/julia-kristeva|Julia Kristeva]] — author
 - [[people/arnold-krupat|Arnold Krupat]] — author
 - [[people/frank-kuppner|Frank Kuppner]] — author
 - [[people/okura-kyojin|Okura Kyojin]] — translator
@@ -240,6 +243,7 @@ Authors, editors, translators and contributors credited across the Triomnibus.
 - [[people/nikolai-leskov|Nikolai Leskov]] — author
 - [[people/edouard-leve|Édouard Levé]] — author
 - [[people/jane-e-lewin|Jane E. Lewin]] — translator
+- [[people/vadim-liapunov|Vadim Liapunov]] — editor
 - [[people/david-lodge|David Lodge]] — author
 - [[people/peter-melville-logan|Peter Melville Logan]] — editor
 - [[people/hoyt-long|Hoyt Long]] — author
@@ -326,6 +330,7 @@ Authors, editors, translators and contributors credited across the Triomnibus.
 - [[people/david-rosenberg|David Rosenberg]] — author
 - [[people/kristin-ross|Kristin Ross]] — translator
 - [[people/jon-rothschild|Jon Rothschild]] — translator
+- [[people/leon-s-roudiez|Leon S. Roudiez]] — editor
 - [[people/raymond-roussel|Raymond Roussel]] — author
 - [[people/stephen-cushman-clare-cavanagh-jahan-ramazani-paul-rouzer|Stephen Cushman; Clare Cavanagh; Jahan Ramazani; Paul Rouzer]] — editor
 - [[people/mario-von-der-ruhr|Mario von der Ruhr]] — translator

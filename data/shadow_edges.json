@@ -3478,5 +3478,80 @@
       "Evidence": "Claim 1. The note calls this one of Bakhtin's points in 'Epic and Novel'; Pasco then offers a definition all the same.",
       "Verified": true
     }
+  },
+  {
+    "id": 233,
+    "fields": {
+      "Week": 15,
+      "Set": 85,
+      "Citing_Calibre_ID": 7257,
+      "Citing_Title": "The Cambridge Introduction to Mikhail Bakhtin",
+      "Citing_Author": "Ken Hirschkop",
+      "Relation": "Argues with",
+      "Quote": "“It’s therefore fair to think Bakhtin has engaged in some sleight-of-hand in his argument.”",
+      "Location": "ch. 4 'Works', 'Dialogism as Heteroglossia', Critique, section 'Heteroglossia: Novelistic or Everyday?' (EPUB; no page numbers)",
+      "Evidence": "Claim 7 (core): heteroglossia is presented both as the given ground of the novel and as something the novel makes (DI p. 400, 'thanks to the novel'); via Agha's enregisterment, registers are made by print media, novels among them. Also 'The Force of the Novel': 'The simple answer is: of course not.' Also the Exposition list, item 4, on the Renaissance and science (claim 11).",
+      "Verified": true
+    }
+  },
+  {
+    "id": 234,
+    "fields": {
+      "Week": 15,
+      "Set": 85,
+      "Citing_Calibre_ID": 730,
+      "Citing_Title": "Desire in Language: A Semiotic Approach to Literature and Art",
+      "Citing_Author": "Julia Kristeva",
+      "Relation": "Rewrites",
+      "Quote": "“any text is constructed as a mosaic of quotations; any text is the absorption and transformation of another.”",
+      "Location": "'Word, Dialogue, and Novel', p. 66 (PDF p. 80)",
+      "Evidence": "Dialogism rewritten as intertextuality and extended to every text (claim 7 loses its genre boundary), while 'The novel in particular exteriorizes linguistic dialogue' (p. 66). Claim 11: she makes the Renaissance a source of monologism (pp. 80, 85; realist novel monological, p. 70), following PDP and Rabelais (her n. 1, p. 90) plus a 1965 excerpt of 'Slovo o romane' (n. 18, p. 89). Written 1966, published 1969 (p. 64).",
+      "Verified": true
+    }
+  },
+  {
+    "id": 235,
+    "fields": {
+      "Week": 15,
+      "Set": 85,
+      "Citing_Calibre_ID": 7255,
+      "Citing_Title": "The First Hundred Years of Mikhail Bakhtin",
+      "Citing_Author": "Caryl Emerson",
+      "Relation": "Argues with",
+      "Quote": "“by the end of his life he nevertheless had come to link lyric poetry, epic, drama, the authoritative word, Structuralism, signs and codes in a loose bundle that had something of the feel of a prison about it.”",
+      "Location": "ch. 5 ('Outsideness'), p. 243 (PDF p. 257); also ch. 1, p. 48 (PDF p. 62)",
+      "Evidence": "Claim 10: p. 48 sets the Tartu scholars' interest in individuation 'through submission to larger imperatives and social structures' against the older model of rearranging authoritative utterances into internally persuasive words. OCR word-spacing ('o f') normalised before checking.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 236,
+    "fields": {
+      "Week": 15,
+      "Set": 85,
+      "Citing_Calibre_ID": 6177,
+      "Citing_Title": "Dialogism: Bakhtin and His World",
+      "Citing_Author": "Michael Holquist",
+      "Relation": "Quotes",
+      "Quote": "“[her words] are the first and most authoritative words the child hears about himself; they for the first time determine his personality from outside”",
+      "Location": "ch. 4, p. 81",
+      "Evidence": "Quotes 'Author and Hero'. Against Art and Answerability (7220), pp. 49–50: 'The words of a loving human being are the first and the most authoritative words about him'. Holquist's bracket narrows 'loving human being' to the mother and adds 'the child hears'; possibly his own translation. Bears on claim 10: the first authoritative word is intimate and form-giving, not distanced.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 237,
+    "fields": {
+      "Week": 15,
+      "Set": 85,
+      "Citing_Calibre_ID": 12303,
+      "Citing_Title": "Inventing the Novel: Bakhtin and Petronius Face to Face",
+      "Citing_Author": "R. Bracht Branham",
+      "Relation": "Argues with",
+      "Quote": "“Apuleius’s dependence upon the marvelous for his conversion narrative aligns him with romance (i.e., Bakhtin’s “first stylistic line” of the novel) in ways alien to Petronius.”",
+      "Location": "chapter 'Inventing the Novel: The Bakhtinian Model', p. 40, n. 6",
+      "Evidence": "Claim 11: DI p. 372 places 'Apuleius and Petronius' together in the line opposed to the Sophistic novels; Branham moves Apuleius toward the First Line. Inner quotation marks as in the source.",
+      "Verified": true
+    }
   }
 ]

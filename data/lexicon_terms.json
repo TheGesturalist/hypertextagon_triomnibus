@@ -7279,5 +7279,30 @@
       "WN_Gloss": "an irresistible urge to pull out your own hair",
       "WN_Hypernyms": "mania"
     }
+  },
+  {
+    "id": 251,
+    "fields": {
+      "Term": "refulgent",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "Shining brilliantly; emitting, or seeming to emit, bright light.",
+      "Etymology": "From Old French refulgent and Latin refulgentem, present participle of refulgere 'to flash back, shine brilliantly': re- (back) + fulgere (to shine), from PIE *bhel- 'to shine, flash, burn'. In English c. 1500 (etymonline).",
+      "Original_Script": "",
+      "Pronunciation": "/ɹəˈfʌldʒənt/",
+      "Language": "",
+      "Category": 9,
+      "Gravity": 0.05,
+      "Lineages": null,
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "The Latin re- ('back') suggests light flashed back or reflected, but English use does not separate reflected from emitted light; WordNet groups refulgent with effulgent, radiant and beaming.",
+      "WN_Status": "Present",
+      "WN_Synset": "oewn-00281329-s",
+      "WN_Lexname": "adj.all",
+      "WN_Gloss": "radiating or as if radiating light",
+      "WN_Hypernyms": ""
+    }
   }
 ]

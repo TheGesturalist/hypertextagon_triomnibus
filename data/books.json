@@ -11247,5 +11247,219 @@
       ],
       "Date": 1797465600
     }
+  },
+  {
+    "id": 343,
+    "fields": {
+      "Set": 85,
+      "Calibre_ID": 7257,
+      "Title": "The Cambridge Introduction to Mikhail Bakhtin",
+      "Author": "Ken Hirschkop",
+      "Year": "2021",
+      "File_Format": "EPUB",
+      "Role_in_Set": "Main reception text for claim 7 (core): heteroglossia both the novel's given ground and its product ('sleight-of-hand'); evidence for claim 11 (the Renaissance switch between 1929 and 'Discourse in the Novel'). Edge 233 (argues with). Read: ch. 4, 'Dialogism as Heteroglossia' Exposition and Critique whole, opening of 'Popular-Festive Culture and the Novel' (about 11% of the index text).",
+      "Selection_Logic": "Day_Plan for reception; Mentions row 3256. Not used before.",
+      "Elements": [
+        "L",
+        "Quotes",
+        "Derived list",
+        "Other"
+      ],
+      "Quotes": "“The simple answer is: of course not.” (ch. 4, ‘The Force of the Novel’)\n“It’s therefore fair to think Bakhtin has engaged in some sleight-of-hand in his argument.” (ch. 4, ‘Heteroglossia: Novelistic or Everyday?’)\n“Heteroglossia doesn’t just exist in the language, as the product of everyday Balzacs, Turgenevs, and Dickenses.” (ch. 4, ‘Heteroglossia: Novelistic or Everyday?’)",
+      "Themes": "Bakhtin; heteroglossia; reception; sociolinguistics; enregisterment; novel theory",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        2052,
+        1279,
+        1392,
+        2389,
+        2378,
+        2390
+      ],
+      "Date": 1797552000
+    }
+  },
+  {
+    "id": 344,
+    "fields": {
+      "Set": 85,
+      "Calibre_ID": 730,
+      "Title": "Desire in Language: A Semiotic Approach to Literature and Art",
+      "Author": "Julia Kristeva (ed. Leon S. Roudiez)",
+      "Year": "1980",
+      "File_Format": "PDF",
+      "Role_in_Set": "Rewrite of Bakhtin: dialogism as intertextuality, every text 'a mosaic of quotations' (against claim 7 as a definition); the Renaissance as a source of monologism (against claim 11), from PDP and Rabelais plus a 1965 excerpt. Edge 234 (rewrites). Read: 'Word, Dialogue, and Novel', pp. 64–91 whole with notes (about 9%).",
+      "Selection_Logic": "Mentions row 3397; the founding Western reception text. Not used before.",
+      "Elements": [
+        "L",
+        "Quotes",
+        "Derived list",
+        "Other",
+        "Diagram/visual"
+      ],
+      "Quotes": "“any text is constructed as a mosaic of quotations; any text is the absorption and transformation of another.” (‘Word, Dialogue, and Novel’, p. 66)\n“The epic and the carnivalesque are the two currents that formed European narrative, one taking precedence over the other according to the times and the writer.” (‘Word, Dialogue, and Novel’, p. 80)\n“monological narratives, known as realistic, that censor all carnivalesque and Menippean elements, whose structures were assembled at the time of the Renaissance.” (‘Word, Dialogue, and Novel’, p. 85)",
+      "Themes": "Kristeva; intertextuality; dialogism; carnival; Menippean satire; Renaissance; florilegium",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        1277,
+        1286,
+        2226,
+        2312,
+        2308,
+        2384,
+        2388
+      ],
+      "Date": 1797552000
+    }
+  },
+  {
+    "id": 345,
+    "fields": {
+      "Set": 85,
+      "Calibre_ID": 7255,
+      "Title": "The First Hundred Years of Mikhail Bakhtin",
+      "Author": "Caryl Emerson",
+      "Year": "1997",
+      "File_Format": "PDF",
+      "Role_in_Set": "Reception history for claim 10: the Tartu alternative (individuation through submission) and the late Bakhtin's 'prison' bundle. Edge 235 (argues with). Read: ch. 1 pp. 47–49, ch. 5 pp. 242–44, every occurrence of 'authoritative' (about 3%).",
+      "Selection_Logic": "Mentions row 3335. Not used before.",
+      "Elements": [
+        "L",
+        "Quotes",
+        "Derived list"
+      ],
+      "Quotes": "“many of them were interested in the sort of individuation that occurs through submission to larger imperatives and social structures” (ch. 1, p. 48; OCR spacing normalised)\n“in a loose bundle that had something of the feel of a prison about it.” (ch. 5, p. 243; OCR spacing normalised)",
+      "Themes": "Bakhtin; reception; authoritative discourse; Tartu school; Lotman",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        2052,
+        1392,
+        2305,
+        2383,
+        2391
+      ],
+      "Date": 1797552000
+    }
+  },
+  {
+    "id": 346,
+    "fields": {
+      "Set": 85,
+      "Calibre_ID": 6177,
+      "Title": "Dialogism: Bakhtin and His World",
+      "Author": "Michael Holquist",
+      "Year": "1990",
+      "File_Format": "EPUB",
+      "Role_in_Set": "Cross-check for claim 10: quotes 'Author and Hero' on the first, loving, authoritative words; collated against Art and Answerability. Edge 236 (quotes). Read: ch. 4, pp. 80–82 (under 1%).",
+      "Selection_Logic": "Mentions row 3253 (duplicate 7224). Not used before.",
+      "Elements": [
+        "L",
+        "Quotes",
+        "Other"
+      ],
+      "Quotes": "“[her words] are the first and most authoritative words the child hears about himself” (ch. 4, p. 81)",
+      "Themes": "Bakhtin; authoritative word; childhood; translation",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        2052,
+        2392,
+        1337,
+        505
+      ],
+      "Date": 1797552000
+    }
+  },
+  {
+    "id": 347,
+    "fields": {
+      "Set": 85,
+      "Calibre_ID": 7220,
+      "Title": "Art and Answerability: Early Philosophical Essays",
+      "Author": "M. M. Bakhtin (ed. Michael Holquist and Vadim Liapunov)",
+      "Year": "1990",
+      "File_Format": "PDF",
+      "Role_in_Set": "Source check for Holquist's quotation (claim 10). Read: 'Author and Hero in Aesthetic Activity', pp. 49–50 (under 1%).",
+      "Selection_Logic": "Bakhtin's own text behind 6177 p. 81. Not used before.",
+      "Elements": [
+        "L",
+        "Quotes",
+        "Other"
+      ],
+      "Quotes": "“The words of a loving human being are the first and the most authoritative words about him” (‘Author and Hero in Aesthetic Activity’, p. 49)",
+      "Themes": "Bakhtin; authoritative word; love; Author and Hero",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        2052,
+        2392,
+        2393,
+        2382
+      ],
+      "Date": 1797552000
+    }
+  },
+  {
+    "id": 348,
+    "fields": {
+      "Set": 85,
+      "Calibre_ID": 12303,
+      "Title": "Inventing the Novel: Bakhtin and Petronius Face to Face",
+      "Author": "R. Bracht Branham",
+      "Year": "2020",
+      "File_Format": "EPUB, PDF",
+      "Role_in_Set": "Cross-check for claim 11: Apuleius moved toward the First Line (n. 6); the epic–novel contrast fits Petronius best. Edge 237 (argues with). Read: pp. 40–41 with n. 6 (under 1%). Already a primary book in Set 70; reused because claim 11's ancient root requires it.",
+      "Selection_Logic": "Claim 11 names Apuleius and Petronius; Branham is the library's specialist reader of both against Bakhtin.",
+      "Elements": [
+        "L",
+        "Quotes",
+        "Other"
+      ],
+      "Quotes": "“it applies much more neatly if for ‘novel’ we read ‘Roman novel,’ or Petronius.” (p. 40) [inner quotation marks changed to single]",
+      "Themes": "Bakhtin; Petronius; Apuleius; Greek romance; stylistic lines",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        2052,
+        2031,
+        2387,
+        2394,
+        2395
+      ],
+      "Date": 1797552000
+    }
+  },
+  {
+    "id": 349,
+    "fields": {
+      "Set": 85,
+      "Calibre_ID": 2316,
+      "Title": "The Dialogic Imagination: Four Essays",
+      "Author": "Mikhail Bakhtin (ed. Michael Holquist; trans. Caryl Emerson and Michael Holquist)",
+      "Year": "1981",
+      "File_Format": "EPUB",
+      "Role_in_Set": "The work on trial, day 5: claims 7 (core), 10, 11 re-read against their receivers; all three to Qualified. Read: pp. 5, 262–63, 341–46, 366–67, 371–72, 390–92, 400 (about 4%).",
+      "Selection_Logic": "The week's work; the pages of the three claims tested.",
+      "Elements": [
+        "L",
+        "Quotes",
+        "Excerpt"
+      ],
+      "Quotes": "“Heteroglossia-in-itself becomes, in the novel and thanks to the novel, heteroglossia-for-itself” (‘Discourse in the Novel’, p. 400)\n“But such unity is rarely a given” (‘Discourse in the Novel’, p. 342)\n“The novel is the expression of a Galilean perception of language” (‘Discourse in the Novel’, p. 366)",
+      "Themes": "heteroglossia; authoritative discourse; stylistic lines; Galilean; reception",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        1279,
+        2305,
+        2395,
+        2385,
+        1392
+      ],
+      "Date": 1797552000
+    }
   }
 ]

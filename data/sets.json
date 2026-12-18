@@ -4308,5 +4308,49 @@
       "Week_Day": 4,
       "Facet": ""
     }
+  },
+  {
+    "id": 85,
+    "fields": {
+      "Date": 1797552000,
+      "Set_Title": "Trial — Bakhtin, The Dialogic Imagination, day 5: Everyday Balzacs",
+      "Thread": "Day 5 (reception): claims 7 (core), 10 and 11 tested, all three from Untested to Qualified. Claim 7: the definition (p. 262) needs heteroglossia as the novel's given ground, yet p. 400 has the novel make it ('thanks to the novel'); Hirschkop (7257), via Agha's enregisterment, calls this a 'sleight-of-hand': registers are made by print media, novels among them ('everyday Balzacs'). Kristeva (730, p. 66) makes every text 'a mosaic of quotations', so dialogism cannot define the novel, though 'the novel in particular exteriorizes linguistic dialogue'. The method half (no single 'language of the novel') stands. Claim 10: Bakhtin concedes the union of authoritative and persuasive words (p. 342); his earlier 'Author and Hero' (7220, pp. 49–50, quoted by Holquist 6177, p. 81, narrowed to the mother) makes the first authoritative words loving and near; Emerson (7255, pp. 48, 243) sets the Tartu model of individuation through submission against the struggle model. Claim 11: the Renaissance changes sides between the Dostoevsky book (1929) and 'Discourse in the Novel' (Hirschkop's list, item 4); Kristeva, from PDP and Rabelais, gives Renaissance humanism and 'realistic' narrative to monologism (pp. 80, 85); Branham (12303, p. 40 n. 6) moves Apuleius toward the First Line against p. 372; Bakhtin mixes the lines himself (pp. 391–92). Five edges 233–237. Weak points: commentary only, no new counterexamples; Agha second-hand; Kristeva wrote before the full Russian text (1975); the Russian behind 'authoritative' unchecked.",
+      "Connection_Kind": [
+        "L",
+        "Conflict",
+        "Genealogy/influence"
+      ],
+      "Difficulty": 3,
+      "Themes": "Bakhtin; reception; heteroglossia; enregisterment; Agha; Kristeva; intertextuality; mosaic of quotations; authoritative discourse; internally persuasive discourse; Author and Hero; Tartu school; Renaissance; Galilean; two stylistic lines; Apuleius; Petronius; florilegium",
+      "Notebook_Prompts": "1. Hirschkop's 'everyday Balzacs': mimic a register you do not own (pharmacist, coach, lawyer's letter) for one paragraph, then mark where your own voice leaks through. That leak is double-voicing.\n2. Kristeva's 'mosaic of quotations' against your commonplace book: is a commonplace book a novel without a plot or a poem without a speaker? Choose and defend for a page.\n3. 'The words of a loving human being are the first and the most authoritative words about him' (Art and Answerability, p. 49). Write the first sentence about yourself you remember being told; have you retold it in your own words (DI p. 341) or do you still recite it by heart?",
+      "Rabbit_Holes": "https://assets.cambridge.org/97811071/09049/toc/9781107109049_toc.pdf\nhttps://resolve.cambridge.org/core/books/cambridge-introduction-to-mikhail-bakhtin/AEC0D9DE405FA883283B2E0C6333DF20\nhttps://www.cambridge.org/core/books/language-and-social-relations/social-life-of-cultural-value/4B77C93158860A04A1AA81864BE258BC\nhttps://bpb-us-w2.wpmucdn.com/web.sas.upenn.edu/dist/1/494/files/2025/03/Agha2024aEnregisterment-.pdf\nhttps://katalog.lib.cas.cz/KNAV/EdsRecord/edsair,edsair.doi...........e01c4ae43904227b23972fca66d4a97a (Lesic-Thomas, 'Behind Bakhtin', Paragraph 2005, DOI 10.3366/para.2005.28.3.1)\nhttps://iep.utm.edu/bakhtin/\nhttps://filosofia.dickinson.edu/encyclopedia/bakhtin-mikhail/",
+      "Carry_Quote": "“any text is constructed as a mosaic of quotations; any text is the absorption and transformation of another.” — Julia Kristeva, ‘Word, Dialogue, and Novel’, Desire in Language, p. 66 (Calibre 730)",
+      "Status": "New",
+      "Theme_Links": [
+        "L",
+        2052,
+        1392,
+        1279,
+        2378,
+        2379,
+        1277,
+        1286,
+        2380,
+        2305,
+        2381,
+        2382,
+        2383,
+        2384,
+        2385,
+        2386,
+        2387,
+        2031,
+        2388
+      ],
+      "Method": 18,
+      "Author_Week": 15,
+      "Week_Day": 5,
+      "Facet": ""
+    }
   }
 ]

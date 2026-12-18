@@ -4,7 +4,7 @@ tags:
   - apparatus
 ---
 
-All 293 distinct books resurfaced across 84 daily readings, alphabetical by first credited name. Calibre IDs refer to the Scribrarium catalogue.
+All 298 distinct books resurfaced across 85 daily readings, alphabetical by first credited name. Calibre IDs refer to the Scribrarium catalogue.
 
 - [[people/kathy-acker|Kathy Acker]]. *[[books/10951-blood-and-guts-in-high-school|Blood and Guts in High School]]*. 1978/1984 (Penguin Classics EPUB 2017). Calibre ID 10951.
 - [[people/kathy-acker|Kathy Acker]]. *[[books/1178-great-expectations|Great Expectations]]*. 1982 (Penguin Modern Classics EPUB 2018). Calibre ID 1178.
@@ -30,6 +30,7 @@ All 293 distinct books resurfaced across 84 daily readings, alphabetical by firs
 - [[people/machado-de-assis|Machado de Assis]], [[people/margaret-jull-costa|Margaret Jull Costa]] (translator), [[people/robin-patterson|Robin Patterson]] (translator). *[[books/2483-the-collected-stories-of-machado-de-assis|The Collected Stories of Machado de Assis]]*. 2018. Calibre ID 2483.
 - [[people/machado-de-assis|Machado de Assis]], [[people/william-l-grossman|William L. Grossman]] (translator), [[people/helen-caldwell|Helen Caldwell]] (translator). *[[books/4753-the-psychiatrist-other-stories|The Psychiatrist & Other Stories]]*. 1963. Calibre ID 4753.
 - [[people/erich-auerbach|Erich Auerbach]]. *[[books/467-mimesis-the-representation-of-reality-in-western-l|Mimesis: The Representation of Reality in Western Literature]]*. 1946 (tr. Trask 1953; ed. 2003). Calibre ID 467.
+- [[people/m-m-bakhtin|M. M. Bakhtin]], [[people/michael-holquist|Michael Holquist]] (editor), [[people/vadim-liapunov|Vadim Liapunov]] (editor). *[[books/7220-art-and-answerability-early-philosophical-essays|Art and Answerability: Early Philosophical Essays]]*. 1990. Calibre ID 7220.
 - [[people/mikhail-bakhtin|Mikhail Bakhtin]]. *[[books/891-problems-of-dostoevsky-s-poetics|Problems of Dostoevsky's Poetics]]*. 1984 (tr. Caryl Emerson). Calibre ID 891.
 - [[people/mikhail-bakhtin|Mikhail Bakhtin]], [[people/helene-iswolsky|Hélène Iswolsky]] (translator). *[[books/1248-rabelais-and-his-world|Rabelais and His World]]*. 1965. Calibre ID 1248.
 - [[people/mikhail-bakhtin|Mikhail Bakhtin]], [[people/michael-holquist|Michael Holquist]] (editor). *[[books/2316-the-dialogic-imagination-four-essays|The Dialogic Imagination: Four Essays]]*. 1981. Calibre ID 2316.
@@ -118,6 +119,7 @@ All 293 distinct books resurfaced across 84 daily readings, alphabetical by firs
 - [[people/roberto-gonzalez-echevarria|Roberto González Echevarría]], [[people/enrique-pupo-walker-eds-chapters-by-thomas-e-skidmore|Enrique Pupo-Walker (eds.); chapters by Thomas E. Skidmore]], [[people/massaud-moises|Massaud Moisés]]. *[[books/1261-the-cambridge-history-of-latin-american-literature|The Cambridge History of Latin American Literature, Volume 1: Discovery to Modernism]]*. 1996. Calibre ID 1261.
 - [[people/umberto-eco|Umberto Eco]], [[people/alastair-mcewen|Alastair McEwen]] (translator). *[[books/3929-kant-and-the-platypus-essays-on-language-and-cogni|Kant and the Platypus: Essays on Language and Cognition]]*. 1997. Calibre ID 3929.
 - [[people/t-s-eliot|T. S. Eliot]], [[people/lawrence-rainey|Lawrence Rainey]] (editor). *[[books/6691-the-annotated-waste-land-with-eliot-s-contemporary|The Annotated Waste Land with Eliot's Contemporary Prose]]*. 1922. Calibre ID 6691.
+- [[people/caryl-emerson|Caryl Emerson]]. *[[books/7255-the-first-hundred-years-of-mikhail-bakhtin|The First Hundred Years of Mikhail Bakhtin]]*. 1997. Calibre ID 7255.
 - [[people/joseph-epstein|Joseph Epstein]]. *[[books/13790-the-ideal-of-culture-essays|The Ideal of Culture: Essays]]*. 2018. Calibre ID 13790.
 - [[people/desiderius-erasmus|Desiderius Erasmus]], [[people/betty-radice|Betty Radice]] (translator). *[[books/626-praise-of-folly|Praise of Folly]]*. 1511. Calibre ID 626.
 - [[people/rita-felski|Rita Felski]]. *[[books/9618-the-limits-of-critique|The Limits of Critique]]*. 2015. Calibre ID 9618.
@@ -153,9 +155,11 @@ All 293 distinct books resurfaced across 84 daily readings, alphabetical by firs
 - [[people/micheal-o-haodha|Mícheál Ó hAodha]]. *[[books/13399-insubordinate-irish-travellers-in-the-text|'Insubordinate Irish': Travellers in the Text]]*. 2011. Calibre ID 13399.
 - [[people/graham-harman|Graham Harman]]. *[[books/389-prince-of-networks-bruno-latour-and-metaphysics|Prince of Networks: Bruno Latour and Metaphysics]]*. 2009. Calibre ID 389.
 - [[people/tony-hillerman-rosemary-herbert|Tony Hillerman; Rosemary Herbert]]. *[[books/9379-the-oxford-book-of-american-detective-stories|The Oxford Book of American Detective Stories]]*. 1996. Calibre ID 9379.
+- [[people/ken-hirschkop|Ken Hirschkop]]. *[[books/7257-the-cambridge-introduction-to-mikhail-bakhtin|The Cambridge Introduction to Mikhail Bakhtin]]*. 2021. Calibre ID 7257.
 - [[people/h-l-hix|H. L. Hix]]. *[[books/5563-understanding-william-h-gass|Understanding William H. Gass]]*. 2002. Calibre ID 5563.
 - [[people/patrick-colm-hogan|Patrick Colm Hogan]]. *[[books/6637-affective-narratology-the-emotional-structure-of-s|Affective Narratology: The Emotional Structure of Stories]]*. 2011. Calibre ID 6637.
 - [[people/matthew-hollis|Matthew Hollis]]. *[[books/10402-the-waste-land-a-biography-of-a-poem|The Waste Land: A Biography of a Poem]]*. 2022. Calibre ID 10402.
+- [[people/michael-holquist|Michael Holquist]]. *[[books/6177-dialogism-bakhtin-and-his-world|Dialogism: Bakhtin and His World]]*. 1990. Calibre ID 6177.
 - [[people/xavier-de-maistre-intro-richard-howard|Xavier de Maistre; intro. Richard Howard]]. *[[books/2031-voyage-around-my-room|Voyage Around My Room]]*. 1794. Calibre ID 2031.
 - [[people/suzanne-p-hudson|Suzanne P. Hudson]]. *[[books/13363-agnes-martin-night-sea|Agnes Martin: Night Sea]]*. 2016. Calibre ID 13363.
 - [[people/tim-ingold|Tim Ingold]]. *[[books/10557-lines-a-brief-history|Lines: A Brief History]]*. 2007. Calibre ID 10557.
@@ -181,6 +185,7 @@ All 293 distinct books resurfaced across 84 daily readings, alphabetical by firs
 - [[people/karl-kraus|Karl Kraus]], [[people/jonathan-franzen|Jonathan Franzen]] (translator), [[people/paul-reitter|Paul Reitter]] (contributor), [[people/daniel-kehlmann|Daniel Kehlmann]] (contributor). *[[books/401-the-kraus-project|The Kraus Project]]*. 2013. Calibre ID 401.
 - [[people/karl-kraus|Karl Kraus]], [[people/fred-bridgham|Fred Bridgham]] (translator), [[people/edward-timms|Edward Timms]] (translator). *[[books/6351-the-last-days-of-mankind-the-complete-text|The Last Days of Mankind: The Complete Text]]*. 1922. Calibre ID 6351.
 - [[people/rosalind-e-krauss|Rosalind E. Krauss]]. *[[books/729-the-originality-of-the-avant-garde-and-other-moder|The Originality of the Avant-Garde and Other Modernist Myths]]*. 1985 (title essay October 18, 1981). Calibre ID 729.
+- [[people/julia-kristeva|Julia Kristeva]], [[people/leon-s-roudiez|Leon S. Roudiez]] (editor). *[[books/730-desire-in-language-a-semiotic-approach-to-literatu|Desire in Language: A Semiotic Approach to Literature and Art]]*. 1980. Calibre ID 730.
 - [[people/arnold-krupat|Arnold Krupat]]. *[[books/15249-the-voice-in-the-margin-native-american-literature|The Voice in the Margin: Native American Literature and the Canon]]*. 1989. Calibre ID 15249.
 - [[people/frank-kuppner|Frank Kuppner]]. *[[books/2912-arioflotga|Arioflotga]]*. 2008. Calibre ID 2912.
 - [[people/comte-de-lautreamont|Comte de Lautréamont]], [[people/alexis-lykiard|Alexis Lykiard]] (translator). *[[books/837-maldoror-and-poems|Maldoror and Poems]]*. 1869. Calibre ID 837.

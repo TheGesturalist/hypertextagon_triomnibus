@@ -15,6 +15,7 @@ calibre_id: 2316
 - [[sets/a-work-on-trial/2026-12-15-trial-bakhtin-the-dialogic-imagination-day-2-the-w|Trial — Bakhtin, The Dialogic Imagination, day 2: The Widow's Maid Quotes Virgil]] (2026-12-15): *The work on trial, day 2: sources and translation; claims 2, 3, 5, 8 to Qualified.*
 - [[sets/a-work-on-trial/2026-12-16-trial-bakhtin-the-dialogic-imagination-day-3-the-b|Trial — Bakhtin, The Dialogic Imagination, day 3: The Barman Has No Quotation Marks]] (2026-12-16): *The work on trial, day 3: what poetry cannot do, and its four exemptions; claim 9 to Qualified, claim 8 unchanged. Read: pp. 278, 284–300, 327–330, notes 9 and 12–15 (about 5%).*
 - [[sets/a-work-on-trial/2026-12-17-trial-bakhtin-the-dialogic-imagination-day-4-again|Trial — Bakhtin, The Dialogic Imagination, day 4: Again I Will Be Needed]] (2026-12-17): *The work on trial, day 4: the definition of epic, its exemptions, and novelization; claims 1, 4, 6 to Qualified, claim 3 narrower. Read: 'Epic and Novel', pp. 3–21, 31–32, 34–40 (about 7%).*
+- [[sets/a-work-on-trial/2026-12-18-trial-bakhtin-the-dialogic-imagination-day-5-every|Trial — Bakhtin, The Dialogic Imagination, day 5: Everyday Balzacs]] (2026-12-18): *The work on trial, day 5: claims 7 (core), 10, 11 re-read against their receivers; all three to Qualified. Read: pp. 5, 262–63, 341–46, 366–67, 371–72, 390–92, 400 (about 4%).*
 
 ## Quotations
 
@@ -42,7 +43,10 @@ calibre_id: 2316
 - “There are no loopholes in it through which we glimpse the future” ('Epic and Novel', p. 16)
 - “it does not touch the reader and his real time” ('Epic and Novel', p. 31)
 - “He has already become everything that he could become” ('Epic and Novel', p. 34)
+- “Heteroglossia-in-itself becomes, in the novel and thanks to the novel, heteroglossia-for-itself” (‘Discourse in the Novel’, p. 400)
+- “But such unity is rarely a given” (‘Discourse in the Novel’, p. 342)
+- “The novel is the expression of a Galilean perception of language” (‘Discourse in the Novel’, p. 366)
 
 ## Themes
 
-[[themes/absolute-past|absolute past]] · [[themes/authoritative-discourse|authoritative discourse]] · [[themes/authority|authority]] · [[themes/bible|Bible]] · [[themes/chronotope|chronotope]] · [[themes/claims-ledger|claims ledger]] · [[themes/epic|epic]] · [[themes/epic-and-novel|epic and novel]] · [[themes/genre|genre]] · [[themes/gesture|gesture]] · [[themes/heteroglossia|heteroglossia]] · [[themes/hybrid-construction|hybrid construction]] · [[themes/ideal-type|ideal type]] · [[themes/idyll|idyll]] · [[themes/laughter|laughter]] · [[themes/misquotation|misquotation]] · [[themes/monologism|monologism]] · [[themes/novel|novel]] · [[themes/novelization|novelization]] · [[themes/poetic-language|poetic language]] · [[themes/polyglossia|polyglossia]] · [[themes/sources|sources]] · [[themes/translation|translation]] · [[themes/village|village]]
+[[themes/absolute-past|absolute past]] · [[themes/authoritative-discourse|authoritative discourse]] · [[themes/authority|authority]] · [[themes/bible|Bible]] · [[themes/chronotope|chronotope]] · [[themes/claims-ledger|claims ledger]] · [[themes/epic|epic]] · [[themes/epic-and-novel|epic and novel]] · [[themes/galilean|Galilean]] · [[themes/genre|genre]] · [[themes/gesture|gesture]] · [[themes/heteroglossia|heteroglossia]] · [[themes/hybrid-construction|hybrid construction]] · [[themes/ideal-type|ideal type]] · [[themes/idyll|idyll]] · [[themes/laughter|laughter]] · [[themes/misquotation|misquotation]] · [[themes/monologism|monologism]] · [[themes/novel|novel]] · [[themes/novelization|novelization]] · [[themes/poetic-language|poetic language]] · [[themes/polyglossia|polyglossia]] · [[themes/reception|reception]] · [[themes/sources|sources]] · [[themes/stylistic-lines|stylistic lines]] · [[themes/translation|translation]] · [[themes/village|village]]
