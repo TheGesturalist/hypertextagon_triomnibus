@@ -4,7 +4,7 @@ tags:
   - apparatus
 ---
 
-All 298 distinct books resurfaced across 85 daily readings, alphabetical by first credited name. Calibre IDs refer to the Scribrarium catalogue.
+All 301 distinct books resurfaced across 86 daily readings, alphabetical by first credited name. Calibre IDs refer to the Scribrarium catalogue.
 
 - [[people/kathy-acker|Kathy Acker]]. *[[books/10951-blood-and-guts-in-high-school|Blood and Guts in High School]]*. 1978/1984 (Penguin Classics EPUB 2017). Calibre ID 10951.
 - [[people/kathy-acker|Kathy Acker]]. *[[books/1178-great-expectations|Great Expectations]]*. 1982 (Penguin Modern Classics EPUB 2018). Calibre ID 1178.
@@ -45,6 +45,7 @@ All 298 distinct books resurfaced across 85 daily readings, alphabetical by firs
 - [[people/daniel-levin-becker|Daniel Levin Becker]]. *[[books/777-many-subtle-channels-in-praise-of-potential-litera|Many Subtle Channels: In Praise of Potential Literature]]*. 2012. Calibre ID 777.
 - [[people/john-stewart-bell|John Stewart Bell]]. *[[books/13286-speakable-and-unspeakable-in-quantum-mechanics-col|Speakable and Unspeakable in Quantum Mechanics: Collected Papers on Quantum Philosophy]]*. 1987 (2nd ed. 2004 with Aspect intro). Calibre ID 13286.
 - [[people/gene-h-bell-villada|Gene H. Bell-Villada]]. *[[books/13739-borges-and-his-fiction-a-guide-to-his-mind-and-art|Borges and His Fiction: A Guide to His Mind and Art]]*. 1981 (rev. ed. 1999). Calibre ID 13739.
+- [[people/nele-bemong|Nele Bemong]] (editor), [[people/pieter-borghart|Pieter Borghart]] (editor). *[[books/1216-bakhtin-s-theory-of-the-literary-chronotope-reflec|Bakhtin's Theory of the Literary Chronotope: Reflections, Applications, Perspectives]]*. 2010. Calibre ID 1216.
 - [[people/walter-benjamin|Walter Benjamin]], [[people/howard-eiland|Howard Eiland]] (translator), [[people/marcus-boon|Marcus Boon]] (contributor). *[[books/12603-on-hashish|On Hashish]]*. 1972. Calibre ID 12603.
 - [[people/geoffrey-bennington|Geoffrey Bennington]], [[people/jacques-derrida|Jacques Derrida]], [[people/geoffrey-bennington|Geoffrey Bennington]] (translator). *[[books/6679-derridabase-circumfession|Derridabase & Circumfession]]*. 1991 (English 1993). Calibre ID 6679.
 - [[people/geoffrey-bennington|Geoffrey Bennington]]. *[[books/5544-not-half-no-end-militantly-melancholic-essays-in-m|Not Half No End: Militantly Melancholic Essays in Memory of Jacques Derrida]]*. 2010. Calibre ID 5544.
@@ -69,6 +70,7 @@ All 298 distinct books resurfaced across 85 daily readings, alphabetical by firs
 - [[people/robert-burton|Robert Burton]]. *[[books/8773-the-anatomy-of-melancholy|The Anatomy of Melancholy]]*. 1621. Calibre ID 8773.
 - [[people/heimrad-backer|Heimrad Bäcker]], [[people/patrick-greaney|Patrick Greaney]] (translator), [[people/vincent-kling|Vincent Kling]] (translator), [[people/friedrich-achleitner|Friedrich Achleitner]] (editor). *[[books/9312-transcript|Transcript]]*. 1986. Calibre ID 9312.
 - [[people/italo-calvino|Italo Calvino]], [[people/william-weaver|William Weaver]] (translator). *[[books/7787-if-on-a-winter-s-night-a-traveler|If on a Winter's Night a Traveler]]*. 1979 (Eng. 1981). Calibre ID 7787.
+- [[people/italo-calvino|Italo Calvino]], [[people/william-weaver|William Weaver]] (translator). *[[books/7786-invisible-cities|Invisible Cities]]*. 1972. Calibre ID 7786.
 - [[people/marion-may-campbell|Marion May Campbell]]. *[[books/5541-poetic-revolutionaries-intertextuality-subversion|Poetic Revolutionaries: Intertextuality & Subversion]]*. 2014 (Rodopi, Postmodern Studies 50). Calibre ID 5541.
 - [[people/elias-canetti|Elias Canetti]]. *[[books/14962-auto-da-fe|Auto-Da-Fé]]*. 1935. Calibre ID 14962.
 - [[people/elias-canetti|Elias Canetti]], [[people/carol-stewart|Carol Stewart]] (translator). *[[books/14938-crowds-and-power|Crowds and Power]]*. 1960 (German); English 1962. Calibre ID 14938.
@@ -242,6 +244,7 @@ All 298 distinct books resurfaced across 85 daily readings, alphabetical by firs
 - [[people/andrew-piper|Andrew Piper]]. *[[books/863-enumerations-data-and-literary-study|Enumerations: Data and Literary Study]]*. 2018. Calibre ID 863.
 - [[people/michael-polanyi|Michael Polanyi]], [[people/amartya-sen|Amartya Sen]] (contributor). *[[books/6096-the-tacit-dimension|The Tacit Dimension]]*. 1966. Calibre ID 6096.
 - [[people/mark-polizzotti|Mark Polizzotti]]. *[[books/6515-sympathy-for-the-traitor-a-translation-manifesto|Sympathy for the Traitor: A Translation Manifesto]]*. 2018. Calibre ID 6515.
+- [[people/marco-polo|Marco Polo]], [[people/ronald-latham|Ronald Latham]] (translator). *[[books/4022-travels-in-the-land-of-kubilai-khan|Travels in the Land of Kubilai Khan]]*. 1958 (extract 2005). Calibre ID 4022.
 - [[people/alessandro-portelli|Alessandro Portelli]]. *[[books/2627-they-say-in-harlan-county-an-oral-history|They Say in Harlan County: An Oral History]]*. 2011. Calibre ID 2627.
 - [[people/anthony-powell|Anthony Powell]]. *[[books/9428-a-dance-to-the-music-of-time-catalogue-dance-to-th|A Dance to the Music of Time (catalogue: Dance to the Music of Time Volume 4; the file holds all twelve novels)]]*. 1951–75. Calibre ID 9428.
 - [[people/mark-allan-powell|Mark Allan Powell]]. *[[books/13112-what-is-narrative-criticism-guides-to-biblical-sch|What Is Narrative Criticism? (Guides to Biblical Scholarship New Testament Series)]]*. 1990. Calibre ID 13112.

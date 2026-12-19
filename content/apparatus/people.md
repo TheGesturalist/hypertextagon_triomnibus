@@ -46,6 +46,7 @@ Authors, editors, translators and contributors credited across the Triomnibus.
 - [[people/anthea-bell|Anthea Bell]] — translator
 - [[people/gene-h-bell-villada|Gene H. Bell-Villada]] — author
 - [[people/david-bellos|David Bellos]] — translator
+- [[people/nele-bemong|Nele Bemong]] — editor
 - [[people/walter-benjamin|Walter Benjamin]] — author
 - [[people/geoffrey-bennington|Geoffrey Bennington]] — author, translator
 - [[people/anna-bostock-berger|Anna Bostock Berger]] — translator
@@ -59,6 +60,7 @@ Authors, editors, translators and contributors credited across the Triomnibus.
 - [[people/marcus-boon|Marcus Boon]] — contributor
 - [[people/wayne-c-booth|Wayne C. Booth]] — author
 - [[people/jorge-luis-borges|Jorge Luis Borges]] — author
+- [[people/pieter-borghart|Pieter Borghart]] — editor
 - [[people/gabriel-borrud|Gabriel Borrud]] — translator
 - [[people/geoff-boucher|Geoff Boucher]] — author
 - [[people/robert-boyers|Robert Boyers]] — editor
@@ -233,6 +235,7 @@ Authors, editors, translators and contributors credited across the Triomnibus.
 - [[people/frank-kuppner|Frank Kuppner]] — author
 - [[people/okura-kyojin|Okura Kyojin]] — translator
 - [[people/armin-lange|Armin Lange]] — editor
+- [[people/ronald-latham|Ronald Latham]] — translator
 - [[people/comte-de-lautreamont|Comte de Lautréamont]] — author
 - [[people/gabriele-lazzari|Gabriele Lazzari]] — author
 - [[people/samuel-lee|Samuel Lee]] — translator
@@ -311,6 +314,7 @@ Authors, editors, translators and contributors credited across the Triomnibus.
 - [[people/jan-plug|Jan Plug]] — translator
 - [[people/michael-polanyi|Michael Polanyi]] — author
 - [[people/mark-polizzotti|Mark Polizzotti]] — author, translator
+- [[people/marco-polo|Marco Polo]] — author
 - [[people/alessandro-portelli|Alessandro Portelli]] — author
 - [[people/mark-allan-powell|Mark Allan Powell]] — author
 - [[people/anthony-powell|Anthony Powell]] — author

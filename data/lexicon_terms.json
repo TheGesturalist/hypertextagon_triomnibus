@@ -7281,6 +7281,36 @@
     }
   },
   {
+    "id": 250,
+    "fields": {
+      "Term": "incubus",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "In medieval and folk belief, a male demon that lies upon sleepers, causing nightmares and seducing women in their sleep; the Malleus Maleficarum lists exorcism among five remedies against incubi. Since the 19th century also, figuratively, an oppressive burden or a person who weighs on others. Sleep paralysis and hypnagogia are commonly offered as the experience behind the belief.",
+      "Etymology": "Late Latin incubus, from Latin incubo 'nightmare; one who lies down on (the sleeper)', from incubare 'to lie upon'. In English c. 1200; the softened sense 'phantom, burden' from 1834. Counterpart: succubus, from succuba, succubare 'to lie under', reshaped in English after incubus (etymonline).",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "Latin",
+      "Category": 4,
+      "Gravity": 0.02,
+      "Lineages": [
+        "L",
+        307,
+        83,
+        178
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "The Latin name describes a posture (one who lies on top), not a creature; English 'nightmare' keeps the same figure through Old English mare, 'incubus'. In the figurative 'burden' sense the demon fades and the word reads closer to ::.",
+      "WN_Status": "Present",
+      "WN_Synset": "oewn-09565997-n",
+      "WN_Lexname": "noun.person",
+      "WN_Gloss": "a male demon believed to lie on sleeping persons and to have sexual intercourse with sleeping women",
+      "WN_Hypernyms": "devil"
+    }
+  },
+  {
     "id": 251,
     "fields": {
       "Term": "refulgent",
@@ -7303,6 +7333,570 @@
       "WN_Lexname": "adj.all",
       "WN_Gloss": "radiating or as if radiating light",
       "WN_Hypernyms": ""
+    }
+  },
+  {
+    "id": 252,
+    "fields": {
+      "Term": "intuitive modeling",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "In systems neuroscience and cognitive science, the construction and continuous updating of internal world models through bidirectional feedback loops between higher associative regions (such as prefrontal cortex) and early sensory cortices, rather than through a strictly bottom-up feedforward hierarchy.",
+      "Etymology": "English compound: intuitive (Late Latin intuitīvus, from Latin intuērī 'to look at, contemplate') + modeling (from Italian modello, diminutive of Latin modulus 'measure, standard').",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 7,
+      "Gravity": 0.25,
+      "Lineages": [
+        "L",
+        36,
+        286,
+        287
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Challenges classical feedforward 'conveyor-belt' models of perception in which primary sensory cortex merely relays raw features upward to executive centers; distinct from informal folk 'intuition' without formal predictive structure.",
+      "WN_Status": "Partial",
+      "WN_Synset": "oewn-00900502-n  (head: modeling)",
+      "WN_Lexname": "noun.act",
+      "WN_Gloss": "the act of representing something (usually on a smaller scale)",
+      "WN_Hypernyms": "representation"
+    }
+  },
+  {
+    "id": 253,
+    "fields": {
+      "Term": "the vocal hack",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "Informal evolutionary-neurobiology shorthand for the hypothesis that complex vocal learning and spoken language emerged through increased cortico-laryngeal wiring density and circuit duplication out of existing motor pathways, rather than through the de novo invention of wholly new brain structures.",
+      "Etymology": "Colloquial English translatio combining vocal (Latin vōcālis 'sounding, speaking', from vōx 'voice') with hack (computing slang from 1950s MIT Railroad Club usage for an improvised circuit workaround).",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 3,
+      "Gravity": 0.08,
+      "Lineages": [
+        "L",
+        36,
+        286,
+        288
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Popular framing ('hack') compresses Erich Jarvis's motor-pathway duplication hypothesis of vocal-learning evolution; risks implying a single mutation rather than convergent neural circuit specialization across songbirds and humans.",
+      "WN_Status": "Partial",
+      "WN_Synset": "oewn-02836294-a  (head: vocal)",
+      "WN_Lexname": "adj.pert",
+      "WN_Gloss": "having or using the power to produce speech or sound",
+      "WN_Hypernyms": ""
+    }
+  },
+  {
+    "id": 254,
+    "fields": {
+      "Term": "molecular fine-tuning",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "Condensed-matter extension of cosmological fine-tuning showing that the minimal kinematic viscosity of water and cellular fluids is set directly by fundamental physical constants (Planck's constant and the electron-to-proton mass ratio), confining viable intracellular diffusion and molecular-motor transport to a narrow bio-friendly window.",
+      "Etymology": "Translatio of acoustic/instrumental fine-tuning (1920s radio calibration) via cosmological fine-tuning (1970s anthropic physics) down to condensed-matter and cellular hydrodynamics (Kostya Trachenko & Vadim Brazhkin, 2020–2025).",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 3,
+      "Gravity": 0.05,
+      "Lineages": [
+        "L",
+        27,
+        289
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Shifts fine-tuning arguments from high-energy stellar nucleosynthesis to soft condensed matter ('multiple tuning'); critics caution against teleological readings of parameter sensitivity bounds.",
+      "WN_Status": "Partial",
+      "WN_Synset": "oewn-00303544-v  (head: fine-tuning)",
+      "WN_Lexname": "verb.change",
+      "WN_Gloss": "adjust finely",
+      "WN_Hypernyms": "tune"
+    }
+  },
+  {
+    "id": 255,
+    "fields": {
+      "Term": "anyonic 1D systems",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "One-dimensional quantum many-body systems (such as ultracold atomic gases confined to 1D tubes) hosting emergent quasiparticles—anyons—whose exchange phase can be continuously tuned between bosonic (force-like/symmetric) and fermionic (matter-like/antisymmetric) quantum statistics.",
+      "Etymology": "From anyon, coined by physicist Frank Wilczek in 1982 ('any' + '-on', because their exchange phase can take any value between boson and fermion) + 1D (one-dimensional) + systems.",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 7,
+      "Gravity": 0.05,
+      "Lineages": [
+        "L",
+        36,
+        290,
+        291
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Historically, fractional anyonic braiding was thought to belong exclusively to two-dimensional topologies (such as fractional quantum Hall states); 1D anyons arise via density-dependent statistical phases rather than 2D topological braiding.",
+      "WN_Status": "Partial",
+      "WN_Synset": "oewn-08452398-n  (head: system)",
+      "WN_Lexname": "noun.group",
+      "WN_Gloss": "a group of independent but interrelated elements comprising a unified whole",
+      "WN_Hypernyms": "group"
+    }
+  },
+  {
+    "id": 256,
+    "fields": {
+      "Term": "geometric chirality",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "Handedness or directional symmetry-breaking arising purely from spatial or photonic-cavity geometry—such as chiral optical cavities that bias quantum vacuum fluctuations toward one circular polarization—capable of inducing topological or chiral states in matter without external magnetic fields.",
+      "Etymology": "From Greek geōmetria ('earth-measurement') + chirality, coined by Lord Kelvin in his 1884 Baltimore Lectures (published 1894) from Greek kheir (χείρ, 'hand') for figures non-superposable on their mirror image.",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 8,
+      "Gravity": 0.15,
+      "Lineages": [
+        "L",
+        36,
+        291,
+        292,
+        293
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Contrasts intrinsic spatial/structural handedness with time-reversal symmetry breaking induced by strong external magnetic fields (Faraday/Zeeman effects), which often disrupt fragile quantum states.",
+      "WN_Status": "Partial",
+      "WN_Synset": "oewn-02745944-a  (head: geometric)",
+      "WN_Lexname": "adj.pert",
+      "WN_Gloss": "of or relating to or determined by geometry",
+      "WN_Hypernyms": ""
+    }
+  },
+  {
+    "id": 257,
+    "fields": {
+      "Term": "quantum localization",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "The confinement of quantum wavefunctions—preventing particle, spin, or energy diffusion across a lattice—induced by disorder (Anderson localization), interactions (many-body localization), or incommensurate quasiperiodic potentials, where extended, localized, and critical phases can coexist.",
+      "Etymology": "From Latin quantum ('how much', adopted into physics by Max Planck in 1900) + localization (from Latin locus 'place'); initiated in condensed-matter physics by Philip W. Anderson's 1958 paper on absence of diffusion in random lattices.",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 8,
+      "Gravity": 0.08,
+      "Lineages": [
+        "L",
+        291,
+        294
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Unlike classical trapping by potential barriers, quantum localization stems from destructive wave-interference paths; quasiperiodic lattices break translational periodicity without true randomness, yielding up to seven coexisting localization phases.",
+      "WN_Status": "Partial",
+      "WN_Synset": "oewn-00156307-n  (head: localization)",
+      "WN_Lexname": "noun.act",
+      "WN_Gloss": "a determination of the place where something is",
+      "WN_Hypernyms": "determination"
+    }
+  },
+  {
+    "id": 258,
+    "fields": {
+      "Term": "in silico neuro-cloning",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "Computational simulation of individual or canonical human cortical activity ('digital twin' brain modeling) using foundation models trained on large-scale neuroimaging corpora—exemplified by Meta FAIR's tri-modal TRIBE v2—to predict whole-brain BOLD responses to novel stimuli without live human subjects.",
+      "Etymology": "Pseudo-Latin biological tag in silico ('in silicon', coined c. 1989 by Pedro Miramontes after in vivo and in vitro) + Greek neuron ('nerve, sinew') + cloning (from Greek klōn 'twig, slip', coined as clone in 1903 by Herbert J. Webber).",
+      "Original_Script": "in silicō",
+      "Pronunciation": "",
+      "Language": "Neo-Latin/English",
+      "Category": 2,
+      "Gravity": 0.2,
+      "Lineages": [
+        "L",
+        53,
+        286
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Rhetorically evokes whole-brain emulation ('cloning'), whereas current foundation models predict macro-scale hemodynamic fMRI (BOLD) group or subject responses at ~1 Hz rather than replicating synaptic or subjective phenomenology.",
+      "WN_Status": "Partial",
+      "WN_Synset": "oewn-00639486-n  (head: cloning)",
+      "WN_Lexname": "noun.act",
+      "WN_Gloss": "a general term for the research activity that creates a copy of some biological entity (a gene or organism or cell)",
+      "WN_Hypernyms": "biological research"
+    }
+  },
+  {
+    "id": 259,
+    "fields": {
+      "Term": "spontaneous collapse",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "A family of objective-collapse modifications to standard quantum mechanics (such as Ghirardi–Rimini–Weber [GRW], Continuous Spontaneous Localization [CSL], and Diósi–Penrose gravity-induced models) positing that superposed wavefunctions physically and stochastically localize in space without requiring an external observer or measurement apparatus.",
+      "Etymology": "Late Latin spontāneus ('of one's own accord', from Latin sponte) + collapse (Latin collāpsus, from collābī 'to fall together'); formalized in quantum foundations by Giancarlo Ghirardi, Alberto Rimini, and Tullio Weber in 1986.",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 8,
+      "Gravity": 0.05,
+      "Lineages": [
+        "L",
+        291,
+        295
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Directly alters the unitary Schrödinger equation (unlike Many-Worlds or Bohmian mechanics), making testable predictions of faint radiation noise that underground experiments (such as Majorana/Gran Sasso tests of Penrose-type models) increasingly constrain or rule out.",
+      "WN_Status": "Partial",
+      "WN_Synset": "oewn-07375728-n  (head: collapse)",
+      "WN_Lexname": "noun.event",
+      "WN_Gloss": "a natural event caused by something suddenly falling down or caving in",
+      "WN_Hypernyms": "happening"
+    }
+  },
+  {
+    "id": 260,
+    "fields": {
+      "Term": "speculative fabulation",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "Donna Haraway's multispecies feminist methodology and narrative practice—one thread of her 'SF' knot alongside string figures, science fact, and science fiction—that tells situated, more-than-human stories to reimagine ecological kinship, worlding, and sympoiesis beyond anthropocentric realism.",
+      "Etymology": "English coinage popularized by Donna Haraway (2011–2016, Staying with the Trouble), braiding Latin speculātīvus ('observing, theoretical', from specere 'to look') with fabulation (Latin fābulātiō 'storytelling, fable-making', via Henri Bergson's fonction fabulatrice and Robert Scholes's 1967 literary 'fabulation').",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 2,
+      "Gravity": 0.3,
+      "Lineages": [
+        "L",
+        4,
+        296
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Haraway treats 'SF' as a deliberately polysemous acronym (speculative fabulation, science fiction, science fact, speculative feminism, string figures, so far), resisting separation between empirical natural history and narrative world-making; distinct from Meillassoux/Brassier's 'speculative realism'.",
+      "WN_Status": "Partial",
+      "WN_Synset": "oewn-00865005-s  (head: speculative)",
+      "WN_Lexname": "adj.all",
+      "WN_Gloss": "not based on fact or investigation",
+      "WN_Hypernyms": ""
+    }
+  },
+  {
+    "id": 261,
+    "fields": {
+      "Term": "biosemiotics",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "Interdisciplinary field studying living systems not merely through mechanistic biochemistry, but through the production, exchange, and interpretation of signs across cellular, organismic, and ecological scales (Umwelt and semiodiversity).",
+      "Etymology": "From Greek bios (βίος, 'life') + sēmeiōtikos ('observant of signs', from sēmeion 'sign'). First coined by Friedrich S. Rothschild in 1962 ('biosemiotic') and consolidated as an institutional field in the 1980s–1990s by Thomas A. Sebeok, Jesper Hoffmeyer, and Kalevi Kull, building on Charles Sanders Peirce and Jakob von Uexküll.",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 2,
+      "Gravity": 0.3,
+      "Lineages": [
+        "L",
+        238,
+        237,
+        57,
+        297,
+        298
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Treats biological 'code' and signaling (genetic, immunological, ecological) as genuine triadic semiosis rather than dead metaphor—a claim contested by strict reductionist molecular biologists who restrict sign-interpretation to conscious agents.",
+      "WN_Status": "Absent",
+      "WN_Synset": "",
+      "WN_Lexname": "",
+      "WN_Gloss": "",
+      "WN_Hypernyms": ""
+    }
+  },
+  {
+    "id": 262,
+    "fields": {
+      "Term": "psycholinguistics",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "The cognitive and neurobiological study of how humans acquire, comprehend, and produce language in real time, including electrophysiological signatures of incremental parsing such as the N400 (semantic/lexical expectation violation) and P600 (syntactic reanalysis) event-related potentials.",
+      "Etymology": "From Greek psykhē (ψυχή, 'mind, soul') + linguistics (Latin lingua 'tongue, language'). First used by Jacob Robert Kantor in 1936 (An Objective Psychology of Grammar), popularized by Nicholas Pronko (1946) and institutionalized by Charles E. Osgood and Thomas A. Sebeok's 1954 Indiana seminar volume Psycholinguistics.",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 2,
+      "Gravity": 0.2,
+      "Lineages": [
+        "L",
+        120,
+        298,
+        286
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Sits at the fault line between formal generative grammar (competence) and probabilistic, embodied, or connectionist real-time processing (performance); N400/P600 debates increasingly challenge strict syntax-vs.-semantics modularity.",
+      "WN_Status": "Present",
+      "WN_Synset": "oewn-06150038-n",
+      "WN_Lexname": "noun.cognition",
+      "WN_Gloss": "the branch of cognitive psychology that studies the psychological basis of linguistic competence and performance",
+      "WN_Hypernyms": "cognitive psychology"
+    }
+  },
+  {
+    "id": 263,
+    "fields": {
+      "Term": "epistemic vigilance",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "Suite of cognitive mechanisms evolved to calibrate trust in communicated information—evaluating both the competence and benevolence of the source and the coherence of the content—so that hearers gain the benefits of social testimony without being routinely exploited by deception or misinformation.",
+      "Etymology": "Coined as a technical term in cognitive pragmatics and evolutionary psychology by Dan Sperber, Fabrice Clément, Christophe Heintz, Olivier Mascaro, Hugo Mercier, Gloria Origgi, and Deirdre Wilson in 2010: Greek epistēmē ('knowledge') + Latin vigilantia ('wakefulness, watchfulness').",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 2,
+      "Gravity": 0.2,
+      "Lineages": [
+        "L",
+        286,
+        299
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Opposes both Cartesian/Spinozan models of 'blind initial credulity' and generalized philosophical skepticism: vigilance is selective, low-cost, and tuned to face-to-face accountability rather than anonymous mass-media or pop-science ecosystems.",
+      "WN_Status": "Partial",
+      "WN_Synset": "oewn-05713669-n  (head: vigilance)",
+      "WN_Lexname": "noun.cognition",
+      "WN_Gloss": "the process of paying close and continuous attention",
+      "WN_Hypernyms": "attention"
+    }
+  },
+  {
+    "id": 264,
+    "fields": {
+      "Term": "olfactory topography",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "The spatial organization of odorant receptor neurons across the nasal epithelium and their stereotyped axonal projection to glomeruli in the olfactory bulb—recently shown via single-cell spatial transcriptomics to form continuous, finely banded spatial maps aligned with chemical odor-space rather than random zonal scatter.",
+      "Etymology": "Translatio of Greek topographia (τόπος 'place' + γράφειν 'to write, map') into sensory neuroanatomy alongside Latin olfactōrius (from olfacere 'to smell': olēre 'emit a smell' + facere 'make').",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 3,
+      "Gravity": 0.3,
+      "Lineages": [
+        "L",
+        36,
+        286,
+        69,
+        300
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Overturns three decades of textbook consensus that olfactory epithelium receptor expression was largely stochastic within broad zones (unlike retinotopy or tonotopy), showing instead a high-dimensional chemical-to-spatial coordinate mapping.",
+      "WN_Status": "Partial",
+      "WN_Synset": "oewn-05071710-n  (head: topography)",
+      "WN_Lexname": "noun.attribute",
+      "WN_Gloss": "the configuration of a surface and the relations among its man-made and natural features",
+      "WN_Hypernyms": "shape"
+    }
+  },
+  {
+    "id": 265,
+    "fields": {
+      "Term": "unconscious prediction",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "Automatic neural anticipation of upcoming sensory or linguistic inputs—including syntactic category differentiation and contextual next-word predictive coding recorded in human single neurons under propofol general anesthesia—operating independently of conscious awareness or episodic recall.",
+      "Etymology": "English compound: unconscious (un- + Latin cōnscius 'knowing with oneself', coined in English by 1751) + prediction (Latin praedictiō 'foretelling', from praedīcere).",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 7,
+      "Gravity": 0.15,
+      "Lineages": [
+        "L",
+        286,
+        287,
+        53
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Challenges global-workspace assumptions that hierarchical linguistic prediction requires conscious attention, inviting sharp philosophical comparison with next-token prediction in non-conscious large language models.",
+      "WN_Status": "Partial",
+      "WN_Synset": "oewn-05783078-n  (head: prediction)",
+      "WN_Lexname": "noun.cognition",
+      "WN_Gloss": "the act of predicting (as by reasoning about the future)",
+      "WN_Hypernyms": "reasoning"
+    }
+  },
+  {
+    "id": 266,
+    "fields": {
+      "Term": "Hermitian physics",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "The quantum-mechanical regime governed by Hermitian (self-adjoint) Hamiltonians—guaranteeing real energy eigenvalues and unitary, probability-conserving evolution in closed systems—together with its modern dialectical extension into non-Hermitian open systems, where gain and loss produce 'exceptional points' at which eigenvalues and eigenstates coalesce.",
+      "Etymology": "Eponymous after French mathematician Charles Hermite (1822–1901), who introduced self-adjoint complex matrices with real eigenvalues in 1855; non-Hermitian PT-symmetric extensions pioneered by Carl M. Bender and Stefan Boettcher in 1998.",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 4,
+      "Gravity": 0.12,
+      "Lineages": [
+        "L",
+        291,
+        36,
+        301
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Strictly speaking, exceptional points where distinct states collapse into spectral singularities belong to *non-Hermitian* physics (open systems with gain/loss); colloquial summaries often say 'Hermitian physics' when describing the Hermitian/non-Hermitian boundary itself.",
+      "WN_Status": "Partial",
+      "WN_Synset": "oewn-06100457-n  (head: physics)",
+      "WN_Lexname": "noun.cognition",
+      "WN_Gloss": "the science of matter and energy and their interactions",
+      "WN_Hypernyms": "natural science"
+    }
+  },
+  {
+    "id": 267,
+    "fields": {
+      "Term": "extragalactic archaeology",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "Extension of Milky Way 'galactic archaeology' to external galaxies, using spatially resolved integral-field spectroscopic data cubes and chemical abundance maps (such as oxygen and iron gradients) as a fossil record to reconstruct billions of years of dwarf-galaxy accretions, mergers, and bar/disk assembly.",
+      "Etymology": "Translatio of Greek arkhaiologia ('study of ancient things') from terrestrial excavation via Milky Way stellar chemical tagging ('galactic archaeology', 1980s–2000s) to external galaxies (Latin extra 'outside' + Greek galaxias 'milky circle').",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 3,
+      "Gravity": 0.15,
+      "Lineages": [
+        "L",
+        302,
+        303
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Unlike Milky Way archaeology, which resolves millions of individual stars phase-by-phase, extragalactic archaeology must infer merger scars from coarser H II region gas-phase metallicity pixels and integrated stellar populations.",
+      "WN_Status": "Partial",
+      "WN_Synset": "oewn-06153532-n  (head: archaeology)",
+      "WN_Lexname": "noun.cognition",
+      "WN_Gloss": "the branch of anthropology that studies prehistoric people and their cultures",
+      "WN_Hypernyms": "anthropology"
+    }
+  },
+  {
+    "id": 268,
+    "fields": {
+      "Term": "macro-scale ingestion",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "In ecological and paleoanthropological framing, broad-spectrum trophic and habitat assimilation across diverse biomes—exemplified by 150,000-year-old Middle Stone Age human occupation of West African wet tropical rainforests alongside savannas—demonstrating Homo sapiens as an ecological generalist rather than an obligate savanna specialist.",
+      "Etymology": "From Greek makros ('large, long') + scale (Latin scāla 'ladder') + ingestion (Latin ingestiō 'a taking in', from ingerere 'to carry or pour into').",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 7,
+      "Gravity": 0.04,
+      "Lineages": [
+        "L",
+        304,
+        305
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "The sheet's phrase 'macro-scale ingestion' metaphorically recasts broad-biome human niche expansion and dietary generalism; challenges the classic 'savanna hypothesis' of exclusively open-grassland Pleistocene hominin adaptation.",
+      "WN_Status": "Partial",
+      "WN_Synset": "oewn-00839759-n  (head: ingestion)",
+      "WN_Lexname": "noun.act",
+      "WN_Gloss": "the process of taking food into the body through the mouth (as by eating)",
+      "WN_Hypernyms": "bodily process"
+    }
+  },
+  {
+    "id": 269,
+    "fields": {
+      "Term": "black hole mergers",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "The inspiral, coalescence, and ringdown of binary black holes, radiating gravitational waves—including hierarchical 'second-generation' collisions (such as GW231123, producing a ~225-solar-mass remnant) whose progenitor masses fall inside the pair-instability supernova 'forbidden mass gap' (~60–130 solar masses) where single-star collapse cannot directly form black holes.",
+      "Etymology": "From black hole (popularized by John Archibald Wheeler in 1967–1968; attested in Physics Today/Science News Letters 1964) + mergers (Anglo-French merger, from Latin mergere 'to plunge, sink, absorb').",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 7,
+      "Gravity": 0.05,
+      "Lineages": [
+        "L",
+        303,
+        306
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Standard single-star evolution predicts pair-instability supernovae obliterate cores in the ~60–130 solar-mass gap; 'lateral' growth via prior hierarchical mergers in dense star clusters or AGN disks forces revision of binary formation channels.",
+      "WN_Status": "Partial",
+      "WN_Synset": "oewn-07388202-n  (head: merger)",
+      "WN_Lexname": "noun.event",
+      "WN_Gloss": "an occurrence that involves the production of a union",
+      "WN_Hypernyms": "union"
+    }
+  },
+  {
+    "id": 270,
+    "fields": {
+      "Term": "rubric",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "Text written or printed in red for emphasis, a separate stage (rubrication) in making a manuscript; especially the red headings of a book and the instructions to the priest in liturgical books. By extension any directing instruction, a heading or category, and (in education) an explicit set of criteria for assessing a kind of work or performance.",
+      "Etymology": "Old French rubrique, rubriche, from Latin rubrica 'red ochre, red colouring matter', from ruber 'red' (PIE *reudh-). In English c. 1300 for liturgical directions, often in red; 'title or heading of a book' early 15th century; 'general rule, descriptive title' by 1831 (etymonline).",
+      "Original_Script": "",
+      "Pronunciation": "/ˈɹuːbɹɪk/",
+      "Language": "",
+      "Category": 5,
+      "Gravity": 0.35,
+      "Lineages": [
+        "L",
+        73,
+        308
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "The word descends from a pigment (Material) to a mark on the page (Mark) to a rule that no longer needs the colour; in the scoring-rubric sense the red has faded entirely and the word reads as ::.",
+      "WN_Status": "Present",
+      "WN_Synset": "oewn-06356368-n",
+      "WN_Lexname": "noun.communication",
+      "WN_Gloss": "a title or heading that is printed in red or in a special type",
+      "WN_Hypernyms": "heading; title"
     }
   }
 ]

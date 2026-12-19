@@ -75,6 +75,7 @@ Readings ordered by difficulty, from the most visible connections to the most ob
 - [[sets/a-work-on-trial/2026-12-16-trial-bakhtin-the-dialogic-imagination-day-3-the-b|Trial — Bakhtin, The Dialogic Imagination, day 3: The Barman Has No Quotation Marks]] (2026-12-16) · *A work on trial*
 - [[sets/a-work-on-trial/2026-12-17-trial-bakhtin-the-dialogic-imagination-day-4-again|Trial — Bakhtin, The Dialogic Imagination, day 4: Again I Will Be Needed]] (2026-12-17) · *A work on trial*
 - [[sets/a-work-on-trial/2026-12-18-trial-bakhtin-the-dialogic-imagination-day-5-every|Trial — Bakhtin, The Dialogic Imagination, day 5: Everyday Balzacs]] (2026-12-18) · *A work on trial*
+- [[sets/a-work-on-trial/2026-12-19-trial-bakhtin-the-dialogic-imagination-day-6-the-r|Trial — Bakhtin, The Dialogic Imagination, day 6: The road with no road]] (2026-12-19) · *A work on trial*
 
 ## Difficulty 4
 

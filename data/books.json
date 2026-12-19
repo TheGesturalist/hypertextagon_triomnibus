@@ -11461,5 +11461,130 @@
       ],
       "Date": 1797552000
     }
+  },
+  {
+    "id": 350,
+    "fields": {
+      "Set": 86,
+      "Calibre_ID": 7786,
+      "Title": "Invisible Cities",
+      "Author": "Italo Calvino (trans. William Weaver)",
+      "Year": "1972",
+      "File_Format": "EPUB",
+      "Role_in_Set": "The new ground for the procedure: claim 12 (core) applied to a book Bakhtin never discussed. 55 city sections coded by what defines each city (37 by a time relation); travel openings counted (17, fading); frame dialogue read against p. 252. Read whole from the EPUB (9 chapters, 18 frame passages, 55 cities).",
+      "Selection_Logic": "Day_Plan for day 6 ('the chronotope of one library book Bakhtin never discussed'); chosen as a hard case: a book of places with almost no plot. 'bakhtin' absent from its text. Not used before. Send To pool empty.",
+      "Elements": [
+        "L",
+        "Derived list",
+        "Quotes",
+        "Diagram/visual",
+        "Other"
+      ],
+      "Quotes": "“Leaving there and proceeding for three days towards the east, you reach Diomira, a city with sixty silver domes” (ch. 1, ‘Cities & memory 1’, p. 11)\n“You return to Melania after years and you find the same dialogue still going on; in the meanwhile the parasite has died, and so have the procuress and the miserly father” (ch. 5, ‘Cities & the dead 1’, p. 64)\n“If men and women began to live their ephemeral dreams, every phantom would become a person with whom to begin a story of pursuits, pretences, misunderstandings, clashes, oppressions, and the carousel of fantasies would stop.” (ch. 3, ‘Trading cities 2’, p. 42)\n“You reproach me because each of my stories takes you right into the heart of a city without telling you of the space that stretches between one city and the other” (ch. 9, ‘Continuous cities 4’, p. 116)\n“Every time I describe a city I am saying something about Venice.” (ch. 6, opening frame)\n“The square on which your enlightened gaze is fixed was cut from the ring of a trunk that grew in a year of drought” (ch. 8, closing frame)\n“Futures not achieved are only branches of the past: dead branches.” (ch. 2, opening frame)",
+      "Themes": "Calvino; chronotope; city; memory; road; frame tale; travel writing; genre",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        2396,
+        2213,
+        2407,
+        292,
+        2400,
+        2399,
+        2398,
+        1553
+      ],
+      "Date": 1797638400
+    }
+  },
+  {
+    "id": 351,
+    "fields": {
+      "Set": 86,
+      "Calibre_ID": 2316,
+      "Title": "The Dialogic Imagination: Four Essays",
+      "Author": "Mikhail Bakhtin (ed. Michael Holquist)",
+      "Year": "1981",
+      "File_Format": "EPUB",
+      "Role_in_Set": "The work on trial; claim 12 (core) from 'Forms of Time and of the Chronotope': pp. 84–85, 90–91, 97–100, 243–258 (about 3%).",
+      "Selection_Logic": "Work week: the work itself is read on many days (Day_Plan, day 6).",
+      "Elements": [
+        "L",
+        "Quotes",
+        "Derived list"
+      ],
+      "Quotes": "“It can even be said that it is precisely the chronotope that defines genre and generic distinctions, for in literature the primary category in the chronotope is time.” (‘Forms of Time and of the Chronotope’, p. 85)\n“These generic forms, at first productive, were then reinforced by tradition; in their subsequent development they continued stubbornly to exist, up to and beyond the point at which they had lost any meaning that was productive in actuality or adequate to later historical situations.” (p. 85)\n“what happens in Babylon could just as well happen in Egypt or Byzantium and vice versa.” (p. 100)\n“The chronotope is the place where the knots of narrative are tied and untied.” (p. 250)\n“But this dialogue cannot enter into the world represented in the work, nor into any of the chronotopes represented in it; it is outside the world represented, although not outside the work as a whole.” (p. 252)",
+      "Themes": "Bakhtin; chronotope; genre; adventure-time; road; persistence of forms",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        2052,
+        2213,
+        1553,
+        2408,
+        2400,
+        2403
+      ],
+      "Date": 1797638400
+    }
+  },
+  {
+    "id": 352,
+    "fields": {
+      "Set": 86,
+      "Calibre_ID": 4022,
+      "Title": "Travels in the Land of Kubilai Khan",
+      "Author": "Marco Polo (trans. Ronald Latham)",
+      "Year": "1958 (extract 2005)",
+      "File_Format": "EPUB",
+      "Role_in_Set": "Cross-check: Calvino's source genre; the itinerary formula (departure, days of riding, road, arrival) that Calvino keeps and empties. Read by search, about 2%.",
+      "Selection_Logic": "Catalogue search for Polo; the only Polo in the library with text. Not used before.",
+      "Elements": [
+        "L",
+        "Quotes",
+        "Derived list"
+      ],
+      "Quotes": "“When the traveller leaves the city of Kaindu, he rides for ten days through a country not lacking in towns and villages, and well stocked with game, both bird and beast. The people have the same manners and customs as those I have described.” (the passage on Kaindu and Kara-jang)",
+      "Themes": "Marco Polo; travel writing; itinerary; road; interchangeability",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        126,
+        2398,
+        2409,
+        2400,
+        2404
+      ],
+      "Date": 1797638400
+    }
+  },
+  {
+    "id": 353,
+    "fields": {
+      "Set": 86,
+      "Calibre_ID": 1216,
+      "Title": "Bakhtin's Theory of the Literary Chronotope: Reflections, Applications, Perspectives",
+      "Author": "Nele Bemong, Pieter Borghart et al. (eds.)",
+      "Year": "2010",
+      "File_Format": "PDF",
+      "Role_in_Set": "Reception for claim 12: the editors concede the dominant-chronotope problem and replace Bakhtin's closed genre system with an open one (edge, argues with). Read: introduction pp. 6, 9–10, notes on p. 16; Bemong pp. 159–160 (about 3%).",
+      "Selection_Logic": "Kept from day 5 for day 6 (Notes; Mentions row 3296). Not used before.",
+      "Elements": [
+        "L",
+        "Quotes",
+        "Derived list"
+      ],
+      "Quotes": "“instead of adhering to a closed and virtually normative genre system, it would be better to assume an open system of numerous generic chronotopes, the precise nature and history of many of which has yet to be determined.” (Bemong and Borghart, introduction, p. 9)\n“the possibilities for determining the dominant chronotope of a given narrative text, and thus the narrative genre to which it belongs, raise interesting questions.” (introduction, p. 10)\n“Bakhtin’s definitions of the chronotope concept in his essays from the 1930s remain very vague.” (Bemong, p. 159)",
+      "Themes": "Bakhtin; chronotope; genre theory; reception",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        2052,
+        2213,
+        2358,
+        1392
+      ],
+      "Date": 1797638400
+    }
   }
 ]

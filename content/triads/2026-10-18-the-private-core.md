@@ -193,7 +193,7 @@ This is a map made by the people the Ordnance Survey maps, and it is written for
 
 - Logainm, the Placenames Database of Ireland: its sources page names the OS Parish Name Books and John O’Donovan, the real Irish scholar behind Owen’s job. Look up Burnfoot, and any townland you like. https://www.logainm.ie/en/about/sources
 
-- Fiachra Mac Góráin, “Language politics in the *Aeneid* and Friel’s *Translations*,” *Proceed-ings of the Virgil Society* 30 (2020), on why Hugh’s play ends in Virgil. https://discovery-pp.ucl.ac.uk/10120100/1/Mac%20G%C3%B3r%C3%A1in%2C%20Fiachra.%20PVS%2030%20%282020%29%20The%20politics%20of%20language%20in%20the%20Aeneid%20and%20Friel%27s%20Translations.pdf
+- Fiachra Mac Góráin, “Language politics in the *Aeneid* and Friel’s *Translations*,” *Proceedings of the Virgil Society* 30 (2020), on why Hugh’s play ends in Virgil. https://discovery-pp.ucl.ac.uk/10120100/1/Mac%20G%C3%B3r%C3%A1in%2C%20Fiachra.%20PVS%2030%20%282020%29%20The%20politics%20of%20language%20in%20the%20Aeneid%20and%20Friel%27s%20Translations.pdf
 
 - MoLI exhibition, *Don’t anticipate the ending: Creative encounters with the Brian Friel Papers*, on Friel’s use of *After Babel*, with NLI manuscripts. https://exhibitions.moli.ie/brian-friel/m/has-language-failed-these-people
 

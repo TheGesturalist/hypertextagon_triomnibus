@@ -3553,5 +3553,20 @@
       "Evidence": "Claim 11: DI p. 372 places 'Apuleius and Petronius' together in the line opposed to the Sophistic novels; Branham moves Apuleius toward the First Line. Inner quotation marks as in the source.",
       "Verified": true
     }
+  },
+  {
+    "id": 238,
+    "fields": {
+      "Week": 15,
+      "Set": 86,
+      "Citing_Calibre_ID": 1216,
+      "Citing_Title": "Bakhtin's Theory of the Literary Chronotope: Reflections, Applications, Perspectives",
+      "Citing_Author": "Nele Bemong and Pieter Borghart (introduction)",
+      "Relation": "Argues with",
+      "Quote": "“instead of adhering to a closed and virtually normative genre system, it would be better to assume an open system of numerous generic chronotopes, the precise nature and history of many of which has yet to be determined.”",
+      "Location": "Introduction, p. 9 (cf. p. 10 on the dominant chronotope; n. 16 on Bakhtin's teleology)",
+      "Evidence": "Claim 12: keeps the chronotope but drops its power to define genre; calls Bakhtin's generic teleology 'untenable' and concedes that determining the dominant chronotope, 'and thus the narrative genre', raises questions. Matches the Calvino test (three chronotopes, none dominant).",
+      "Verified": true
+    }
   }
 ]

@@ -215,4 +215,4 @@ Reading notes: 7257 — Hirschkop — Cambridge Introduction to Bakhtin.md (new)
 ---
 
 Previous: [[sets/a-work-on-trial/2026-12-17-trial-bakhtin-the-dialogic-imagination-day-4-again|Trial — Bakhtin, The Dialogic Imagination, day 4: Again I Will Be Needed]]  
-Next: —
+Next: [[sets/a-work-on-trial/2026-12-19-trial-bakhtin-the-dialogic-imagination-day-6-the-r|Trial — Bakhtin, The Dialogic Imagination, day 6: The road with no road]]

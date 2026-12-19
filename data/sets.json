@@ -4352,5 +4352,47 @@
       "Week_Day": 5,
       "Facet": ""
     }
+  },
+  {
+    "id": 86,
+    "fields": {
+      "Date": 1797638400,
+      "Set_Title": "Trial — Bakhtin, The Dialogic Imagination, day 6: The road with no road",
+      "Thread": "Day 6 (procedure on new ground): claim 12 (core), Untested to Qualified, tested by applying the chronotope to Calvino's Invisible Cities (7786), a book Bakhtin never discussed. Time primary: holds in an unexpected place; 37 of 55 cities are defined by a time relation (memory 17, recurrent 11, possible 7, growth 2), 18 by space or perception; in 46 of 55 sections past forms do not outnumber present ones ('contains it like the lines of a hand'). Knots of plot (p. 250): fails; Chloe cancels the meeting, Cecilia the road, Melania approaches a denouement it never reaches. Persistence by tradition (p. 85): holds; Polo's itinerary formula (Latham 4022, Kaindu) survives emptied of its road in 17 openings, fading (12 of the first 27, 5 of the last 28, none of the last 11); Melania keeps the New Comedy roles while the actors die; p. 100's interchangeability returns reversed ('Every time I describe a city I am saying something about Venice'). Defines genre (p. 85): fails as stated; three chronotopes (court frame, road, city-system), none dominant; the edition calls the book a novel, critics an antinovel; claims 1 and 12 pull against each other; Bemong and Borghart (1216, pp. 9–10) concede the dominant-chronotope problem and propose an open system (edge, argues with). Image of man: holds (a traveller whose past changes). Missed by the method: the book's arithmetic, and the frame dialogue about the relation between chronotopes, which p. 252 says 'cannot enter into the world represented'. Weak points: my one-category coding; a crude word test for travel openings; English only; one hard case chosen against the claim.",
+      "Connection_Kind": [
+        "L",
+        "Shared form or method",
+        "Genealogy/influence",
+        "Conflict"
+      ],
+      "Difficulty": 3,
+      "Themes": "Bakhtin; chronotope; genre; Calvino; Invisible Cities; Marco Polo; travel writing; frame tale; road; meeting; New Comedy; persistence of forms; interchangeability; Venice; khōra",
+      "Notebook_Prompts": "1. Take Polo's formula, 'Leaving there and proceeding for three days towards the east, you reach …', and write one paragraph that fills the three days, Polo's way. Then delete it. What survives in the arrival sentence that would not have been there if you had never written the road?\n2. Melania keeps the roles and replaces the actors. Name a form you write in (the manifesto, the commonplace entry, the aphorism) whose roles have outlived their first occupants. Which role do you play in it without having chosen it?\n3. Polo reads a drought year in a square of a chessboard (ch. 8). Choose one object on your desk and write its chronotope: the years it holds, the places it passed through, what its surface remembers. Stop at 150 words.",
+      "Rabbit_Holes": "https://library.oapen.org/handle/20.500.12657/34655\nhttps://hrcak.srce.hr/file/345071\nhttps://www.gutenberg.org/ebooks/10636\nhttps://www.gutenberg.org/ebooks/12410\nhttps://escholarship.org/uc/item/5c05n54z\nhttps://www.gutenberg.org/ebooks/1572",
+      "Carry_Quote": "“Futures not achieved are only branches of the past: dead branches.” — Italo Calvino, Invisible Cities, trans. William Weaver, ch. 2, opening frame (Calibre 7786)",
+      "Status": "New",
+      "Theme_Links": [
+        "L",
+        2052,
+        2213,
+        1553,
+        2396,
+        2397,
+        126,
+        2398,
+        2399,
+        2400,
+        2401,
+        2402,
+        2403,
+        2404,
+        2405,
+        2406
+      ],
+      "Method": 18,
+      "Author_Week": 15,
+      "Week_Day": 6,
+      "Facet": ""
+    }
   }
 ]

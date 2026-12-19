@@ -294,6 +294,11 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “Heteroglossia-in-itself becomes, in the novel and thanks to the novel, heteroglossia-for-itself” (‘Discourse in the Novel’, p. 400)
 - “But such unity is rarely a given” (‘Discourse in the Novel’, p. 342)
 - “The novel is the expression of a Galilean perception of language” (‘Discourse in the Novel’, p. 366)
+- “It can even be said that it is precisely the chronotope that defines genre and generic distinctions, for in literature the primary category in the chronotope is time.” (‘Forms of Time and of the Chronotope’, p. 85)
+- “These generic forms, at first productive, were then reinforced by tradition; in their subsequent development they continued stubbornly to exist, up to and beyond the point at which they had lost any meaning that was productive in actuality or adequate to later historical situations.” (p. 85)
+- “what happens in Babylon could just as well happen in Egypt or Byzantium and vice versa.” (p. 100)
+- “The chronotope is the place where the knots of narrative are tied and untied.” (p. 250)
+- “But this dialogue cannot enter into the world represented in the work, nor into any of the chronotopes represented in it; it is outside the world represented, although not outside the work as a whole.” (p. 252)
 
 ### [[books/9197-narratology-introduction-to-the-theory-of-narrativ|Narratology: Introduction to the Theory of Narrative]]
 
@@ -377,6 +382,12 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “(Critics like Gerard Genette, in apparent disregard of Borges’s general spirit of humor and parody, have built entire theories on the fanciful notions played with in ‘‘Pierre Menard.’’)” (ch. 6, p. 134)
 - “structuralist theorists and critics such as Gérard Génette have found in Borges not just another exotic genius on whom to lavish high Gallic praise, but a wise master from whose doctrine of literary space they can learn a great deal” (ch. 1, p. 6)
 - “allowing the literary mandarinate to distance itself still further from its audiences—in some cases, from literature itself.” (Preface to the 1981 Edition, p. xv)
+
+### [[books/1216-bakhtin-s-theory-of-the-literary-chronotope-reflec|Bakhtin's Theory of the Literary Chronotope: Reflections, Applications, Perspectives]]
+
+- “instead of adhering to a closed and virtually normative genre system, it would be better to assume an open system of numerous generic chronotopes, the precise nature and history of many of which has yet to be determined.” (Bemong and Borghart, introduction, p. 9)
+- “the possibilities for determining the dominant chronotope of a given narrative text, and thus the narrative genre to which it belongs, raise interesting questions.” (introduction, p. 10)
+- “Bakhtin’s definitions of the chronotope concept in his essays from the 1930s remain very vague.” (Bemong, p. 159)
 
 ### [[books/12603-on-hashish|On Hashish]]
 
@@ -539,6 +550,16 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “For an instant I seem to understand the meaning and fascination of a now inconceivable vocation: that of the copyist.” (ch. 8)
 - “if you need little to set the imagination going, I require even less: the promise of reading is enough.” (ch. 11)
 - “Just a moment, I've almost finished If on a winter's night a traveler by Italo Calvino.” (ch. 12)
+
+### [[books/7786-invisible-cities|Invisible Cities]]
+
+- “Leaving there and proceeding for three days towards the east, you reach Diomira, a city with sixty silver domes” (ch. 1, ‘Cities & memory 1’, p. 11)
+- “You return to Melania after years and you find the same dialogue still going on; in the meanwhile the parasite has died, and so have the procuress and the miserly father” (ch. 5, ‘Cities & the dead 1’, p. 64)
+- “If men and women began to live their ephemeral dreams, every phantom would become a person with whom to begin a story of pursuits, pretences, misunderstandings, clashes, oppressions, and the carousel of fantasies would stop.” (ch. 3, ‘Trading cities 2’, p. 42)
+- “You reproach me because each of my stories takes you right into the heart of a city without telling you of the space that stretches between one city and the other” (ch. 9, ‘Continuous cities 4’, p. 116)
+- “Every time I describe a city I am saying something about Venice.” (ch. 6, opening frame)
+- “The square on which your enlightened gaze is fixed was cut from the ring of a trunk that grew in a year of drought” (ch. 8, closing frame)
+- “Futures not achieved are only branches of the past: dead branches.” (ch. 2, opening frame)
 
 ### [[books/5541-poetic-revolutionaries-intertextuality-subversion|Poetic Revolutionaries: Intertextuality & Subversion]]
 
@@ -1804,6 +1825,10 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 ### [[books/6515-sympathy-for-the-traitor-a-translation-manifesto|Sympathy for the Traitor: A Translation Manifesto]]
 
 - “Thirlwell brings up the Russian Pushkin and the Brazilian Machado de Assis, both taking inspiration from poor French translations of Laurence Sterne’s Tristram Shandy and A Sentimental Journey.” (ch. 9, p. 150)
+
+### [[books/4022-travels-in-the-land-of-kubilai-khan|Travels in the Land of Kubilai Khan]]
+
+- “When the traveller leaves the city of Kaindu, he rides for ten days through a country not lacking in towns and villages, and well stocked with game, both bird and beast. The people have the same manners and customs as those I have described.” (the passage on Kaindu and Kara-jang)
 
 ### [[books/2627-they-say-in-harlan-county-an-oral-history|They Say in Harlan County: An Oral History]]
 

@@ -13,9 +13,12 @@ tags:
 - [[sets/a-work-on-trial/2026-12-16-trial-bakhtin-the-dialogic-imagination-day-3-the-b|Trial — Bakhtin, The Dialogic Imagination, day 3: The Barman Has No Quotation Marks]] (2026-12-16)
 - [[sets/a-work-on-trial/2026-12-17-trial-bakhtin-the-dialogic-imagination-day-4-again|Trial — Bakhtin, The Dialogic Imagination, day 4: Again I Will Be Needed]] (2026-12-17)
 - [[sets/a-work-on-trial/2026-12-18-trial-bakhtin-the-dialogic-imagination-day-5-every|Trial — Bakhtin, The Dialogic Imagination, day 5: Everyday Balzacs]] (2026-12-18)
+- [[sets/a-work-on-trial/2026-12-19-trial-bakhtin-the-dialogic-imagination-day-6-the-r|Trial — Bakhtin, The Dialogic Imagination, day 6: The road with no road]] (2026-12-19)
 
 ## Books
 
+- [[books/1216-bakhtin-s-theory-of-the-literary-chronotope-reflec|Bakhtin's Theory of the Literary Chronotope: Reflections, Applications, Perspectives]]
+- [[books/2316-the-dialogic-imagination-four-essays|The Dialogic Imagination: Four Essays]]
 - [[books/6177-dialogism-bakhtin-and-his-world|Dialogism: Bakhtin and His World]]
 - [[books/7220-art-and-answerability-early-philosophical-essays|Art and Answerability: Early Philosophical Essays]]
 - [[books/7255-the-first-hundred-years-of-mikhail-bakhtin|The First Hundred Years of Mikhail Bakhtin]]

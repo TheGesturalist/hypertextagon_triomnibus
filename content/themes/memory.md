@@ -23,6 +23,7 @@ tags:
 - [[books/4197-travels-with-herodotus|Travels With Herodotus]]
 - [[books/6534-figures-of-literary-discourse|Figures of Literary Discourse]]
 - [[books/7517-collected-fictions-the-south|Collected Fictions ('The South')]]
+- [[books/7786-invisible-cities|Invisible Cities]]
 - [[books/8496-complete-works-of-thomas-de-quincey-with-illustrat|Complete Works of Thomas De Quincey (With Illustrations)]]
 - [[books/14390-the-collected-short-stories-of-roberto-bolano-the|The Collected Short Stories of Roberto Bolaño ('The Insufferable Gaucho')]]
 - [[books/15095-a-million-windows|A Million Windows]]
