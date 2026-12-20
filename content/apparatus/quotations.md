@@ -251,6 +251,13 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “As a social picture, this world is completely stable; wars take place only between different groups of the ruling class; nothing ever pushes up from below.” (ch. 1, p. 21)
 - “letting myself be guided by a few motifs which I have worked out gradually and without a specific purpose, and in trying them out on a series of texts which have become familiar and vital to me in the course of my philological activity” (ch. 20, p. 548)
 - “which in the mirror of the Vulgate become” (ch. 3, p. 70)
+- “This sort of mixture of styles was not invented by Rabelais.” (ch. 11, p. 271)
+- “it stems from late medieval preaching, in which the Christian tradition exaggerated the mixture of styles to the utmost” (ch. 11, p. 271)
+- “But those to whom his work is really addressed are members of an intellectual elite, not the people.” (ch. 11, p. 278)
+- “the theme has a revolutionary force which shakes the established order, sets it in a broader context, and thus makes it a relative thing” (ch. 11, p. 270)
+- “But he does not take sides (except against badly written books); he remains neutral.” (ch. 14, p. 355)
+- “the case is not even called, the questions are not even asked” (ch. 14, p. 356)
+- “Here again he is not merely a destructive critic but a continuer and consummator of the great epico-rhetorical tradition for which prose too is an art.” (ch. 14, p. 341)
 
 ### [[books/7220-art-and-answerability-early-philosophical-essays|Art and Answerability: Early Philosophical Essays]]
 
@@ -266,6 +273,8 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “This gesture was also part of the ritual of charivari.” (Chapter Two, 'The Language of the Marketplace in Rabelais')
 - “We have a description of a sixteenth-century charivari in the Roman du Fauvel” (Chapter Two)
 - “Cowbells figure in the descriptions of fourteenth-century charivari in the Roman de Fauvel.” (Chapter Three, 'Popular-Festive Forms and Images in Rabelais')
+- “This episode, inspired by Lucian (“True Stories”), is an excellent conclusion to the series of images of the gaping mouth already described.” (Chapter Five)
+- “The story of a universe older than earth expresses the idea of the relativity of the evaluation of time and space, presented in its grotesque aspect.” (Chapter Five)
 
 ### [[books/2316-the-dialogic-imagination-four-essays|The Dialogic Imagination: Four Essays]]
 
@@ -299,6 +308,11 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “what happens in Babylon could just as well happen in Egypt or Byzantium and vice versa.” (p. 100)
 - “The chronotope is the place where the knots of narrative are tied and untied.” (p. 250)
 - “But this dialogue cannot enter into the world represented in the work, nor into any of the chronotopes represented in it; it is outside the world represented, although not outside the work as a whole.” (p. 252)
+- “have all been powerfully affected by a very specific rupture in the history of European civilization: its emergence from a socially isolated and culturally deaf semipatriarchal society, and its entrance into international and interlingual contacts and relationships” (‘Epic and Novel’, p. 11)
+- “In classical times this elemental popular laughter gave rise directly to a broad and varied field of ancient literature” (‘Epic and Novel’, p. 21)
+- “The folkloric basis of this entire grotesque image is patently obvious (cf. analogous images in Lucian).” (‘Forms of Time and of the Chronotope’, p. 174)
+- “Already in Don Quixote we have a literary, novelistic discourse being tested by life, by reality.” (‘Discourse in the Novel’, p. 412)
+- “The novel is the expression of a Galilean perception of language, one that denies the absolutism of a single and unitary language” (‘Discourse in the Novel’, p. 366)
 
 ### [[books/9197-narratology-introduction-to-the-theory-of-narrativ|Narratology: Introduction to the Theory of Narrative]]
 
@@ -1562,6 +1576,11 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 
 - 'It is for this reason the broadest of all possible fields within which the individual can express his one-and-onlyness.' (Toffler as quoted, p. 176 n. 3)
 
+### [[books/4923-theory-of-the-novel|Theory of the Novel]]
+
+- “Theories of the novel of the past two centuries can be grouped into two large families.” (The World of Prose, p. 224)
+- “While Schlegel’s and Bakhtin’s theories describe the general morphology of the modern narrative space, the dominant form appears to be Hegelian and Auerbachian.” (p. 226)
+
 ### [[books/4209-remainder|Remainder]]
 
 - “No Doing without Understanding: the accident bequeathed me that for ever, an eternal detour.” (ch. 2)
@@ -2129,6 +2148,11 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - "Walter Skeat noticed that the Anglo-Saxon words in these arms, thoughtfully glossed for Walpole, were all taken from the A entries in an Anglo-Saxon dictionary." (p. 67 [PDF 78])
 - "I believe both Macpherson & Chatterton, that what they say is ancient is so," (Blake, quoted p. 5 [PDF 16])
 - "Chatterton had studied the tastes of this potential patron to very good effect." (p. 67 [PDF 78])
+
+### [[books/3862-mikhail-bakhtin-the-dialogical-principle|Mikhail Bakhtin: The Dialogical Principle]]
+
+- “(Auerbach does not confine himself to the novel)” (History of Literature, p. 77)
+- “wasn’t culture, in the strict sense, especially in those times, the preserve of an elite fundamentally alien to the ‘people’?” (History of Literature, p. 78)
 
 ### [[books/5839-the-crime-of-father-amaro|The Crime of Father Amaro]]
 

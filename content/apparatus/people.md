@@ -267,6 +267,7 @@ Authors, editors, translators and contributors credited across the Triomnibus.
 - [[people/boris-maslov|Boris Maslov]] — editor
 - [[people/zachary-mason|Zachary Mason]] — author
 - [[people/paul-mattick|Paul Mattick]] — author
+- [[people/guido-mazzoni|Guido Mazzoni]] — author
 - [[people/tom-mccarthy|Tom McCarthy]] — author
 - [[people/alastair-mcewen|Alastair McEwen]] — translator
 - [[people/others-eds-chapter-by-daniel-b-mcglathery|others (eds.); chapter by Daniel B. McGlathery]] — author
@@ -374,6 +375,7 @@ Authors, editors, translators and contributors credited across the Triomnibus.
 - [[people/donald-s-taylor|Donald S. Taylor]] — author
 - [[people/gustave-thibon|Gustave Thibon]] — editor
 - [[people/edward-timms|Edward Timms]] — translator
+- [[people/tzvetan-todorov|Tzvetan Todorov]] — author
 - [[people/eca-de-queiros-tr|Eça de Queirós; tr.]] — author
 - [[people/gregory-l-ulmer|Gregory L. Ulmer]] — author
 - [[people/k-halsey-w-owens-eds-ch-4-by-anna-vaninskaya|K. Halsey; W. Owens (eds); ch. 4 by Anna Vaninskaya]] — author

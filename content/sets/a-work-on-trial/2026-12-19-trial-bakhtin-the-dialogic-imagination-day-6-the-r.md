@@ -204,4 +204,4 @@ Reading notes: 7786 — Calvino — Invisible Cities.md (new); 2316 — Bakhtin 
 ---
 
 Previous: [[sets/a-work-on-trial/2026-12-18-trial-bakhtin-the-dialogic-imagination-day-5-every|Trial — Bakhtin, The Dialogic Imagination, day 5: Everyday Balzacs]]  
-Next: —
+Next: [[sets/a-work-on-trial/2026-12-20-trial-bakhtin-the-dialogic-imagination-day-7-two-r|Trial — Bakhtin, The Dialogic Imagination, day 7: Two readers in Pantagruel's mouth]]

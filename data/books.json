@@ -11586,5 +11586,159 @@
       ],
       "Date": 1797638400
     }
+  },
+  {
+    "id": 354,
+    "fields": {
+      "Set": 87,
+      "Calibre_ID": 467,
+      "Title": "Mimesis: The Representation of Reality in Western Literature",
+      "Author": "Erich Auerbach",
+      "Year": "1946",
+      "File_Format": "EPUB",
+      "Role_in_Set": "The rival (day 7 of the Bakhtin trial). Read: ch. 11 whole (pp. 262–284), ch. 14 pp. 339–358 in large part, ch. 2 p. 47 and Epilegomena p. 565 again (~7%). Already a primary book in Sets 68–75; reused because the day's task requires it. Edge: argues with (claim 5; independent, no citation either way).",
+      "Selection_Logic": "Named as the rival in the Day_Plan: the only comparable history of the European novel on these shelves; reads two of Bakhtin's exhibits (Petronius, Rabelais) and Don Quixote.",
+      "Elements": [
+        "L",
+        "Quotes",
+        "Derived list",
+        "Other"
+      ],
+      "Quotes": "“This sort of mixture of styles was not invented by Rabelais.” (ch. 11, p. 271)\n“it stems from late medieval preaching, in which the Christian tradition exaggerated the mixture of styles to the utmost” (ch. 11, p. 271)\n“But those to whom his work is really addressed are members of an intellectual elite, not the people.” (ch. 11, p. 278)\n“the theme has a revolutionary force which shakes the established order, sets it in a broader context, and thus makes it a relative thing” (ch. 11, p. 270)\n“But he does not take sides (except against badly written books); he remains neutral.” (ch. 14, p. 355)\n“the case is not even called, the questions are not even asked” (ch. 14, p. 356)\n“Here again he is not merely a destructive critic but a continuer and consummator of the great epico-rhetorical tradition for which prose too is an art.” (ch. 14, p. 341)",
+      "Themes": "mixture of styles; Rabelais; Cervantes; elite audience; late medieval preaching; neutrality; perspective",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        2012,
+        2410,
+        2412,
+        2421,
+        2414,
+        2417,
+        2422
+      ],
+      "Date": 1797724800
+    }
+  },
+  {
+    "id": 355,
+    "fields": {
+      "Set": 87,
+      "Calibre_ID": 2316,
+      "Title": "The Dialogic Imagination: Four Essays",
+      "Author": "Mikhail Bakhtin",
+      "Year": "1981",
+      "File_Format": "EPUB",
+      "Role_in_Set": "The work on trial, day 7: claims 2, 5, 11 retested against the rival; note on 12. Read: pp. 11, 21–22, 173–174, 324, 366–367, 375, 384, 409–414; Holquist pp. xvii, xxxii–xxxiii (~3%).",
+      "Selection_Logic": "The work on trial.",
+      "Elements": [
+        "L",
+        "Quotes",
+        "Derived list"
+      ],
+      "Quotes": "“have all been powerfully affected by a very specific rupture in the history of European civilization: its emergence from a socially isolated and culturally deaf semipatriarchal society, and its entrance into international and interlingual contacts and relationships” (‘Epic and Novel’, p. 11)\n“In classical times this elemental popular laughter gave rise directly to a broad and varied field of ancient literature” (‘Epic and Novel’, p. 21)\n“The folkloric basis of this entire grotesque image is patently obvious (cf. analogous images in Lucian).” (‘Forms of Time and of the Chronotope’, p. 174)\n“Already in Don Quixote we have a literary, novelistic discourse being tested by life, by reality.” (‘Discourse in the Novel’, p. 412)\n“The novel is the expression of a Galilean perception of language, one that denies the absolutism of a single and unitary language” (‘Discourse in the Novel’, p. 366)",
+      "Themes": "rupture; popular laughter; serio-comical; Galilean; Second Line; Don Quixote; Rabelais",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        2423,
+        2413,
+        2307,
+        2385,
+        2424,
+        1289,
+        2410
+      ],
+      "Date": 1797724800
+    }
+  },
+  {
+    "id": 356,
+    "fields": {
+      "Set": 87,
+      "Calibre_ID": 1248,
+      "Title": "Rabelais and His World",
+      "Author": "Mikhail Bakhtin",
+      "Year": "1984",
+      "File_Format": "EPUB",
+      "Role_in_Set": "Cross-check: Bakhtin's second reading of Pantagruel II.32. Read: Chapter Five, the paragraphs on Book Two, chs. 32–33 (under 1%). Chapter locations only (no page markers).",
+      "Selection_Logic": "To confirm that 2316 p. 174 is Bakhtin's considered reading of the episode Auerbach opens ch. 11 with.",
+      "Elements": [
+        "L",
+        "Quotes",
+        "Other"
+      ],
+      "Quotes": "“This episode, inspired by Lucian (“True Stories”), is an excellent conclusion to the series of images of the gaping mouth already described.” (Chapter Five)\n“The story of a universe older than earth expresses the idea of the relativity of the evaluation of time and space, presented in its grotesque aspect.” (Chapter Five)",
+      "Themes": "grotesque body; Pantagruel's mouth; Lucian; relativity",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        2425,
+        2411,
+        2426,
+        2427
+      ],
+      "Date": 1797724800
+    }
+  },
+  {
+    "id": 357,
+    "fields": {
+      "Set": 87,
+      "Calibre_ID": 3862,
+      "Title": "Mikhail Bakhtin: The Dialogical Principle",
+      "Author": "Tzvetan Todorov",
+      "Year": "1981",
+      "File_Format": "PDF",
+      "Role_in_Set": "Reception: sets the two stylistic lines beside Auerbach's separation and mixture of styles; questions Bakhtin's popular culture. Edge: argues with (claim 5). Read: chapter 'History of Literature', pp. 76–78 (under 1%). OCR.",
+      "Selection_Logic": "Found by checking 14 Bakhtin-related books for 'auerbach' near 'bakhtin'; the only explicit comparison of the two on the shelves.",
+      "Elements": [
+        "L",
+        "Quotes",
+        "Derived list"
+      ],
+      "Quotes": "“(Auerbach does not confine himself to the novel)” (History of Literature, p. 77)\n“wasn’t culture, in the strict sense, especially in those times, the preserve of an elite fundamentally alien to the ‘people’?” (History of Literature, p. 78)",
+      "Themes": "two stylistic lines; Stiltrennung; Stilmischung; popular culture; Wölfflin",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        2386,
+        2075,
+        2428,
+        2429,
+        2430
+      ],
+      "Date": 1797724800
+    }
+  },
+  {
+    "id": 358,
+    "fields": {
+      "Set": 87,
+      "Calibre_ID": 4923,
+      "Title": "Theory of the Novel",
+      "Author": "Guido Mazzoni",
+      "Year": "2011",
+      "File_Format": "EPUB",
+      "Role_in_Set": "Reception: judges the Schlegel–Bakhtin and Hegel–Auerbach families of theory. Edge: argues with (claims 1, 7). Read: pp. 223–226 (under 1%).",
+      "Selection_Logic": "A judge between the two families: 44 mentions of Auerbach, 24 of Bakhtin; read on day 4 for another passage.",
+      "Elements": [
+        "L",
+        "Quotes",
+        "Other"
+      ],
+      "Quotes": "“Theories of the novel of the past two centuries can be grouped into two large families.” (The World of Prose, p. 224)\n“While Schlegel’s and Bakhtin’s theories describe the general morphology of the modern narrative space, the dominant form appears to be Hegelian and Auerbachian.” (p. 226)",
+      "Themes": "theory of the novel; Hegel; serious mimesis; morphology; dominant form",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        2328,
+        1772,
+        2431,
+        2432,
+        2433
+      ],
+      "Date": 1797724800
+    }
   }
 ]

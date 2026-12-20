@@ -4,7 +4,7 @@ title: "The Hypertext Triomnibus"
 
 *Scribrarium — Daily Resurfacings from a Thirteen-Thousand-Volume Library.*
 
-86 days and 301 distinct books resurfaced from one private library and read from their own files for what passes between them. Volume 1 (*Triads*) reads three books at a time across shared forms, motifs, genealogies, and conflicts; Volume 2 (*An Author and Their Shadow*) tracks a single writer per week across the library's full-text index.
+87 days and 303 distinct books resurfaced from one private library and read from their own files for what passes between them. Volume 1 (*Triads*) reads three books at a time across shared forms, motifs, genealogies, and conflicts; Volume 2 (*An Author and Their Shadow*) tracks a single writer per week across the library's full-text index.
 
 ## Ways in
 
@@ -90,6 +90,7 @@ title: "The Hypertext Triomnibus"
 17. 2026-12-17 — [[sets/a-work-on-trial/2026-12-17-trial-bakhtin-the-dialogic-imagination-day-4-again|Trial — Bakhtin, The Dialogic Imagination, day 4: Again I Will Be Needed]] (*A work on trial*)
 18. 2026-12-18 — [[sets/a-work-on-trial/2026-12-18-trial-bakhtin-the-dialogic-imagination-day-5-every|Trial — Bakhtin, The Dialogic Imagination, day 5: Everyday Balzacs]] (*A work on trial*)
 19. 2026-12-19 — [[sets/a-work-on-trial/2026-12-19-trial-bakhtin-the-dialogic-imagination-day-6-the-r|Trial — Bakhtin, The Dialogic Imagination, day 6: The road with no road]] (*A work on trial*)
+20. 2026-12-20 — [[sets/a-work-on-trial/2026-12-20-trial-bakhtin-the-dialogic-imagination-day-7-two-r|Trial — Bakhtin, The Dialogic Imagination, day 7: Two readers in Pantagruel's mouth]] (*A work on trial*)
 
 ## Volume 1: The Triads
 

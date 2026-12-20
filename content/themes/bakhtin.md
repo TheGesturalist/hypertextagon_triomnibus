@@ -14,6 +14,7 @@ tags:
 - [[sets/a-work-on-trial/2026-12-17-trial-bakhtin-the-dialogic-imagination-day-4-again|Trial — Bakhtin, The Dialogic Imagination, day 4: Again I Will Be Needed]] (2026-12-17)
 - [[sets/a-work-on-trial/2026-12-18-trial-bakhtin-the-dialogic-imagination-day-5-every|Trial — Bakhtin, The Dialogic Imagination, day 5: Everyday Balzacs]] (2026-12-18)
 - [[sets/a-work-on-trial/2026-12-19-trial-bakhtin-the-dialogic-imagination-day-6-the-r|Trial — Bakhtin, The Dialogic Imagination, day 6: The road with no road]] (2026-12-19)
+- [[sets/a-work-on-trial/2026-12-20-trial-bakhtin-the-dialogic-imagination-day-7-two-r|Trial — Bakhtin, The Dialogic Imagination, day 7: Two readers in Pantagruel's mouth]] (2026-12-20)
 
 ## Books
 

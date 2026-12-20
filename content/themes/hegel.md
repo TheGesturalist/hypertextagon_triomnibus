@@ -11,3 +11,4 @@ tags:
 ## Books
 
 - [[books/606-dissemination|Dissemination]]
+- [[books/4923-theory-of-the-novel|Theory of the Novel]]

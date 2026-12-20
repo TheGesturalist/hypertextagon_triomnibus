@@ -3568,5 +3568,50 @@
       "Evidence": "Claim 12: keeps the chronotope but drops its power to define genre; calls Bakhtin's generic teleology 'untenable' and concedes that determining the dominant chronotope, 'and thus the narrative genre', raises questions. Matches the Calvino test (three chronotopes, none dominant).",
       "Verified": true
     }
+  },
+  {
+    "id": 239,
+    "fields": {
+      "Week": 15,
+      "Set": 87,
+      "Citing_Calibre_ID": 467,
+      "Citing_Title": "Mimesis: The Representation of Reality in Western Literature",
+      "Citing_Author": "Erich Auerbach",
+      "Relation": "Argues with",
+      "Quote": "But those to whom his work is really addressed are members of an intellectual elite, not the people.",
+      "Location": "ch. 11 'The World in Pantagruel's Mouth', p. 278 (cf. p. 271, p. 47; ch. 14 pp. 355–356)",
+      "Evidence": "Implicit, not a citation: neither book names the other (substring checks). Auerbach reads the episode Bakhtin reads at 2316 p. 174 and 1248 ch. 5 and gives its mixture to late medieval preaching and an elite readership, against Bakhtin's 'folkloric basis' (claim 5); on Cervantes, neutrality against 'tested by life' (claim 11).",
+      "Verified": true
+    }
+  },
+  {
+    "id": 240,
+    "fields": {
+      "Week": 15,
+      "Set": 87,
+      "Citing_Calibre_ID": 3862,
+      "Citing_Title": "Mikhail Bakhtin: The Dialogical Principle",
+      "Citing_Author": "Tzvetan Todorov",
+      "Relation": "Argues with",
+      "Quote": "wasn’t culture, in the strict sense, especially in those times, the preserve of an elite fundamentally alien to the “people\"?",
+      "Location": "chapter 'History of Literature', p. 78 (comparison with Auerbach p. 77)",
+      "Evidence": "Questions Bakhtin's identification of a primitive collective world with historical popular culture (claim 5); on p. 77 pairs the two stylistic lines with Auerbach's separation and mixture of styles (claim 11). OCR text; checked with whitespace normalised.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 241,
+    "fields": {
+      "Week": 15,
+      "Set": 87,
+      "Citing_Calibre_ID": 4923,
+      "Citing_Title": "Theory of the Novel",
+      "Citing_Author": "Guido Mazzoni",
+      "Relation": "Argues with",
+      "Quote": "While Schlegel’s and Bakhtin’s theories describe the general morphology of the modern narrative space, the dominant form appears to be Hegelian and Auerbachian.",
+      "Location": "'Center and Periphery' (end of 'The World of Prose'), p. 226; cf. p. 224",
+      "Evidence": "Grants Bakhtin the novel's range (morphology, 'virtual anarchy') and gives the dominant form to Auerbach's serious mimesis of everyday life (claims 1, 7).",
+      "Verified": true
+    }
   }
 ]

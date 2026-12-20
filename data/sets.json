@@ -4394,5 +4394,50 @@
       "Week_Day": 6,
       "Facet": ""
     }
+  },
+  {
+    "id": 87,
+    "fields": {
+      "Date": 1797724800,
+      "Set_Title": "Trial — Bakhtin, The Dialogic Imagination, day 7: Two readers in Pantagruel's mouth",
+      "Thread": "Day 7 (the rival: Auerbach, Mimesis 467). Claims 2, 5, 11 retested; all stay Qualified (5 narrower); note on 12. Test case: Pantagruel II.32, read independently by both (2316 p. 174 and 1248 ch. 5; Mimesis ch. 11); neither names the other. Agreement: sources (Lucian; Auerbach adds the chapbook) and relativity ('makes it a relative thing', p. 270; 'relativity of the evaluation of time and space', 1248). Conflict: origin of the mixture ('folkloric basis ... patently obvious', p. 174, vs 'late medieval preaching', p. 271) and audience ('an intellectual elite, not the people', p. 278). Claim 5: serio-comic ancestry conceded by the rival (Rabelais cites Socrates, p. 278); 'popular' denied for Petronius (p. 47) and Rabelais; Todorov 3862 p. 78 makes the same objection. Claim 11: both see multiplicity of perspective in Cervantes (Auerbach pp. 274, 355, 357); Auerbach denies critique ('the case is not even called', p. 356) against Bakhtin's discourse 'tested by life' (p. 412); First Line alive in Cervantes (pp. 341–342). Claim 2: contact relativizes, but geographical, with the mixture from the pulpit; two breaks, not one. Claim 12: Auerbach's unit is style level across genres (p. 565). Mazzoni 4923 p. 226: Bakhtin gives the morphology, Auerbach the dominant form. Weak: readings compared, not texts (no readable Rabelais, Lucian or Quixote); both audience claims are assertions.",
+      "Connection_Kind": [
+        "L",
+        "Conflict",
+        "Agreement",
+        "Same subject"
+      ],
+      "Difficulty": 4,
+      "Themes": "Bakhtin; Auerbach; Mimesis; Rabelais; Pantagruel's mouth; Cervantes; Don Quixote; serio-comical; popular laughter; mixture of styles; late medieval preaching; Galilean language consciousness; perspectivism; neutrality; two stylistic lines; Todorov; Mazzoni; quixotic",
+      "Notebook_Prompts": "1. Auerbach and Bakhtin both find relativity in Pantagruel's mouth, one from the travel book and one from the grotesque body. Write two sentences about the same object on your desk: one that makes it strange by sending you somewhere else, one that makes it strange by putting it inside a body. Which one did the work of relativizing?\n2. 'The case is not even called, the questions are not even asked' (Auerbach on Cervantes, p. 356). Name a book you admire that calls no case. Is its neutrality a refusal, a method or a disguise? Write the paragraph in which you call the case it declined.\n3. Bakhtin says the Second Line tests literary discourse against life (p. 412). Take one sentence of your own that sounds like literature and put it in the mouth of someone who would not say it, Sancho-style. What does it lose, and what does it show about itself?",
+      "Rabbit_Holes": "https://gutenberg.org/ebooks/1200\nhttps://www.gutenberg.org/cache/epub/45858/pg45858.txt\nhttps://resources.warburg.sas.ac.uk/pdf/ebh565b2452778C.pdf\nhttps://theses.gla.ac.uk/78924/1/13838567.pdf\nhttps://iep.utm.edu/bakhtin/\nhttps://filosofia.dickinson.edu/encyclopedia/bakhtin-mikhail/",
+      "Carry_Quote": "“the case is not even called, the questions are not even asked” — Erich Auerbach, Mimesis, trans. Willard R. Trask, ch. 14 ‘The Enchanted Dulcinea’, p. 356 (Calibre 467)",
+      "Status": "New",
+      "Theme_Links": [
+        "L",
+        2052,
+        2008,
+        2009,
+        2410,
+        2411,
+        2412,
+        1289,
+        2307,
+        2413,
+        2012,
+        2414,
+        2415,
+        2416,
+        2417,
+        2386,
+        2418,
+        2419,
+        2420
+      ],
+      "Method": 18,
+      "Author_Week": 15,
+      "Week_Day": 7,
+      "Facet": ""
+    }
   }
 ]

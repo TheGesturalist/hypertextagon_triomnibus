@@ -100,3 +100,4 @@ Readings ordered by difficulty, from the most visible connections to the most ob
 - [[shadows/2026-11-30-shadow-jacques-derrida-day-7-the-page-that-isn-t-t|Shadow — Jacques Derrida, day 7: The Page That Isn't There]] (2026-11-30) · *An author and their shadow*
 - [[sets/a-work-on-trial/2026-12-07-trial-auerbach-mimesis-day-7-the-rival-who-agrees|Trial — Auerbach, Mimesis, day 7: The Rival Who Agrees]] (2026-12-07) · *A work on trial*
 - [[sets/a-work-on-trial/2026-12-08-trial-auerbach-mimesis-day-8-the-verdict|Trial — Auerbach, Mimesis, day 8: The Verdict]] (2026-12-08) · *A work on trial*
+- [[sets/a-work-on-trial/2026-12-20-trial-bakhtin-the-dialogic-imagination-day-7-two-r|Trial — Bakhtin, The Dialogic Imagination, day 7: Two readers in Pantagruel's mouth]] (2026-12-20) · *A work on trial*

@@ -4,7 +4,7 @@ tags:
   - apparatus
 ---
 
-All 301 distinct books resurfaced across 86 daily readings, alphabetical by first credited name. Calibre IDs refer to the Scribrarium catalogue.
+All 303 distinct books resurfaced across 87 daily readings, alphabetical by first credited name. Calibre IDs refer to the Scribrarium catalogue.
 
 - [[people/kathy-acker|Kathy Acker]]. *[[books/10951-blood-and-guts-in-high-school|Blood and Guts in High School]]*. 1978/1984 (Penguin Classics EPUB 2017). Calibre ID 10951.
 - [[people/kathy-acker|Kathy Acker]]. *[[books/1178-great-expectations|Great Expectations]]*. 1982 (Penguin Modern Classics EPUB 2018). Calibre ID 1178.
@@ -211,6 +211,7 @@ All 301 distinct books resurfaced across 86 daily readings, alphabetical by firs
 - [[people/alberto-manguel|Alberto Manguel]]. *[[books/760-a-reading-diary|A Reading Diary]]*. 2004. Calibre ID 760.
 - [[people/zachary-mason|Zachary Mason]]. *[[books/4238-the-lost-books-of-the-odyssey|The Lost Books of the Odyssey]]*. 2007. Calibre ID 4238.
 - [[people/paul-mattick|Paul Mattick]]. *[[books/997-art-in-its-time-theories-and-practices-of-modern-a|Art in Its Time: Theories and Practices of Modern Aesthetics]]*. 2003. Calibre ID 997.
+- [[people/guido-mazzoni|Guido Mazzoni]]. *[[books/4923-theory-of-the-novel|Theory of the Novel]]*. 2011. Calibre ID 4923.
 - [[people/tom-mccarthy|Tom McCarthy]]. *[[books/4209-remainder|Remainder]]*. 2005 (Metronome Press); Vintage ed. 2007. Calibre ID 4209.
 - [[people/tom-mccarthy|Tom McCarthy]]. *[[books/4206-typewriters-bombs-jellyfish|Typewriters, Bombs, Jellyfish]]*. 2017 (New York Review Books). Calibre ID 4206.
 - [[people/henri-michaux|Henri Michaux]], [[people/richard-sieburth|Richard Sieburth]] (translator). *[[books/5489-a-certain-plume|A Certain Plume]]*. 1930. Calibre ID 5489.
@@ -288,6 +289,7 @@ All 301 distinct books resurfaced across 86 daily readings, alphabetical by firs
 - [[people/jeremy-tambling|Jeremy Tambling]]. *[[books/13168-allegory|Allegory]]*. 2010. Calibre ID 13168.
 - [[people/jun-ichiro-tanizaki|Jun'ichirō Tanizaki]], [[people/gregory-starr|Gregory Starr]] (translator). *[[books/1155-in-praise-of-shadows|In Praise of Shadows]]*. 1933. Calibre ID 1155.
 - [[people/donald-s-taylor|Donald S. Taylor]]. *[[books/3327-thomas-chatterton-s-art-experiments-in-imagined-hi|Thomas Chatterton's Art: Experiments in Imagined History]]*. 1978 (Princeton UP; catalogue gives 1979). Calibre ID 3327.
+- [[people/tzvetan-todorov|Tzvetan Todorov]]. *[[books/3862-mikhail-bakhtin-the-dialogical-principle|Mikhail Bakhtin: The Dialogical Principle]]*. 1981. Calibre ID 3862.
 - [[people/eca-de-queiros-tr|Eça de Queirós; tr.]], [[people/intro-margaret-jull-costa|intro. Margaret Jull Costa]]. *[[books/5839-the-crime-of-father-amaro|The Crime of Father Amaro]]*. 2003. Calibre ID 5839.
 - [[people/gregory-l-ulmer|Gregory L. Ulmer]]. *[[books/378-applied-grammatology-post-e-pedagogy-from-jacques|Applied Grammatology: Post(e)-Pedagogy From Jacques Derrida to Joseph Beuys]]*. 1985. Calibre ID 378.
 - [[people/k-halsey-w-owens-eds-ch-4-by-anna-vaninskaya|K. Halsey; W. Owens (eds); ch. 4 by Anna Vaninskaya]]. *[[books/8579-the-history-of-reading-volume-2-evidence-from-the|The History of Reading, Volume 2: Evidence From the British Isles, C.1750-1950]]*. 2011. Calibre ID 8579.
