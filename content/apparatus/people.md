@@ -219,6 +219,7 @@ Authors, editors, translators and contributors credited across the Triomnibus.
 - [[people/yoshida-kenko|Yoshida Kenkō]] — author
 - [[people/edith-kern|Edith Kern]] — author
 - [[people/peter-kingsley|Peter Kingsley]] — author
+- [[people/tintti-klapuri|Tintti Klapuri]] — author
 - [[people/heinrich-von-kleist|Heinrich von Kleist]] — author
 - [[people/ilya-kliger|Ilya Kliger]] — editor
 - [[people/vincent-kling|Vincent Kling]] — translator
@@ -306,6 +307,7 @@ Authors, editors, translators and contributors credited across the Triomnibus.
 - [[people/m-b-parkes|M. B. Parkes]] — author
 - [[people/allan-h-pasco|Allan H. Pasco]] — author
 - [[people/robin-patterson|Robin Patterson]] — author, translator
+- [[people/graham-pechey|Graham Pechey]] — author
 - [[people/georges-perec|Georges Perec]] — author
 - [[people/marjorie-perloff|Marjorie Perloff]] — contributor
 - [[people/petronius|Petronius]] — author
@@ -362,6 +364,7 @@ Authors, editors, translators and contributors credited across the Triomnibus.
 - [[people/warren-montag-ch-4-ed-michael-sprinker|Warren Montag (ch. 4); ed. Michael Sprinker]] — author
 - [[people/gregory-starr|Gregory Starr]] — translator
 - [[people/brian-kim-stefans|Brian Kim Stefans]] — author
+- [[people/liisa-steinby|Liisa Steinby]] — author
 - [[people/george-steiner|George Steiner]] — author
 - [[people/carol-stewart|Carol Stewart]] — translator
 - [[people/jan-steyn|Jan Steyn]] — translator

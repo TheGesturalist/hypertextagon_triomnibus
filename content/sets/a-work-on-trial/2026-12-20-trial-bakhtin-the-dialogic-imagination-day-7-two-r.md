@@ -211,4 +211,4 @@ Reading notes: 467 — Auerbach — Mimesis.md (appended); 2316 — Bakhtin — 
 ---
 
 Previous: [[sets/a-work-on-trial/2026-12-19-trial-bakhtin-the-dialogic-imagination-day-6-the-r|Trial — Bakhtin, The Dialogic Imagination, day 6: The road with no road]]  
-Next: —
+Next: [[sets/a-work-on-trial/2026-12-21-trial-bakhtin-the-dialogic-imagination-day-8-the-v|Trial — Bakhtin, The Dialogic Imagination, day 8: The Verdict]]

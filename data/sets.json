@@ -4439,5 +4439,51 @@
       "Week_Day": 7,
       "Facet": ""
     }
+  },
+  {
+    "id": 88,
+    "fields": {
+      "Date": 1797811200,
+      "Set_Title": "Trial — Bakhtin, The Dialogic Imagination, day 8: The Verdict",
+      "Thread": "Day 8 (verdict). Final ledger 0 Held, 12 Qualified, 0 Failed, 0 Untestable here; core 1, 3, 7, 9, 12 all Qualified; no status changes. New evidence for 1, 2, 3, 7, 9, 12 from 'From the Prehistory of Novelistic Discourse', read whole for the first time in the trial. (1) The key terms do not meet: 'chronotop-' occurs only in the chronotope essay (183), which never says 'heterogloss-'; p. 49 gives the categorical distinction of the novel to language, p. 85 gives the definition of genre to time. Hirschkop (7257): three streams. (2) The mladoj/molodoj example (pp. 47–48) counted in the whole of Onegin: 43 full-form adjectives; mlad- 17 inside the line and 2 at line end, molod- 1 inside and 23 at line end; position alone predicts 40 of 43, so choosing 'for the meter' is not 'barbaric'; two of his four examples are among the three exceptions, where his reading is strongest. Pattern: good descriptions joined to exclusive clauses ('sole', 'closed', 'precisely'); the clauses fail. Champion card in Author_Weeks. Weak: one pair of forms; web text of Onegin; the two long essays read only in passages over the cycle.",
+      "Connection_Kind": [
+        "L",
+        "Conflict",
+        "Shared form or method"
+      ],
+      "Difficulty": 4,
+      "Themes": "Bakhtin; verdict; claims ledger; Eugene Onegin; Pushkin; Lensky; mladoj and molodoj; Church Slavonic; metre; novelistic discourse; parody; parodia sacra; Cena Cypriani; Virgilius Maro Grammaticus; polyglossia; chronotope; heteroglossia; Hirschkop; Pechey; pyrrhic",
+      "Notebook_Prompts": "1. 'Every available style is restricted' (pp. 45–46). Take a word you use in two spellings, two registers or two languages. List the last ten places you used each. Is the choice yours, the sentence's, or the line's?\n2. Pushkin says that youth is there because sweetness needs a rhyme (Onegin 6.44). Write a paragraph in which a word admits why it was chosen. Does the admission spoil it?\n3. P. 59 calls the parodic word homeless. Which of your own forms (the manifesto, the axiom, the false citation) has no genre to go home to? Write its address anyway.",
+      "Rabbit_Holes": "https://cambridge.org/core/books/wisdom-authority-and-grammar-in-the-seventh-century/epistola-ii-1493-the-vocative-of-ego/98A6364CAA789EF9D44E83192631B2DB\nhttps://www.etd.ceu.edu/2001/dolezalova_lucie.htm\nhttps://scielo.br/j/bak/a/5MKJQ73NM8mg86MKqxKHwbx/?lang=en\nhttps://aix1.uottawa.ca/~jdclayt/ice_and_flame/The%20Broken%20Column.pdf\nhttps://core.ac.uk/download/295393374.pdf\nhttps://www.gutenberg.org/ebooks/23997",
+      "Carry_Quote": "“Double entendre as regards the other’s word was often deliberate.” — Mikhail Bakhtin, ‘From the Prehistory of Novelistic Discourse’, The Dialogic Imagination, p. 69 (Calibre 2316)",
+      "Status": "New",
+      "Theme_Links": [
+        "L",
+        2052,
+        1171,
+        2010,
+        2367,
+        2434,
+        2435,
+        2436,
+        2437,
+        2438,
+        2439,
+        255,
+        2440,
+        2441,
+        2442,
+        2325,
+        2213,
+        1279,
+        2443,
+        2444,
+        2445
+      ],
+      "Method": 18,
+      "Author_Week": 15,
+      "Week_Day": 8,
+      "Facet": ""
+    }
   }
 ]

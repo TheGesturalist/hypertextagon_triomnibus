@@ -8,6 +8,7 @@ tags:
 
 - [[sets/a-work-on-trial/2026-12-14-trial-bakhtin-the-dialogic-imagination-day-1-the-c|Trial — Bakhtin, The Dialogic Imagination, day 1: The Case for the Book]] (2026-12-14)
 - [[sets/a-work-on-trial/2026-12-19-trial-bakhtin-the-dialogic-imagination-day-6-the-r|Trial — Bakhtin, The Dialogic Imagination, day 6: The road with no road]] (2026-12-19)
+- [[sets/a-work-on-trial/2026-12-21-trial-bakhtin-the-dialogic-imagination-day-8-the-v|Trial — Bakhtin, The Dialogic Imagination, day 8: The Verdict]] (2026-12-21)
 
 ## Books
 

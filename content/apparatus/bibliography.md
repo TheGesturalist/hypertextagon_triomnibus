@@ -4,7 +4,7 @@ tags:
   - apparatus
 ---
 
-All 303 distinct books resurfaced across 87 daily readings, alphabetical by first credited name. Calibre IDs refer to the Scribrarium catalogue.
+All 305 distinct books resurfaced across 88 daily readings, alphabetical by first credited name. Calibre IDs refer to the Scribrarium catalogue.
 
 - [[people/kathy-acker|Kathy Acker]]. *[[books/10951-blood-and-guts-in-high-school|Blood and Guts in High School]]*. 1978/1984 (Penguin Classics EPUB 2017). Calibre ID 10951.
 - [[people/kathy-acker|Kathy Acker]]. *[[books/1178-great-expectations|Great Expectations]]*. 1982 (Penguin Modern Classics EPUB 2018). Calibre ID 1178.
@@ -238,6 +238,7 @@ All 303 distinct books resurfaced across 87 daily readings, alphabetical by firs
 - [[people/wolfgang-palaver|Wolfgang Palaver]], [[people/gabriel-borrud|Gabriel Borrud]] (translator). *[[books/8252-rene-girard-s-mimetic-theory|René Girard's Mimetic Theory]]*. 2008 (catalogue). Calibre ID 8252.
 - [[people/m-b-parkes|M. B. Parkes]]. *[[books/13526-pause-and-effect-an-introduction-to-the-history-of|Pause and Effect: An Introduction to the History of Punctuation in the West]]*. 1992 (UC Press ed. 1993). Calibre ID 13526.
 - [[people/allan-h-pasco|Allan H. Pasco]]. *[[books/6965-inner-workings-of-the-novel-studying-a-genre|Inner Workings of the Novel: Studying a Genre]]*. 2010. Calibre ID 6965.
+- [[people/graham-pechey|Graham Pechey]]. *[[books/2227-mikhail-bakhtin|Mikhail Bakhtin]]*. 2007. Calibre ID 2227.
 - [[people/georges-perec|Georges Perec]], [[people/david-bellos|David Bellos]] (translator). *[[books/773-life-a-user-s-manual|Life: A User's Manual]]*. 1978 (trans. 1987; Vintage ebook). Calibre ID 773.
 - [[people/georges-perec|Georges Perec]], [[people/david-bellos|David Bellos]] (translator). *[[books/782-portrait-of-a-man|Portrait of a Man]]*. written 1957–60; French publ. 2012 (Le Condottière); Eng. 2014. Calibre ID 782.
 - [[people/petronius|Petronius]], [[people/j-p-sullivan|J. P. Sullivan]] (translator). *[[books/2843-the-satyricon|The Satyricon]]*. c. 60 CE; tr. 1965, rev. 2011. Calibre ID 2843.
@@ -278,6 +279,7 @@ All 303 distinct books resurfaced across 87 daily readings, alphabetical by firs
 - [[people/d-vance-smith|D. Vance Smith]]. *[[books/13018-atlas-s-bones-the-african-foundations-of-europe|Atlas's Bones: The African Foundations of Europe]]*. 2025. Calibre ID 13018.
 - [[people/warren-montag-ch-4-ed-michael-sprinker|Warren Montag (ch. 4); ed. Michael Sprinker]]. *[[books/7679-ghostly-demarcations-a-symposium-on-jacques-derrid|Ghostly Demarcations: A Symposium on Jacques Derrida's Specters of Marx]]*. 1999. Calibre ID 7679.
 - [[people/brian-kim-stefans|Brian Kim Stefans]]. *[[books/4144-word-toys-poetry-and-technics|Word Toys: Poetry and Technics]]*. 2017. Calibre ID 4144.
+- [[people/liisa-steinby|Liisa Steinby]], [[people/tintti-klapuri|Tintti Klapuri]]. *[[books/6168-bakhtin-and-his-others-inter-subjectivity-chronoto|Bakhtin and His Others: (Inter)subjectivity, Chronotope, Dialogism]]*. 2013. Calibre ID 6168.
 - [[people/george-steiner|George Steiner]]. *[[books/2372-after-babel-aspects-of-language-and-translation|After Babel: Aspects of Language and Translation]]*. 1975. Calibre ID 2372.
 - [[people/george-steiner|George Steiner]]. *[[books/2137-errata-an-examined-life|Errata: An Examined Life]]*. 1997. Calibre ID 2137.
 - [[people/george-steiner|George Steiner]], [[people/robert-boyers|Robert Boyers]] (editor). *[[books/4026-george-steiner-at-the-new-yorker|George Steiner at the New Yorker]]*. 2009 ('A Tale of Three Cities', New Yorker, 22 Nov 1982). Calibre ID 4026.

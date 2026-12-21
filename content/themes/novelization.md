@@ -11,4 +11,5 @@ tags:
 
 ## Books
 
+- [[books/2227-mikhail-bakhtin|Mikhail Bakhtin]]
 - [[books/2316-the-dialogic-imagination-four-essays|The Dialogic Imagination: Four Essays]]

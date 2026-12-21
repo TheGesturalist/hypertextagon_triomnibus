@@ -11740,5 +11740,126 @@
       ],
       "Date": 1797724800
     }
+  },
+  {
+    "id": 359,
+    "fields": {
+      "Set": 88,
+      "Calibre_ID": 2316,
+      "Title": "The Dialogic Imagination: Four Essays",
+      "Author": "Mikhail Bakhtin",
+      "Year": "1981",
+      "File_Format": "EPUB",
+      "Role_in_Set": "The work on trial, day 8 (verdict): new evidence for claims 1, 2, 3, 7, 9, 12. Read: 'From the Prehistory of Novelistic Discourse' whole (pp. 41–83); pp. 3, 39, 85, 287, 422 again (~10%).",
+      "Selection_Logic": "The work on trial; the one essay of four not yet read through.",
+      "Elements": [
+        "L",
+        "Quotes",
+        "Derived list",
+        "Diagram/visual",
+        "Other"
+      ],
+      "Quotes": "“Therefore, there is no unitary language or style in the novel. But at the same time there does exist a center of language (a verbal-ideological center) for the novel.” (‘From the Prehistory of Novelistic Discourse’, p. 48)\n“Novelistic discourse is always criticizing itself.” (‘From the Prehistory of Novelistic Discourse’, p. 49)\n“the sonnet here is the hero of the parody” (‘From the Prehistory of Novelistic Discourse’, p. 51)\n“It can be said, then, that in ancient times the parodic-travestying word was (generically speaking) homeless.” (‘From the Prehistory of Novelistic Discourse’, p. 59)\n“Language is transformed from the absolute dogma it had been within the narrow framework of a sealed-off and impermeable monoglossia into a working hypothesis for comprehending and expressing reality.” (‘From the Prehistory of Novelistic Discourse’, p. 61)\n“Double entendre as regards the other’s word was often deliberate.” (‘From the Prehistory of Novelistic Discourse’, p. 69)",
+      "Themes": "parody; polyglossia; Eugene Onegin; image of language; pileus; novelistic discourse; verdict",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        255,
+        2325,
+        2367,
+        2446,
+        2447,
+        2439,
+        1171
+      ],
+      "Date": 1797811200
+    }
+  },
+  {
+    "id": 360,
+    "fields": {
+      "Set": 88,
+      "Calibre_ID": 7257,
+      "Title": "The Cambridge Introduction to Mikhail Bakhtin",
+      "Author": "Ken Hirschkop",
+      "Year": "2021",
+      "File_Format": "EPUB",
+      "Role_in_Set": "Cross-check on the dates and unity of the essays. Read: passages on the 1940–41 lectures, the state of the texts, the 'three streams' (under 2%). Edge: quotes (claim 3). Used on day 5.",
+      "Selection_Logic": "To ask whether the four essays were ever one book.",
+      "Elements": [
+        "L",
+        "Quotes",
+        "Derived list"
+      ],
+      "Quotes": "“With this shift, Bakhtin’s analysis of the novel effectively splits into three streams.” (ch. 4)\n“I have in mind, above all, Homer in relation to antiquity” (ch. 4, Bakhtin quoted by Hirschkop)",
+      "Themes": "three streams; Gorky Institute lectures; Homer; dating of the essays",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        2448,
+        2449,
+        915,
+        2450
+      ],
+      "Date": 1797811200
+    }
+  },
+  {
+    "id": 361,
+    "fields": {
+      "Set": 88,
+      "Calibre_ID": 2227,
+      "Title": "Mikhail Bakhtin",
+      "Author": "Graham Pechey",
+      "Year": "2007",
+      "File_Format": "PDF",
+      "Role_in_Set": "Reception: the defence of Onegin as a novel. Read: pp. 107, 114 (~1%). Edge: quotes (claims 7, 9).",
+      "Selection_Logic": "Full-text search for Onegin AND Bakhtin (120 books); first use in a set.",
+      "Elements": [
+        "L",
+        "Quotes",
+        "Other"
+      ],
+      "Quotes": "“is so thoroughly novelized as to render its verse form a matter of indifference, a mere technicality” (p. 107)",
+      "Themes": "Eugene Onegin; verse form; novelization; poetry in the narrow sense",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        2367,
+        2451,
+        2302,
+        2452
+      ],
+      "Date": 1797811200
+    }
+  },
+  {
+    "id": 362,
+    "fields": {
+      "Set": 88,
+      "Calibre_ID": 6168,
+      "Title": "Bakhtin and His Others: (Inter)subjectivity, Chronotope, Dialogism",
+      "Author": "Liisa Steinby & Tintti Klapuri (eds)",
+      "Year": "2013",
+      "File_Format": "PDF",
+      "Role_in_Set": "Reception: Christian Pauls, ch. 5, on Bakhtin and poetry. Read: pp. 73–75 (~2%). Edge: argues with (claim 9).",
+      "Selection_Logic": "Full-text search for Onegin AND Bakhtin; first use in a set.",
+      "Elements": [
+        "L",
+        "Quotes",
+        "Other"
+      ],
+      "Quotes": "“Yet Bakhtin’s drawing of a generic line of demarcation congruent with the dialogic-monologic dichotomy seems questionable at best” (ch. 5, p. 74)\n“polyphony in poetry is always somewhat precarious and not as ‘easy’ to achieve as in novelistic discourse” (ch. 5, p. 74, Eskin quoted by Pauls)",
+      "Themes": "poetry and dialogue; Eskin; Peter Reading; Eugene Onegin",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        2453,
+        2454,
+        2455,
+        2367
+      ],
+      "Date": 1797811200
+    }
   }
 ]

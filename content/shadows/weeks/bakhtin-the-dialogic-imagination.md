@@ -5,7 +5,7 @@ tags:
   - shadow
 ---
 
-*Volume 2: An Author and Their Shadow · Week 15 · Status: In progress · Started 2026-12-14 · 247 Scribrarium volumes mention Bakhtin, The Dialogic Imagination.*
+*Volume 2: An Author and Their Shadow · Week 15 · Status: Complete · Started 2026-12-14 · 247 Scribrarium volumes mention Bakhtin, The Dialogic Imagination.*
 
 ## Citation & argument map (`Shadow_Edges`)
 
@@ -28,3 +28,17 @@ tags:
 | [[books/467-mimesis-the-representation-of-reality-in-western-l|Mimesis: The Representation of Reality in Western Literature]] | Erich Auerbach | **Argues with** | Bakhtin, The Dialogic Imagination | ch. 11 'The World in Pantagruel's Mouth', p. 278 (cf. p. 271, p. 47; ch. 14 pp. 355–356) |
 | [[books/3862-mikhail-bakhtin-the-dialogical-principle|Mikhail Bakhtin: The Dialogical Principle]] | Tzvetan Todorov | **Argues with** | Bakhtin, The Dialogic Imagination | chapter 'History of Literature', p. 78 (comparison with Auerbach p. 77) |
 | [[books/4923-theory-of-the-novel|Theory of the Novel]] | Guido Mazzoni | **Argues with** | Bakhtin, The Dialogic Imagination | 'Center and Periphery' (end of 'The World of Prose'), p. 226; cf. p. 224 |
+| [[books/6168-bakhtin-and-his-others-inter-subjectivity-chronoto|Bakhtin and His Others (ch. 5, 'Author and Other in Dialogue: Bakhtinian Polyphony in the Poetry of Peter Reading')]] | Christian Pauls (in Steinby and Klapuri, eds) | **Argues with** | Bakhtin, The Dialogic Imagination | ch. 5, p. 74 |
+| [[books/2227-mikhail-bakhtin|Mikhail Bakhtin: The Word in the World]] | Graham Pechey | **Quotes** | Bakhtin, The Dialogic Imagination | p. 107 |
+| [[books/7257-the-cambridge-introduction-to-mikhail-bakhtin|The Cambridge Introduction to Mikhail Bakhtin]] | Ken Hirschkop | **Quotes** | Bakhtin, The Dialogic Imagination | ch. 4, Exposition of 'The Novel as a Literary Genre' (EPUB; no page numbers) |
+
+## Closing essay
+
+CHAMPION CARD — Bakhtin, The Dialogic Imagination (trial 14–21 December 2026, Sets 81–88). Final ledger: 0 Held, 12 Qualified, 0 Failed, 0 Untestable here; core claims 1, 3, 7, 9, 12 all Qualified.
+Verdict in one line: every core claim is a good description joined to an exclusive clause ('sole' genre, 'closed' epic, 'unitary' poetry, 'precisely' the chronotope), and the exclusive clause fails.
+THREE STRONGEST SURVIVING CLAIMS: (1) Claim 7 as method: there is no single 'language of the novel'; ask whose word each word is and look for the author 'at the center of organization where all levels intersect' (p. 49). (2) Claim 8, second half: no word is neutral, 'The word in language is half someone else's' (p. 293). (3) Claim 12, first half: time comes first in a work's time-space, and old forms persist after they stop being productive (Calvino 7786; Polo 4022).
+WORST FAILURE: no claim Failed outright. Single worst: claim 9 as a border. After its exemptions (characters' speech, low genres, periods of shift, the prosified lyric, the verse novel) 'poetry in the narrow sense' is what remains once everything dialogized has been taken out. Structural: three exclusive definitions of the novel in one volume (pp. 11, 49, 85), in essays whose key terms do not meet; and claims 3 and 4 protect each other from refutation.
+METHOD IN ONE SENTENCE: Take a passage that seems to be in one voice, find the second voice in it by asking who else could have said these words and in what tone, and read the genre as the way those voices are arranged.
+RIVAL IT MOST NEEDS TO FACE: Auerbach, Mimesis (467), whose own card names Bakhtin; day 7 ended level because the two were compared as readers, so give both one text and make them read it. Kittler (6907), next on the queue, is untested against it.
+WHAT THE SHELVES SAY: 1,345 books name Bakhtin and 498 this book; the strongest witness against it was the book itself. Its showpiece, mladoj/molodoj in Onegin (pp. 47–48), follows place in the line in 40 of 43 cases, and he called that kind of explanation 'barbaric'.
+NOTE FOR DAY 100: twelve Qualifieds suggest the status is too generous; score the holding half and the failing half of each claim separately.

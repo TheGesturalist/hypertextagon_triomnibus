@@ -313,6 +313,12 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “The folkloric basis of this entire grotesque image is patently obvious (cf. analogous images in Lucian).” (‘Forms of Time and of the Chronotope’, p. 174)
 - “Already in Don Quixote we have a literary, novelistic discourse being tested by life, by reality.” (‘Discourse in the Novel’, p. 412)
 - “The novel is the expression of a Galilean perception of language, one that denies the absolutism of a single and unitary language” (‘Discourse in the Novel’, p. 366)
+- “Therefore, there is no unitary language or style in the novel. But at the same time there does exist a center of language (a verbal-ideological center) for the novel.” (‘From the Prehistory of Novelistic Discourse’, p. 48)
+- “Novelistic discourse is always criticizing itself.” (‘From the Prehistory of Novelistic Discourse’, p. 49)
+- “the sonnet here is the hero of the parody” (‘From the Prehistory of Novelistic Discourse’, p. 51)
+- “It can be said, then, that in ancient times the parodic-travestying word was (generically speaking) homeless.” (‘From the Prehistory of Novelistic Discourse’, p. 59)
+- “Language is transformed from the absolute dogma it had been within the narrow framework of a sealed-off and impermeable monoglossia into a working hypothesis for comprehending and expressing reality.” (‘From the Prehistory of Novelistic Discourse’, p. 61)
+- “Double entendre as regards the other’s word was often deliberate.” (‘From the Prehistory of Novelistic Discourse’, p. 69)
 
 ### [[books/9197-narratology-introduction-to-the-theory-of-narrativ|Narratology: Introduction to the Theory of Narrative]]
 
@@ -1203,6 +1209,8 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “The simple answer is: of course not.” (ch. 4, ‘The Force of the Novel’)
 - “It’s therefore fair to think Bakhtin has engaged in some sleight-of-hand in his argument.” (ch. 4, ‘Heteroglossia: Novelistic or Everyday?’)
 - “Heteroglossia doesn’t just exist in the language, as the product of everyday Balzacs, Turgenevs, and Dickenses.” (ch. 4, ‘Heteroglossia: Novelistic or Everyday?’)
+- “With this shift, Bakhtin’s analysis of the novel effectively splits into three streams.” (ch. 4)
+- “I have in mind, above all, Homer in relation to antiquity” (ch. 4, Bakhtin quoted by Hirschkop)
 
 ### [[books/5563-understanding-william-h-gass|Understanding William H. Gass]]
 
@@ -1790,6 +1798,10 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “I suggest that a novel is simply a long prose fiction that is unified, coherent, and literary.” (p. 13)
 - “no harm comes from refusing verse epics the status of novel” (p. 23)
 
+### [[books/2227-mikhail-bakhtin|Mikhail Bakhtin]]
+
+- “is so thoroughly novelized as to render its verse form a matter of indifference, a mere technicality” (p. 107)
+
 ### [[books/773-life-a-user-s-manual|Life: A User's Manual]]
 
 - “the parts do not determine the pattern, but the pattern determines the parts” (Preamble)
@@ -2060,6 +2072,11 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “It is from this fund that dialectics draws its reserves. (172)” (ch. 3 ‘Pilots of the Pharmakon’, p. 86)
 - “Derrida famously revisited this concept in his essay ‘Plato’s Pharmacy,’ offering neither a defense nor condemnation of writing in relation to memory” (ch. 3, p. 86)
 - “For Derrida, language as pharmakon is a site that precedes linguistic indeterminacy” (ch. 3, p. 86)
+
+### [[books/6168-bakhtin-and-his-others-inter-subjectivity-chronoto|Bakhtin and His Others: (Inter)subjectivity, Chronotope, Dialogism]]
+
+- “Yet Bakhtin’s drawing of a generic line of demarcation congruent with the dialogic-monologic dichotomy seems questionable at best” (ch. 5, p. 74)
+- “polyphony in poetry is always somewhat precarious and not as ‘easy’ to achieve as in novelistic discourse” (ch. 5, p. 74, Eskin quoted by Pauls)
 
 ### [[books/2372-after-babel-aspects-of-language-and-translation|After Babel: Aspects of Language and Translation]]
 

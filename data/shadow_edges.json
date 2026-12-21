@@ -3613,5 +3613,50 @@
       "Evidence": "Grants Bakhtin the novel's range (morphology, 'virtual anarchy') and gives the dominant form to Auerbach's serious mimesis of everyday life (claims 1, 7).",
       "Verified": true
     }
+  },
+  {
+    "id": 242,
+    "fields": {
+      "Week": 15,
+      "Set": 88,
+      "Citing_Calibre_ID": 6168,
+      "Citing_Title": "Bakhtin and His Others (ch. 5, 'Author and Other in Dialogue: Bakhtinian Polyphony in the Poetry of Peter Reading')",
+      "Citing_Author": "Christian Pauls (in Steinby and Klapuri, eds)",
+      "Relation": "Argues with",
+      "Quote": "“Yet Bakhtin’s drawing of a generic line of demarcation congruent with the dialogic-monologic dichotomy seems questionable at best”",
+      "Location": "ch. 5, p. 74",
+      "Evidence": "Claim 9. Reports Eskin's use of Eugene Onegin, Bakhtin's own example, as prosaicized poetry. Slips: cites DI p. 273 for a passage on p. 287; Michael Eskin is called Martin.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 243,
+    "fields": {
+      "Week": 15,
+      "Set": 88,
+      "Citing_Calibre_ID": 2227,
+      "Citing_Title": "Mikhail Bakhtin: The Word in the World",
+      "Citing_Author": "Graham Pechey",
+      "Relation": "Quotes",
+      "Quote": "“is so thoroughly novelized as to render its verse form a matter of indifference, a mere technicality”",
+      "Location": "p. 107",
+      "Evidence": "Claims 7, 9. Quotes 'the extreme to which poetic genres aspire' and restates the move that makes Onegin a novel; today's mladoj/molodoj count shows the verse form does work of its own.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 244,
+    "fields": {
+      "Week": 15,
+      "Set": 88,
+      "Citing_Calibre_ID": 7257,
+      "Citing_Title": "The Cambridge Introduction to Mikhail Bakhtin",
+      "Citing_Author": "Ken Hirschkop",
+      "Relation": "Quotes",
+      "Quote": "“I have in mind, above all, Homer in relation to antiquity”",
+      "Location": "ch. 4, Exposition of 'The Novel as a Literary Genre' (EPUB; no page numbers)",
+      "Evidence": "Claim 3. Bakhtin's words in the discussion after the 1941 lecture, quoted by Hirschkop: 'the epic' shrinks to Homer. Same chapter: the analysis of the novel 'splits into three streams' (claim 12).",
+      "Verified": true
+    }
   }
 ]

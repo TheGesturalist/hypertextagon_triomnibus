@@ -7898,5 +7898,34 @@
       "WN_Gloss": "a title or heading that is printed in red or in a special type",
       "WN_Hypernyms": "heading; title"
     }
+  },
+  {
+    "id": 271,
+    "fields": {
+      "Term": "plinth",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "In architecture, the flat square slab at the base of a column, and by extension a square moulding at the base of any architectural member; more generally, the support at the bottom of a statue, vase or column. In sculpture it is distinguished from the base (the supporting mass) and the pedestal (the raising shaft) as the flat, planar support that separates the work from its environment.",
+      "Etymology": "From Latin plinthus, from Greek plinthos 'brick, squared stone', via French plinthe (16th century); in English from the 1610s, first for the flat square slab under the moulding of a Roman column (etymonline).",
+      "Original_Script": "πλίνθος",
+      "Pronunciation": "/plɪnθ/",
+      "Language": "",
+      "Category": 6,
+      "Gravity": 0.1,
+      "Lineages": [
+        "L",
+        309,
+        128
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Often used interchangeably with pedestal and base, though sculptural usage separates the three: the plinth is the flat layer that sets the work apart from its surroundings, not the mass beneath or the shaft that raises it.",
+      "WN_Status": "Present",
+      "WN_Synset": "oewn-03909987-n",
+      "WN_Lexname": "noun.artifact",
+      "WN_Gloss": "an architectural support or base (as for a column or statue)",
+      "WN_Hypernyms": "support"
+    }
   }
 ]
