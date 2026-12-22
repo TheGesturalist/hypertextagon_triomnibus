@@ -4,7 +4,7 @@ tags:
   - apparatus
 ---
 
-All 305 distinct books resurfaced across 88 daily readings, alphabetical by first credited name. Calibre IDs refer to the Scribrarium catalogue.
+All 306 distinct books resurfaced across 89 daily readings, alphabetical by first credited name. Calibre IDs refer to the Scribrarium catalogue.
 
 - [[people/kathy-acker|Kathy Acker]]. *[[books/10951-blood-and-guts-in-high-school|Blood and Guts in High School]]*. 1978/1984 (Penguin Classics EPUB 2017). Calibre ID 10951.
 - [[people/kathy-acker|Kathy Acker]]. *[[books/1178-great-expectations|Great Expectations]]*. 1982 (Penguin Modern Classics EPUB 2018). Calibre ID 1178.
@@ -179,6 +179,7 @@ All 305 distinct books resurfaced across 88 daily readings, alphabetical by firs
 - [[people/yoshida-kenko|Yoshida Kenkō]], [[people/g-b-sansom|G. B. Sansom]] (translator). *[[books/2833-essays-in-idleness|Essays in Idleness]]*. c. 1330–32. Calibre ID 2833.
 - [[people/edith-kern|Edith Kern]]. *[[books/3535-existential-thought-and-fictional-technique-kierke|Existential Thought and Fictional Technique: Kierkegaard Sartre Beckett]]*. 1970. Calibre ID 3535.
 - [[people/peter-kingsley|Peter Kingsley]]. *[[books/11256-in-the-dark-places-of-wisdom|In the Dark Places of Wisdom]]*. 1999. Calibre ID 11256.
+- [[people/friedrich-a-kittler|Friedrich A. Kittler]]. *[[books/6907-discourse-networks-1800-1900|Discourse Networks 1800/1900]]*. 1985. Calibre ID 6907.
 - [[people/heinrich-von-kleist|Heinrich von Kleist]], [[people/peter-wortsman|Peter Wortsman]] (translator). *[[books/868-selected-prose-of-heinrich-von-kleist-on-the-theat|Selected Prose of Heinrich von Kleist ('On the Theater of Marionettes')]]*. 1810 (essay); Archipelago ed. 2010. Calibre ID 868.
 - [[people/ilya-kliger|Ilya Kliger]] (editor), [[people/boris-maslov|Boris Maslov]] (editor). *[[books/4950-persistent-forms-explorations-in-historical-poetic|Persistent Forms: Explorations in Historical Poetics]]*. 2015. Calibre ID 4950.
 - [[people/richard-kostelanetz|Richard Kostelanetz]]. *[[books/2657-a-dictionary-of-the-avant-gardes|A Dictionary of the Avant-Gardes]]*. 1993 (as catalogued). Calibre ID 2657.

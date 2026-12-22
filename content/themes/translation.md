@@ -27,6 +27,7 @@ tags:
 - [[shadows/2026-11-29-shadow-jacques-derrida-day-6-the-quoter-quoted-bac|Shadow — Jacques Derrida, day 6: The Quoter Quoted Back]] (2026-11-29)
 - [[sets/a-work-on-trial/2026-12-14-trial-bakhtin-the-dialogic-imagination-day-1-the-c|Trial — Bakhtin, The Dialogic Imagination, day 1: The Case for the Book]] (2026-12-14)
 - [[sets/a-work-on-trial/2026-12-15-trial-bakhtin-the-dialogic-imagination-day-2-the-w|Trial — Bakhtin, The Dialogic Imagination, day 2: The Widow's Maid Quotes Virgil]] (2026-12-15)
+- [[sets/a-work-on-trial/2026-12-22-trial-kittler-discourse-networks-1800-1900-day-1-t|Trial — Kittler, Discourse Networks 1800/1900, day 1: The Case for the Book]] (2026-12-22)
 
 ## Books
 

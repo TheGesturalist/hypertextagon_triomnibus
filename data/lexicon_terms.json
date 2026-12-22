@@ -7927,5 +7927,803 @@
       "WN_Gloss": "an architectural support or base (as for a column or statue)",
       "WN_Hypernyms": "support"
     }
+  },
+  {
+    "id": 272,
+    "fields": {
+      "Term": "malocchio",
+      "Status": "Auto",
+      "My_Definition": "The Evil Eye  of Italian Folk Tradition",
+      "Received_Definition": "Italian for the evil eye: a look believed to have the power to cause harm, and by extension the curse or spell it lays.",
+      "Etymology": "Italian, from malo 'bad, evil' + occhio 'eye'.",
+      "Original_Script": "",
+      "Pronunciation": "/maˈlɔk.kjo/",
+      "Language": "Italian",
+      "Category": 1,
+      "Gravity": 0.1,
+      "Lineages": [
+        "L",
+        104,
+        105,
+        178
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Could read as Compound: the Italian parts (malo + occhio) are still visible, and English 'evil eye' renders them word for word (WordNet has evil eye, oewn-00880834-n). Filed Untranslatable because the Lexicon's sense (My definition) is the Italian folk tradition, which the English calque does not carry.",
+      "WN_Status": "Absent",
+      "WN_Synset": "",
+      "WN_Lexname": "",
+      "WN_Gloss": "",
+      "WN_Hypernyms": ""
+    }
+  },
+  {
+    "id": 273,
+    "fields": {
+      "Term": "cipher",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "A secret method of writing in which letters or symbols are systematically replaced; also a message written that way. The word first meant the numeral zero, and the senses 'any numeral' and 'a person of no account' survive beside the cryptographic one.",
+      "Etymology": "Late 14th c., 'arithmetical symbol for zero', from Old French cifre and Medieval Latin cifra, from Arabic sifr 'zero', itself a loan-translation of Sanskrit sunya. It reached Europe with Arabic numerals. 'Any numeral' by the early 15th c.; 'secret way of writing' by the 1520s; 'something of no value' by the 1570s.",
+      "Original_Script": "",
+      "Pronunciation": "/ˈsaɪfɚ/",
+      "Language": "",
+      "Category": 3,
+      "Gravity": 0.3,
+      "Lineages": [
+        "L",
+        137,
+        312
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "The cryptographic sense was carried over from arithmetic (zero, then any numeral), hence Translatio. The oldest sense, zero, holds an emptiness that the 'nobody' sense keeps. No steer in My definition, so the received (cryptographic) sense was taken; source 592 on this row is an empty import placeholder.",
+      "WN_Status": "Present",
+      "WN_Synset": "oewn-06366714-n",
+      "WN_Lexname": "noun.communication",
+      "WN_Gloss": "a secret method of writing",
+      "WN_Hypernyms": "code"
+    }
+  },
+  {
+    "id": 274,
+    "fields": {
+      "Term": "emanata",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "Lines drawn around a cartoon character's head to show shock or surprise. The term was coined by the American cartoonist Mort Walker in The Lexicon of Comicana (1980), a book naming the symbols of comic strips.",
+      "Etymology": "Coined by Mort Walker in The Lexicon of Comicana (1980).",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 2,
+      "Gravity": 0.55,
+      "Lineages": [
+        "L",
+        310,
+        311
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Also a candidate for Mark: emanata are signs on the drawn surface that point to an inner state (Peirce's index). Filed Coinage because the word vouches for its sense through Walker's book.",
+      "WN_Status": "Absent",
+      "WN_Synset": "",
+      "WN_Lexname": "",
+      "WN_Gloss": "",
+      "WN_Hypernyms": ""
+    }
+  },
+  {
+    "id": 275,
+    "fields": {
+      "Term": "Adage",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "A short pithy saying that expresses a general truth or rule of conduct.",
+      "Etymology": "1540s, from French adage (16th c.), from Latin adagium 'adage, proverb'. The Latin is of uncertain origin: Watkins connects it to ad- 'to' + a root meaning 'to say'; de Vaan to adigo 'to drive, force'.",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 9,
+      "Gravity": 0.05,
+      "Lineages": [
+        "L",
+        82,
+        233
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "",
+      "WN_Status": "Present",
+      "WN_Synset": "oewn-07168546-n",
+      "WN_Lexname": "noun.communication",
+      "WN_Gloss": "a condensed but memorable saying embodying some important fact of experience that is taken as true by many people",
+      "WN_Hypernyms": "saying"
+    }
+  },
+  {
+    "id": 276,
+    "fields": {
+      "Term": "Acknowledgments",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "A section in a book where the author expresses gratitude to those who have helped.",
+      "Etymology": "Acknowledgment: acknowledge + -ment, 1590s, 'act of acknowledging'; 'token of due recognition' by the 1610s. The OED notes it as an early case of -ment added to an English verb.",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 9,
+      "Gravity": 0.05,
+      "Lineages": [
+        "L",
+        251,
+        73
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "",
+      "WN_Status": "Present",
+      "WN_Synset": "oewn-06641368-n",
+      "WN_Lexname": "noun.communication",
+      "WN_Gloss": "a statement acknowledging something or someone",
+      "WN_Hypernyms": "message"
+    }
+  },
+  {
+    "id": 277,
+    "fields": {
+      "Term": "Algorithm/script",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "A set of rules or instructions followed in calculations or other problem-solving operations, or code for a computer program.",
+      "Etymology": "Algorithm: 1690s, from French algorithme, from Old French algorisme 'the Arabic numeral system' (13th c.), from Medieval Latin algorismus, a garbled transliteration of the name of the mathematician al-Khwarizmi; the spelling was reshaped by a mistaken link to Greek arithmos 'number'. Middle English had algorism.",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 4,
+      "Gravity": 0.35,
+      "Lineages": [
+        "L",
+        35,
+        313,
+        315
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "The head word, algorithm, carries al-Khwarizmi's name, hence Eponym; 'script' adds nothing eponymous. In the Oulipo the word names a procedure for generating text (Harry Mathews's Algorithm), not only a computation.",
+      "WN_Status": "Partial",
+      "WN_Synset": "oewn-05855965-n  (head: algorithm)",
+      "WN_Lexname": "noun.cognition",
+      "WN_Gloss": "a precise rule (or set of rules) specifying how to solve some problem",
+      "WN_Hypernyms": "rule"
+    }
+  },
+  {
+    "id": 278,
+    "fields": {
+      "Term": "Aphorism",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "A terse, often witty, observation that contains a general truth.",
+      "Etymology": "1520s, from French aphorisme and Late Latin aphorismus, from Greek aphorismos 'definition, short pithy sentence', from aphorizein 'to mark off, divide' (apo 'from' + horizein 'to bound'). First used in English of the Aphorisms of Hippocrates; the general sense dates to the 1580s.",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 9,
+      "Gravity": 0.1,
+      "Lineages": [
+        "L",
+        72,
+        76,
+        316
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Greek aphorizein means to mark off or bound: the aphorism began as a definition, a drawn boundary, before it meant a pithy truth.",
+      "WN_Status": "Present",
+      "WN_Synset": "oewn-07167838-n",
+      "WN_Lexname": "noun.communication",
+      "WN_Gloss": "a short pithy instructive saying",
+      "WN_Hypernyms": "maxim"
+    }
+  },
+  {
+    "id": 279,
+    "fields": {
+      "Term": "Appendix",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "Supplementary material at the end of a book or document.",
+      "Etymology": "1540s, 'subjoined addition to a document or book', from Latin appendix 'an addition, something attached', from appendere 'to hang (from something)' (ad- + pendere 'to hang'). The anatomical sense dates from the 1610s.",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 9,
+      "Gravity": 0.05,
+      "Lineages": [
+        "L",
+        251,
+        73
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "The anatomical sense (vermiform appendix) shares the root idea of something hung on; the book sense is older.",
+      "WN_Status": "Present",
+      "WN_Synset": "oewn-06410980-n",
+      "WN_Lexname": "noun.communication",
+      "WN_Gloss": "supplementary material that is collected and appended at the back of a book",
+      "WN_Hypernyms": "addendum"
+    }
+  },
+  {
+    "id": 280,
+    "fields": {
+      "Term": "Bibliography",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "A list of books or articles referred to in a scholarly work.",
+      "Etymology": "1670s, 'the writing or copying of books', from Greek bibliographia, from biblion 'book' + graphos 'drawn, written'. 'The study of books, their authors and publications' by 1803; 'a list of the books on a subject' by 1814.",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 9,
+      "Gravity": 0.15,
+      "Lineages": [
+        "L",
+        73,
+        251
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Looks like a Compound (book + writing), but the parts give the 1670s sense, copying books, not the list the word now names; so ::.",
+      "WN_Status": "Present",
+      "WN_Synset": "oewn-06498467-n",
+      "WN_Lexname": "noun.communication",
+      "WN_Gloss": "a list of writings with time and place of publication (such as the writings of a single author or the works referred to in preparing a document etc.)",
+      "WN_Hypernyms": "list"
+    }
+  },
+  {
+    "id": 281,
+    "fields": {
+      "Term": "Blurb",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "A short description of a book, film, or other product, written for promotional purposes. The word was first used by Brander Matthews (1906) and popularized by Gelett Burgess (1907) as a mocking name for the praise printed on book jackets.",
+      "Etymology": "First used by Brander Matthews in American Character (1906); popularized in 1907 by the humorist Gelett Burgess, originally as a mocking term for excessive praise on book jackets. Burgess, Publishers' Weekly, 18 May 1907: \"A blurb is a check drawn on Fame, and it is seldom honored.\"",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 2,
+      "Gravity": 0.05,
+      "Lineages": [
+        "L",
+        317,
+        318,
+        251,
+        73
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "",
+      "WN_Status": "Present",
+      "WN_Synset": "oewn-07262728-n",
+      "WN_Lexname": "noun.communication",
+      "WN_Gloss": "a promotional statement (as found on the dust jackets of books)",
+      "WN_Hypernyms": "promotion"
+    }
+  },
+  {
+    "id": 282,
+    "fields": {
+      "Term": "Cartographic/Spatial Prompts",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "Prompts that focus on mapping, drawing, or understanding physical and conceptual spaces in unconventional ways.",
+      "Etymology": "",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 7,
+      "Gravity": 0.55,
+      "Lineages": [
+        "L",
+        319,
+        321,
+        69
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "",
+      "WN_Status": "Partial",
+      "WN_Synset": "oewn-07024919-n  (head: prompt)",
+      "WN_Lexname": "noun.communication",
+      "WN_Gloss": "a cue given to a performer (usually the beginning of the next line to be spoken)",
+      "WN_Hypernyms": "cue"
+    }
+  },
+  {
+    "id": 283,
+    "fields": {
+      "Term": "Chapter Epilogue",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "A short section at the end of a chapter that brings it to a conclusion or provides additional information.",
+      "Etymology": "Epilogue: early 15th c., from Old French epilogue (13th c.), from Latin epilogus, from Greek epilogos 'conclusion, end of a speech, inference' (epi 'upon, in addition' + logos 'a speaking'). The earliest English sense was theatrical.",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 7,
+      "Gravity": 0.05,
+      "Lineages": [
+        "L",
+        251,
+        73,
+        72
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Epilogue first named an actor's closing speech in the theatre; at chapter level it moves inside the book.",
+      "WN_Status": "Partial",
+      "WN_Synset": "oewn-06410403-n  (head: epilogue)",
+      "WN_Lexname": "noun.communication",
+      "WN_Gloss": "a short passage added at the end of a literary work",
+      "WN_Hypernyms": "conclusion"
+    }
+  },
+  {
+    "id": 284,
+    "fields": {
+      "Term": "Conceptual Frame Prompts",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "Prompts that provide a strong, often abstract or philosophical concept within which the participant must operate, allowing for a wide range of interpretations in execution.",
+      "Etymology": "",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 7,
+      "Gravity": 0.2,
+      "Lineages": [
+        "L",
+        319,
+        320
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "",
+      "WN_Status": "Partial",
+      "WN_Synset": "oewn-07024919-n  (head: prompt)",
+      "WN_Lexname": "noun.communication",
+      "WN_Gloss": "a cue given to a performer (usually the beginning of the next line to be spoken)",
+      "WN_Hypernyms": "cue"
+    }
+  },
+  {
+    "id": 285,
+    "fields": {
+      "Term": "Constraint (Oulipo lipogram)",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "A rule or restriction imposed on a creative work. A lipogram is a text written without a particular letter.",
+      "Etymology": "Lipogram: from Greek leipogrammatos 'leaving out a letter'.",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 3,
+      "Gravity": 0.15,
+      "Lineages": [
+        "L",
+        313,
+        314
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Ordinary 'constraint' is restraint by force (WordNet's only senses); in Oulipo usage the restriction is what produces the text. Filed Translatio for that transfer. The example, lipogram, would on its own be a Compound (Greek 'leaving out' + 'letter').",
+      "WN_Status": "Absent",
+      "WN_Synset": "",
+      "WN_Lexname": "",
+      "WN_Gloss": "Not in this sense. WordNet has only constraint as restraint (oewn-01152116-n: the act of constraining; the threat or use of force to control the thoughts or behavior of others). The example, lipogram, is present (oewn-07027301-n: a text that excludes a particular letter or particular letters of the alphabet).",
+      "WN_Hypernyms": ""
+    }
+  },
+  {
+    "id": 286,
+    "fields": {
+      "Term": "Cultural Deconstructionist",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "A category of prompts that involves stripping down or analyzing cultural artifacts to reveal underlying structures or meanings.",
+      "Etymology": "",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 7,
+      "Gravity": 0.1,
+      "Lineages": [
+        "L",
+        157,
+        5
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "",
+      "WN_Status": "Partial",
+      "WN_Synset": "oewn-02920649-a  (head: deconstructionist)",
+      "WN_Lexname": "adj.pert",
+      "WN_Gloss": "of or concerned with the philosophical theory of literature known as deconstructionism",
+      "WN_Hypernyms": null
+    }
+  },
+  {
+    "id": 287,
+    "fields": {
+      "Term": "Dedication",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "A note inscribed in a book, etc., dedicating it to a person or thing.",
+      "Etymology": "Late 14th c., 'consecrating to a deity or sacred use', from Old French dedicacion and Latin dedicationem, from dedicare 'consecrate, proclaim, set apart' (de 'away' + dicare 'proclaim'). The book sense, an inscription to a patron or friend prefixed to a work, dates from the 1590s.",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 9,
+      "Gravity": 0.05,
+      "Lineages": [
+        "L",
+        251,
+        73
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "The word first meant setting something apart for a deity; the book sense keeps the gesture of setting a work apart for someone.",
+      "WN_Status": "Present",
+      "WN_Synset": "oewn-06417960-n",
+      "WN_Lexname": "noun.communication",
+      "WN_Gloss": "a short message (as in a book or musical work or on a photograph) dedicating it to someone or something",
+      "WN_Hypernyms": "message"
+    }
+  },
+  {
+    "id": 288,
+    "fields": {
+      "Term": "Dictum",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "A short statement that expresses a general truth or principle.",
+      "Etymology": "1660s, 'positive statement or assertion', from Latin dictum 'thing said', neuter past participle of dicere 'to say, speak' (PIE *deik- 'to show').",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 9,
+      "Gravity": 0.05,
+      "Lineages": [
+        "L",
+        72,
+        168
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "In law an obiter dictum is a judge's incidental, non-binding remark (WordNet oewn-06778678-n), while the received definition here makes a dictum a general truth: the word spans the authoritative and the merely incidental.",
+      "WN_Status": "Present",
+      "WN_Synset": "oewn-06740365-n",
+      "WN_Lexname": "noun.communication",
+      "WN_Gloss": "an authoritative declaration",
+      "WN_Hypernyms": "declaration"
+    }
+  },
+  {
+    "id": 289,
+    "fields": {
+      "Term": "Diaspora of a Letter",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "A specific prompt (ID 9) involving the removal of a vowel from text to explore resulting linguistic changes.",
+      "Etymology": "Diaspora: Greek diaspora 'dispersion', from diaspeirein 'to scatter about' (dia 'across' + speirein 'to scatter'); the word of the Septuagint (Deut. 28:25). In English for the Moravians by 1825 and the Jews by 1869.",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 3,
+      "Gravity": 0.15,
+      "Lineages": [
+        "L",
+        313
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Diaspora, the dispersion of a people, is carried over to a letter removed from a text; the prompt is a form of lipogram.",
+      "WN_Status": "Partial",
+      "WN_Synset": "oewn-05095101-n  (head: diaspora)",
+      "WN_Lexname": "noun.attribute",
+      "WN_Gloss": "the dispersion or spreading of something that was originally localized (as a people or language or culture)",
+      "WN_Hypernyms": "distribution"
+    }
+  },
+  {
+    "id": 290,
+    "fields": {
+      "Term": "Disruptive/Confrontational Prompts",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "Prompts designed to challenge social norms, personal comfort, or logical expectations, often involving absurdity or direct interaction.",
+      "Etymology": "",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 7,
+      "Gravity": 0.05,
+      "Lineages": [
+        "L",
+        319,
+        321
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "",
+      "WN_Status": "Partial",
+      "WN_Synset": "oewn-07024919-n  (head: prompt)",
+      "WN_Lexname": "noun.communication",
+      "WN_Gloss": "a cue given to a performer (usually the beginning of the next line to be spoken)",
+      "WN_Hypernyms": "cue"
+    }
+  },
+  {
+    "id": 291,
+    "fields": {
+      "Term": "Endnote",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "A note printed at the end of a book or chapter, rather than at the bottom of the page.",
+      "Etymology": "end + note; first known use 1926 (Merriam-Webster).",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 7,
+      "Gravity": 0.05,
+      "Lineages": [
+        "L",
+        251,
+        73
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "",
+      "WN_Status": "Absent",
+      "WN_Synset": null,
+      "WN_Lexname": null,
+      "WN_Gloss": null,
+      "WN_Hypernyms": null
+    }
+  },
+  {
+    "id": 292,
+    "fields": {
+      "Term": "Epigram",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "A brief, ingenious, and witty saying or remark, often satirical.",
+      "Etymology": "Mid-15th c., from Old French epigramme and Latin epigramma 'an inscription', from Greek epigramma 'inscription, often in verse, on a tomb or public monument', from epigraphein 'to write on, inscribe' (epi 'on' + graphein 'to write'). The sense widened to any short verse with an ingenious turn.",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 9,
+      "Gravity": 0.05,
+      "Lineages": [
+        "L",
+        72,
+        148
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "The Greek epigramma was an inscription on a tomb or monument; under that first sense the word would be a Mark.",
+      "WN_Status": "Present",
+      "WN_Synset": "oewn-07168435-n",
+      "WN_Lexname": "noun.communication",
+      "WN_Gloss": "a witty saying",
+      "WN_Hypernyms": "saying"
+    }
+  },
+  {
+    "id": 293,
+    "fields": {
+      "Term": "Epigraph",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "A short quotation or saying at the beginning of a book or chapter, intended to suggest its theme.",
+      "Etymology": "1620s, 'inscription on a building, statue, etc.', from Greek epigraphe 'an inscription', from epigraphein 'to write on, inscribe' (epi 'on' + graphein 'to write'). The sense 'motto at the head of a book or chapter' is recorded by 1844.",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 9,
+      "Gravity": 0.05,
+      "Lineages": [
+        "L",
+        251,
+        148,
+        73
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "The older English sense, an inscription on a building or statue, would be a Mark (WordNet keeps it: oewn-06418190-n). Genette counts the book epigraph among paratexts.",
+      "WN_Status": "Present",
+      "WN_Synset": "oewn-06625693-n",
+      "WN_Lexname": "noun.communication",
+      "WN_Gloss": "a quotation at the beginning of some piece of writing",
+      "WN_Hypernyms": "quotation"
+    }
+  },
+  {
+    "id": 294,
+    "fields": {
+      "Term": "Exploratory",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "A category of prompts that encourages discovery or investigation.",
+      "Etymology": "Mid-15th c., 'intended for exploration or scouting', from Latin exploratorius 'belonging to scouts', from explorator 'scout', from explorare 'investigate, examine'.",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 9,
+      "Gravity": 0.2,
+      "Lineages": [
+        "L",
+        319
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "",
+      "WN_Status": "Present",
+      "WN_Synset": "oewn-00880654-a",
+      "WN_Lexname": "adj.all",
+      "WN_Gloss": "serving in or intended for exploration or discovery",
+      "WN_Hypernyms": null
+    }
+  },
+  {
+    "id": 295,
+    "fields": {
+      "Term": "Flash Fiction",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "Extremely brief fictional stories, typically under 300 words. The term was coined by James Thomas, who edited Flash Fiction: 72 Very Short Stories (1992) with Denise Thomas and Tom Hazuka.",
+      "Etymology": "Coined by James Thomas; in use from 1992, the year of the anthology Flash Fiction: 72 Very Short Stories.",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 2,
+      "Gravity": 0.05,
+      "Lineages": [
+        "L",
+        322
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Also readable as a Compound (flash + fiction). The attestation's Hemingway six-word story is doubtful: versions of 'For sale, baby shoes, never worn' date to 1906, when Hemingway was seven.",
+      "WN_Status": "Partial",
+      "WN_Synset": "oewn-06378552-n  (head: fiction)",
+      "WN_Lexname": "noun.communication",
+      "WN_Gloss": "a literary work based on the imagination and not necessarily on fact",
+      "WN_Hypernyms": "literary composition"
+    }
+  },
+  {
+    "id": 296,
+    "fields": {
+      "Term": "Fluxus Event Score",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "Brief verbal notations, proposals, propositions, or instructions for performance, central to Fluxus art. George Brecht wrote event scores from around 1958/59, after attending John Cage's experimental composition classes at the New School.",
+      "Etymology": "",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 3,
+      "Gravity": 0.3,
+      "Lineages": [
+        "L",
+        319,
+        320,
+        75,
+        74
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Score is carried over from music into performance art, where a few lines of text stand in for staves.",
+      "WN_Status": "Partial",
+      "WN_Synset": "oewn-06828572-n  (head: score)",
+      "WN_Lexname": "noun.communication",
+      "WN_Gloss": "a written form of a musical composition; parts for different instruments appear on separate staves on large pages",
+      "WN_Hypernyms": "sheet music"
+    }
   }
 ]

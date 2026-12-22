@@ -4485,5 +4485,54 @@
       "Week_Day": 8,
       "Facet": ""
     }
+  },
+  {
+    "id": 89,
+    "fields": {
+      "Date": 1797897600,
+      "Set_Title": "Trial — Kittler, Discourse Networks 1800/1900, day 1: The Case for the Book",
+      "Thread": "Day 1 (the case for the book): 12 claims written to the ledger (Claims 37–48), 5 core (1 two networks, a break, each datable within ~15 years; 2 hermeneutic understanding instituted c. 1800, not universal; 3 the Mother's Mouth as condition of Classical poetry; 7 the technical media end the alphabet's storage monopoly; 10 literature as data processing, describe systems not meanings); all Untested. Finding: the book is a diptych (Faust's study / Nietzsche's writing ball; the feminine reader / Valéry's secretary) whose evidence is of two kinds treated as equal: dated documents (primers 1795–1807, Landrecht 1794, decree of 4 Dec 1890, Ebbinghaus) and readings of literary scenes. Weak points noted before testing: claim 3 rests on titles addressed to mothers and a sample of seven readers (p. 52); the state as the uninterpretable knot (p. 21) and the soul as correlative of power (p. 23) are borrowed (Nietzsche, Foucault); the Afterword calls literary texts 'only a methodological' centre (p. 371). Apparatus: Beyerlen quoted twice in two Englishes (pp. 12, 195); scan duplicates pp. 114–115; 1900 half letter-spaced. Mentions: whole-database scan, 312 books name Kittler, 33 homonyms excluded, 279 rows written; 96 also say 'discourse network'.",
+      "Connection_Kind": [
+        "L",
+        "Shared form or method"
+      ],
+      "Difficulty": 4,
+      "Themes": "Kittler; Discourse Networks 1800/1900; Aufschreibesysteme; claims ledger; hermeneutics; Faust; translation; Mother's Mouth; alphabetization; primers; Pestalozzi; state and civil service; feminine reader; Nietzsche; typewriter; Malling-Hansen; phonograph; psychophysics; Ebbinghaus; Shannon; media theory; Foucault; Lacan; syntagmatic",
+      "Notebook_Prompts": "1. Faust's crossed-out page (p. 12) is a reconstruction Kittler admits is hypothetical. Write the page you would reconstruct for your own most-revised sentence. What does the crossing-out keep that the final word loses?\n2. 'All libraries are discourse networks, but all discourse networks are not books' (p. 369). What does the Scribrarium, with its full-text index, select, store and process that its books do not?\n3. Gretchen 'represents, for her lover no less than for the little sister she cares for, the milk-giving Mother' (p. 26). Where does the book let a woman write before Valéry's Luste, and on what terms?",
+      "Rabbit_Holes": "https://www.sup.org/books/cite/?id=2819\nhttps://web.stanford.edu/class/history34q/readings/Kittler/DiscourseNetworks/Wellbery_Foreword.html\nhttps://monoskop.org/Kittler\nhttps://www.klassik-stiftung.de/en/home/digital/collection-highlights/friedrich-nietzsches-writing-ball/\nhttps://gutenberg.org/ebooks/2229\nhttps://journals.sagepub.com/doi/pdf/10.1177/0263276406069874",
+      "Carry_Quote": "“All libraries are discourse networks, but all discourse networks are not books.” — Friedrich A. Kittler, Discourse Networks 1800/1900, Afterword, p. 369 (Calibre 6907)",
+      "Status": "New",
+      "Theme_Links": [
+        "L",
+        2456,
+        2457,
+        2458,
+        2010,
+        1577,
+        2459,
+        505,
+        2460,
+        2461,
+        2462,
+        2463,
+        2464,
+        2465,
+        274,
+        2466,
+        2467,
+        2468,
+        2469,
+        2470,
+        2471,
+        2472,
+        1849,
+        1325,
+        2473
+      ],
+      "Method": 18,
+      "Author_Week": 16,
+      "Week_Day": 1,
+      "Facet": ""
+    }
   }
 ]

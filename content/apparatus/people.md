@@ -219,6 +219,7 @@ Authors, editors, translators and contributors credited across the Triomnibus.
 - [[people/yoshida-kenko|Yoshida Kenkō]] — author
 - [[people/edith-kern|Edith Kern]] — author
 - [[people/peter-kingsley|Peter Kingsley]] — author
+- [[people/friedrich-a-kittler|Friedrich A. Kittler]] — author
 - [[people/tintti-klapuri|Tintti Klapuri]] — author
 - [[people/heinrich-von-kleist|Heinrich von Kleist]] — author
 - [[people/ilya-kliger|Ilya Kliger]] — editor

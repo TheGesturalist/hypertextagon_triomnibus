@@ -4,7 +4,7 @@ title: "The Hypertext Triomnibus"
 
 *Scribrarium — Daily Resurfacings from a Thirteen-Thousand-Volume Library.*
 
-88 days and 305 distinct books resurfaced from one private library and read from their own files for what passes between them. Volume 1 (*Triads*) reads three books at a time across shared forms, motifs, genealogies, and conflicts; Volume 2 (*An Author and Their Shadow*) tracks a single writer per week across the library's full-text index.
+89 days and 306 distinct books resurfaced from one private library and read from their own files for what passes between them. Volume 1 (*Triads*) reads three books at a time across shared forms, motifs, genealogies, and conflicts; Volume 2 (*An Author and Their Shadow*) tracks a single writer per week across the library's full-text index.
 
 ## Ways in
 
@@ -32,6 +32,7 @@ title: "The Hypertext Triomnibus"
 - **Week 13:** [[shadows/weeks/auerbach-mimesis|Shadow — Auerbach, Mimesis]] (*Complete* · 509 library mentions)
 - **Week 14:** [[shadows/weeks/moretti-graphs-maps-trees|Shadow — Moretti, Graphs, Maps, Trees]] (*Complete* · 407 library mentions)
 - **Week 15:** [[shadows/weeks/bakhtin-the-dialogic-imagination|Shadow — Bakhtin, The Dialogic Imagination]] (*Complete* · 247 library mentions)
+- **Week 16:** [[shadows/weeks/kittler-discourse-networks-1800-1900|Shadow — Kittler, Discourse Networks 1800/1900]] (*In progress* · 279 library mentions)
 
 1. 2026-10-26 — [[shadows/2026-10-26-shadow-elias-canetti-day-1-the-only-man|Shadow — Elias Canetti, day 1: The Only Man]]
 2. 2026-10-27 — [[shadows/2026-10-27-shadow-elias-canetti-day-2-the-quotation-survives|Shadow — Elias Canetti, day 2: The Quotation Survives]]
@@ -92,6 +93,7 @@ title: "The Hypertext Triomnibus"
 19. 2026-12-19 — [[sets/a-work-on-trial/2026-12-19-trial-bakhtin-the-dialogic-imagination-day-6-the-r|Trial — Bakhtin, The Dialogic Imagination, day 6: The road with no road]] (*A work on trial*)
 20. 2026-12-20 — [[sets/a-work-on-trial/2026-12-20-trial-bakhtin-the-dialogic-imagination-day-7-two-r|Trial — Bakhtin, The Dialogic Imagination, day 7: Two readers in Pantagruel's mouth]] (*A work on trial*)
 21. 2026-12-21 — [[sets/a-work-on-trial/2026-12-21-trial-bakhtin-the-dialogic-imagination-day-8-the-v|Trial — Bakhtin, The Dialogic Imagination, day 8: The Verdict]] (*A work on trial*)
+22. 2026-12-22 — [[sets/a-work-on-trial/2026-12-22-trial-kittler-discourse-networks-1800-1900-day-1-t|Trial — Kittler, Discourse Networks 1800/1900, day 1: The Case for the Book]] (*A work on trial*)
 
 ## Volume 1: The Triads
 

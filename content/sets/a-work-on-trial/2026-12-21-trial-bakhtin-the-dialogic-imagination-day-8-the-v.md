@@ -278,4 +278,4 @@ Reading notes: 2316 — Bakhtin — The Dialogic Imagination.md (appended); 7257
 ---
 
 Previous: [[sets/a-work-on-trial/2026-12-20-trial-bakhtin-the-dialogic-imagination-day-7-two-r|Trial — Bakhtin, The Dialogic Imagination, day 7: Two readers in Pantagruel's mouth]]  
-Next: —
+Next: [[sets/a-work-on-trial/2026-12-22-trial-kittler-discourse-networks-1800-1900-day-1-t|Trial — Kittler, Discourse Networks 1800/1900, day 1: The Case for the Book]]

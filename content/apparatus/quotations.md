@@ -1349,6 +1349,14 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - "It used to mean giving a voice to what doesn't have a voice, meant acting as a mouthpiece for the divine." (p. 108)
 - "Really it was already the end itself, the ultimate paradox of the end that's present at the beginning." (p. 186)
 
+### [[books/6907-discourse-networks-1800-1900|Discourse Networks 1800/1900]]
+
+- “The historical adventures of speaking do not form a continuum and so do not constitute a history of ideas.” (Nietzsche: Incipit Tragoedia, p. 177)
+- “This placing of mothers at the origin of discourse was the condition of production for Classical poetry, and the Mother was the first Other to be understood by poetical hermeneutics.” (The Mother’s Mouth, p. 28)
+- “Not content or message but the medium itself made the Spirit, the corpus composed of German Poetry and German Idealism, into a stinking cadaver.” (Nietzsche: Incipit Tragoedia, p. 178)
+- “Spatially designated and discrete signs— that, rather than increase in speed, was the real innovation of the typewriter.” (Nietzsche: Incipit Tragoedia, p. 193)
+- “All libraries are discourse networks, but all discourse networks are not books.” (Afterword, p. 369)
+
 ### [[books/868-selected-prose-of-heinrich-von-kleist-on-the-theat|Selected Prose of Heinrich von Kleist ('On the Theater of Marionettes')]]
 
 - “Each movement, he said, had a center of gravity; it would suffice to control this point from the center of the figure; the limbs, which are, after all, nothing but pendulums, would follow mechanically on their own without anything else needing to be done.” (On the Theater of Marionettes)

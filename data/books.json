@@ -11861,5 +11861,44 @@
       ],
       "Date": 1797811200
     }
+  },
+  {
+    "id": 363,
+    "fields": {
+      "Set": 89,
+      "Calibre_ID": 6907,
+      "Title": "Discourse Networks 1800/1900",
+      "Author": "Friedrich A. Kittler",
+      "Year": "1985",
+      "File_Format": "PDF",
+      "Role_in_Set": "The work on trial, day 1 (the case for the book). Read: foreword in part; pp. 3–28, 52–54, 122–124, 177–181, 185–186, 193–195, 206–208, 229–231, 366–372 (~13%). Claims 1–12 written.",
+      "Selection_Logic": "The work on trial (Author_Weeks 16, Queue 4, planned with Johnny 2026-11-29); English translation by Metteer with Cullens (1990) of Aufschreibesysteme 1800/1900 (1985). Not from the Send To pool (none queued).",
+      "Elements": [
+        "L",
+        "Excerpt",
+        "Quotes",
+        "Diagram/visual",
+        "Derived list",
+        "Other"
+      ],
+      "Quotes": "“The historical adventures of speaking do not form a continuum and so do not constitute a history of ideas.” (Nietzsche: Incipit Tragoedia, p. 177)\n“This placing of mothers at the origin of discourse was the condition of production for Classical poetry, and the Mother was the first Other to be understood by poetical hermeneutics.” (The Mother’s Mouth, p. 28)\n“Not content or message but the medium itself made the Spirit, the corpus composed of German Poetry and German Idealism, into a stinking cadaver.” (Nietzsche: Incipit Tragoedia, p. 178)\n“Spatially designated and discrete signs— that, rather than increase in speed, was the real innovation of the typewriter.” (Nietzsche: Incipit Tragoedia, p. 193)\n“All libraries are discourse networks, but all discourse networks are not books.” (Afterword, p. 369)",
+      "Themes": "Kittler; discourse networks; hermeneutics; Faust; Mother's Mouth; alphabetization; typewriter; phonograph; psychophysics; media theory; Shannon",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        2456,
+        2474,
+        1577,
+        2459,
+        2460,
+        2461,
+        2466,
+        2468,
+        2469,
+        2472,
+        2471
+      ],
+      "Date": 1797897600
+    }
   }
 ]
