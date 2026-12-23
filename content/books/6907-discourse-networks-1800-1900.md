@@ -7,15 +7,10 @@ calibre_id: 6907
 
 **[[people/friedrich-a-kittler|Friedrich A. Kittler]]** · 1985 · PDF · Calibre ID 6907
 
-Resurfaced in [[sets/a-work-on-trial/2026-12-22-trial-kittler-discourse-networks-1800-1900-day-1-t|Trial — Kittler, Discourse Networks 1800/1900, day 1: The Case for the Book]] (2026-12-22).
+## Resurfaced across multiple readings
 
-## Role in the reading
-
-The work on trial, day 1 (the case for the book). Read: foreword in part; pp. 3–28, 52–54, 122–124, 177–181, 185–186, 193–195, 206–208, 229–231, 366–372 (~13%). Claims 1–12 written.
-
-## Why this book
-
-The work on trial (Author_Weeks 16, Queue 4, planned with Johnny 2026-11-29); English translation by Metteer with Cullens (1990) of Aufschreibesysteme 1800/1900 (1985). Not from the Send To pool (none queued).
+- [[sets/a-work-on-trial/2026-12-22-trial-kittler-discourse-networks-1800-1900-day-1-t|Trial — Kittler, Discourse Networks 1800/1900, day 1: The Case for the Book]] (2026-12-22): *The work on trial, day 1 (the case for the book). Read: foreword in part; pp. 3–28, 52–54, 122–124, 177–181, 185–186, 193–195, 206–208, 229–231, 366–372 (~13%). Claims 1–12 written.*
+- [[sets/a-work-on-trial/2026-12-23-trial-kittler-discourse-networks-1800-1900-day-2-i|Trial — Kittler, Discourse Networks 1800/1900, day 2: Its Sources]] (2026-12-23): *Primary: the work on trial (day 2, its sources). Read pp. 8–14, 22–23, 179, 193–195, notes pp. 375–378, 396–398, Works Cited pp. 419–447 (sampled); ~8%.*
 
 ## Quotations
 
@@ -26,7 +21,12 @@ The work on trial (Author_Weeks 16, Queue 4, planned with Johnny 2026-11-29); En
 - “Not content or message but the medium itself made the Spirit, the corpus composed of German Poetry and German Idealism, into a stinking cadaver.” (Nietzsche: Incipit Tragoedia, p. 178)
 - “Spatially designated and discrete signs— that, rather than increase in speed, was the real innovation of the typewriter.” (Nietzsche: Incipit Tragoedia, p. 193)
 - “All libraries are discourse networks, but all discourse networks are not books.” (Afterword, p. 369)
+- “The slightest alteration in the relation between man and the signifier, in this case in the procedures of exegesis, changes the whole course of history by modifying the moorings that anchor his being.” (‘The Scholar’s Tragedy’, p. 10)
+- “It is not that a real man, the object of knowledge, philosophical reflection, or technical invention, has been substituted for the soul” (‘The Scholar’s Tragedy’, p. 23)
+- “In writing by hand the eye must continually observe the place where the writing goes and this place only.” (‘The Scholar’s Tragedy’, p. 12)
+- “In writing by hand, the eye must constantly watch the written line and only that.” (‘Nietzsche’, p. 195)
+- “This and all following translations have very occasionally been adapted from the published sources given in the Works Cited where this was necessary to highlight aspects of the original under discussion.” (Notes, p. 376, n. 1)
 
 ## Themes
 
-[[themes/alphabetization|alphabetization]] · [[themes/discourse-networks|discourse networks]] · [[themes/faust|Faust]] · [[themes/hermeneutics|hermeneutics]] · [[themes/kittler|Kittler]] · [[themes/media-theory|media theory]] · [[themes/mother-s-mouth|Mother's Mouth]] · [[themes/phonograph|phonograph]] · [[themes/psychophysics|psychophysics]] · [[themes/shannon|Shannon]] · [[themes/typewriter|typewriter]]
+[[themes/alphabetization|alphabetization]] · [[themes/discourse-networks|discourse networks]] · [[themes/faust|Faust]] · [[themes/footnote-audit|footnote audit]] · [[themes/hermeneutics|hermeneutics]] · [[themes/kittler|Kittler]] · [[themes/media-theory|media theory]] · [[themes/mother-s-mouth|Mother's Mouth]] · [[themes/phonograph|phonograph]] · [[themes/psychophysics|psychophysics]] · [[themes/shannon|Shannon]] · [[themes/source-criticism|source criticism]] · [[themes/translation|translation]] · [[themes/typewriter|typewriter]]

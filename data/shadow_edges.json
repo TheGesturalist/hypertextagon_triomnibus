@@ -3658,5 +3658,20 @@
       "Evidence": "Claim 3. Bakhtin's words in the discussion after the 1941 lecture, quoted by Hirschkop: 'the epic' shrinks to Homer. Same chapter: the analysis of the novel 'splits into three streams' (claim 12).",
       "Verified": true
     }
+  },
+  {
+    "id": 245,
+    "fields": {
+      "Week": 16,
+      "Set": 90,
+      "Citing_Calibre_ID": 3174,
+      "Citing_Title": "Paper Empire: William Gaddis and the World System (Michael Wutz, 'Writing from between the Gaps: Agape Agape and Twentieth-Century Media Culture')",
+      "Citing_Author": "Michael Wutz (in Tabbi & Shavers, eds.)",
+      "Relation": "Quotes",
+      "Quote": "“creates in the proper position on a paper a complete letter, which is not only untouched by the writer’s hand but is also located in a place entirely apart from where the hands work” (Beyerlen, cit. in Kittler, Discourse Networks 195)",
+      "Location": "Wutz chapter, pp. 185–210 (index: Kittler, 188)",
+      "Evidence": "Quotes Kittler's quotation of Herbertz's quotation of Beyerlen (DN p. 195, n. 87), with two words changed ('a paper' for 'the paper'; 'is not only' for 'not only is'). Used to argue the typewriter severs body from letter in Gaddis.",
+      "Verified": true
+    }
   }
 ]

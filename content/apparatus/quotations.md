@@ -6,6 +6,10 @@ tags:
 
 Every quotation recorded for a book, grouped by book. Each was checked against the book's own text on the day it was used.
 
+### [[books/11174-explode-every-day-an-inquiry-into-the-phenomena-of|Explode Every Day: An Inquiry Into the Phenomena of Wonder]]
+
+- “Lest you should write too hastily.” (quoting Goethe, Faust, trans. Kaufmann)
+
 ### [[books/10951-blood-and-guts-in-high-school|Blood and Guts in High School]]
 
 - “My room is the room no one else in the world wants.” (Inside High School, ‘The Scorpions’)
@@ -335,6 +339,10 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 
 - “Strangely, however, Bakhtin does not apply to this particular tale the theories he elsewhere elucidates about the folkloric zone of the public square and the novelistic parody of ‘lofty’ genres.” (p. 120)
 - “As classicists have frequently pointed out, the Bakhtinian notion that epic and the other ‘high’ classical genres are monologic, or composed in a single voice, is too rigid.” (p. 120)
+
+### [[books/14196-a-roland-barthes-reader|A Roland Barthes Reader]]
+
+- “The paradigmatic consciousness therefore defines meaning not as the simple encounter of signifier and signified” (‘The Imagination of the Sign’)
 
 ### [[books/182-mourning-diary|Mourning Diary]]
 
@@ -819,6 +827,7 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “I would be tempted to consider Foucault's book a powerful gesture of protection and internment.” (‘Cogito and the History of Madness’, p. 55)
 - “Its resemblance to memory is closer than that of the innocent Mystic Pad: the latter is no doubt infinitely more complex than slate or paper, less archaic than a palimpsest; but, compared to other machines for storing archives, it is a child’s toy.” ('Freud and the Scene of Writing')
 - “This resemblance—i.e., necessarily a certain Being-in-the-world of the psyche—did not happen to memory from without, any more than death surprises life. It founds memory.” ('Freud and the Scene of Writing')
+- “Successively, and in a regulated fashion, the center receives different forms or names.” (‘Structure, Sign, and Play in the Discourse of the Human Sciences’)
 
 ### [[books/8747-complete-works-of-charles-dickens-illustrated|Complete Works of Charles Dickens (Illustrated)]]
 
@@ -865,6 +874,11 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 ### [[books/11838-gateways-to-knowledge-the-role-of-academic-librari|Gateways to Knowledge: The Role of Academic Libraries in Teaching, Learning, and Research]]
 
 - “It is very likely that this book has seen the light thanks precisely to the absence of a large research library.” (p. 187)
+
+### [[books/6962-literary-studies-and-the-pursuits-of-reading|Literary Studies and the Pursuits of Reading]]
+
+- “It is no coincidence that Faust’s sortes biblicae opens up the New Testament to the beginning of the Gospel of John.” (Wild, ch. 1)
+- “As a portable random generator, in other words, the media technology of the codex allows for the production of controlled circumstantiality.” (Wild, ch. 1)
 
 ### [[books/5996-weaponising-speculation|Weaponising Speculation]]
 
@@ -1003,6 +1017,8 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “Derrida is continuing the Cartesian exclusion.” (ch. 28, p. 412)
 - “not as you pretend in a prefatorial and almost marginal way” (ch. 28, p. 413)
 - “We know this is quite mistaken.” (ch. 28, n. 1, p. 417)
+- “For finite creatures and for men who would die, rhetoric ceaselessly repeated the speech of the Infinite that would never come to an end.” (‘Language to Infinity’)
+- “The space of language today is not defined by rhetoric, but by the Library” (‘Language to Infinity’)
 
 ### [[books/11676-the-oxford-guide-to-literature-in-english-translat|The Oxford Guide to Literature in English Translation]]
 
@@ -1141,6 +1157,7 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 
 - “Why, ’tis good to be sad and say nothing.” (As You Like It, Jaques, as printed in 3396)
 - “Rosalind. Why, then, ’tis good to be a post.” (As You Like It, as printed in 3396)
+- “I write, ‘In the beginning was the Deed!’” (Faust I, Study scene)
 
 ### [[books/408-the-essential-gombrich-truth-and-the-stereotype|The Essential Gombrich ('Truth and the Stereotype')]]
 
@@ -1356,6 +1373,11 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “Not content or message but the medium itself made the Spirit, the corpus composed of German Poetry and German Idealism, into a stinking cadaver.” (Nietzsche: Incipit Tragoedia, p. 178)
 - “Spatially designated and discrete signs— that, rather than increase in speed, was the real innovation of the typewriter.” (Nietzsche: Incipit Tragoedia, p. 193)
 - “All libraries are discourse networks, but all discourse networks are not books.” (Afterword, p. 369)
+- “The slightest alteration in the relation between man and the signifier, in this case in the procedures of exegesis, changes the whole course of history by modifying the moorings that anchor his being.” (‘The Scholar’s Tragedy’, p. 10)
+- “It is not that a real man, the object of knowledge, philosophical reflection, or technical invention, has been substituted for the soul” (‘The Scholar’s Tragedy’, p. 23)
+- “In writing by hand the eye must continually observe the place where the writing goes and this place only.” (‘The Scholar’s Tragedy’, p. 12)
+- “In writing by hand, the eye must constantly watch the written line and only that.” (‘Nietzsche’, p. 195)
+- “This and all following translations have very occasionally been adapted from the published sources given in the Works Cited where this was necessary to highlight aspects of the original under discussion.” (Notes, p. 376, n. 1)
 
 ### [[books/868-selected-prose-of-heinrich-von-kleist-on-the-theat|Selected Prose of Heinrich von Kleist ('On the Theater of Marionettes')]]
 
@@ -1440,6 +1462,14 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “No actual poem anywhere would begin like this” (under N)
 - “Zzzzz. No, no. Don’t wake me up. In fact,” (last line, under Z)
 - Excerpt: the compiler's bracketed note (front matter)
+
+### [[books/946-ecrits-the-first-complete-edition-in-english|Ecrits: The First Complete Edition in English]]
+
+- “It is by touching, however lightly, on man's relation to the signifier—in this case, by changing the procedures of exegesis—that one changes the course of his history by modifying the moorings of his being.” (‘The Instance of the Letter in the Unconscious’)
+
+### [[books/10310-ecrits|Écrits]]
+
+- “The answer is that the slightest alteration in the relation between man and the signifier, in this case in the procedures of exegesis, changes the whole course of history by modifying the moorings that anchor his being.” (‘The agency of the letter in the unconscious’)
 
 ### [[books/837-maldoror-and-poems|Maldoror and Poems]]
 
@@ -1757,6 +1787,10 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “But, at the risk of sounding glib, the pointlessness is actually the point.” (ch. 6, p. 160)
 - “for Acker demonstrates that pastiche has a powerful critical edge when it becomes too faithful, as it were, moving from homage into outright theft.” (ch. 6, p. 160)
 
+### [[books/5795-complete-works-of-friedrich-nietzsche|Complete Works of Friedrich Nietzsche]]
+
+- “It is the ambition of the intellect no longer to appear individual.” (Human, All Too Human II, Assorted Opinions and Maxims §156)
+
 ### [[books/7415-the-coming|The Coming]]
 
 - "The non-occurrence of the catastrophe was a catastrophe which ultimately made the world impossible to live in." (ch. 9) | "Truth always appears as a fiction and takes the form of a story. I am a storyteller." (ch. 1) | "The third was now dug out of its tomb: the Messiah could come again." (ch. 6) | "He died in Ulcinj on 30 September 1676. That was Yom Kippur." (ch. 6) | "When a good sleuth and God are finished, no further interpretation is possible, there’s only applause" (ch. 8) | "The Apocalypse had been a kind of solution, after all." (ch. 9) | "The Messiah will come only when he is no longer necessary; he will come only on the day after his arrival" (Kafka, epigraph)
@@ -1891,6 +1925,11 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 
 - “One of Auerbach's conclusions was that biblical narrative can be studied according to the canons of general literary criticism.” (ch. 1, ‘The Bible and Literary Criticism’)
 - “This very night, before the cock crows twice, you will deny me three times.” (ch. 6, ‘Settings in the Gospel of Mark’, quoting Mark 14:30)
+
+### [[books/7898-i-am-dynamite-a-life-of-friedrich-nietzsche|I Am Dynamite!: A Life of Friedrich Nietzsche]]
+
+- “Paul Rée came to Genoa in February 1882, bearing the typewriter.” (Genoa chapter)
+- “It had been damaged in transit” (Genoa chapter)
 
 ### [[books/2975-narratology-the-form-and-functioning-of-narrative|Narratology: The Form and Functioning of Narrative]]
 
@@ -2149,6 +2188,10 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “A subject that one can thus think, in the image of Perekladin, as at once punctuated and punctuating” (p. 31)
 - “opinion itself is not a matter of opinion, far from it: It is a construction that is a matter of a technology of pointing and punctuation.” (p. 101)
 
+### [[books/3174-paper-empire-william-gaddis-and-the-world-system|Paper Empire: William Gaddis and the World System]]
+
+- “creates in the proper position on a paper a complete letter, which is not only untouched by the writer’s hand but is also located in a place entirely apart from where the hands work” (Wutz, ‘Writing from between the Gaps’, c. p. 188)
+
 ### [[books/13168-allegory|Allegory]]
 
 - “Auerbach differentiates between the typological, or the figural, and the allegorical, and he prefers the first two over the third term.” (ch. 2, pp. 34–35)
@@ -2246,6 +2289,11 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 ### [[books/12076-self-taught-african-american-education-in-slavery|Self-Taught: African American Education in Slavery and Freedom]]
 
 - "What learning dey would get in dem days, dey been get it at night. Taught demselves." (Louisa Gause, ch. 1 epigraph) | "Some slaves copied letters and words whose meanings they could not yet decipher onto fences and in the dirt." (ch. 1) | "Some young man, some woman, or old preacher, in cellar, or shed, or corner of a Negro meeting-house, with the alphabet in hand, or a torn spelling-book, is their teacher." (Alvord, ch. 6) | "Teaching amounted to a political act for African Americans in the emancipation period. And it was an act of courage." (ch. 6) | "But why have a Freedman's Primer any more than a Dutchman's Primer or an Irishman's Primer?" (ch. 7 epigraph) | Excerpt ch. 1 (pit schools) | Appendix: NC 1830–31 'the use of figures excepted'
+
+### [[books/2610-the-gothic|The Gothic]]
+
+- “Rather than seeing this soul as the reactivated remnants of an ideology, one would see it as the present correlative of a certain technology of power over the body.” (Foucault extract, Discipline and Punish pp. 29–30)
+- “But let there be no misunderstanding: it is not that a real man, the object of knowledge, philosophical reflection or technical intervention, has been substituted for the soul, the illusion of the theologians.” (Foucault extract, Discipline and Punish p. 30)
 
 ### [[books/1070-insatiability|Insatiability]]
 

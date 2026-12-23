@@ -28,6 +28,7 @@ tags:
 - [[sets/a-work-on-trial/2026-12-14-trial-bakhtin-the-dialogic-imagination-day-1-the-c|Trial — Bakhtin, The Dialogic Imagination, day 1: The Case for the Book]] (2026-12-14)
 - [[sets/a-work-on-trial/2026-12-15-trial-bakhtin-the-dialogic-imagination-day-2-the-w|Trial — Bakhtin, The Dialogic Imagination, day 2: The Widow's Maid Quotes Virgil]] (2026-12-15)
 - [[sets/a-work-on-trial/2026-12-22-trial-kittler-discourse-networks-1800-1900-day-1-t|Trial — Kittler, Discourse Networks 1800/1900, day 1: The Case for the Book]] (2026-12-22)
+- [[sets/a-work-on-trial/2026-12-23-trial-kittler-discourse-networks-1800-1900-day-2-i|Trial — Kittler, Discourse Networks 1800/1900, day 2: Its Sources]] (2026-12-23)
 
 ## Books
 
@@ -39,12 +40,14 @@ tags:
 - [[books/682-writing-and-difference|Writing and Difference]]
 - [[books/692-paratexts-thresholds-of-interpretation|Paratexts: Thresholds of Interpretation]]
 - [[books/837-maldoror-and-poems|Maldoror and Poems]]
+- [[books/946-ecrits-the-first-complete-edition-in-english|Ecrits: The First Complete Edition in English]]
 - [[books/1035-dom-casmurro|Dom Casmurro]]
 - [[books/2316-the-dialogic-imagination-four-essays|The Dialogic Imagination: Four Essays]]
 - [[books/2356-palimpsests-literature-in-the-second-degree|Palimpsests: Literature in the Second Degree]]
 - [[books/2483-the-collected-stories-of-machado-de-assis|The Collected Stories of Machado de Assis]]
 - [[books/2900-the-world-the-text-and-the-critic|The World, the Text, and the Critic]]
 - [[books/3312-a-companion-to-the-works-of-elias-canetti|A Companion to the Works of Elias Canetti]]
+- [[books/3396-delphi-complete-works-of-johann-wolfgang-von-goeth|Delphi Complete Works of Johann Wolfgang Von Goethe (Illustrated)]]
 - [[books/4026-george-steiner-at-the-new-yorker|George Steiner at the New Yorker]]
 - [[books/4033-civilization-and-its-discontents|Civilization and Its Discontents]]
 - [[books/4753-the-psychiatrist-other-stories|The Psychiatrist & Other Stories]]
@@ -54,6 +57,7 @@ tags:
 - [[books/6177-dialogism-bakhtin-and-his-world|Dialogism: Bakhtin and His World]]
 - [[books/6595-schizoanalytic-cartographies|Schizoanalytic Cartographies]]
 - [[books/6729-heterocosmica-fiction-and-possible-worlds|Heterocosmica: Fiction and Possible Worlds]]
+- [[books/6907-discourse-networks-1800-1900|Discourse Networks 1800/1900]]
 - [[books/8496-complete-works-of-thomas-de-quincey-with-illustrat|Complete Works of Thomas De Quincey (With Illustrations)]]
 - [[books/10089-memorial-a-version-of-homer-s-iliad|Memorial: A Version of Homer's Iliad]]
 - [[books/10153-how-to-do-things-with-forms-the-oulipo-and-its-inv|How to Do Things With Forms: The Oulipo and Its Inventions]]

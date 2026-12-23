@@ -4,7 +4,7 @@ title: "The Hypertext Triomnibus"
 
 *Scribrarium — Daily Resurfacings from a Thirteen-Thousand-Volume Library.*
 
-89 days and 306 distinct books resurfaced from one private library and read from their own files for what passes between them. Volume 1 (*Triads*) reads three books at a time across shared forms, motifs, genealogies, and conflicts; Volume 2 (*An Author and Their Shadow*) tracks a single writer per week across the library's full-text index.
+90 days and 315 distinct books resurfaced from one private library and read from their own files for what passes between them. Volume 1 (*Triads*) reads three books at a time across shared forms, motifs, genealogies, and conflicts; Volume 2 (*An Author and Their Shadow*) tracks a single writer per week across the library's full-text index.
 
 ## Ways in
 
@@ -94,6 +94,7 @@ title: "The Hypertext Triomnibus"
 20. 2026-12-20 — [[sets/a-work-on-trial/2026-12-20-trial-bakhtin-the-dialogic-imagination-day-7-two-r|Trial — Bakhtin, The Dialogic Imagination, day 7: Two readers in Pantagruel's mouth]] (*A work on trial*)
 21. 2026-12-21 — [[sets/a-work-on-trial/2026-12-21-trial-bakhtin-the-dialogic-imagination-day-8-the-v|Trial — Bakhtin, The Dialogic Imagination, day 8: The Verdict]] (*A work on trial*)
 22. 2026-12-22 — [[sets/a-work-on-trial/2026-12-22-trial-kittler-discourse-networks-1800-1900-day-1-t|Trial — Kittler, Discourse Networks 1800/1900, day 1: The Case for the Book]] (*A work on trial*)
+23. 2026-12-23 — [[sets/a-work-on-trial/2026-12-23-trial-kittler-discourse-networks-1800-1900-day-2-i|Trial — Kittler, Discourse Networks 1800/1900, day 2: Its Sources]] (*A work on trial*)
 
 ## Volume 1: The Triads
 

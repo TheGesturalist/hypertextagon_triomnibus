@@ -4,8 +4,9 @@ tags:
   - apparatus
 ---
 
-All 306 distinct books resurfaced across 89 daily readings, alphabetical by first credited name. Calibre IDs refer to the Scribrarium catalogue.
+All 315 distinct books resurfaced across 90 daily readings, alphabetical by first credited name. Calibre IDs refer to the Scribrarium catalogue.
 
+- [[people/denise-markonish-ed|Denise Markonish (ed.)]]. *[[books/11174-explode-every-day-an-inquiry-into-the-phenomena-of|Explode Every Day: An Inquiry Into the Phenomena of Wonder]]*. 2016. Calibre ID 11174.
 - [[people/kathy-acker|Kathy Acker]]. *[[books/10951-blood-and-guts-in-high-school|Blood and Guts in High School]]*. 1978/1984 (Penguin Classics EPUB 2017). Calibre ID 10951.
 - [[people/kathy-acker|Kathy Acker]]. *[[books/1178-great-expectations|Great Expectations]]*. 1982 (Penguin Modern Classics EPUB 2018). Calibre ID 1178.
 - [[people/kathy-acker|Kathy Acker]]. *[[books/1176-literal-madness-3-novels-kathy-goes-to-haiti-my-de|Literal Madness: 3 Novels: Kathy Goes to Haiti, My Death My Life by Pier Paolo Pasolini, and Florida]]*. 1987 (Grove; My Death My Life first pub. Pan 1984). Calibre ID 1176.
@@ -37,6 +38,7 @@ All 306 distinct books resurfaced across 89 daily readings, alphabetical by firs
 - [[people/mieke-bal|Mieke Bal]]. *[[books/9197-narratology-introduction-to-the-theory-of-narrativ|Narratology: Introduction to the Theory of Narrative]]*. 2017 (4th ed., University of Toronto Press; catalogue date 1978 is wrong). Calibre ID 9197.
 - [[people/ann-banfield|Ann Banfield]]. *[[books/6646-unspeakable-sentences-narration-and-representation|Unspeakable Sentences: Narration and Representation in the Language of Fiction]]*. 1982. Calibre ID 6646.
 - [[people/peter-i-barta|Peter I. Barta]], [[people/others-eds-chapter-by-daniel-b-mcglathery|others (eds.); chapter by Daniel B. McGlathery]]. *[[books/7223-carnivalizing-difference-bakhtin-and-the-other|Carnivalizing Difference: Bakhtin and the Other]]*. 2001. Calibre ID 7223.
+- [[people/roland-barthes|Roland Barthes]]. *[[books/14196-a-roland-barthes-reader|A Roland Barthes Reader]]*. 1982. Calibre ID 14196.
 - [[people/roland-barthes|Roland Barthes]], [[people/nathalie-leger|Nathalie Léger]] (editor), [[people/richard-howard|Richard Howard]] (translator). *[[books/182-mourning-diary|Mourning Diary]]*. 1977-79 (written); 2009 (Journal de deuil). Calibre ID 182.
 - [[people/georges-bataille|Georges Bataille]], [[people/marina-galletti|Marina Galletti]] (editor), [[people/alastair-brotchie|Alastair Brotchie]] (editor), [[people/natasha-lehrer|Natasha Lehrer]] (translator), [[people/john-harman|John Harman]] (translator), [[people/meyer-barash|Meyer Barash]] (translator). *[[books/7729-the-sacred-conspiracy-the-internal-papers-of-the-s|The Sacred Conspiracy: The Internal Papers of the Secret Society of Acéphale and Lectures to the College of Sociology]]*. 1936–1939 (papers); 2017/2018 (Atlas Press edition). Calibre ID 7729.
 - [[people/kathryn-batchelor|Kathryn Batchelor]]. *[[books/13010-derrida-translating-reconceptualising-literary-and|Derrida Translating: Reconceptualising Literary and Philosophical Translation]]*. 2026. Calibre ID 13010.
@@ -111,6 +113,7 @@ All 306 distinct books resurfaced across 89 daily readings, alphabetical by firs
 - [[people/rachel-douglas|Rachel Douglas]]. *[[books/12448-franketienne-and-rewriting-a-work-in-progress|Frankétienne and Rewriting: A Work in Progress]]*. 2009. Calibre ID 12448.
 - [[people/mary-douglas|Mary Douglas]]. *[[books/9852-thinking-in-circles-an-essay-on-ring-composition|Thinking in Circles: An Essay on Ring Composition]]*. 2007. Calibre ID 9852.
 - [[people/l-dowler|L. Dowler]] (editor). *[[books/11838-gateways-to-knowledge-the-role-of-academic-librari|Gateways to Knowledge: The Role of Academic Libraries in Teaching, Learning, and Research]]*. 1997. Calibre ID 11838.
+- [[people/eric-downing|Eric Downing]] (editor), [[people/jonathan-m-hess|Jonathan M. Hess]] (editor), [[people/richard-v-benson|Richard V. Benson]] (editor). *[[books/6962-literary-studies-and-the-pursuits-of-reading|Literary Studies and the Pursuits of Reading]]*. 2012. Calibre ID 6962.
 - [[people/caoimhe-doyle|Caoimhe Doyle]]. *[[books/5996-weaponising-speculation|Weaponising Speculation]]*. 2014. Calibre ID 5996.
 - [[people/christian-moraru-andrei-terian-alexandru-matei-eds-ch-1-by-t|Christian Moraru; Andrei Terian; Alexandru Matei (eds); ch. 1 by Teodora Dumitru]]. *[[books/10867-theory-in-the-post-era-a-vocabulary-for-the-21st-c|Theory in the Post Era: A Vocabulary for the 21st-Century Conceptual Commons]]*. 2021. Calibre ID 10867.
 - [[people/david-lloyd-dusenbury|David Lloyd Dusenbury]]. *[[books/11358-i-judge-no-one-a-political-life-of-jesus|I Judge No One: A Political Life of Jesus]]*. 2022. Calibre ID 11358.
@@ -191,6 +194,8 @@ All 306 distinct books resurfaced across 89 daily readings, alphabetical by firs
 - [[people/julia-kristeva|Julia Kristeva]], [[people/leon-s-roudiez|Leon S. Roudiez]] (editor). *[[books/730-desire-in-language-a-semiotic-approach-to-literatu|Desire in Language: A Semiotic Approach to Literature and Art]]*. 1980. Calibre ID 730.
 - [[people/arnold-krupat|Arnold Krupat]]. *[[books/15249-the-voice-in-the-margin-native-american-literature|The Voice in the Margin: Native American Literature and the Canon]]*. 1989. Calibre ID 15249.
 - [[people/frank-kuppner|Frank Kuppner]]. *[[books/2912-arioflotga|Arioflotga]]*. 2008. Calibre ID 2912.
+- [[people/jacques-lacan|Jacques Lacan]]. *[[books/946-ecrits-the-first-complete-edition-in-english|Ecrits: The First Complete Edition in English]]*. 2006. Calibre ID 946.
+- [[people/jacques-lacan|Jacques Lacan]]. *[[books/10310-ecrits|Écrits]]*. 1966 (Sheridan selection). Calibre ID 10310.
 - [[people/comte-de-lautreamont|Comte de Lautréamont]], [[people/alexis-lykiard|Alexis Lykiard]] (translator). *[[books/837-maldoror-and-poems|Maldoror and Poems]]*. 1869. Calibre ID 837.
 - [[people/gabriele-lazzari|Gabriele Lazzari]]. *[[books/10644-new-global-realism-thinking-totality-in-the-contem|New Global Realism: Thinking Totality in the Contemporary Novel]]*. 2024. Calibre ID 10644.
 - [[people/vincent-b-leitch|Vincent B. Leitch]] (editor). *[[books/3266-the-norton-anthology-of-theory-and-criticism|The Norton Anthology of Theory and Criticism]]*. 2001. Calibre ID 3266.
@@ -231,6 +236,7 @@ All 306 distinct books resurfaced across 89 daily readings, alphabetical by firs
 - [[people/gabriel-garcia-marquez|Gabriel García Márquez]]. *[[books/14737-collected-works|Collected Works]]*. n.d. (compilation). Calibre ID 14737.
 - [[people/vladimir-nabokov|Vladimir Nabokov]], [[people/gennady-barabtarlo|Gennady Barabtarlo]] (editor). *[[books/2515-insomniac-dreams-experiments-with-time-by-vladimir|Insomniac Dreams: Experiments With Time by Vladimir Nabokov]]*. 1964-65 (cards); 2017 (book). Calibre ID 2515.
 - [[people/bran-nicol|Bran Nicol]]. *[[books/6623-the-cambridge-introduction-to-postmodern-fiction|The Cambridge Introduction to Postmodern Fiction]]*. 2009 (Cambridge University Press). Calibre ID 6623.
+- [[people/friedrich-nietzsche|Friedrich Nietzsche]]. *[[books/5795-complete-works-of-friedrich-nietzsche|Complete Works of Friedrich Nietzsche]]*. Delphi edition (catalogue date 1887). Calibre ID 5795.
 - [[people/andrej-nikolaidis|Andrej Nikolaidis]], [[people/will-firth|Will Firth]] (translator). *[[books/7415-the-coming|The Coming]]*. 2009. Calibre ID 7415.
 - [[people/kinya-nishi|Kinya Nishi]]. *[[books/9598-fate-nature-and-literary-form-the-politics-of-the|Fate, Nature, and Literary Form: The Politics of the Tragic in Japanese Literature]]*. 2020. Calibre ID 9598.
 - [[people/geoffrey-o-brien|Geoffrey O'Brien]] (editor). *[[books/10410-bartlett-s-familiar-quotations|Bartlett's Familiar Quotations]]*. 2012 (18th ed.). Calibre ID 10410.
@@ -251,6 +257,7 @@ All 306 distinct books resurfaced across 89 daily readings, alphabetical by firs
 - [[people/alessandro-portelli|Alessandro Portelli]]. *[[books/2627-they-say-in-harlan-county-an-oral-history|They Say in Harlan County: An Oral History]]*. 2011. Calibre ID 2627.
 - [[people/anthony-powell|Anthony Powell]]. *[[books/9428-a-dance-to-the-music-of-time-catalogue-dance-to-th|A Dance to the Music of Time (catalogue: Dance to the Music of Time Volume 4; the file holds all twelve novels)]]*. 1951–75. Calibre ID 9428.
 - [[people/mark-allan-powell|Mark Allan Powell]]. *[[books/13112-what-is-narrative-criticism-guides-to-biblical-sch|What Is Narrative Criticism? (Guides to Biblical Scholarship New Testament Series)]]*. 1990. Calibre ID 13112.
+- [[people/sue-prideaux|Sue Prideaux]]. *[[books/7898-i-am-dynamite-a-life-of-friedrich-nietzsche|I Am Dynamite!: A Life of Friedrich Nietzsche]]*. 2018. Calibre ID 7898.
 - [[people/gerald-prince|Gerald Prince]]. *[[books/2975-narratology-the-form-and-functioning-of-narrative|Narratology: The Form and Functioning of Narrative]]*. 1982. Calibre ID 2975.
 - [[people/thomas-de-quincey|Thomas De Quincey]]. *[[books/8496-complete-works-of-thomas-de-quincey-with-illustrat|Complete Works of Thomas De Quincey (With Illustrations)]]*. 2019 (Suspiria de Profundis 1845). Calibre ID 8496.
 - [[people/paul-rabinow|Paul Rabinow]]. *[[books/1913-unconsolable-contemporary-observing-gerhard-richte|Unconsolable Contemporary: Observing Gerhard Richter]]*. 2017. Calibre ID 1913.
@@ -289,6 +296,7 @@ All 306 distinct books resurfaced across 89 daily readings, alphabetical by firs
 - [[people/rita-copeland-peter-t-struck|Rita Copeland; Peter T. Struck]]. *[[books/13131-the-cambridge-companion-to-allegory|The Cambridge Companion to Allegory]]*. 2010. Calibre ID 13131.
 - [[people/jonathan-swift|Jonathan Swift]], [[people/ian-higgins|Ian Higgins]] (contributor). *[[books/7513-gulliver-s-travels|Gulliver's Travels]]*. 1726. Calibre ID 7513.
 - [[people/peter-szendy|Peter Szendy]], [[people/jan-plug|Jan Plug]] (translator). *[[books/2071-of-stigmatology-punctuation-as-experience|Of Stigmatology: Punctuation as Experience]]*. 2013 (À coups de points); Eng. 2018. Calibre ID 2071.
+- [[people/joseph-tabbi|Joseph Tabbi]] (editor), [[people/rone-shavers|Rone Shavers]] (editor). *[[books/3174-paper-empire-william-gaddis-and-the-world-system|Paper Empire: William Gaddis and the World System]]*. 2007. Calibre ID 3174.
 - [[people/jeremy-tambling|Jeremy Tambling]]. *[[books/13168-allegory|Allegory]]*. 2010. Calibre ID 13168.
 - [[people/jun-ichiro-tanizaki|Jun'ichirō Tanizaki]], [[people/gregory-starr|Gregory Starr]] (translator). *[[books/1155-in-praise-of-shadows|In Praise of Shadows]]*. 1933. Calibre ID 1155.
 - [[people/donald-s-taylor|Donald S. Taylor]]. *[[books/3327-thomas-chatterton-s-art-experiments-in-imagined-hi|Thomas Chatterton's Art: Experiments in Imagined History]]*. 1978 (Princeton UP; catalogue gives 1979). Calibre ID 3327.
@@ -304,6 +312,7 @@ All 306 distinct books resurfaced across 89 daily readings, alphabetical by firs
 - [[people/ian-watt|Ian Watt]]. *[[books/12230-the-rise-of-the-novel-studies-in-defoe-richardson|The Rise of the Novel: Studies in Defoe, Richardson and Fielding]]*. 1957. Calibre ID 12230.
 - [[people/simone-weil|Simone Weil]], [[people/gustave-thibon|Gustave Thibon]] (editor), [[people/emma-crawford|Emma Crawford]] (translator), [[people/mario-von-der-ruhr|Mario von der Ruhr]] (translator). *[[books/995-gravity-and-grace|Gravity and Grace]]*. 1947. Calibre ID 995.
 - [[people/heather-andrea-williams|Heather Andrea Williams]]. *[[books/12076-self-taught-african-american-education-in-slavery|Self-Taught: African American Education in Slavery and Freedom]]*. 2005. Calibre ID 12076.
+- [[people/gilda-williams|Gilda Williams]] (editor). *[[books/2610-the-gothic|The Gothic]]*. 2007. Calibre ID 2610.
 - [[people/stanislaw-ignacy-witkiewicz|Stanislaw Ignacy Witkiewicz]]. *[[books/1070-insatiability|Insatiability]]*. 1930 (tr. Iribarne 1977, rev. 1996). Calibre ID 1070.
 - [[people/virginia-woolf|Virginia Woolf]]. *[[books/3691-complete-works-of-virginia-woolf-to-the-lighthouse|Complete Works of Virginia Woolf (To the Lighthouse)]]*. 1927. Calibre ID 3691.
 - [[people/xenophon|Xenophon]]. *[[books/12068-the-complete-works-of-xenophon-oeconomicus|The Complete Works of Xenophon (Oeconomicus)]]*. 4th c. BCE (Delphi ed. 2008; Oeconomicus tr. Marchant 1923). Calibre ID 12068.

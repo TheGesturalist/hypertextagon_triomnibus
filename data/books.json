@@ -11900,5 +11900,380 @@
       ],
       "Date": 1797897600
     }
+  },
+  {
+    "id": 364,
+    "fields": {
+      "Set": 90,
+      "Calibre_ID": 6907,
+      "Title": "Discourse Networks 1800/1900",
+      "Author": "Friedrich A. Kittler",
+      "Year": "1985 (trans. 1990)",
+      "File_Format": "PDF",
+      "Role_in_Set": "Primary: the work on trial (day 2, its sources). Read pp. 8–14, 22–23, 179, 193–195, notes pp. 375–378, 396–398, Works Cited pp. 419–447 (sampled); ~8%.",
+      "Selection_Logic": "First Own_Works ID of the cycle; the source check of the work-on-trial procedure.",
+      "Elements": [
+        "L",
+        "Quotes",
+        "Derived list",
+        "Diagram/visual",
+        "Other"
+      ],
+      "Quotes": "“The slightest alteration in the relation between man and the signifier, in this case in the procedures of exegesis, changes the whole course of history by modifying the moorings that anchor his being.” (‘The Scholar’s Tragedy’, p. 10)\n“It is not that a real man, the object of knowledge, philosophical reflection, or technical invention, has been substituted for the soul” (‘The Scholar’s Tragedy’, p. 23)\n“In writing by hand the eye must continually observe the place where the writing goes and this place only.” (‘The Scholar’s Tragedy’, p. 12)\n“In writing by hand, the eye must constantly watch the written line and only that.” (‘Nietzsche’, p. 195)\n“This and all following translations have very occasionally been adapted from the published sources given in the Works Cited where this was necessary to highlight aspects of the original under discussion.” (Notes, p. 376, n. 1)",
+      "Themes": "Kittler; source criticism; footnote audit; Faust; translation; typewriter",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        2456,
+        2475,
+        2200,
+        2459,
+        505,
+        2466
+      ],
+      "Date": 1797984000
+    }
+  },
+  {
+    "id": 365,
+    "fields": {
+      "Set": 90,
+      "Calibre_ID": 10310,
+      "Title": "Écrits",
+      "Author": "Jacques Lacan",
+      "Year": "1966 (Sheridan selection)",
+      "File_Format": "EPUB",
+      "Role_in_Set": "Source check: Kittler n. 9 ('The Agency of the Letter').",
+      "Selection_Logic": "Kittler cites the Sheridan selection; found by full-text search of the quoted sentence (only Kittler and this book).",
+      "Elements": [
+        "L",
+        "Quotes",
+        "Excerpt"
+      ],
+      "Quotes": "“The answer is that the slightest alteration in the relation between man and the signifier, in this case in the procedures of exegesis, changes the whole course of history by modifying the moorings that anchor his being.” (‘The agency of the letter in the unconscious’)",
+      "Themes": "Lacan; signifier; exegesis; Erasmus; Reformation",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        1325,
+        2484,
+        2485,
+        1522,
+        2486
+      ],
+      "Date": 1797984000
+    }
+  },
+  {
+    "id": 366,
+    "fields": {
+      "Set": 90,
+      "Calibre_ID": 946,
+      "Title": "Ecrits: The First Complete Edition in English",
+      "Author": "Jacques Lacan",
+      "Year": "2006",
+      "File_Format": "PDF",
+      "Role_in_Set": "Cross-check: Fink's translation of the same sentence.",
+      "Selection_Logic": "Second English translation in the library.",
+      "Elements": [
+        "L",
+        "Quotes",
+        "Other"
+      ],
+      "Quotes": "“It is by touching, however lightly, on man's relation to the signifier—in this case, by changing the procedures of exegesis—that one changes the course of his history by modifying the moorings of his being.” (‘The Instance of the Letter in the Unconscious’)",
+      "Themes": "Lacan; translation",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        1325,
+        505
+      ],
+      "Date": 1797984000
+    }
+  },
+  {
+    "id": 367,
+    "fields": {
+      "Set": 90,
+      "Calibre_ID": 682,
+      "Title": "Writing and Difference",
+      "Author": "Jacques Derrida",
+      "Year": "1967",
+      "File_Format": "EPUB",
+      "Role_in_Set": "Source check: Kittler n. 15.",
+      "Selection_Logic": "Library copy of the cited essay.",
+      "Elements": [
+        "L",
+        "Quotes",
+        "Derived list"
+      ],
+      "Quotes": "“Successively, and in a regulated fashion, the center receives different forms or names.” (‘Structure, Sign, and Play in the Discourse of the Human Sciences’)",
+      "Themes": "Derrida; center; structure; logos",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        237,
+        2487,
+        1059,
+        2488
+      ],
+      "Date": 1797984000
+    }
+  },
+  {
+    "id": 368,
+    "fields": {
+      "Set": 90,
+      "Calibre_ID": 403,
+      "Title": "Aesthetics, Method, and Epistemology: Essential Works of Foucault 1954-1984",
+      "Author": "Michel Foucault",
+      "Year": "1998",
+      "File_Format": "EPUB",
+      "Role_in_Set": "Source check: Kittler n. 11 ('Language to Infinity'); source of the To-carry line.",
+      "Selection_Logic": "Reprints the Bouchard–Simon translation Kittler cites from LCMP ('slightly amended').",
+      "Elements": [
+        "L",
+        "Quotes",
+        "Excerpt",
+        "Other"
+      ],
+      "Quotes": "“For finite creatures and for men who would die, rhetoric ceaselessly repeated the speech of the Infinite that would never come to an end.” (‘Language to Infinity’)\n“The space of language today is not defined by rhetoric, but by the Library” (‘Language to Infinity’)",
+      "Themes": "Foucault; rhetoric; Library; commentary",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        1849,
+        2489,
+        1767,
+        2001
+      ],
+      "Date": 1797984000
+    }
+  },
+  {
+    "id": 369,
+    "fields": {
+      "Set": 90,
+      "Calibre_ID": 2610,
+      "Title": "The Gothic",
+      "Author": "Gilda Williams (ed.)",
+      "Year": "2007",
+      "File_Format": "PDF",
+      "Role_in_Set": "Source check: Kittler n. 52 (Discipline and Punish, pp. 29–30, in Sheridan's translation).",
+      "Selection_Logic": "The library has no Discipline and Punish; this anthology prints the full passage Kittler block-quotes.",
+      "Elements": [
+        "L",
+        "Quotes",
+        "Other"
+      ],
+      "Quotes": "“Rather than seeing this soul as the reactivated remnants of an ideology, one would see it as the present correlative of a certain technology of power over the body.” (Foucault extract, Discipline and Punish pp. 29–30)\n“But let there be no misunderstanding: it is not that a real man, the object of knowledge, philosophical reflection or technical intervention, has been substituted for the soul, the illusion of the theologians.” (Foucault extract, Discipline and Punish p. 30)",
+      "Themes": "Foucault; soul; power; body",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        1849,
+        2490,
+        1108,
+        869
+      ],
+      "Date": 1797984000
+    }
+  },
+  {
+    "id": 370,
+    "fields": {
+      "Set": 90,
+      "Calibre_ID": 5795,
+      "Title": "Complete Works of Friedrich Nietzsche",
+      "Author": "Friedrich Nietzsche",
+      "Year": "Delphi edition (catalogue date 1887)",
+      "File_Format": "EPUB",
+      "Role_in_Set": "Source check: Kittler p. 179 (HAH II, Assorted Opinions §156).",
+      "Selection_Logic": "4821 has HAH vol. I only; §156 found here.",
+      "Elements": [
+        "L",
+        "Quotes",
+        "Other"
+      ],
+      "Quotes": "“It is the ambition of the intellect no longer to appear individual.” (Human, All Too Human II, Assorted Opinions and Maxims §156)",
+      "Themes": "Nietzsche; author; title page",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        274,
+        2491,
+        2492
+      ],
+      "Date": 1797984000
+    }
+  },
+  {
+    "id": 371,
+    "fields": {
+      "Set": 90,
+      "Calibre_ID": 3396,
+      "Title": "Delphi Complete Works of Johann Wolfgang Von Goethe (Illustrated)",
+      "Author": "Johann Wolfgang von Goethe",
+      "Year": "2013",
+      "File_Format": "EPUB",
+      "Role_in_Set": "Comparison: the library's only Faust (translation scene); same text in 7228.",
+      "Selection_Logic": "No separate Faust in the catalogue.",
+      "Elements": [
+        "L",
+        "Quotes",
+        "Derived list"
+      ],
+      "Quotes": "“I write, ‘In the beginning was the Deed!’” (Faust I, Study scene)",
+      "Themes": "Faust; translation; logos",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        2459,
+        505,
+        2488
+      ],
+      "Date": 1797984000
+    }
+  },
+  {
+    "id": 372,
+    "fields": {
+      "Set": 90,
+      "Calibre_ID": 6962,
+      "Title": "Literary Studies and the Pursuits of Reading",
+      "Author": "Eric Downing, Jonathan M. Hess, Richard V. Benson (eds.)",
+      "Year": "2012",
+      "File_Format": "PDF",
+      "Role_in_Set": "Cross-check and rival reading: Christopher Wild, 'Apertio Libri: Codex and Conversion' (Kaufmann's English, Schöne line numbers, Faust as bibliomancy).",
+      "Selection_Logic": "Found by full-text search of Kaufmann's English of lines 1210–23.",
+      "Elements": [
+        "L",
+        "Quotes",
+        "Other"
+      ],
+      "Quotes": "“It is no coincidence that Faust’s sortes biblicae opens up the New Testament to the beginning of the Gospel of John.” (Wild, ch. 1)\n“As a portable random generator, in other words, the media technology of the codex allows for the production of controlled circumstantiality.” (Wild, ch. 1)",
+      "Themes": "bibliomancy; codex; Faust; reading; Kaufmann",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        2481,
+        2493,
+        2459,
+        56,
+        2476
+      ],
+      "Date": 1797984000
+    }
+  },
+  {
+    "id": 373,
+    "fields": {
+      "Set": 90,
+      "Calibre_ID": 11174,
+      "Title": "Explode Every Day: An Inquiry Into the Phenomena of Wonder",
+      "Author": "Denise Markonish (ed.) et al.",
+      "Year": "2016",
+      "File_Format": "PDF",
+      "Role_in_Set": "Cross-check: Kaufmann's English of lines 1224–37.",
+      "Selection_Logic": "Only other library book printing that translation.",
+      "Elements": [
+        "L",
+        "Quotes",
+        "Other"
+      ],
+      "Quotes": "“Lest you should write too hastily.” (quoting Goethe, Faust, trans. Kaufmann)",
+      "Themes": "Faust; Kaufmann",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        2459,
+        2476
+      ],
+      "Date": 1797984000
+    }
+  },
+  {
+    "id": 374,
+    "fields": {
+      "Set": 90,
+      "Calibre_ID": 7898,
+      "Title": "I Am Dynamite!: A Life of Friedrich Nietzsche",
+      "Author": "Sue Prideaux",
+      "Year": "2018",
+      "File_Format": "EPUB",
+      "Role_in_Set": "Cross-check: writing-ball facts (claim 9).",
+      "Selection_Logic": "Full-text search 'Malling Hansen'; the library's Nietzsche biography.",
+      "Elements": [
+        "L",
+        "Quotes",
+        "Other"
+      ],
+      "Quotes": "“Paul Rée came to Genoa in February 1882, bearing the typewriter.” (Genoa chapter)\n“It had been damaged in transit” (Genoa chapter)",
+      "Themes": "Nietzsche; typewriter; Malling-Hansen",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        274,
+        2466,
+        2467
+      ],
+      "Date": 1797984000
+    }
+  },
+  {
+    "id": 375,
+    "fields": {
+      "Set": 90,
+      "Calibre_ID": 3174,
+      "Title": "Paper Empire: William Gaddis and the World System",
+      "Author": "Joseph Tabbi & Rone Shavers (eds.)",
+      "Year": "2007",
+      "File_Format": "PDF",
+      "Role_in_Set": "Reception: Michael Wutz quotes Kittler's Beyerlen (p. 195).",
+      "Selection_Logic": "Only library book besides Kittler naming Beyerlen.",
+      "Elements": [
+        "L",
+        "Quotes",
+        "Other"
+      ],
+      "Quotes": "“creates in the proper position on a paper a complete letter, which is not only untouched by the writer’s hand but is also located in a place entirely apart from where the hands work” (Wutz, ‘Writing from between the Gaps’, c. p. 188)",
+      "Themes": "Gaddis; typewriter; Kittler reception",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        2494,
+        2466,
+        2495
+      ],
+      "Date": 1797984000
+    }
+  },
+  {
+    "id": 376,
+    "fields": {
+      "Set": 90,
+      "Calibre_ID": 14196,
+      "Title": "A Roland Barthes Reader",
+      "Author": "Roland Barthes",
+      "Year": "1982",
+      "File_Format": "PDF",
+      "Role_in_Set": "Source check: Kittler nn. 16–17 ('The Imagination of the Sign').",
+      "Selection_Logic": "The library's copy of the cited essay (Critical Essays not owned).",
+      "Elements": [
+        "L",
+        "Quotes",
+        "Other"
+      ],
+      "Quotes": "“The paradigmatic consciousness therefore defines meaning not as the simple encounter of signifier and signified” (‘The Imagination of the Sign’)",
+      "Themes": "Barthes; paradigm; sign",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        906,
+        2295,
+        2496
+      ],
+      "Date": 1797984000
+    }
   }
 ]

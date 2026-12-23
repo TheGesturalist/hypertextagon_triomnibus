@@ -8725,5 +8725,802 @@
       "WN_Gloss": "a written form of a musical composition; parts for different instruments appear on separate staves on large pages",
       "WN_Hypernyms": "sheet music"
     }
+  },
+  {
+    "id": 297,
+    "fields": {
+      "Term": "Footnote",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "An explanatory or referencing note at the bottom of a page.",
+      "Etymology": "1841, in printing: a note at the foot of a page, from foot (lower end of a document, 1660s) + note. Verb from 1864. 'Bottom note' was an earlier phrase.",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 7,
+      "Gravity": 0.1,
+      "Lineages": [
+        "L",
+        251,
+        73
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "",
+      "WN_Status": "Present",
+      "WN_Synset": "oewn-06776955-n",
+      "WN_Lexname": "noun.communication",
+      "WN_Gloss": "a printed note placed below the text on a printed page",
+      "WN_Hypernyms": "note"
+    }
+  },
+  {
+    "id": 298,
+    "fields": {
+      "Term": "Foreword",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "A short introduction to a book, typically written by someone other than the author.",
+      "Etymology": "1842, fore- + word; perhaps a loan-translation of German Vorwort 'preface', or modeled on Latin praefatio.",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 7,
+      "Gravity": 0.05,
+      "Lineages": [
+        "L",
+        251,
+        73
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "If it is a calque of German Vorwort, the compound is a translation rather than a native formation.",
+      "WN_Status": "Present",
+      "WN_Synset": "oewn-06409546-n",
+      "WN_Lexname": "noun.communication",
+      "WN_Gloss": "a short introductory essay preceding the text of a book",
+      "WN_Hypernyms": "introduction"
+    }
+  },
+  {
+    "id": 299,
+    "fields": {
+      "Term": "Fragment",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "An incomplete or isolated portion of a text or idea.",
+      "Etymology": "Late Middle English, from Latin fragmentum 'a fragment, remnant', from frangere 'to break' + -mentum.",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 9,
+      "Gravity": 0.1,
+      "Lineages": [
+        "L",
+        123,
+        323
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "",
+      "WN_Status": "Present",
+      "WN_Synset": "oewn-07021796-n",
+      "WN_Lexname": "noun.communication",
+      "WN_Gloss": "an incomplete piece",
+      "WN_Hypernyms": "piece"
+    }
+  },
+  {
+    "id": 300,
+    "fields": {
+      "Term": "Glossary",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "An alphabetical list of terms relating to a specific subject, text, or dialect, with explanations.",
+      "Etymology": "Mid-14th c., from Latin glossarium 'collection of glosses', from Greek glossarion, diminutive of glossa 'obsolete or foreign word'.",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 9,
+      "Gravity": 0.1,
+      "Lineages": [
+        "L",
+        80,
+        251,
+        73
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "The Greek glossa here is a word that needs explaining (obsolete or foreign); a glossary began as a collection of glosses on such words.",
+      "WN_Status": "Present",
+      "WN_Synset": "oewn-06432424-n",
+      "WN_Lexname": "noun.communication",
+      "WN_Gloss": "an alphabetical list of technical terms in some specialized field of knowledge; usually published as an appendix to a text on that field",
+      "WN_Hypernyms": "wordbook"
+    }
+  },
+  {
+    "id": 302,
+    "fields": {
+      "Term": "Hashtag",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "A word or phrase preceded by a hash symbol (#), used on social media websites and applications to identify messages on a specific topic. Chris Messina proposed it for Twitter in a tweet of 23 August 2007, borrowing the # that IRC networks had used for channels since around 1988.",
+      "Etymology": "hash (the # sign) + tag. Twitter use follows Chris Messina's proposal of 23 August 2007; the # marked groups and topics on IRC from around 1988.",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 5,
+      "Gravity": 0.35,
+      "Lineages": [
+        "L",
+        324,
+        325
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Also a Coinage candidate through Messina's proposal. Filed Mark because the # sign vouches for the sense: a mark that points a message to a topic.",
+      "WN_Status": "Present",
+      "WN_Synset": "oewn-90000101-n",
+      "WN_Lexname": "noun.communication",
+      "WN_Gloss": "metadata tag used on social network and microblogging services which makes it easier for users to find messages with a specific theme or content",
+      "WN_Hypernyms": "tag"
+    }
+  },
+  {
+    "id": 303,
+    "fields": {
+      "Term": "Headnote",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "An introductory note at the beginning of a text, chapter, or section.",
+      "Etymology": "head + note; first known use 1833 (Merriam-Webster).",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 7,
+      "Gravity": 0.05,
+      "Lineages": [
+        "L",
+        251,
+        73
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "In law a headnote is the summary prefixed to the report of a decided case, stating its rulings and main facts.",
+      "WN_Status": "Absent",
+      "WN_Synset": null,
+      "WN_Lexname": null,
+      "WN_Gloss": null,
+      "WN_Hypernyms": null
+    }
+  },
+  {
+    "id": 304,
+    "fields": {
+      "Term": "Hermeneutic Semantic",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "A category of prompts focusing on interpretation of meaning, especially in language.",
+      "Etymology": "Hermeneutic: 1670s, from Greek hermeneutikos 'of or for interpreting', from hermeneutes 'interpreter', from hermeneuein 'to interpret, put into words', of unknown origin.",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 7,
+      "Gravity": 0.1,
+      "Lineages": [
+        "L",
+        326,
+        78
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "The derivation of hermeneuein from Hermes, patron of speech and writing, was once accepted and is now treated as doubtful.",
+      "WN_Status": "Partial",
+      "WN_Synset": "oewn-02852927-a  (head: semantic)",
+      "WN_Lexname": "adj.pert",
+      "WN_Gloss": "of or relating to meaning or the study of meaning",
+      "WN_Hypernyms": null
+    }
+  },
+  {
+    "id": 305,
+    "fields": {
+      "Term": "Highly Prescriptive Prompts",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "Prompts that offer very clear, step-by-step instructions, minimizing ambiguity in the task itself.",
+      "Etymology": "",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 7,
+      "Gravity": 0.05,
+      "Lineages": [
+        "L",
+        321,
+        319
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "",
+      "WN_Status": "Partial",
+      "WN_Synset": "oewn-07024919-n  (head: prompt)",
+      "WN_Lexname": "noun.communication",
+      "WN_Gloss": "a cue given to a performer (usually the beginning of the next line to be spoken)",
+      "WN_Hypernyms": "cue"
+    }
+  },
+  {
+    "id": 306,
+    "fields": {
+      "Term": "Index",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "An alphabetical list of names, subjects, etc., with references to the places where they occur, typically found at the end of a book.",
+      "Etymology": "Late 14th c., 'the forefinger', from Latin index (genitive indicis) 'one who points out; forefinger', from indicare 'to point out' (in- + dicare 'proclaim'; PIE *deik- 'to show'). The book sense, an alphabetical list with page directions, dates to the late 16th c., from Latin titles such as Index Nominum.",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 5,
+      "Gravity": 0.4,
+      "Lineages": [
+        "L",
+        73,
+        238,
+        251
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Index also names Peirce's pointing sign (which the Mark category's own definition borrows) and a numerical scale (WordNet's first sense). The book sense keeps the forefinger's pointing.",
+      "WN_Status": "Present",
+      "WN_Synset": "oewn-06503777-n",
+      "WN_Lexname": "noun.communication",
+      "WN_Gloss": "an alphabetical listing of names and topics along with page numbers where they are discussed",
+      "WN_Hypernyms": "list"
+    }
+  },
+  {
+    "id": 307,
+    "fields": {
+      "Term": "Instruction-set (Yoko Ono's Grapefruit)",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "A collection of instructions for performative or conceptual art, exemplified by Yoko Ono's work. Her Grapefruit (Tokyo: Wunternaum Press, 1964) holds over 150 such instruction works.",
+      "Etymology": "",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 7,
+      "Gravity": 0.15,
+      "Lineages": [
+        "L",
+        321,
+        319
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "",
+      "WN_Status": "Partial",
+      "WN_Synset": "oewn-08013131-n  (head: set)",
+      "WN_Lexname": "noun.group",
+      "WN_Gloss": "a group of things of the same kind that belong together and are so used",
+      "WN_Hypernyms": "collection"
+    }
+  },
+  {
+    "id": 308,
+    "fields": {
+      "Term": "Interface Microcopy",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "Small bits of text on a user interface that guide users or provide context (e.g., button labels, error messages). Joshua Porter introduced the term microcopy in 2009.",
+      "Etymology": "micro- + copy; microcopy in this sense introduced by Joshua Porter (2009).",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 7,
+      "Gravity": 0.3,
+      "Lineages": [
+        "L",
+        327,
+        328
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "",
+      "WN_Status": "Absent",
+      "WN_Synset": "",
+      "WN_Lexname": "",
+      "WN_Gloss": "Not in this sense. WordNet has only microcopy as a verb (oewn-01740404-v: photocopy printed or other graphic matter so that it is reduced in size).",
+      "WN_Hypernyms": ""
+    }
+  },
+  {
+    "id": 309,
+    "fields": {
+      "Term": "Introduction",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "The preliminary part of a book or discourse, leading up to the main subject.",
+      "Etymology": "Late 14th c., from Old French introduccion and Latin introductio 'a leading in', from introducere 'to lead in' (intro- 'inward' + ducere 'to lead'). 'An introductory statement' by the mid-15th c.",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 9,
+      "Gravity": 0.05,
+      "Lineages": [
+        "L",
+        251,
+        73
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "",
+      "WN_Status": "Present",
+      "WN_Synset": "oewn-06408573-n",
+      "WN_Lexname": "noun.communication",
+      "WN_Gloss": "the first section of a communication",
+      "WN_Hypernyms": "section"
+    }
+  },
+  {
+    "id": 310,
+    "fields": {
+      "Term": "ISBN Metadata",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "Information associated with the International Standard Book Number, used for book identification. The 10-digit ISBN was published by ISO in 1970 as ISO 2108, growing out of the nine-digit SBN devised by Gordon Foster for WHSmith; 13 digits became mandatory from 1 January 2007.",
+      "Etymology": "ISBN: International Standard Book Number (ISO 2108, 1970), conceived in the UK by David Whitaker (1967). Metadata, 'data about data': first known use 1983 (Merriam-Webster).",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 7,
+      "Gravity": 0.25,
+      "Lineages": [
+        "L",
+        73,
+        20,
+        329
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "",
+      "WN_Status": "Partial",
+      "WN_Synset": "oewn-08479732-n  (head: metadata)",
+      "WN_Lexname": "noun.group",
+      "WN_Gloss": "data about data",
+      "WN_Hypernyms": "data"
+    }
+  },
+  {
+    "id": 311,
+    "fields": {
+      "Term": "Life Art Prompts",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "Prompts, often influenced by Fluxus, that turn everyday actions, observations, or non-artistic materials into \\\"art\\\" by simply designating them as such or by applying a minimal artistic frame.",
+      "Etymology": "",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 7,
+      "Gravity": 0.05,
+      "Lineages": [
+        "L",
+        319,
+        330
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "",
+      "WN_Status": "Partial",
+      "WN_Synset": "oewn-07024919-n  (head: prompt)",
+      "WN_Lexname": "noun.communication",
+      "WN_Gloss": "a cue given to a performer (usually the beginning of the next line to be spoken)",
+      "WN_Hypernyms": "cue"
+    }
+  },
+  {
+    "id": 312,
+    "fields": {
+      "Term": "Linguistic",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "A category of prompts that explicitly involves language manipulation or analysis.",
+      "Etymology": "",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 9,
+      "Gravity": 0.1,
+      "Lineages": [
+        "L",
+        313
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "",
+      "WN_Status": "Present",
+      "WN_Synset": "oewn-02853330-a",
+      "WN_Lexname": "adj.pert",
+      "WN_Gloss": "consisting of or related to language",
+      "WN_Hypernyms": null
+    }
+  },
+  {
+    "id": 313,
+    "fields": {
+      "Term": "Meme-template",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "A pre-existing format for an image or text that can be adapted to create new memes.",
+      "Etymology": "Meme: coined by Richard Dawkins in The Selfish Gene (1976), from Greek mimeisthai 'to imitate', shaped to echo gene. Template: 1819 in this spelling (templet, 1670s), probably from French templet 'weaver's stretcher', from Latin templum 'plank, rafter'.",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 7,
+      "Gravity": 0.3,
+      "Lineages": [
+        "L",
+        239,
+        325
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Dawkins's meme is any cultural unit passed on by imitation; the meme template is a much narrower thing, a reusable image or text format.",
+      "WN_Status": "Partial",
+      "WN_Synset": "oewn-05947694-n  (head: template)",
+      "WN_Lexname": "noun.cognition",
+      "WN_Gloss": "a model or standard for making comparisons",
+      "WN_Hypernyms": "model"
+    }
+  },
+  {
+    "id": 314,
+    "fields": {
+      "Term": "Meta-Art/Self-Referential Prompts",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "Prompts that refer to the act of creation, art, or the prompt itself, often with a humorous or deconstructive edge.",
+      "Etymology": "",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 7,
+      "Gravity": 0.05,
+      "Lineages": [
+        "L",
+        319
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "",
+      "WN_Status": "Partial",
+      "WN_Synset": "oewn-07024919-n  (head: prompt)",
+      "WN_Lexname": "noun.communication",
+      "WN_Gloss": "a cue given to a performer (usually the beginning of the next line to be spoken)",
+      "WN_Hypernyms": "cue"
+    }
+  },
+  {
+    "id": 315,
+    "fields": {
+      "Term": "Micro-essay",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "A very short essay, typically concise and focused.",
+      "Etymology": "micro- + essay. Essay: 1590s 'trial, attempt', from French essai, from Late Latin exagium 'a weighing'; the sense 'short discursive composition' is first recorded in Francis Bacon, probably imitating Montaigne.",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 7,
+      "Gravity": 0.05,
+      "Lineages": [
+        "L",
+        331,
+        332
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "",
+      "WN_Status": "Partial",
+      "WN_Synset": "oewn-06421205-n  (head: essay)",
+      "WN_Lexname": "noun.communication",
+      "WN_Gloss": "an analytic or interpretive literary composition",
+      "WN_Hypernyms": "writing"
+    }
+  },
+  {
+    "id": 316,
+    "fields": {
+      "Term": "Mnemonic Molt",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "A specific prompt (ID 4) involving stripping adjectives from a corporate jingle.",
+      "Etymology": "Molt: c. 1400 mouten 'to be shed', from Old English mutian 'to change', from Latin mutare 'to change'; the -l- was added in the late 16th c. on the model of fault.",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 3,
+      "Gravity": 0.05,
+      "Lineages": [
+        "L",
+        313
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Molt is carried over from zoology (shedding cuticle or skin) to stripping the adjectives from a jingle; its Latin root mutare means simply to change.",
+      "WN_Status": "Partial",
+      "WN_Synset": "oewn-13538045-n  (head: molt)",
+      "WN_Lexname": "noun.process",
+      "WN_Gloss": "periodic shedding of the cuticle in arthropods or the outer skin in reptiles",
+      "WN_Hypernyms": "shedding"
+    }
+  },
+  {
+    "id": 317,
+    "fields": {
+      "Term": "Motto",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "A short sentence or phrase chosen as encapsulating the beliefs or ideals of an individual, family, or institution.",
+      "Etymology": "1580s, a word or phrase on an emblem explaining its meaning, from Italian motto 'saying, legend on a heraldic design', from Late Latin muttum 'a grunt; a word', from muttire 'to mutter'. 'Maxim adopted as a rule of conduct' from 1796.",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 9,
+      "Gravity": 0.15,
+      "Lineages": [
+        "L",
+        251,
+        72
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "A motto first explained the image of an emblem; as a book or section motto it does the same for a text, close to the epigraph.",
+      "WN_Status": "Present",
+      "WN_Synset": "oewn-07166967-n",
+      "WN_Lexname": "noun.communication",
+      "WN_Gloss": "a favorite saying of a group, organization or individual",
+      "WN_Hypernyms": "saying"
+    }
+  },
+  {
+    "id": 318,
+    "fields": {
+      "Term": "Non-Dictated Fixed Form",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "A category of prompts where the form of the response is fixed, but not explicitly stated in written instructions.",
+      "Etymology": "",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 7,
+      "Gravity": 0.1,
+      "Lineages": [
+        "L",
+        313
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "The attestation's 'snowball' is the Oulipo's rhopalism: each line a single word, each word one letter longer than the last.",
+      "WN_Status": "Partial",
+      "WN_Synset": "oewn-07106984-n  (head: form)",
+      "WN_Lexname": "noun.communication",
+      "WN_Gloss": "an arrangement of the elements in a composition or discourse",
+      "WN_Hypernyms": "writing style"
+    }
+  },
+  {
+    "id": 319,
+    "fields": {
+      "Term": "One-liner",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "A short joke or witty remark.",
+      "Etymology": "one + line + -er; first known use 1962 (Merriam-Webster).",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 7,
+      "Gravity": 0.02,
+      "Lineages": [
+        "L",
+        333
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "",
+      "WN_Status": "Present",
+      "WN_Synset": "oewn-06792481-n",
+      "WN_Lexname": "noun.communication",
+      "WN_Gloss": "a one-line joke",
+      "WN_Hypernyms": "joke"
+    }
+  },
+  {
+    "id": 320,
+    "fields": {
+      "Term": "Paratextual Family",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "Gérard Genette's \\\"thresholds\\\" that stand around a text: preliminaries, peripherals, or finales.",
+      "Etymology": "From Gérard Genette's paratexte (Seuils, 1987; English Paratexts: Thresholds of Interpretation) + family.",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 2,
+      "Gravity": 0.15,
+      "Lineages": [
+        "L",
+        251
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Genette's term is paratext; 'family' is the xagas ontology's grouping, used here as a taxonomy root. See also paratextuality.",
+      "WN_Status": "Partial",
+      "WN_Synset": "oewn-08014145-n  (head: family)",
+      "WN_Lexname": "noun.group",
+      "WN_Gloss": "a collection of things sharing a common attribute",
+      "WN_Hypernyms": "collection"
+    }
+  },
+  {
+    "id": 321,
+    "fields": {
+      "Term": "Perceptual Reframing Prompts",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "Prompts that encourage participants to actively alter their perception of familiar objects, environments, or phenomena.",
+      "Etymology": "",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 7,
+      "Gravity": 0.2,
+      "Lineages": [
+        "L",
+        321,
+        319
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "The Grapefruit page consulted has no piece titled 'Snow Piece'; it has an untitled 1963 instruction about imagining snow falling everywhere.",
+      "WN_Status": "Partial",
+      "WN_Synset": "oewn-07024919-n  (head: prompt)",
+      "WN_Lexname": "noun.communication",
+      "WN_Gloss": "a cue given to a performer (usually the beginning of the next line to be spoken)",
+      "WN_Hypernyms": "cue"
+    }
+  },
+  {
+    "id": 322,
+    "fields": {
+      "Term": "Preface",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "An introduction to a book, typically stating its subject, scope, or aims.",
+      "Etymology": "Late 14th c., 'introduction to the canon of the Mass', also a statement introducing a book, from Old French preface and Medieval Latin prefatia, from Latin praefatio 'fore-speaking', from praefari 'to say beforehand' (prae + fari 'speak').",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 9,
+      "Gravity": 0.05,
+      "Lineages": [
+        "L",
+        251,
+        73
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "The first English sense was liturgical, the preface to the canon of the Mass.",
+      "WN_Status": "Present",
+      "WN_Synset": "oewn-06409546-n",
+      "WN_Lexname": "noun.communication",
+      "WN_Gloss": "a short introductory essay preceding the text of a book",
+      "WN_Hypernyms": "introduction"
+    }
   }
 ]

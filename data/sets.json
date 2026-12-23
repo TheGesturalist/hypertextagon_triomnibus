@@ -4534,5 +4534,53 @@
       "Week_Day": 1,
       "Facet": ""
     }
+  },
+  {
+    "id": 90,
+    "fields": {
+      "Date": 1797984000,
+      "Set_Title": "Trial — Kittler, Discourse Networks 1800/1900, day 2: Its Sources",
+      "Thread": "Day 2 (its sources). 13 source checks against library copies: 7 agree (4 word for word), 2 cut, 2 cut and altered, 2 not checkable here. Pattern: exact about words, free about context. Lacan's 'slightest alteration' (Sheridan, 10310) is about Erasmus and the Reformation, used to date a break c. 1800; Foucault's 'Language to Infinity' (403) exact but stops before 'The space of language today is not defined by rhetoric, but by the Library'; Derrida's 'substitutions of center for center' (682) exact, repurposed; Discipline and Punish (via 2610) loses 'over the body' and prints 'invention' for 'intervention'; Kaufmann's Faust line 1210 gains 'But oh!' (Wild, 6962, n. 41); line numbers 1210–37 confirmed (Wild, Schöne ed.); Nietzsche HAH II §156 (5795) located correctly, last sentence cut; Beyerlen quoted twice from Herbertz 1909 in two Englishes; writing-ball facts agree with Prideaux (7898). Footnote audit: every tenth of 507 Works Cited entries: 0 of 51 owned as cited, 2 in part, 49 absent; the library holds Kittler's theory, not his archive. Claims 4, 9, 11 → Qualified; claim 5 source note. Reception edge: Wutz in Paper Empire (3174) quotes Kittler's Beyerlen. Full-text searches ran on the calibre index directly with a stand-in tokenizer (calibre servers timed out).",
+      "Connection_Kind": [
+        "L",
+        "Genealogy/influence",
+        "Shared form or method"
+      ],
+      "Difficulty": 4,
+      "Themes": "Kittler; Discourse Networks 1800/1900; source criticism; footnote audit; quotation; translation; Faust; Kaufmann; Lacan; Foucault; Derrida; Barthes; Nietzsche; author function; typewriter; Malling-Hansen writing ball; Beyerlen; Herbertz; bibliomancy; apertio libri; Christopher Wild; Library",
+      "Notebook_Prompts": "1. The translators added 'oh!' to Kaufmann's line 1210 and then argued from the sigh. Write a page on a quotation you once improved. At what point does adapting a source to show its point become putting the point into it?\n2. Foucault: 'The space of language today is not defined by rhetoric, but by the Library.' Kittler cut that sentence. Write the paragraph in which Kittler would have to answer it.\n3. Wild's codex is a 'portable random generator' in use since late antiquity. If the random generator is that old, what is left of 1900 as the age of noise? Test three earlier random generators of writing against claim 8.",
+      "Rabbit_Holes": "https://openlibrary.org/books/OL14410939M/Goethe's_Faust\nhttps://www.gutenberg.org/ebooks/2229\nhttps://www.degruyterbrill.com/document/doi/10.1515/9781501741913/html\nhttps://en.wikipedia.org/wiki/Hansen_Writing_Ball\nhttps://thereader.mitpress.mit.edu/how-typing-transformed-nietzsches-consciousness\nhttps://vlp.mpiwg-berlin.mpg.de/references?id=lit7744",
+      "Carry_Quote": "“The space of language today is not defined by rhetoric, but by the Library” — Michel Foucault, 'Language to Infinity', trans. Bouchard and Simon, in Aesthetics, Method, and Epistemology (Calibre 403)",
+      "Status": "New",
+      "Theme_Links": [
+        "L",
+        2456,
+        2457,
+        2475,
+        2200,
+        666,
+        505,
+        2459,
+        2476,
+        1325,
+        1849,
+        237,
+        906,
+        274,
+        2477,
+        2466,
+        2478,
+        2479,
+        2480,
+        2481,
+        2482,
+        2483,
+        1767
+      ],
+      "Method": 18,
+      "Author_Week": 16,
+      "Week_Day": 2,
+      "Facet": ""
+    }
   }
 ]

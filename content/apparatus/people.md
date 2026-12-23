@@ -6,6 +6,7 @@ tags:
 
 Authors, editors, translators and contributors credited across the Triomnibus.
 
+- [[people/denise-markonish-ed|Denise Markonish (ed.)]] — author
 - [[people/friedrich-achleitner|Friedrich Achleitner]] — editor
 - [[people/kathy-acker|Kathy Acker]] — author
 - [[people/giorgio-agamben|Giorgio Agamben]] — author
@@ -49,6 +50,7 @@ Authors, editors, translators and contributors credited across the Triomnibus.
 - [[people/nele-bemong|Nele Bemong]] — editor
 - [[people/walter-benjamin|Walter Benjamin]] — author
 - [[people/geoffrey-bennington|Geoffrey Bennington]] — author, translator
+- [[people/richard-v-benson|Richard V. Benson]] — editor
 - [[people/anna-bostock-berger|Anna Bostock Berger]] — translator
 - [[people/mei-mei-berssenbrugge|Mei-mei Berssenbrugge]] — author
 - [[people/vincenzo-binetti|Vincenzo Binetti]] — translator
@@ -120,6 +122,7 @@ Authors, editors, translators and contributors credited across the Triomnibus.
 - [[people/rachel-douglas|Rachel Douglas]] — author
 - [[people/mary-douglas|Mary Douglas]] — author
 - [[people/l-dowler|L. Dowler]] — editor
+- [[people/eric-downing|Eric Downing]] — editor
 - [[people/caoimhe-doyle|Caoimhe Doyle]] — author
 - [[people/boris-dralyuk|Boris Dralyuk]] — author
 - [[people/christian-moraru-andrei-terian-alexandru-matei-eds-ch-1-by-t|Christian Moraru; Andrei Terian; Alexandru Matei (eds); ch. 1 by Teodora Dumitru]] — author
@@ -186,6 +189,7 @@ Authors, editors, translators and contributors credited across the Triomnibus.
 - [[people/graham-harman|Graham Harman]] — author
 - [[people/john-harman|John Harman]] — translator
 - [[people/tony-hillerman-rosemary-herbert|Tony Hillerman; Rosemary Herbert]] — author
+- [[people/jonathan-m-hess|Jonathan M. Hess]] — editor
 - [[people/ryan-heuser|Ryan Heuser]] — author
 - [[people/ian-higgins|Ian Higgins]] — contributor
 - [[people/ken-hirschkop|Ken Hirschkop]] — author
@@ -236,6 +240,7 @@ Authors, editors, translators and contributors credited across the Triomnibus.
 - [[people/arnold-krupat|Arnold Krupat]] — author
 - [[people/frank-kuppner|Frank Kuppner]] — author
 - [[people/okura-kyojin|Okura Kyojin]] — translator
+- [[people/jacques-lacan|Jacques Lacan]] — author
 - [[people/armin-lange|Armin Lange]] — editor
 - [[people/ronald-latham|Ronald Latham]] — translator
 - [[people/comte-de-lautreamont|Comte de Lautréamont]] — author
@@ -296,6 +301,7 @@ Authors, editors, translators and contributors credited across the Triomnibus.
 - [[people/joachim-neugroschel|Joachim Neugroschel]] — translator
 - [[people/channa-newman|Channa Newman]] — translator
 - [[people/bran-nicol|Bran Nicol]] — author
+- [[people/friedrich-nietzsche|Friedrich Nietzsche]] — author
 - [[people/andrej-nikolaidis|Andrej Nikolaidis]] — author
 - [[people/kinya-nishi|Kinya Nishi]] — author
 - [[people/ojiu-norinaga|Ojiu Norinaga]] — translator
@@ -323,6 +329,7 @@ Authors, editors, translators and contributors credited across the Triomnibus.
 - [[people/mark-allan-powell|Mark Allan Powell]] — author
 - [[people/anthony-powell|Anthony Powell]] — author
 - [[people/eric-prenowitz|Eric Prenowitz]] — translator
+- [[people/sue-prideaux|Sue Prideaux]] — author
 - [[people/gerald-prince|Gerald Prince]] — author
 - [[people/thomas-de-quincey|Thomas De Quincey]] — author
 - [[people/paul-rabinow|Paul Rabinow]] — author
@@ -356,6 +363,7 @@ Authors, editors, translators and contributors credited across the Triomnibus.
 - [[people/michel-serres|Michel Serres]] — author
 - [[people/brian-w-shaffer|Brian W. Shaffer]] — editor
 - [[people/fred-r-shapiro|Fred R. Shapiro]] — editor
+- [[people/rone-shavers|Rone Shavers]] — editor
 - [[people/alan-sheridan|Alan Sheridan]] — translator
 - [[people/victor-shklovsky|Victor Shklovsky]] — author
 - [[people/richard-sieburth|Richard Sieburth]] — translator
@@ -374,6 +382,7 @@ Authors, editors, translators and contributors credited across the Triomnibus.
 - [[people/j-p-sullivan|J. P. Sullivan]] — translator
 - [[people/jonathan-swift|Jonathan Swift]] — author
 - [[people/peter-szendy|Peter Szendy]] — author
+- [[people/joseph-tabbi|Joseph Tabbi]] — editor
 - [[people/jeremy-tambling|Jeremy Tambling]] — author
 - [[people/jun-ichiro-tanizaki|Jun'ichirō Tanizaki]] — author
 - [[people/donald-s-taylor|Donald S. Taylor]] — author
@@ -397,6 +406,7 @@ Authors, editors, translators and contributors credited across the Triomnibus.
 - [[people/randall-white|Randall White]] — contributor
 - [[people/heather-andrea-williams|Heather Andrea Williams]] — author
 - [[people/tyler-m-williams|Tyler M. Williams]] — editor
+- [[people/gilda-williams|Gilda Williams]] — editor
 - [[people/michael-williamson|Michael Williamson]] — contributor
 - [[people/martin-wilson|Martin Wilson]] — translator
 - [[people/stanislaw-ignacy-witkiewicz|Stanislaw Ignacy Witkiewicz]] — author

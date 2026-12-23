@@ -16,6 +16,7 @@ tags:
 - [[shadows/2026-11-25-shadow-jacques-derrida-day-2-the-last-word-changes|Shadow — Jacques Derrida, day 2: The Last Word Changes]] (2026-11-25)
 - [[shadows/2026-11-29-shadow-jacques-derrida-day-6-the-quoter-quoted-bac|Shadow — Jacques Derrida, day 6: The Quoter Quoted Back]] (2026-11-29)
 - [[sets/a-work-on-trial/2026-12-02-trial-auerbach-mimesis-day-2-the-gloss-in-the-brac|Trial — Auerbach, Mimesis, day 2: The Gloss in the Brackets]] (2026-12-02)
+- [[sets/a-work-on-trial/2026-12-23-trial-kittler-discourse-networks-1800-1900-day-2-i|Trial — Kittler, Discourse Networks 1800/1900, day 2: Its Sources]] (2026-12-23)
 
 ## Books
 
