@@ -9522,5 +9522,803 @@
       "WN_Gloss": "a short introductory essay preceding the text of a book",
       "WN_Hypernyms": "introduction"
     }
+  },
+  {
+    "id": 323,
+    "fields": {
+      "Term": "Procedural",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "A category of prompts that involves a set of steps or a specific method to be followed.",
+      "Etymology": "1876, procedure + -al. Procedure: 1610s 'fact or manner of proceeding', from French procédure, from Old French proceder 'to proceed'.",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 9,
+      "Gravity": 0.15,
+      "Lineages": [
+        "L",
+        313
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "",
+      "WN_Status": "Present",
+      "WN_Synset": "oewn-03114655-a",
+      "WN_Lexname": "adj.pert",
+      "WN_Gloss": "of or relating to procedure",
+      "WN_Hypernyms": null
+    }
+  },
+  {
+    "id": 324,
+    "fields": {
+      "Term": "Prompt",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "An instruction or cue for a creative task or performance.",
+      "Etymology": "Latin promptus, past participle of promere 'to bring forth' (pro 'forward' + emere 'to take'). Verb mid-14th c. 'to incite'; the theatrical sense, helping a speaker with lines, by the 1670s; noun 'a hint' from the 1590s; the computer sense by 1977.",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 9,
+      "Gravity": 0.1,
+      "Lineages": [
+        "L",
+        319,
+        320
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "The word moves between the theatre (a cue for a performer), computing (a request for input, 1977) and generative writing and AI; the received sense here is the performer's cue extended to instructions for a task.",
+      "WN_Status": "Present",
+      "WN_Synset": "oewn-07024919-n",
+      "WN_Lexname": "noun.communication",
+      "WN_Gloss": "a cue given to a performer (usually the beginning of the next line to be spoken)",
+      "WN_Hypernyms": "cue"
+    }
+  },
+  {
+    "id": 325,
+    "fields": {
+      "Term": "Pull-quote",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "A short extract from an article or text, typically placed in a box or in a larger typeface on the same page, to attract attention.",
+      "Etymology": "pull + quote; first known use 1978 (Merriam-Webster).",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 7,
+      "Gravity": 0.25,
+      "Lineages": [
+        "L",
+        73,
+        251
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "",
+      "WN_Status": "Partial",
+      "WN_Synset": "oewn-06625409-n  (head: quote)",
+      "WN_Lexname": "noun.communication",
+      "WN_Gloss": "a passage or expression that is quoted or cited",
+      "WN_Hypernyms": "excerpt"
+    }
+  },
+  {
+    "id": 326,
+    "fields": {
+      "Term": "QR Code",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "A type of barcode that can be read by smartphones, linking to digital content. Invented in 1994 by Masahiro Hara of the Japanese company Denso Wave for labelling automobile parts; QR stands for 'quick response'.",
+      "Etymology": "QR, 'quick response' + code. Invented by Masahiro Hara at Denso Wave (1994).",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 5,
+      "Gravity": 0.45,
+      "Lineages": [
+        "L",
+        341,
+        325
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "A sign on a surface that means only by pointing elsewhere (a link), hence Mark. Also arguably Coinage through Denso Wave's naming.",
+      "WN_Status": "Partial",
+      "WN_Synset": "oewn-89822606-n  (head: code)",
+      "WN_Lexname": "noun.communication",
+      "WN_Gloss": "a series of letters, numbers or symbols assigned to something for the purpose of classification or identification",
+      "WN_Hypernyms": "marker"
+    }
+  },
+  {
+    "id": 328,
+    "fields": {
+      "Term": "Score (Fluxus event-score, Cage's musical scores)",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "Instructions for a performance, often minimal and open to interpretation, particularly in Fluxus and experimental music.",
+      "Etymology": "Late Old English scoru 'twenty', from Old Norse skor 'mark, notch, incision' (PIE *sker- 'to cut'), probably from counting by cutting one notch per twenty. The musical sense, 1701, comes from the bracket that joins related staves.",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 3,
+      "Gravity": 0.35,
+      "Lineages": [
+        "L",
+        75,
+        320,
+        319
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Carried from the tally notch to printed music (1701) and then to Fluxus and Cage, where the score instructs rather than notates: 4′33″ (1952) tells performers not to play.",
+      "WN_Status": "Present",
+      "WN_Synset": "oewn-06828572-n",
+      "WN_Lexname": "noun.communication",
+      "WN_Gloss": "a written form of a musical composition; parts for different instruments appear on separate staves on large pages",
+      "WN_Hypernyms": "sheet music"
+    }
+  },
+  {
+    "id": 329,
+    "fields": {
+      "Term": "Section Motto",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "A short statement or phrase at the beginning of a section of a text.",
+      "Etymology": "",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 7,
+      "Gravity": 0.05,
+      "Lineages": [
+        "L",
+        251,
+        73
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "",
+      "WN_Status": "Partial",
+      "WN_Synset": "oewn-07166967-n  (head: motto)",
+      "WN_Lexname": "noun.communication",
+      "WN_Gloss": "a favorite saying of a group, organization or individual",
+      "WN_Hypernyms": "saying"
+    }
+  },
+  {
+    "id": 331,
+    "fields": {
+      "Term": "Speculative",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "A category of prompts that encourages imaginative exploration of possibilities.",
+      "Etymology": "Late 14th c. speculatif 'theoretical', from Late Latin speculativus, from speculari 'to observe', based on specere 'to look at' (PIE *spek-). 'Contemplative' from the late 15th c.; the financial sense from 1763.",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 9,
+      "Gravity": 0.15,
+      "Lineages": [
+        "L",
+        321
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Speculation begins as looking (speculari, 'to observe'); WordNet's first sense is the financial one, which the received sense here does not take.",
+      "WN_Status": "Present",
+      "WN_Synset": "oewn-00865005-s",
+      "WN_Lexname": "adj.all",
+      "WN_Gloss": "not based on fact or investigation",
+      "WN_Hypernyms": ""
+    }
+  },
+  {
+    "id": 332,
+    "fields": {
+      "Term": "Subtitle",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "A secondary title of a book or other publication.",
+      "Etymology": "1825 for a secondary title of a literary work, from sub- 'under, subordinate' + title. The film sense (caption or dialogue text) by 1908.",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 7,
+      "Gravity": 0.05,
+      "Lineages": [
+        "L",
+        251,
+        73
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "",
+      "WN_Status": "Present",
+      "WN_Synset": "oewn-06358407-n",
+      "WN_Lexname": "noun.communication",
+      "WN_Gloss": "secondary or explanatory title",
+      "WN_Hypernyms": "title"
+    }
+  },
+  {
+    "id": 333,
+    "fields": {
+      "Term": "Thought Experiment",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "A category of prompts that involves imagining a scenario to explore its implications.",
+      "Etymology": "Calque of German Gedankenexperiment, first used by Hans Christian Ørsted c. 1812; Ernst Mach used it c. 1883; the English form first appears in the 1897 translation of a Mach paper.",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 7,
+      "Gravity": 0.1,
+      "Lineages": [
+        "L",
+        340,
+        339,
+        321
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "In philosophy and physics a thought experiment tests an idea by imagining a scenario; the xagas sense makes it a category of art prompts, which imagine without testing.",
+      "WN_Status": "Partial",
+      "WN_Synset": "oewn-05806051-n  (head: experiment)",
+      "WN_Lexname": "noun.cognition",
+      "WN_Gloss": "the testing of an idea",
+      "WN_Hypernyms": "inquiry"
+    }
+  },
+  {
+    "id": 334,
+    "fields": {
+      "Term": "TitlePage",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "The page at the front of a book that gives the title, author, and publisher.",
+      "Etymology": "",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 7,
+      "Gravity": 0.05,
+      "Lineages": [
+        "L",
+        251,
+        73
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "",
+      "WN_Status": "Present",
+      "WN_Synset": "oewn-06268230-n",
+      "WN_Lexname": "noun.communication",
+      "WN_Gloss": "a page of a book displaying the title and author and publisher",
+      "WN_Hypernyms": "page"
+    }
+  },
+  {
+    "id": 335,
+    "fields": {
+      "Term": "Tweet",
+      "Status": "Auto",
+      "My_Definition": null,
+      "Received_Definition": "A short message posted on the Twitter social media service.",
+      "Etymology": "",
+      "Original_Script": "",
+      "Pronunciation": null,
+      "Language": "",
+      "Category": 3,
+      "Gravity": 0.05,
+      "Lineages": [
+        "L",
+        325
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Carried from a bird's weak chirp (WordNet's first sense) to a post on Twitter.",
+      "WN_Status": "Present",
+      "WN_Synset": "oewn-90000061-n",
+      "WN_Lexname": "noun.communication",
+      "WN_Gloss": "A post on the social media site Twitter",
+      "WN_Hypernyms": "post"
+    }
+  },
+  {
+    "id": 336,
+    "fields": {
+      "Term": "UX Placeholder",
+      "Status": "Auto",
+      "My_Definition": null,
+      "Received_Definition": "Temporary text or design elements in a user interface, indicating where content will eventually go.",
+      "Etymology": "",
+      "Original_Script": "",
+      "Pronunciation": null,
+      "Language": "",
+      "Category": 7,
+      "Gravity": 0.3,
+      "Lineages": [
+        "L",
+        328,
+        342
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "The attested placeholder, lorem ipsum, is a corrupted passage of Cicero's De finibus bonorum et malorum; the version in use traces to Letraset transfer sheets (1966). Placeholder text is real text made unreadable on purpose.",
+      "WN_Status": "Partial",
+      "WN_Synset": "oewn-07286183-n  (head: placeholder)",
+      "WN_Lexname": "noun.communication",
+      "WN_Gloss": "a symbol in a logical or mathematical expression that can be replaced by the name of any member of specified set",
+      "WN_Hypernyms": "variable"
+    }
+  },
+  {
+    "id": 337,
+    "fields": {
+      "Term": "White-space pause",
+      "Status": "Auto",
+      "My_Definition": null,
+      "Received_Definition": "An intentional break or empty space in a text or performance, often to create emphasis or reflection.",
+      "Etymology": "",
+      "Original_Script": "",
+      "Pronunciation": null,
+      "Language": "",
+      "Category": 7,
+      "Gravity": 0.3,
+      "Lineages": [
+        "L",
+        75
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "The attested 4′33″ (1952) is not empty: Cage meant the ambient sound during its silence to be part of the performance, so the pause is filled by whatever the frame admits.",
+      "WN_Status": "Partial",
+      "WN_Synset": "oewn-15295994-n  (head: pause)",
+      "WN_Lexname": "noun.time",
+      "WN_Gloss": "a time interval during which there is a temporary cessation of something",
+      "WN_Hypernyms": "time interval"
+    }
+  },
+  {
+    "id": 338,
+    "fields": {
+      "Term": "Exilic Reading",
+      "Status": "Auto",
+      "My_Definition": "Interrogating a text for ruptures and displaced 'bastard' concepts it hides.",
+      "Received_Definition": "Not an established term. The import glosses it as philological interrogation: historical and linguistic study of a text to bring out hidden contexts and structural gaps. In received usage 'exilic' refers to the Babylonian exile of the Jews (586–537 BCE) and the writings of that period.",
+      "Etymology": "exile + -ic (cf. pre-exilic, 1884). Exile: c. 1300, from Old French exil and Latin exilium 'banishment', from exul 'banished person' (ex 'away').",
+      "Original_Script": "",
+      "Pronunciation": "Philological interrogation",
+      "Language": "",
+      "Category": 3,
+      "Gravity": 0.1,
+      "Lineages": [
+        "L",
+        123,
+        81
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Exile, a political and legal banishment, is carried over into a way of reading. Not to be confused with exilic as a period term in biblical scholarship.",
+      "WN_Status": "Partial",
+      "WN_Synset": "oewn-07188417-n  (head: reading)",
+      "WN_Lexname": "noun.communication",
+      "WN_Gloss": "a particular interpretation or performance",
+      "WN_Hypernyms": "interpretation"
+    }
+  },
+  {
+    "id": 339,
+    "fields": {
+      "Term": "Ontological Physics",
+      "Status": "Auto",
+      "My_Definition": "Baseline reality and structural integrity required for an anomaly to exist.",
+      "Received_Definition": "Not an established term; the import glosses it as the study of being or reality. Ontology, the study of being, entered English in the 1660s.",
+      "Etymology": "Ontology: 1660s (first used by Gideon Harvey), from Modern Latin ontologia (c. 1600), onto- + -logy. Physics + ontological.",
+      "Original_Script": "",
+      "Pronunciation": "Study of being/reality",
+      "Language": "",
+      "Category": 7,
+      "Gravity": 0.05,
+      "Lineages": [
+        "L",
+        345
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "",
+      "WN_Status": "Partial",
+      "WN_Synset": "oewn-06104194-n  (head: physics)",
+      "WN_Lexname": "noun.cognition",
+      "WN_Gloss": "the physical properties, phenomena, and laws of something",
+      "WN_Hypernyms": "natural science"
+    }
+  },
+  {
+    "id": 340,
+    "fields": {
+      "Term": "Spiral Narrative",
+      "Status": "Auto",
+      "My_Definition": "A narrative mechanic that resists the circle and line to expand outward across genres.",
+      "Received_Definition": "Not an established term; the import glosses it as non-linear storytelling. A spiral is a curve that circles a center at increasing distance, so a spiral narrative returns to its matter while moving outward.",
+      "Etymology": "Spiral: 1550s, from French spiral and Medieval Latin spiralis, from Latin spira 'coil, twist', from Greek speira 'a winding, a coil'.",
+      "Original_Script": "",
+      "Pronunciation": "Non-linear storytelling",
+      "Language": "",
+      "Category": 3,
+      "Gravity": 0.35,
+      "Lineages": [
+        "L",
+        92,
+        346
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "A geometric figure carried into narrative. See also Spiralism in the Lexicon (Frankétienne, Fignolé, Philoctète).",
+      "WN_Status": "Partial",
+      "WN_Synset": "oewn-07235754-n  (head: narrative)",
+      "WN_Lexname": "noun.communication",
+      "WN_Gloss": "a message that tells the particulars of an act or occurrence or course of events; presented in writing or drama or cinema or as a radio or television program",
+      "WN_Hypernyms": "message"
+    }
+  },
+  {
+    "id": 342,
+    "fields": {
+      "Term": "Doxa",
+      "Status": "Auto",
+      "My_Definition": "Sanctioned, unexamined consensus of the dominant worldview; the static foil to abductive friction.",
+      "Received_Definition": "Greek for common belief or popular opinion; in Plato it is set against episteme, knowledge. Pierre Bourdieu, in Outline of a Theory of Practice (1972; English 1977), uses it for a society's taken-for-granted, unquestioned truths, as against opinion, which can be openly contested.",
+      "Etymology": "Greek doxa, from dokein 'to appear, seem, think, accept'. The Septuagint used it for Hebrew kavod 'glory', the source of the religious sense behind orthodoxy.",
+      "Original_Script": "δόξα",
+      "Pronunciation": "Common belief / popular opinion",
+      "Language": "Ancient Greek",
+      "Category": 1,
+      "Gravity": 0.05,
+      "Lineages": [
+        "L",
+        97,
+        334
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "The Lexicon's sense (unexamined, sanctioned consensus) follows Bourdieu's doxa rather than Plato's opinion. The Septuagint's 'glory' sense is a separate line of descent.",
+      "WN_Status": "Absent",
+      "WN_Synset": null,
+      "WN_Lexname": null,
+      "WN_Gloss": null,
+      "WN_Hypernyms": null
+    }
+  },
+  {
+    "id": 343,
+    "fields": {
+      "Term": "Noesis",
+      "Status": "Auto",
+      "My_Definition": "Piercing, unmediated insight achieved when stepping outside doxa; the spark in the gesturalism lab.",
+      "Received_Definition": "Greek for the activity of the intellect (nous). In Plato's Republic it is the highest level of the divided line; in the Brentano–Husserl tradition of intentionality it is a technical term.",
+      "Etymology": "",
+      "Original_Script": "",
+      "Pronunciation": "Intellectual intuition",
+      "Language": "Ancient Greek",
+      "Category": 1,
+      "Gravity": 0.1,
+      "Lineages": [
+        "L",
+        97,
+        335,
+        119
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "WordNet files noesis under cognition in general; the Lexicon's sense is narrower, an unmediated insight outside doxa, close to the top of Plato's divided line.",
+      "WN_Status": "Present",
+      "WN_Synset": "oewn-00023451-n",
+      "WN_Lexname": "noun.Tops",
+      "WN_Gloss": "the psychological result of perception and learning and reasoning",
+      "WN_Hypernyms": "psychological feature"
+    }
+  },
+  {
+    "id": 344,
+    "fields": {
+      "Term": "Doxanoesis",
+      "Status": "Auto",
+      "My_Definition": "The cognitive reframing where an inherited bias (doxa) is illuminated by high-level intuitive reasoning (noesis).",
+      "Received_Definition": "A neologism of the xagas lexicon joining doxa (common belief) and noesis (intellectual insight); no use outside this project was found.",
+      "Etymology": "Neologism: Greek doxa 'opinion, belief' + noesis 'activity of the intellect'.",
+      "Original_Script": "",
+      "Pronunciation": "Neologism (Bridge of Belief)",
+      "Language": "",
+      "Category": 7,
+      "Gravity": 0.05,
+      "Lineages": [
+        "L",
+        97
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "",
+      "WN_Status": "Absent",
+      "WN_Synset": null,
+      "WN_Lexname": null,
+      "WN_Gloss": null,
+      "WN_Hypernyms": null
+    }
+  },
+  {
+    "id": 345,
+    "fields": {
+      "Term": "Willful Ignorance",
+      "Status": "Auto",
+      "My_Definition": "The dominant system's defense mechanism; the active refusal to engage with the shadow episteme.",
+      "Received_Definition": "Deliberately keeping oneself unaware of facts one could know. In law (also called willful blindness) it can satisfy a knowledge requirement; English courts adopted the doctrine first, and Edwards (1954) named R v Sleep as the first case to give it judicial approval.",
+      "Etymology": "",
+      "Original_Script": "",
+      "Pronunciation": "Intentional avoidance of facts",
+      "Language": "",
+      "Category": 7,
+      "Gravity": 0.05,
+      "Lineages": [
+        "L",
+        168
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "In law it is an individual's substitute for knowledge, not negligence; the Lexicon's sense makes it a system's defence mechanism.",
+      "WN_Status": "Partial",
+      "WN_Synset": "oewn-05997167-n  (head: ignorance)",
+      "WN_Lexname": "noun.cognition",
+      "WN_Gloss": "the lack of knowledge or education",
+      "WN_Hypernyms": "content"
+    }
+  },
+  {
+    "id": 346,
+    "fields": {
+      "Term": "Skotos (Skothos)",
+      "Status": "Auto",
+      "My_Definition": "The necessary obscurity or 'dark matter' of the vault where undocumented, exilic ideas gestate.",
+      "Received_Definition": "Ancient Greek for darkness or gloom: of death, of the netherworld, of the womb; also blindness, figurative obscurity, and the dark or shadowed part of a picture.",
+      "Etymology": "From Proto-Indo-European *skĥ₃tos, from *(s)ḱeh₃- 'shadow, darkness'; cognate with Old English sceadu 'shadow'.",
+      "Original_Script": "σκότος",
+      "Pronunciation": "/skó.tos/ (Attic)",
+      "Language": "Ancient Greek",
+      "Category": 1,
+      "Gravity": 0.2,
+      "Lineages": [
+        "L",
+        137
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "The variant 'Skothos' in the term is not a form given in the source consulted. The sense 'shadowed part of a picture' ties the word to the visual.",
+      "WN_Status": "Absent",
+      "WN_Synset": null,
+      "WN_Lexname": null,
+      "WN_Gloss": null,
+      "WN_Hypernyms": null
+    }
+  },
+  {
+    "id": 347,
+    "fields": {
+      "Term": "Patra Nullius",
+      "Status": "Auto",
+      "My_Definition": "The stateless territory of the bastard; an unclaimed intellectual topography for the Warburg Graph.",
+      "Received_Definition": "A neologism modeled on terra nullius, 'nobody's land': the international-law principle by which territory belonging to no recognized sovereign could be acquired by occupation, used to justify colonization and rejected for Australia in Mabo v Queensland (No 2) (1992). No use of 'patra nullius' outside this project was found.",
+      "Etymology": "Greek patra 'fatherland, native land' (from patēr 'father'; compare Latin patria) + Latin nullius 'of no one', after terra nullius.",
+      "Original_Script": "",
+      "Pronunciation": "Terra Nullius (Nobody's land)",
+      "Language": "",
+      "Category": 7,
+      "Gravity": 0.3,
+      "Lineages": [
+        "L",
+        110,
+        336,
+        8
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "A hybrid: Greek patra grafted onto Latin nullius, and 'fatherland of no one' in place of terra's 'land'. Some writers derive terra nullius from Roman res nullius; Benton and Straumann say only by analogy.",
+      "WN_Status": "Absent",
+      "WN_Synset": null,
+      "WN_Lexname": null,
+      "WN_Gloss": null,
+      "WN_Hypernyms": null
+    }
+  },
+  {
+    "id": 348,
+    "fields": {
+      "Term": "The Rotating Other",
+      "Status": "Auto",
+      "My_Definition": "The infinite, empathetic feedback loop of observing the self as an outsider to displace narrative perspective.",
+      "Received_Definition": "Not an established term. It builds on the Other of philosophy: for Hegel a constituent of self-consciousness, for Husserl an alter ego, for Levinas prior to the self, for Lacan the symbolic order.",
+      "Etymology": "",
+      "Original_Script": "",
+      "Pronunciation": "The concept of the 'other'",
+      "Language": "",
+      "Category": 7,
+      "Gravity": 0.05,
+      "Lineages": [
+        "L",
+        253,
+        337,
+        338,
+        125
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "",
+      "WN_Status": "Absent",
+      "WN_Synset": "",
+      "WN_Lexname": "",
+      "WN_Gloss": "Not in this sense. WordNet has other only as an adjective (oewn-02076759-a: not the same one or ones already mentioned or implied).",
+      "WN_Hypernyms": ""
+    }
+  },
+  {
+    "id": 349,
+    "fields": {
+      "Term": "Recursion",
+      "Status": "Auto",
+      "My_Definition": "The structural mirror; narratively mimicking a system within a system to create the vertigo of the 'rotating other'.",
+      "Received_Definition": "The repeated application of a rule, function or definition to its own results, as when a procedure is defined in terms of itself.",
+      "Etymology": "1610s 'return, backward movement', from Latin recursio 'a running backward', from recurrere 'run back' (re- + currere 'to run').",
+      "Original_Script": "",
+      "Pronunciation": "Repeated application of a rule",
+      "Language": "",
+      "Category": 3,
+      "Gravity": 0.3,
+      "Lineages": [
+        "L",
+        35,
+        240
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Carried from mathematics and computing into narrative (a system mirrored within a system). The Latin root means only a running back.",
+      "WN_Status": "Present",
+      "WN_Synset": "oewn-05856884-n",
+      "WN_Lexname": "noun.cognition",
+      "WN_Gloss": "(mathematics) an expression such that each term is generated by repeating a particular mathematical operation; also, the repeated application or execution of a pattern, function or definition; an expression that is recursive",
+      "WN_Hypernyms": "rule"
+    }
+  },
+  {
+    "id": 350,
+    "fields": {
+      "Term": "Apoptosis",
+      "Status": "Auto",
+      "My_Definition": "The systematic purging of obsolete or destabilizing concepts to maintain the structural integrity of the shadow framework.",
+      "Received_Definition": "Programmed cell death: a cell uses its own machinery to kill itself, which lets organisms control cell numbers and remove cells that threaten them. The term was suggested by James Cormack and used by Kerr, Wyllie and Currie in the British Journal of Cancer (1972).",
+      "Etymology": "Greek apoptosis, used of the 'dropping off' or 'falling off' of petals or leaves; suggested by James Cormack for Kerr, Wyllie and Currie (1972).",
+      "Original_Script": "",
+      "Pronunciation": "Programmed cell death",
+      "Language": "",
+      "Category": 3,
+      "Gravity": 0.02,
+      "Lineages": [
+        "L",
+        343,
+        344
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "The Lexicon carries the biological term over to a framework purging its own concepts. The Greek image is leaves falling, not death.",
+      "WN_Status": "Present",
+      "WN_Synset": "oewn-11506781-n",
+      "WN_Lexname": "noun.phenomenon",
+      "WN_Gloss": "a type of cell death in which the cell uses specialized cellular machinery to kill itself; a cell suicide mechanism that enables metazoans to control cell number and eliminate cells that threaten the animal's survival",
+      "WN_Hypernyms": "necrobiosis"
+    }
   }
 ]

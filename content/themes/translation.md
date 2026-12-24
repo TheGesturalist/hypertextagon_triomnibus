@@ -29,6 +29,7 @@ tags:
 - [[sets/a-work-on-trial/2026-12-15-trial-bakhtin-the-dialogic-imagination-day-2-the-w|Trial — Bakhtin, The Dialogic Imagination, day 2: The Widow's Maid Quotes Virgil]] (2026-12-15)
 - [[sets/a-work-on-trial/2026-12-22-trial-kittler-discourse-networks-1800-1900-day-1-t|Trial — Kittler, Discourse Networks 1800/1900, day 1: The Case for the Book]] (2026-12-22)
 - [[sets/a-work-on-trial/2026-12-23-trial-kittler-discourse-networks-1800-1900-day-2-i|Trial — Kittler, Discourse Networks 1800/1900, day 2: Its Sources]] (2026-12-23)
+- [[sets/a-work-on-trial/2026-12-24-trial-kittler-discourse-networks-1800-1900-day-3-c|Trial — Kittler, Discourse Networks 1800/1900, day 3: Counterexamples I, 1800]] (2026-12-24)
 
 ## Books
 
@@ -57,6 +58,7 @@ tags:
 - [[books/6177-dialogism-bakhtin-and-his-world|Dialogism: Bakhtin and His World]]
 - [[books/6595-schizoanalytic-cartographies|Schizoanalytic Cartographies]]
 - [[books/6729-heterocosmica-fiction-and-possible-worlds|Heterocosmica: Fiction and Possible Worlds]]
+- [[books/6778-dreaming-in-books-the-making-of-the-bibliographic|Dreaming in Books: The Making of the Bibliographic Imagination in the Romantic Age]]
 - [[books/6907-discourse-networks-1800-1900|Discourse Networks 1800/1900]]
 - [[books/8496-complete-works-of-thomas-de-quincey-with-illustrat|Complete Works of Thomas De Quincey (With Illustrations)]]
 - [[books/10089-memorial-a-version-of-homer-s-iliad|Memorial: A Version of Homer's Iliad]]

@@ -3673,5 +3673,35 @@
       "Evidence": "Quotes Kittler's quotation of Herbertz's quotation of Beyerlen (DN p. 195, n. 87), with two words changed ('a paper' for 'the paper'; 'is not only' for 'not only is'). Used to argue the typewriter severs body from letter in Gaddis.",
       "Verified": true
     }
+  },
+  {
+    "id": 246,
+    "fields": {
+      "Week": 16,
+      "Set": 91,
+      "Citing_Calibre_ID": 6778,
+      "Citing_Title": "Dreaming in Books: The Making of the Bibliographic Imagination in the Romantic Age",
+      "Citing_Author": "Andrew Piper",
+      "Relation": "Argues with",
+      "Quote": "“Such romantic writers did not write around writing, in Kittler’s formulation, but crucially wrote about writing itself.” (p. 13); “In place of Friedrich Kittler’s tripartite 1800 / 1900 / 2000 media paradigm of universality, differentiation, and convergence” (p. 240)",
+      "Location": "Introduction pp. 12–13 (quoting DN p. 140, n. 62); p. 75 (the double, quoting Literature, Media, Information Systems p. 90); Afterword p. 240",
+      "Evidence": "Quotes DN p. 140 ('Poets in the discourse network of 1800 write around their own writing') and reverses it; on the romantic double, revises Kittler's 'Doubles ... originated in the classroom where we learn to read correctly'; in the afterword replaces the 1800/1900/2000 epochs with 'persistent recurrence of media differentiation'. Ch. 5 on women translators bears on claim 6.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 247,
+    "fields": {
+      "Week": 16,
+      "Set": 91,
+      "Citing_Calibre_ID": 6915,
+      "Citing_Title": "The Anthology and the Rise of the Novel: From Richardson to George Eliot",
+      "Citing_Author": "Leah Price",
+      "Relation": "Mentions",
+      "Quote": "“Similarly, Friedrich Kittler argues that in late-eighteenth-century Germany anthologies responded to elites’ anxiety about the perceived explosion of reading: the anthology replaced the Bible as the book that unified a culture”",
+      "Location": "Endnote (PDF p. 169; page numbers lost in the text layer); Bibliography (PDF p. 218)",
+      "Evidence": "An approving paraphrase placed beside Engelsing and Darnton on the 'reading revolution'; DN page numbers lost in the text layer. Agreement, not argument.",
+      "Verified": true
+    }
   }
 ]

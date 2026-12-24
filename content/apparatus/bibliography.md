@@ -4,7 +4,7 @@ tags:
   - apparatus
 ---
 
-All 315 distinct books resurfaced across 90 daily readings, alphabetical by first credited name. Calibre IDs refer to the Scribrarium catalogue.
+All 319 distinct books resurfaced across 91 daily readings, alphabetical by first credited name. Calibre IDs refer to the Scribrarium catalogue.
 
 - [[people/denise-markonish-ed|Denise Markonish (ed.)]]. *[[books/11174-explode-every-day-an-inquiry-into-the-phenomena-of|Explode Every Day: An Inquiry Into the Phenomena of Wonder]]*. 2016. Calibre ID 11174.
 - [[people/kathy-acker|Kathy Acker]]. *[[books/10951-blood-and-guts-in-high-school|Blood and Guts in High School]]*. 1978/1984 (Penguin Classics EPUB 2017). Calibre ID 10951.
@@ -168,6 +168,7 @@ All 315 distinct books resurfaced across 90 daily readings, alphabetical by firs
 - [[people/xavier-de-maistre-intro-richard-howard|Xavier de Maistre; intro. Richard Howard]]. *[[books/2031-voyage-around-my-room|Voyage Around My Room]]*. 1794. Calibre ID 2031.
 - [[people/suzanne-p-hudson|Suzanne P. Hudson]]. *[[books/13363-agnes-martin-night-sea|Agnes Martin: Night Sea]]*. 2016. Calibre ID 13363.
 - [[people/tim-ingold|Tim Ingold]]. *[[books/10557-lines-a-brief-history|Lines: A Brief History]]*. 2007. Calibre ID 10557.
+- [[people/h-j-jackson|H. J. Jackson]]. *[[books/5645-romantic-readers-the-evidence-of-marginalia|Romantic Readers: The Evidence of Marginalia]]*. 2005. Calibre ID 5645.
 - [[people/joao-almino-elizabeth-jackson|João Almino; Elizabeth Jackson]]. *[[books/2269-the-book-of-emotions|The Book of Emotions]]*. 2012. Calibre ID 2269.
 - [[people/clive-james|Clive James]]. *[[books/2641-cultural-amnesia-necessary-memories-from-history-a|Cultural Amnesia: Necessary Memories From History and the Arts]]*. 2007. Calibre ID 2641.
 - [[people/david-james|David James]] (editor). *[[books/13813-modernism-and-close-reading|Modernism and Close Reading]]*. 2020. Calibre ID 13813.
@@ -221,6 +222,7 @@ All 315 distinct books resurfaced across 90 daily readings, alphabetical by firs
 - [[people/tom-mccarthy|Tom McCarthy]]. *[[books/4209-remainder|Remainder]]*. 2005 (Metronome Press); Vintage ed. 2007. Calibre ID 4209.
 - [[people/tom-mccarthy|Tom McCarthy]]. *[[books/4206-typewriters-bombs-jellyfish|Typewriters, Bombs, Jellyfish]]*. 2017 (New York Review Books). Calibre ID 4206.
 - [[people/henri-michaux|Henri Michaux]], [[people/richard-sieburth|Richard Sieburth]] (translator). *[[books/5489-a-certain-plume|A Certain Plume]]*. 1930. Calibre ID 5489.
+- [[people/robert-miles|Robert Miles]]. *[[books/6909-romantic-misfits|Romantic Misfits]]*. 2008. Calibre ID 6909.
 - [[people/peta-mitchell|Peta Mitchell]]. *[[books/9104-contagious-metaphor|Contagious Metaphor]]*. 2012. Calibre ID 9104.
 - [[people/joseph-mitchell|Joseph Mitchell]]. *[[books/4670-up-in-the-old-hotel|Up in the Old Hotel]]*. 1992 (collection; pieces 1938–1964). Calibre ID 4670.
 - [[people/michel-de-montaigne|Michel de Montaigne]], [[people/cotton|Cotton]] (translator). *[[books/94-essays-of-montaigne-complete|Essays of Montaigne - Complete]]*. 1580–95; tr. 1685–86. Calibre ID 94.
@@ -250,6 +252,7 @@ All 315 distinct books resurfaced across 90 daily readings, alphabetical by firs
 - [[people/georges-perec|Georges Perec]], [[people/david-bellos|David Bellos]] (translator). *[[books/782-portrait-of-a-man|Portrait of a Man]]*. written 1957–60; French publ. 2012 (Le Condottière); Eng. 2014. Calibre ID 782.
 - [[people/petronius|Petronius]], [[people/j-p-sullivan|J. P. Sullivan]] (translator). *[[books/2843-the-satyricon|The Satyricon]]*. c. 60 CE; tr. 1965, rev. 2011. Calibre ID 2843.
 - [[people/adam-phillips|Adam Phillips]]. *[[books/2257-promises-promises-essays-on-literature-and-psychoa|Promises, Promises: Essays on Literature and Psychoanalysis]]*. 2000. Calibre ID 2257.
+- [[people/andrew-piper|Andrew Piper]]. *[[books/6778-dreaming-in-books-the-making-of-the-bibliographic|Dreaming in Books: The Making of the Bibliographic Imagination in the Romantic Age]]*. 2009. Calibre ID 6778.
 - [[people/andrew-piper|Andrew Piper]]. *[[books/863-enumerations-data-and-literary-study|Enumerations: Data and Literary Study]]*. 2018. Calibre ID 863.
 - [[people/michael-polanyi|Michael Polanyi]], [[people/amartya-sen|Amartya Sen]] (contributor). *[[books/6096-the-tacit-dimension|The Tacit Dimension]]*. 1966. Calibre ID 6096.
 - [[people/mark-polizzotti|Mark Polizzotti]]. *[[books/6515-sympathy-for-the-traitor-a-translation-manifesto|Sympathy for the Traitor: A Translation Manifesto]]*. 2018. Calibre ID 6515.
@@ -257,6 +260,7 @@ All 315 distinct books resurfaced across 90 daily readings, alphabetical by firs
 - [[people/alessandro-portelli|Alessandro Portelli]]. *[[books/2627-they-say-in-harlan-county-an-oral-history|They Say in Harlan County: An Oral History]]*. 2011. Calibre ID 2627.
 - [[people/anthony-powell|Anthony Powell]]. *[[books/9428-a-dance-to-the-music-of-time-catalogue-dance-to-th|A Dance to the Music of Time (catalogue: Dance to the Music of Time Volume 4; the file holds all twelve novels)]]*. 1951–75. Calibre ID 9428.
 - [[people/mark-allan-powell|Mark Allan Powell]]. *[[books/13112-what-is-narrative-criticism-guides-to-biblical-sch|What Is Narrative Criticism? (Guides to Biblical Scholarship New Testament Series)]]*. 1990. Calibre ID 13112.
+- [[people/leah-price|Leah Price]]. *[[books/6915-the-anthology-and-the-rise-of-the-novel-from-richa|The Anthology and the Rise of the Novel: From Richardson to George Eliot]]*. 2000. Calibre ID 6915.
 - [[people/sue-prideaux|Sue Prideaux]]. *[[books/7898-i-am-dynamite-a-life-of-friedrich-nietzsche|I Am Dynamite!: A Life of Friedrich Nietzsche]]*. 2018. Calibre ID 7898.
 - [[people/gerald-prince|Gerald Prince]]. *[[books/2975-narratology-the-form-and-functioning-of-narrative|Narratology: The Form and Functioning of Narrative]]*. 1982. Calibre ID 2975.
 - [[people/thomas-de-quincey|Thomas De Quincey]]. *[[books/8496-complete-works-of-thomas-de-quincey-with-illustrat|Complete Works of Thomas De Quincey (With Illustrations)]]*. 2019 (Suspiria de Profundis 1845). Calibre ID 8496.

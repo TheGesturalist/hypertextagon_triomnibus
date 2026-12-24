@@ -12275,5 +12275,198 @@
       ],
       "Date": 1797984000
     }
+  },
+  {
+    "id": 377,
+    "fields": {
+      "Set": 91,
+      "Calibre_ID": 8939,
+      "Title": "The Ignorant Schoolmaster: Five Lessons in Intellectual Emancipation",
+      "Author": "Jacques Rancière",
+      "Year": "1987 (trans. Kristin Ross, 1991)",
+      "File_Format": "PDF",
+      "Role_in_Set": "Primary: counterexample to claims 2 and 3 (Jacotot's universal teaching, Louvain 1818–30). Read pp. 1–6, 18, 24–30, 101 (~7%).",
+      "Selection_Logic": "Full-text search for a European elementary method c. 1800–30: \"Ignorant Schoolmaster\" (62 books), Jacotot AND \"by heart\" (7). The only narrative of Jacotot's method in the library.",
+      "Elements": [
+        "L",
+        "Quotes",
+        "Derived list",
+        "Other"
+      ],
+      "Quotes": "“Thus, in the mind of Joseph Jacotot, a sudden illumination brutally highlighted what is blindly taken for granted in any system of teaching: the necessity of explication.” (‘The Explicative Order’, p. 4)\n“Before being the act of the pedagogue, explication is the myth of pedagogy, the parable of a world divided into knowing minds and ignorant ones” (‘The Explicative Order’, p. 6)\n“Entire books are learned by heart. And the Old Master becomes indignant: so this is what learning something means for you.” (‘The Island of the Book’, p. 24)\n“Who is the child who hasn’t heard the Lord’s Prayer, who hasn’t learned the words by heart? In this way the thing is found, and the poor and ignorant father who wants to teach his son to read will not be embarrassed.” (‘The Master and Socrates’, p. 30)",
+      "Themes": "Jacotot; universal teaching; explication; learning by heart; Télémaque; Lord's Prayer; father; pedagogy; Kittler claim 2; claim 3",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        540,
+        541,
+        543,
+        2497,
+        545,
+        2498,
+        2508,
+        536,
+        2509,
+        2510
+      ],
+      "Date": 1798070400
+    }
+  },
+  {
+    "id": 378,
+    "fields": {
+      "Set": 91,
+      "Calibre_ID": 5645,
+      "Title": "Romantic Readers: The Evidence of Marginalia",
+      "Author": "H. J. Jackson",
+      "Year": "2005",
+      "File_Format": "PDF",
+      "Role_in_Set": "Primary: counterexample to claim 2 (English readers 1790–1830 trained to annotate); small complication of claim 6. Read pp. 250–252 whole, p. 10 (~1%).",
+      "Selection_Logic": "Full-text search for English reading instruction c. 1800 (\"Practical Education\" AND Edgeworth, 28 books); chosen as evidence of practice (about 2,000 annotated books).",
+      "Elements": [
+        "L",
+        "Quotes",
+        "Excerpt",
+        "Other"
+      ],
+      "Quotes": "“I have come to believe that in the Romantic period, on the contrary, almost all readers fortunate enough to own books wrote in them, but that they did it only now and then for specific purposes, not as a matter of habit.” (‘The Reading Mind’, p. 251)\n“we know that writing in books was tacitly sanctioned throughout the period and that it had a place in the educational system.” (‘The Reading Mind’, p. 251)\n“Many readers had been deliberately trained to mark and annotate books using techniques that in themselves reveal prevalent attitudes toward books and reading. In important ways, these attitudes reinforced conventional wisdom and worked against what we now think of as distinctively Romantic doctrines.” (‘The Reading Mind’, p. 252)\n“marginalia reflect the common-sense assumption that books do not grow, but are made” (‘The Reading Mind’, p. 252)",
+      "Themes": "marginalia; history of reading; annotation; Romantic readers; Hester Piozzi; Kittler claim 2",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        1557,
+        2511,
+        2512,
+        2513,
+        2514,
+        2509
+      ],
+      "Date": 1798070400
+    }
+  },
+  {
+    "id": 379,
+    "fields": {
+      "Set": 91,
+      "Calibre_ID": 6778,
+      "Title": "Dreaming in Books: The Making of the Bibliographic Imagination in the Romantic Age",
+      "Author": "Andrew Piper",
+      "Year": "2009",
+      "File_Format": "PDF",
+      "Role_in_Set": "Primary: counterexample to claim 6 from inside German romanticism (women writers and translators c. 1800); argues with Kittler (edge). Read pp. 12–13, 75, 157–158, 164–165, 168–169, 180, 240 (~3%).",
+      "Selection_Logic": "Named in the Day_Plan; Kittler Mentions row 3596 (index: Kittler 12–13, 75, 240).",
+      "Elements": [
+        "L",
+        "Quotes",
+        "Derived list",
+        "Other"
+      ],
+      "Quotes": "“If the years around 1800 have traditionally been understood as marking the emergence of the professional woman writer (not as an exception but as a norm)” (ch. 5 ‘Overhearing’, p. 157)\n“By the time of the translation Mereau was already a familiar poet to readers, with her work appearing regularly in Schiller’s Horen and Musenalmanach.” (ch. 5, p. 169)\n“Such romantic writers did not write around writing, in Kittler’s formulation, but crucially wrote about writing itself.” (Introduction, p. 13)\n“In place of Friedrich Kittler’s tripartite 1800 / 1900 / 2000 media paradigm of universality, differentiation, and convergence” (Afterword, p. 240)",
+      "Themes": "women writers; translation; Sophie Mereau; Dorothea Tieck; Schlegel-Tieck Shakespeare; overhearing; book history; Kittler claim 6; claim 10",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        2502,
+        505,
+        2503,
+        2504,
+        2515,
+        2516,
+        2220,
+        2517,
+        2518
+      ],
+      "Date": 1798070400
+    }
+  },
+  {
+    "id": 380,
+    "fields": {
+      "Set": 91,
+      "Calibre_ID": 6909,
+      "Title": "Romantic Misfits",
+      "Author": "Robert Miles",
+      "Year": "2008",
+      "File_Format": "PDF",
+      "Role_in_Set": "Cross-check for claim 3: Barbauld's Lessons for Children (a maternal primer written by the mother). Read p. 181 only.",
+      "Selection_Logic": "Full-text search \"Lessons for Children\" (13 books, mostly reference); the only discussion beyond an entry.",
+      "Elements": [
+        "L",
+        "Quotes",
+        "Other"
+      ],
+      "Quotes": "“Mrs Barbauld was universally recognized for her contribution in this area, through her Lessons for Children (1787, 1788) and Hymns in Prose for Children (1781), both published by Joseph Johnson.” (ch. on Barbauld, p. 181)\n“were written in accessible language; depended on iteration to consolidate learning; and trusted to the child’s sense of wonder to keep her alert and interested.” (ch. on Barbauld, p. 181)",
+      "Themes": "Barbauld; Lessons for Children; primer; Dissent; children's books; Kittler claim 3",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        2499,
+        2500,
+        2462,
+        1293,
+        2519,
+        2520
+      ],
+      "Date": 1798070400
+    }
+  },
+  {
+    "id": 381,
+    "fields": {
+      "Set": 91,
+      "Calibre_ID": 6915,
+      "Title": "The Anthology and the Rise of the Novel: From Richardson to George Eliot",
+      "Author": "Leah Price",
+      "Year": "2000",
+      "File_Format": "PDF",
+      "Role_in_Set": "Cross-check: an approving citation of Kittler's anthology argument (edge: Mentions). Read one endnote and the bibliography entry.",
+      "Selection_Logic": "Named in the Day_Plan; Kittler Mentions row 3601.",
+      "Elements": [
+        "L",
+        "Quotes",
+        "Other"
+      ],
+      "Quotes": "“Similarly, Friedrich Kittler argues that in late-eighteenth-century Germany anthologies responded to elites’ anxiety about the perceived explosion of reading: the anthology replaced the Bible as the book that unified a culture” (endnote, PDF p. 169)",
+      "Themes": "anthology; history of reading; Kittler reception",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        254,
+        2511,
+        2495
+      ],
+      "Date": 1798070400
+    }
+  },
+  {
+    "id": 382,
+    "fields": {
+      "Set": 91,
+      "Calibre_ID": 6907,
+      "Title": "Discourse Networks 1800/1900",
+      "Author": "Friedrich A. Kittler",
+      "Year": "1985 (trans. 1990)",
+      "File_Format": "PDF",
+      "Role_in_Set": "The work on trial (day 3): Kittler's reply to claim 6 counterexamples and Wellbery's two scopes. Read 'The Toast' pp. 126–127, 172; foreword pp. xiii, xvi (~1%).",
+      "Selection_Logic": "First Own_Works ID of the cycle; read for the claims tested today.",
+      "Elements": [
+        "L",
+        "Quotes",
+        "Other"
+      ],
+      "Quotes": "“Even women who write constitute an innocent accident in this silenced and anonymous function.” (‘The Toast’, p. 126)\n“Women could not write poetry because they were Poetry” (‘The Toast’, p. 172)\n“her high spirits remain as far from authorship as Therese Huber’s modesty topos.” (‘The Toast’, p. 127)\n“the German variant of European Romanticism” (Foreword, Wellbery, p. xvi)",
+      "Themes": "Kittler; women writers; accident; authorship; scope; Wellbery",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        2456,
+        2502,
+        2506,
+        687,
+        2521,
+        2522
+      ],
+      "Date": 1798070400
+    }
   }
 ]

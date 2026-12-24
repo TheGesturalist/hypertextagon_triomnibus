@@ -1261,6 +1261,13 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 
 - "Fully linearized, the line is no longer the trace of a gesture but a chain of point-to-point connections. In these connections there is neither life nor movement. Linearization, in short, marks not the birth but the death of the line." (ch. 5, p. 151) | "For Semper the prototypical line was a thread; for Riegl it was a trace" (ch. 2, p. 42) | "more like a series of appointments than a walk" (Klee, quoted ch. 3, p. 73) | "the straight lines of the ruled manuscript, which guided the writer’s hand in weaving the letter-line, can be traced back to the parallel warp-threads of the loom. The threads were straight because they were taut." (ch. 6, p. 157) | "A ruler is a sovereign who controls and governs a territory. It is also an instrument for drawing straight lines." (p. 160) | "Only when the architect ceased to be a master-builder and retreated to the drawingboard were templates replaced by the ruler, and taut threads by the ruled traces of the diagram." (p. 161) | "so no line that is ever drawn – even with a ruler – can ever be perfectly straight. An element of risk is always involved." (p. 162)
 
+### [[books/5645-romantic-readers-the-evidence-of-marginalia|Romantic Readers: The Evidence of Marginalia]]
+
+- “I have come to believe that in the Romantic period, on the contrary, almost all readers fortunate enough to own books wrote in them, but that they did it only now and then for specific purposes, not as a matter of habit.” (‘The Reading Mind’, p. 251)
+- “we know that writing in books was tacitly sanctioned throughout the period and that it had a place in the educational system.” (‘The Reading Mind’, p. 251)
+- “Many readers had been deliberately trained to mark and annotate books using techniques that in themselves reveal prevalent attitudes toward books and reading. In important ways, these attitudes reinforced conventional wisdom and worked against what we now think of as distinctively Romantic doctrines.” (‘The Reading Mind’, p. 252)
+- “marginalia reflect the common-sense assumption that books do not grow, but are made” (‘The Reading Mind’, p. 252)
+
 ### [[books/2269-the-book-of-emotions|The Book of Emotions]]
 
 - “7. Quincas Borba and his owner” (ch. 7, title)
@@ -1378,6 +1385,10 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “In writing by hand the eye must continually observe the place where the writing goes and this place only.” (‘The Scholar’s Tragedy’, p. 12)
 - “In writing by hand, the eye must constantly watch the written line and only that.” (‘Nietzsche’, p. 195)
 - “This and all following translations have very occasionally been adapted from the published sources given in the Works Cited where this was necessary to highlight aspects of the original under discussion.” (Notes, p. 376, n. 1)
+- “Even women who write constitute an innocent accident in this silenced and anonymous function.” (‘The Toast’, p. 126)
+- “Women could not write poetry because they were Poetry” (‘The Toast’, p. 172)
+- “her high spirits remain as far from authorship as Therese Huber’s modesty topos.” (‘The Toast’, p. 127)
+- “the German variant of European Romanticism” (Foreword, Wellbery, p. xvi)
 
 ### [[books/868-selected-prose-of-heinrich-von-kleist-on-the-theat|Selected Prose of Heinrich von Kleist ('On the Theater of Marionettes')]]
 
@@ -1656,6 +1667,11 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “There is no single self. There are not ten selves. There is no self. SELF is but a point of equilibrium. … An averaged ‘self,’ a crowd movement. In the name of the many, I sign this book.” (Postface, 1938)
 - “not imposing enough or universal enough to assume outright allegorical significance” (Sieburth, Afterword)
 
+### [[books/6909-romantic-misfits|Romantic Misfits]]
+
+- “Mrs Barbauld was universally recognized for her contribution in this area, through her Lessons for Children (1787, 1788) and Hymns in Prose for Children (1781), both published by Joseph Johnson.” (ch. on Barbauld, p. 181)
+- “were written in accessible language; depended on iteration to consolidate learning; and trusted to the child’s sense of wonder to keep her alert and interested.” (ch. on Barbauld, p. 181)
+
 ### [[books/9104-contagious-metaphor|Contagious Metaphor]]
 
 - “Metaphoricity is the logic of contamination and the contamination of logic.” (ch. 1, epigraph, p. 9)
@@ -1883,6 +1899,13 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “that there are just an unknowable series of translations of translations; preferred versions of ourselves, but not true ones.” ('On Translating a Person', p. 143)
 - “It would be a kind of Borgesian fable to imagine a world in which all the famous translations of classic texts had achieved this status by successfully disguising what texts they were actually translations of.” ('On Translating a Person', pp. 136–37)
 
+### [[books/6778-dreaming-in-books-the-making-of-the-bibliographic|Dreaming in Books: The Making of the Bibliographic Imagination in the Romantic Age]]
+
+- “If the years around 1800 have traditionally been understood as marking the emergence of the professional woman writer (not as an exception but as a norm)” (ch. 5 ‘Overhearing’, p. 157)
+- “By the time of the translation Mereau was already a familiar poet to readers, with her work appearing regularly in Schiller’s Horen and Musenalmanach.” (ch. 5, p. 169)
+- “Such romantic writers did not write around writing, in Kittler’s formulation, but crucially wrote about writing itself.” (Introduction, p. 13)
+- “In place of Friedrich Kittler’s tripartite 1800 / 1900 / 2000 media paradigm of universality, differentiation, and convergence” (Afterword, p. 240)
+
 ### [[books/863-enumerations-data-and-literary-study|Enumerations: Data and Literary Study]]
 
 - “Much recent work has been done to debunk Auerbach’s self-portrait as an isolated exile.” (Introduction, p. 6)
@@ -1925,6 +1948,10 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 
 - “One of Auerbach's conclusions was that biblical narrative can be studied according to the canons of general literary criticism.” (ch. 1, ‘The Bible and Literary Criticism’)
 - “This very night, before the cock crows twice, you will deny me three times.” (ch. 6, ‘Settings in the Gospel of Mark’, quoting Mark 14:30)
+
+### [[books/6915-the-anthology-and-the-rise-of-the-novel-from-richa|The Anthology and the Rise of the Novel: From Richardson to George Eliot]]
+
+- “Similarly, Friedrich Kittler argues that in late-eighteenth-century Germany anthologies responded to elites’ anxiety about the perceived explosion of reading: the anthology replaced the Bible as the book that unified a culture” (endnote, PDF p. 169)
 
 ### [[books/7898-i-am-dynamite-a-life-of-friedrich-nietzsche|I Am Dynamite!: A Life of Friedrich Nietzsche]]
 
@@ -1974,6 +2001,10 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 ### [[books/8939-the-ignorant-schoolmaster-five-lessons-in-intellec|The Ignorant Schoolmaster: Five Lessons in Intellectual Emancipation]]
 
 - "There is stultification whenever one intelligence is subordinated to another." (p. 13) | "There is no one on earth who hasn't learned something by himself and without a master explicator." (p. 16) | "Whoever teaches without emancipating stultifies." (p. 18) | "To teach what one doesn't know is simply to ask questions about what one doesn't know." (p. 30) | "Universal teaching is the poor's method. But it isn't a method of the poor." (p. 106) | "It's the disciple that makes the master." (p. 19) | Excerpt pp. 29–30 (Meno's slave)
+- “Thus, in the mind of Joseph Jacotot, a sudden illumination brutally highlighted what is blindly taken for granted in any system of teaching: the necessity of explication.” (‘The Explicative Order’, p. 4)
+- “Before being the act of the pedagogue, explication is the myth of pedagogy, the parable of a world divided into knowing minds and ignorant ones” (‘The Explicative Order’, p. 6)
+- “Entire books are learned by heart. And the Old Master becomes indignant: so this is what learning something means for you.” (‘The Island of the Book’, p. 24)
+- “Who is the child who hasn’t heard the Lord’s Prayer, who hasn’t learned the words by heart? In this way the thing is found, and the poor and ignorant father who wants to teach his son to read will not be embarrassed.” (‘The Master and Socrates’, p. 30)
 
 ### [[books/11293-syncopations-the-stress-of-innovation-in-contempor|Syncopations: The Stress of Innovation in Contemporary American Poetry]]
 

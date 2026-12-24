@@ -11,6 +11,7 @@ calibre_id: 6907
 
 - [[sets/a-work-on-trial/2026-12-22-trial-kittler-discourse-networks-1800-1900-day-1-t|Trial — Kittler, Discourse Networks 1800/1900, day 1: The Case for the Book]] (2026-12-22): *The work on trial, day 1 (the case for the book). Read: foreword in part; pp. 3–28, 52–54, 122–124, 177–181, 185–186, 193–195, 206–208, 229–231, 366–372 (~13%). Claims 1–12 written.*
 - [[sets/a-work-on-trial/2026-12-23-trial-kittler-discourse-networks-1800-1900-day-2-i|Trial — Kittler, Discourse Networks 1800/1900, day 2: Its Sources]] (2026-12-23): *Primary: the work on trial (day 2, its sources). Read pp. 8–14, 22–23, 179, 193–195, notes pp. 375–378, 396–398, Works Cited pp. 419–447 (sampled); ~8%.*
+- [[sets/a-work-on-trial/2026-12-24-trial-kittler-discourse-networks-1800-1900-day-3-c|Trial — Kittler, Discourse Networks 1800/1900, day 3: Counterexamples I, 1800]] (2026-12-24): *The work on trial (day 3): Kittler's reply to claim 6 counterexamples and Wellbery's two scopes. Read 'The Toast' pp. 126–127, 172; foreword pp. xiii, xvi (~1%).*
 
 ## Quotations
 
@@ -26,7 +27,11 @@ calibre_id: 6907
 - “In writing by hand the eye must continually observe the place where the writing goes and this place only.” (‘The Scholar’s Tragedy’, p. 12)
 - “In writing by hand, the eye must constantly watch the written line and only that.” (‘Nietzsche’, p. 195)
 - “This and all following translations have very occasionally been adapted from the published sources given in the Works Cited where this was necessary to highlight aspects of the original under discussion.” (Notes, p. 376, n. 1)
+- “Even women who write constitute an innocent accident in this silenced and anonymous function.” (‘The Toast’, p. 126)
+- “Women could not write poetry because they were Poetry” (‘The Toast’, p. 172)
+- “her high spirits remain as far from authorship as Therese Huber’s modesty topos.” (‘The Toast’, p. 127)
+- “the German variant of European Romanticism” (Foreword, Wellbery, p. xvi)
 
 ## Themes
 
-[[themes/alphabetization|alphabetization]] · [[themes/discourse-networks|discourse networks]] · [[themes/faust|Faust]] · [[themes/footnote-audit|footnote audit]] · [[themes/hermeneutics|hermeneutics]] · [[themes/kittler|Kittler]] · [[themes/media-theory|media theory]] · [[themes/mother-s-mouth|Mother's Mouth]] · [[themes/phonograph|phonograph]] · [[themes/psychophysics|psychophysics]] · [[themes/shannon|Shannon]] · [[themes/source-criticism|source criticism]] · [[themes/translation|translation]] · [[themes/typewriter|typewriter]]
+[[themes/accident|accident]] · [[themes/alphabetization|alphabetization]] · [[themes/authorship|authorship]] · [[themes/discourse-networks|discourse networks]] · [[themes/faust|Faust]] · [[themes/footnote-audit|footnote audit]] · [[themes/hermeneutics|hermeneutics]] · [[themes/kittler|Kittler]] · [[themes/media-theory|media theory]] · [[themes/mother-s-mouth|Mother's Mouth]] · [[themes/phonograph|phonograph]] · [[themes/psychophysics|psychophysics]] · [[themes/scope|scope]] · [[themes/shannon|Shannon]] · [[themes/source-criticism|source criticism]] · [[themes/translation|translation]] · [[themes/typewriter|typewriter]] · [[themes/wellbery|Wellbery]] · [[themes/women-writers|women writers]]

@@ -316,4 +316,4 @@ Reading notes: 6907 — Kittler — Discourse Networks 1800-1900.md (appended); 
 ---
 
 Previous: [[sets/a-work-on-trial/2026-12-22-trial-kittler-discourse-networks-1800-1900-day-1-t|Trial — Kittler, Discourse Networks 1800/1900, day 1: The Case for the Book]]  
-Next: —
+Next: [[sets/a-work-on-trial/2026-12-24-trial-kittler-discourse-networks-1800-1900-day-3-c|Trial — Kittler, Discourse Networks 1800/1900, day 3: Counterexamples I, 1800]]

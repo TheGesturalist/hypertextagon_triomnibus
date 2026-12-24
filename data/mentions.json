@@ -50339,7 +50339,7 @@
       "Query": "whole-library scan: kittler + discourse network",
       "Own_Work": false,
       "Captured_On": 1797897600,
-      "Promoted": false,
+      "Promoted": true,
       "Note": "11 Kittler, 2 'discourse network(s)'"
     }
   },
@@ -50409,7 +50409,7 @@
       "Query": "whole-library scan: kittler + discourse network",
       "Own_Work": false,
       "Captured_On": 1797897600,
-      "Promoted": false,
+      "Promoted": true,
       "Note": "4 Kittler, 2 'discourse network(s)'"
     }
   },

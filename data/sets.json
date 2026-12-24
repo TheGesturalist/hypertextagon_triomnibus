@@ -4582,5 +4582,55 @@
       "Week_Day": 2,
       "Facet": ""
     }
+  },
+  {
+    "id": 91,
+    "fields": {
+      "Date": 1798070400,
+      "Set_Title": "Trial — Kittler, Discourse Networks 1800/1900, day 3: Counterexamples I, 1800",
+      "Thread": "Day 3 (counterexamples I, 1800). Claims 2, 3, 6 tested from outside Kittler's archive; all three → Qualified. Claim 2 (hermeneutics instituted c. 1800, core): Rancière's Ignorant Schoolmaster (8939) — Jacotot's universal teaching (Louvain 1818–30) has pupils learn Télémaque or the Lord's Prayer by heart, with visitors 'from England and Prussia' (p. 18); the Old Master's indignation that 'Entire books are learned by heart' (p. 24) is Kittler's reform rhetoric, but Rancière dates explanation as perennial, 'the myth of pedagogy' (p. 6). Jackson, Romantic Readers (5645): English readers 1790–1830 'deliberately trained to mark and annotate books' against Romantic doctrine (p. 252). Claim 3 (the Mother at the origin, core): Jacotot's scene is a known prayer and 'the father or the mother' (p. 30); Barbauld's Lessons (Miles 6909, p. 181) is a maternal primer written by the mother and taught 'by iteration'. Wellbery's foreword gives two scopes, 'European culture' (p. xiii) and 'the German variant' (p. xvi); the evidence supports the second. Claim 6 (men write, women read): Piper, Dreaming in Books (6778) — the professional woman writer c. 1800 'not as an exception but as a norm' (p. 157); Mereau in Schiller's Horen (p. 169); Dorothea Tieck's six plays in the Schlegel-Tieck Shakespeare (p. 164). Kittler's reply: women writers an 'accident' (DN pp. 126, 172). Holds for how women were named, fails for who wrote. Edges: Piper argues with Kittler (pp. 12–13, 240); Price (6915) cites him approvingly. Weak: no primer in the library; all counterexamples through secondary accounts.",
+      "Connection_Kind": [
+        "L",
+        "Genealogy/influence",
+        "Shared form or method"
+      ],
+      "Difficulty": 4,
+      "Themes": "Kittler; Discourse Networks 1800/1900; counterexample; hermeneutics; pedagogy; learning by heart; Jacotot; Rancière; explication; Lord's Prayer; Télémaque; mother; Barbauld; Lessons for Children; marginalia; H. J. Jackson; women writers; Sophie Mereau; Dorothea Tieck; translation; Andrew Piper; accident; Leah Price; anthology",
+      "Notebook_Prompts": "1. Rancière's Old Master objects that children who learn by heart 'repeat like parrots'. Kittler's reformers made the same objection to learning by heart (DN p. 20). Write the paragraph in which Jacotot answers Stephani: what does a pupil who knows Télémaque by heart possess that a pupil who has 'understood' it does not?\n2. Kittler calls Mereau an 'accident'; Piper calls the woman writer c. 1800 'a norm'. Both may be right if they are counting different things. Say exactly what each is counting, and which count a discourse network should be built on.\n3. Jackson: 'books do not grow, but are made'. Find one marginal note (yours, or one in a book you own) that shows a reader treating a book as made, and set it against p. 172 of Discourse Networks.",
+      "Rabbit_Holes": "https://www.gutenberg.org/ebooks/28708\nhttps://en.wikipedia.org/wiki/Lessons_for_Children\nhttps://www.gutenberg.org/ebooks/53323\nhttps://en.wikipedia.org/wiki/Joseph_Jacotot\nhttps://yalebooks.yale.edu/book/9780300107852/",
+      "Carry_Quote": "“marginalia reflect the common-sense assumption that books do not grow, but are made” — H. J. Jackson, Romantic Readers: The Evidence of Marginalia, p. 252 (Calibre 5645)",
+      "Status": "New",
+      "Theme_Links": [
+        "L",
+        2456,
+        2457,
+        2044,
+        1577,
+        536,
+        2497,
+        540,
+        2122,
+        543,
+        2498,
+        545,
+        1263,
+        2499,
+        2500,
+        1557,
+        2501,
+        2502,
+        2503,
+        2504,
+        505,
+        2505,
+        2506,
+        2507,
+        254
+      ],
+      "Method": 18,
+      "Author_Week": 16,
+      "Week_Day": 3,
+      "Facet": ""
+    }
   }
 ]

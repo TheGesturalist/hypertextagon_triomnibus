@@ -205,6 +205,7 @@ Authors, editors, translators and contributors credited across the Triomnibus.
 - [[people/tim-ingold|Tim Ingold]] — author
 - [[people/helene-iswolsky|Hélène Iswolsky]] — translator
 - [[people/joao-almino-elizabeth-jackson|João Almino; Elizabeth Jackson]] — author
+- [[people/h-j-jackson|H. J. Jackson]] — author
 - [[people/david-james|David James]] — editor
 - [[people/clive-james|Clive James]] — author
 - [[people/fredric-jameson|Fredric Jameson]] — author
@@ -283,6 +284,7 @@ Authors, editors, translators and contributors credited across the Triomnibus.
 - [[people/menke|Menke]] — author
 - [[people/henri-michaux|Henri Michaux]] — author
 - [[people/christopher-middleton|Christopher Middleton]] — translator
+- [[people/robert-miles|Robert Miles]] — author
 - [[people/joseph-mitchell|Joseph Mitchell]] — author
 - [[people/peta-mitchell|Peta Mitchell]] — author
 - [[people/massaud-moises|Massaud Moisés]] — author
@@ -329,6 +331,7 @@ Authors, editors, translators and contributors credited across the Triomnibus.
 - [[people/mark-allan-powell|Mark Allan Powell]] — author
 - [[people/anthony-powell|Anthony Powell]] — author
 - [[people/eric-prenowitz|Eric Prenowitz]] — translator
+- [[people/leah-price|Leah Price]] — author
 - [[people/sue-prideaux|Sue Prideaux]] — author
 - [[people/gerald-prince|Gerald Prince]] — author
 - [[people/thomas-de-quincey|Thomas De Quincey]] — author
