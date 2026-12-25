@@ -10320,5 +10320,188 @@
       "WN_Gloss": "a type of cell death in which the cell uses specialized cellular machinery to kill itself; a cell suicide mechanism that enables metazoans to control cell number and eliminate cells that threaten the animal's survival",
       "WN_Hypernyms": "necrobiosis"
     }
+  },
+  {
+    "id": 351,
+    "fields": {
+      "Term": "Tenebrous",
+      "Status": "Auto",
+      "My_Definition": "The aesthetic quality of the shadow episteme; the atmospheric density of the vault that obscures exilic knowledge.",
+      "Received_Definition": "Dark and gloomy; full of darkness. The related Italian tenebroso gives tenebrism, the Baroque painting of violent light-dark contrast generally credited to Caravaggio.",
+      "Etymology": "Late 15th c., from Old French tenebros 'dark, gloomy', from Latin tenebrosus, from tenebrae 'darkness' (PIE *temos- 'darkness').",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 9,
+      "Gravity": 0.3,
+      "Lineages": [
+        "L",
+        192,
+        347
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "In painting, tenebrism is the extreme of chiaroscuro, where darkness dominates the image; the Lexicon's aesthetic sense (the density that obscures) sits close to it.",
+      "WN_Status": "Present",
+      "WN_Synset": "oewn-00277221-s",
+      "WN_Lexname": "adj.all",
+      "WN_Gloss": "dark and gloomy",
+      "WN_Hypernyms": null
+    }
+  },
+  {
+    "id": 352,
+    "fields": {
+      "Term": "filius prodigus",
+      "Status": "Auto",
+      "My_Definition": "The returning concept or figure that has been displaced from its origin, now reappearing as a bridge between the sanctioned and the exilic.",
+      "Received_Definition": "Latin for the prodigal son: the younger son of the parable in Luke 15:11–32, who squanders his inheritance, returns destitute, and is welcomed by his father while the elder brother resents it. Charpentier's oratorio Filius prodigus (1680) uses the Latin title.",
+      "Etymology": "Latin filius 'son' + prodigus 'wasteful', from prodigere 'drive away, waste' (pro 'forth' + agere 'to drive').",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "Latin",
+      "Category": 4,
+      "Gravity": 0.02,
+      "Lineages": [
+        "L",
+        81
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Prodigus means wasteful, not returning: the word names the squandering, while the Lexicon's sense (My definition) takes the return. See also prodigal.",
+      "WN_Status": "Absent",
+      "WN_Synset": null,
+      "WN_Lexname": null,
+      "WN_Gloss": "Not in this sense. WordNet has only prodigal as a spendthrift (oewn-10499146-n: a recklessly extravagant consumer).",
+      "WN_Hypernyms": null
+    }
+  },
+  {
+    "id": 353,
+    "fields": {
+      "Term": "Chirality",
+      "Status": "Auto",
+      "My_Definition": "=AI(\"Fill an appropriate value for this cell based on the table context\")",
+      "Received_Definition": "The property of a figure or object that cannot be made to coincide with its mirror image, as a left hand cannot with a right. Lord Kelvin coined the term in his 1893 Robert Boyle Lecture at Oxford (published 1894).",
+      "Etymology": "From Ancient Greek kheir 'hand'. Coined by Lord Kelvin (1893; published 1894).",
+      "Original_Script": "",
+      "Pronunciation": null,
+      "Language": "",
+      "Category": 2,
+      "Gravity": 0.3,
+      "Lineages": [
+        "L",
+        292
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "See also geometric chirality in the Lexicon. Kelvin's definition is purely geometric; chemistry and physics later took it up.",
+      "WN_Status": "Absent",
+      "WN_Synset": null,
+      "WN_Lexname": null,
+      "WN_Gloss": null,
+      "WN_Hypernyms": null
+    }
+  },
+  {
+    "id": 354,
+    "fields": {
+      "Term": "Chimera",
+      "Status": "Auto",
+      "My_Definition": "Here we must note that the bstdLEX version of this term takes into consideration, if not standardizing it by rule, the tripartite division as it harkens back to the trinity of the primal origins pre-judeo chrstianity, as well as the odd-man-out/three's a crow trope.  Finally in the Judeo Christian world the Holy Spirit is a conflicted symbol - often misunderstood and interpreted in various, soimetimes nefarious ways.  Some of the research on pentacostal movements points to the bastardization of the holy spirit in a seemingly new capacity",
+      "Received_Definition": "Greek mythology, the chimera was a fire-breathing monster having a lion’s head, a goat’s body, and a serpent’s tail. Today, the word refers to anything composed of incongruous parts, or anything that seems fantastical.",
+      "Etymology": "Greek chimaira, usually translated 'she-goat'.",
+      "Original_Script": "χίμαιρα",
+      "Pronunciation": null,
+      "Language": "",
+      "Category": 4,
+      "Gravity": 0.1,
+      "Lineages": [
+        "L",
+        87,
+        107,
+        77
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": [
+        "L",
+        "bstd"
+      ],
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Homer's Chimera is explicitly three-part (lion in front, serpent behind, goat in the middle), which supports the Lexicon's tripartite reading; the general sense, anything made of incongruous parts or merely fantastical, drops the count.",
+      "WN_Status": "Present",
+      "WN_Synset": "oewn-09516693-n",
+      "WN_Lexname": "noun.person",
+      "WN_Gloss": "(Greek mythology) fire-breathing female monster with a lion's head and a goat's body and a serpent's tail; daughter of Typhon",
+      "WN_Hypernyms": "mythical monster"
+    }
+  },
+  {
+    "id": 356,
+    "fields": {
+      "Term": "cacoëthes",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "An irresistible urge to do something unwise; a bad habit or mania. Best known from Juvenal's insanabile scribendi cacoethes, 'an incurable passion for writing'.",
+      "Etymology": "1560s, 'itch for doing something', Latinized from Greek kakoethes 'ill habit, wickedness', from kakos 'bad' + ethe- 'disposition, character' (cf. ethos).",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "Latin, from Greek",
+      "Category": 1,
+      "Gravity": 0.02,
+      "Lineages": [
+        "L",
+        228
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "",
+      "WN_Status": "Present",
+      "WN_Synset": "oewn-09204454-n",
+      "WN_Lexname": "noun.motive",
+      "WN_Gloss": "an irrational but irresistible motive for a belief or action",
+      "WN_Hypernyms": "irrational motive"
+    }
+  },
+  {
+    "id": 357,
+    "fields": {
+      "Term": "trabeated",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "Built with horizontal beams or lintels resting on posts or columns rather than with arches; post-and-lintel construction.",
+      "Etymology": "From Latin trabs 'beam'; first known use 1843 (Merriam-Webster).",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 6,
+      "Gravity": 0.1,
+      "Lineages": [
+        "L",
+        309
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "WordNet defines it by opposition: not arcuate.",
+      "WN_Status": "Present",
+      "WN_Synset": "oewn-02322436-s",
+      "WN_Lexname": "adj.all",
+      "WN_Gloss": "not arcuate; having straight horizontal beams or lintels (rather than arches)",
+      "WN_Hypernyms": ""
+    }
   }
 ]

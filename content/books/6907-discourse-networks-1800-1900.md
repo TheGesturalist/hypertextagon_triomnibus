@@ -12,6 +12,7 @@ calibre_id: 6907
 - [[sets/a-work-on-trial/2026-12-22-trial-kittler-discourse-networks-1800-1900-day-1-t|Trial — Kittler, Discourse Networks 1800/1900, day 1: The Case for the Book]] (2026-12-22): *The work on trial, day 1 (the case for the book). Read: foreword in part; pp. 3–28, 52–54, 122–124, 177–181, 185–186, 193–195, 206–208, 229–231, 366–372 (~13%). Claims 1–12 written.*
 - [[sets/a-work-on-trial/2026-12-23-trial-kittler-discourse-networks-1800-1900-day-2-i|Trial — Kittler, Discourse Networks 1800/1900, day 2: Its Sources]] (2026-12-23): *Primary: the work on trial (day 2, its sources). Read pp. 8–14, 22–23, 179, 193–195, notes pp. 375–378, 396–398, Works Cited pp. 419–447 (sampled); ~8%.*
 - [[sets/a-work-on-trial/2026-12-24-trial-kittler-discourse-networks-1800-1900-day-3-c|Trial — Kittler, Discourse Networks 1800/1900, day 3: Counterexamples I, 1800]] (2026-12-24): *The work on trial (day 3): Kittler's reply to claim 6 counterexamples and Wellbery's two scopes. Read 'The Toast' pp. 126–127, 172; foreword pp. xiii, xvi (~1%).*
+- [[sets/a-work-on-trial/2026-12-25-trial-kittler-discourse-networks-1800-1900-day-4-c|Trial — Kittler, Discourse Networks 1800/1900, day 4: Counterexamples II, 1900]] (2026-12-25): *The work on trial (day 4): wording of claims 7 and 8. Read pp. 187, 206, 229–231 (~1%).*
 
 ## Quotations
 
@@ -31,7 +32,11 @@ calibre_id: 6907
 - “Women could not write poetry because they were Poetry” (‘The Toast’, p. 172)
 - “her high spirits remain as far from authorship as Therese Huber’s modesty topos.” (‘The Toast’, p. 127)
 - “the German variant of European Romanticism” (Foreword, Wellbery, p. xvi)
+- “For the first time in history, writing ceased to be synonymous with the serial storage of data.” (‘Technological Media’, p. 229)
+- “The technological recording of the real entered into competition with the symbolic registration of the Symbolic.” (‘Technological Media’, pp. 229–230)
+- “In the discourse network of 1900, discourse is produced by random generators.” (‘The Great Lalula’, p. 206)
+- “Each of the two media repeats its common relation to an origin that, being a random generator, is not an origin.” (‘Nietzsche’, p. 187)
 
 ## Themes
 
-[[themes/accident|accident]] · [[themes/alphabetization|alphabetization]] · [[themes/authorship|authorship]] · [[themes/discourse-networks|discourse networks]] · [[themes/faust|Faust]] · [[themes/footnote-audit|footnote audit]] · [[themes/hermeneutics|hermeneutics]] · [[themes/kittler|Kittler]] · [[themes/media-theory|media theory]] · [[themes/mother-s-mouth|Mother's Mouth]] · [[themes/phonograph|phonograph]] · [[themes/psychophysics|psychophysics]] · [[themes/scope|scope]] · [[themes/shannon|Shannon]] · [[themes/source-criticism|source criticism]] · [[themes/translation|translation]] · [[themes/typewriter|typewriter]] · [[themes/wellbery|Wellbery]] · [[themes/women-writers|women writers]]
+[[themes/8|8]] · [[themes/accident|accident]] · [[themes/alphabetization|alphabetization]] · [[themes/authorship|authorship]] · [[themes/discourse-networks|discourse networks]] · [[themes/faust|Faust]] · [[themes/footnote-audit|footnote audit]] · [[themes/hermeneutics|hermeneutics]] · [[themes/kittler|Kittler]] · [[themes/media-theory|media theory]] · [[themes/mother-s-mouth|Mother's Mouth]] · [[themes/phonograph|phonograph]] · [[themes/psychophysics|psychophysics]] · [[themes/scope|scope]] · [[themes/shannon|Shannon]] · [[themes/source-criticism|source criticism]] · [[themes/storage-random-generator-phonograph-edison-kittler-claims-7|storage; random generator; phonograph; Edison; Kittler claims 7]] · [[themes/translation|translation]] · [[themes/typewriter|typewriter]] · [[themes/wellbery|Wellbery]] · [[themes/women-writers|women writers]]

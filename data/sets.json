@@ -4632,5 +4632,65 @@
       "Week_Day": 3,
       "Facet": ""
     }
+  },
+  {
+    "id": 92,
+    "fields": {
+      "Date": 1798156800,
+      "Set_Title": "Trial — Kittler, Discourse Networks 1800/1900, day 4: Counterexamples II, 1900",
+      "Thread": "Day 4 (counterexamples II, 1900). Claims 7 and 8 Untested → Qualified; claim 9 stays Qualified with new evidence. Claim 7 (core; technical media end writing's storage monopoly, 'for the first time in history', DN p. 229): Rosenberg & Grafton, Cartographies of Time (1143) — Marey: real-time data recording 'had already been around for some time' (p. 187); Scott de Martinville's phonautograph, 1857 (p. 187), meant 'to register sound in a graphic form appropriate for measurement and analysis, not to reproduce it' (p. 188); Janssen 1874. Bonnet (6240, p. 36): sound stored 'in a scriptural or graphic form'. So the break has two steps: storage as a new writing (1850s–70s), then playback (1877+). DN never mentions the phonautograph. Napolin, Fact of Resonance (2977): 'Kittler’s archive is exclusively Western' (p. 29), ethnography omitted (p. 30), the phonograph's 'as such' questioned (p. 33). Kirschenbaum, Track Changes (15365): the typewriter marketed 'for taking down dictation' (ch. 1). Claim 8 (random generators, no authority at the origin): Wild in 6962 — the codex 'a portable random generator' (p. 28), Jan David's Veridicus Christianus (1601) with 'a dial ... to randomly generate passages' (p. 19); verified chain Leibniz Theodicy §101 (8897) → Kierkegaard JJ:27, 1842–43 (2239). But old generators guarantee an authority: 'a channel for divine communication' (Wild p. 28); 1900's novelty is the empty origin. Claim 9: Hui, Theory of the Aphorism (5488) ch. 6 — aphoristic style already in HAH (1878); writing ball dropped after ~5 months; Kirschenbaum accepts the thesis in his Introduction and doubts it in his last chapter. Edges: Napolin, Hui, Kirschenbaum (Argues with); Wild (Uses without credit, suspected). Weak: all counterexamples secondary; Hui and Kirschenbaum aim at GFT, not DN; Kittler's 'circa' absorbs some of it.",
+      "Connection_Kind": [
+        "L",
+        "Conflict",
+        "Genealogy/influence"
+      ],
+      "Difficulty": 4,
+      "Themes": "Kittler; Discourse Networks 1800/1900; counterexample; storage; phonautograph; Scott de Martinville; chronography; Marey; Janssen; phonograph; Edison; Cros; playback; colonial listening; ethnography; Napolin; dictation; typewriter; Kirschenbaum; word processing; random generator; bibliomancy; Veridicus Christianus; Jan David; volvelle; Leibniz; Kierkegaard; Christopher Wild; Ebbinghaus; aphorism; Nietzsche; writing ball; Andrew Hui; apophenia",
+      "Notebook_Prompts": "1. Scott wanted his tracings read, not heard (Rosenberg & Grafton p. 188). Write the paragraph in which a reader of phonautograms in 1860 describes reading a voice. Is that reading hermeneutic in Kittler's 1800 sense, or something else?\n2. Wild: 'By demotivating the reading, it actually becomes hypermotivated.' Kittler: the random generator 'is not an origin.' Put the two sentences side by side and name the one thing that has to disappear between 1601 and 1885 for the second to replace the first.\n3. Napolin asks what 'as such' means when someone chose where to put the horn. Pick one recording you know, any period, and list who decided what it would contain.",
+      "Rabbit_Holes": "https://firstsounds.org/sounds/scott.php\nhttps://openlibrary.org/borrow/ia/veridicvschristi00davi\nhttps://bridwell.omeka.net/exhibits/show/shapeofcontent/movingparts/volvelle\nhttps://wellcomecollection.org/works/b9bufp7p\nhttps://www.gutenberg.org/ebooks/17147",
+      "Carry_Quote": "“By demotivating the reading, it actually becomes hypermotivated.” — Christopher Wild, 'Apertio Libri: Codex and Conversion', in Literary Studies and the Pursuits of Reading, p. 28 (Calibre 6962)",
+      "Status": "New",
+      "Theme_Links": [
+        "L",
+        2456,
+        2457,
+        2044,
+        2523,
+        2524,
+        2525,
+        2526,
+        273,
+        2527,
+        2468,
+        2528,
+        2529,
+        2530,
+        2531,
+        2532,
+        2533,
+        2534,
+        2466,
+        2535,
+        2536,
+        2537,
+        2481,
+        2538,
+        2539,
+        2540,
+        2541,
+        1796,
+        2483,
+        2470,
+        2542,
+        274,
+        2543,
+        2544,
+        2545
+      ],
+      "Method": 18,
+      "Author_Week": 16,
+      "Week_Day": 4,
+      "Facet": ""
+    }
   }
 ]

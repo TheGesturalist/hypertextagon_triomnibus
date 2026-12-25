@@ -12,3 +12,4 @@ tags:
 
 - [[books/777-many-subtle-channels-in-praise-of-potential-litera|Many Subtle Channels: In Praise of Potential Literature]]
 - [[books/2356-palimpsests-literature-in-the-second-degree|Palimpsests: Literature in the Second Degree]]
+- [[books/8897-theodicy-essays-on-the-goodness-of-god-the-freedom|Theodicy / Essays on the Goodness of God, the Freedom of Man and the Origin of Evil]]

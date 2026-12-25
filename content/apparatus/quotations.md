@@ -482,6 +482,10 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “Derrida uses the terms pharmakeus and pharmakos somewhat synonymously” (ch. II, p. 65 n. 107)
 - “There is at any rate no tenable place for [the reader] opposite the text, outside the text” (ch. V, p. 144)
 
+### [[books/6240-the-order-of-sounds-a-sonorous-archipelago|The Order of Sounds: A Sonorous Archipelago]]
+
+- “Although the imprinting of sound does not yet enable its reproduction, it will henceforth permit the close observation of sound, albeit in a form entirely other than the sonorous (namely, a scriptural or graphic form)” (‘imprints’, p. 36)
+
 ### [[books/2180-the-rhetoric-of-fiction|The Rhetoric of Fiction]]
 
 - “Perhaps I shall eliminate the preceding chapter. Among other reasons, there is, in the last few lines, something that might be construed as an error on my part. . . . Let us look into the future. Seventy years from now, a thin, sallow, grey-haired fellow, who loves nothing but books, is bent over the preceding page trying to find the error.” (p. 148, epigraph to ch. VI 'Types of Narration')
@@ -879,6 +883,10 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 
 - “It is no coincidence that Faust’s sortes biblicae opens up the New Testament to the beginning of the Gospel of John.” (Wild, ch. 1)
 - “As a portable random generator, in other words, the media technology of the codex allows for the production of controlled circumstantiality.” (Wild, ch. 1)
+- “Jan David’s Veridicus Christianus even goes a step further in improving on the media technology of the codex by including a dial that can be used to randomly generate passages for contemplation and self-formation.” (Wild, ‘Apertio Libri’, p. 19)
+- “By demotivating the reading, it actually becomes hypermotivated.” (Wild, ‘Apertio Libri’, p. 28)
+- “The random generation insulates the act of reading from the intentionality of the self and makes it available as a channel for divine communication.” (Wild, ‘Apertio Libri’, p. 28)
+- “As a portable random generator, in other words, the media technology of the codex allows for the production of controlled circumstantiality.” (Wild, ‘Apertio Libri’, p. 28)
 
 ### [[books/5996-weaponising-speculation|Weaponising Speculation]]
 
@@ -1257,6 +1265,12 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 
 - "scored and sometimes gilded, they generate pattern in and as surface." (p. 13) | "the six-foot span – Martin’s standard canvas size as of 1960 – measures the reach of her own arms." (p. 16) | "Near the top right corner, the main lines veer off track to the right, and the horizontal bands dip ever so slightly. The slopes show how her implementation of markings was keyed to her movement." (p. 16) | "Accident betrays her." (p. 17) | "these marks positively evidence what Annette Michelson once characterised as a distinctively human ‘visual tremolo’, which is to say, that they are aleatory and minutely flawed." (p. 17) | "she could not conceal the journey of her hand across the page, or the systems she put in place to attempt regulation." (p. 18) | "in addition to a T-square and ruler, Martin used threads to track vertical and horizontal coordinates, a trick assimilated from watching Tawney dress her loom" (Sachs, quoted p. 36) | "Well, when I first made a grid I happened to be thinking of the innocence of trees" (Martin, quoted p. 45)
 
+### [[books/5488-a-theory-of-the-aphorism-from-confucius-to-twitter|A Theory of the Aphorism: From Confucius to Twitter]]
+
+- “However attractive it may be to attribute stylistic and cognitive transformations to the latest writing apparatus, I want to resist such technological determinism.” (ch. 6)
+- “Second, his aphoristic, telegraphic style appears already in Human, All Too Human (1878), which predates his typewriting phase by four years.” (ch. 6)
+- “Third, Nietzsche stopped using his writing ball after about five months and reverted to his notebooks.” (ch. 6)
+
 ### [[books/10557-lines-a-brief-history|Lines: A Brief History]]
 
 - "Fully linearized, the line is no longer the trace of a gesture but a chain of point-to-point connections. In these connections there is neither life nor movement. Linearization, in short, marks not the birth but the death of the line." (ch. 5, p. 151) | "For Semper the prototypical line was a thread; for Riegl it was a trace" (ch. 2, p. 42) | "more like a series of appointments than a walk" (Klee, quoted ch. 3, p. 73) | "the straight lines of the ruled manuscript, which guided the writer’s hand in weaving the letter-line, can be traced back to the parallel warp-threads of the loom. The threads were straight because they were taut." (ch. 6, p. 157) | "A ruler is a sovereign who controls and governs a territory. It is also an instrument for drawing straight lines." (p. 160) | "Only when the architect ceased to be a master-builder and retreated to the drawingboard were templates replaced by the ruler, and taut threads by the ruled traces of the diagram." (p. 161) | "so no line that is ever drawn – even with a ruler – can ever be perfectly straight. An element of risk is always involved." (p. 162)
@@ -1365,6 +1379,10 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 
 - “with reference to Marcel become a writer” (Beckett chapter, on Molloy)
 
+### [[books/2239-journals-and-notebooks-vol-2-journals-ee-kk|Journals and Notebooks, Vol 2: Journals EE-KK]]
+
+- “A Jesuit, Johan Davidius, has written a book, Veridicus Christianus, which is a kind of bibliomancy in which one can open a page at random and be gripped by the sudden and thereby become a Xstn” (Journal JJ:27, 1842–43, p. 140)
+
 ### [[books/11256-in-the-dark-places-of-wisdom|In the Dark Places of Wisdom]]
 
 - "What's important is that you would do absolutely nothing. The point came when you wouldn't struggle or make an effort. You'd just have to surrender to your condition." (p. 80)
@@ -1372,6 +1390,13 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - "Usually you'd lie down in a special place where you wouldn't be disturbed." (p. 101)
 - "It used to mean giving a voice to what doesn't have a voice, meant acting as a mouthpiece for the divine." (p. 108)
 - "Really it was already the end itself, the ultimate paradox of the end that's present at the beginning." (p. 186)
+
+### [[books/15365-track-changes-a-literary-history-of-word-processin|Track Changes: A Literary History of Word Processing]]
+
+- “Friedrich Nietzsche famously declared that our writing tools shape our thoughts, a terse aphorism whose own presentation as such reflects the influence of the Malling-Hansen Writing Ball” (Introduction)
+- “The typewriter was initially conceived and marketed as an aid to the blind, deaf, and motor-impaired, and for taking down dictation.” (ch. 1)
+- “A typist transcribing dictation, headphones enclosing her ears, fingers moving over a keyboard, foot pumping a pedal to start and stop the recorder—here the body has become an interchangeable component in an integrated circuit, wired into the media apparatus from head to toe.” (ch. 7, ‘Unseen hands’)
+- “Was Nietzsche’s well-documented embrace of the aphorism really a consequence of the Malling-Hansen Writing Ball, or of his deteriorating eyesight?” (‘After word processing’)
 
 ### [[books/6907-discourse-networks-1800-1900|Discourse Networks 1800/1900]]
 
@@ -1389,6 +1414,10 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “Women could not write poetry because they were Poetry” (‘The Toast’, p. 172)
 - “her high spirits remain as far from authorship as Therese Huber’s modesty topos.” (‘The Toast’, p. 127)
 - “the German variant of European Romanticism” (Foreword, Wellbery, p. xvi)
+- “For the first time in history, writing ceased to be synonymous with the serial storage of data.” (‘Technological Media’, p. 229)
+- “The technological recording of the real entered into competition with the symbolic registration of the Symbolic.” (‘Technological Media’, pp. 229–230)
+- “In the discourse network of 1900, discourse is produced by random generators.” (‘The Great Lalula’, p. 206)
+- “Each of the two media repeats its common relation to an origin that, being a random generator, is not an origin.” (‘Nietzsche’, p. 187)
 
 ### [[books/868-selected-prose-of-heinrich-von-kleist-on-the-theat|Selected Prose of Heinrich von Kleist ('On the Theater of Marionettes')]]
 
@@ -1492,6 +1521,10 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 
 - “one need not sacrifice Eric Auerbach’s claim that realism’s ultimate objective is ‘the serious representation of contemporary everyday social reality against the background of a constant historical movement’ to argue for realism’s ability to register the unregistered” (Introduction, p. 12)
 - “Patterson’s comment implies also a questionable leveling gesture—one that erases the imbalances among regions of the Americas in the name of a kind of flattening expansion that ignores geopolitics and economic inequalities.” (ch. 4, p. 167)
+
+### [[books/8897-theodicy-essays-on-the-goodness-of-god-the-freedom|Theodicy / Essays on the Goodness of God, the Freedom of Man and the Origin of Evil]]
+
+- “Father John Davidius, the Jesuit, wrote a book entitled Veridicus Christianus, which is like a kind of Bibliomancy, where one takes passages at random, after the pattern of the Tolle, lege of St. Augustine, and it is like a devotional game.” (Part I, §101)
 
 ### [[books/3266-the-norton-anthology-of-theory-and-criticism|The Norton Anthology of Theory and Criticism]]
 
@@ -1795,6 +1828,13 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - "This is nice! Had quite forgotten this when inventing Ardis. March 4, 1968" (Part 2, record 2)
 - "Dreamt of Cyr. first time since his death in April." (card of Dec. 29, 1964, Part 2)
 
+### [[books/2977-the-fact-of-resonance-modernist-acoustics-and-narr|The Fact of Resonance: Modernist Acoustics and Narrative Form]]
+
+- “it has gone largely unnoticed that Kittler’s archive is exclusively Western.” (ch. 1, p. 29)
+- “Kittler and his inheritors do not include within this network the rise of ethnography” (ch. 1, p. 30)
+- “The call, as a shard of colonial speech, cannot be separated from a colonial ear endowed with the power to attend to and filter sounds and voices.” (ch. 1, p. 30)
+- “But what is this ‘as such’ when it concerns colonial sound space” (ch. 1, p. 33)
+
 ### [[books/6623-the-cambridge-introduction-to-postmodern-fiction|The Cambridge Introduction to Postmodern Fiction]]
 
 - “Acker’s plagiarism is blatant. But this is what makes it hard to see in terms of the definition of plagiarism, as a devious attempt to pass off the work of others as one’s own.” (ch. 6, p. 159)
@@ -2030,6 +2070,13 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 ### [[books/5877-a-literary-bible|A Literary Bible]]
 
 - “God tested Abraham speaking to him ‘Abraham’ ‘I am listening,’ he answered.” (Genesis 22:1; inner marks changed to single)
+
+### [[books/1143-cartographies-of-time-a-history-of-the-timeline|Cartographies of Time: A History of the Timeline]]
+
+- “Marey shows that by the end of the nineteenth century the idea of real-time data recording had already been around for some time.” (ch. 6, p. 187)
+- “Nineteenth-century inventors labored to create new chronographic instruments in many domains.” (ch. 6, p. 187)
+- “he argued that the phonautograph was meant to register sound in a graphic form appropriate for measurement and analysis, not to reproduce it for entertainment.” (ch. 6, p. 188)
+- “Janssen proclaimed that the photographic plate was the new ‘retina’ of the scientist.” (ch. 6, p. 188)
 
 ### [[books/772-impressions-of-africa|Impressions of Africa]]
 

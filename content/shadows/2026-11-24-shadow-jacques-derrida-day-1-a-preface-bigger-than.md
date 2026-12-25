@@ -160,7 +160,7 @@ Relations recorded today: **Edits/introduces** and **Translates** (Johnson, edge
 
 ## 6. From the Lexicon: protocol
 
-- **Received sense:** “A code of correct conduct or formal procedure: diplomatic etiquette, the record or draft of an agreement, a supplementary treaty instrument, and in comput-ing the rules that govern the format and exchange of data.”
+- **Received sense:** “A code of correct conduct or formal procedure: diplomatic etiquette, the record or draft of an agreement, a supplementary treaty instrument, and in computing the rules that govern the format and exchange of data.”
 
 - **Your sense:** not yet written.
 

@@ -3703,5 +3703,65 @@
       "Evidence": "An approving paraphrase placed beside Engelsing and Darnton on the 'reading revolution'; DN page numbers lost in the text layer. Agreement, not argument.",
       "Verified": true
     }
+  },
+  {
+    "id": 248,
+    "fields": {
+      "Week": 16,
+      "Set": 92,
+      "Citing_Calibre_ID": 2977,
+      "Citing_Title": "The Fact of Resonance: Modernist Acoustics and Narrative Form",
+      "Citing_Author": "Julie Beth Napolin",
+      "Relation": "Argues with",
+      "Quote": "“it has gone largely unnoticed that Kittler’s archive is exclusively Western.”",
+      "Location": "ch. 1 'Voice at the Threshold of the Audible', p. 29 (also pp. 30, 33)",
+      "Evidence": "Napolin quotes DN pp. 25–27 and GFT p. 23 and argues that the discourse network omits ethnography and colonial listening; the phonograph's 'as such' (p. 33) hides who chose what to record. Bears on claim 7. 46 occurrences of 'Kittler' in the book.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 249,
+    "fields": {
+      "Week": 16,
+      "Set": 92,
+      "Citing_Calibre_ID": 5488,
+      "Citing_Title": "A Theory of the Aphorism: From Confucius to Twitter",
+      "Citing_Author": "Andrew Hui",
+      "Relation": "Argues with",
+      "Quote": "“However attractive it may be to attribute stylistic and cognitive transformations to the latest writing apparatus, I want to resist such technological determinism.”",
+      "Location": "ch. 6 'Nietzsche'",
+      "Evidence": "Hui answers GFT p. 203 (not DN): aphoristic style already in HAH (1878); writing ball dropped after about five months; illness first. Applied to DN p. 193's 'turning point' (claim 9).",
+      "Verified": true
+    }
+  },
+  {
+    "id": 250,
+    "fields": {
+      "Week": 16,
+      "Set": 92,
+      "Citing_Calibre_ID": 15365,
+      "Citing_Title": "Track Changes: A Literary History of Word Processing",
+      "Citing_Author": "Matthew G. Kirschenbaum",
+      "Relation": "Argues with",
+      "Quote": "“Was Nietzsche’s well-documented embrace of the aphorism really a consequence of the Malling-Hansen Writing Ball, or of his deteriorating eyesight?”",
+      "Location": "'After word processing' (cf. Introduction; ch. 7 'Unseen hands')",
+      "Evidence": "Sympathetic reader who calls the book 'something like one of Kittler’s unwritten literary sociologies' yet doubts the determinism he states in the Introduction; ch. 1 has the typewriter marketed for dictation. Claims 7, 9. 29 occurrences of 'Kittler'.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 251,
+    "fields": {
+      "Week": 16,
+      "Set": 92,
+      "Citing_Calibre_ID": 6962,
+      "Citing_Title": "Literary Studies and the Pursuits of Reading",
+      "Citing_Author": "Christopher Wild (in Downing, Hess, Benson, eds.)",
+      "Relation": "Uses without credit (suspected)",
+      "Quote": "“As a portable random generator, in other words, the media technology of the codex allows for the production of controlled circumstantiality.”",
+      "Location": "Wild, 'Apertio Libri: Codex and Conversion', p. 28",
+      "Evidence": "SUSPICION, not a finding. Matching vocabulary: 'random generator' (DN p. 206: 'discourse is produced by random generators') and 'media technology'; same Faust scene as DN pp. 8–15; Wild never names Kittler (the volume's two 'Kittler' hits are in Starkey's notes, as editor). Against: 'random generator' is common in computing; Wild's argument (random generation as channel for God) inverts Kittler's. Plausibility low to moderate.",
+      "Verified": true
+    }
   }
 ]

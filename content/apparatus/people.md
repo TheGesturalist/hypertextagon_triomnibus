@@ -59,6 +59,7 @@ Authors, editors, translators and contributors credited across the Triomnibus.
 - [[people/roberto-bolano|Roberto Bolaño]] — author, contributor
 - [[people/lucia-boldrini|Lucia Boldrini]] — editor
 - [[people/micheal-sean-bolton|Micheal Sean Bolton]] — author
+- [[people/francois-j-bonnet|François J. Bonnet]] — author
 - [[people/marcus-boon|Marcus Boon]] — contributor
 - [[people/wayne-c-booth|Wayne C. Booth]] — author
 - [[people/jorge-luis-borges|Jorge Luis Borges]] — author
@@ -122,7 +123,7 @@ Authors, editors, translators and contributors credited across the Triomnibus.
 - [[people/rachel-douglas|Rachel Douglas]] — author
 - [[people/mary-douglas|Mary Douglas]] — author
 - [[people/l-dowler|L. Dowler]] — editor
-- [[people/eric-downing|Eric Downing]] — editor
+- [[people/eric-downing|Eric Downing]] — author, editor
 - [[people/caoimhe-doyle|Caoimhe Doyle]] — author
 - [[people/boris-dralyuk|Boris Dralyuk]] — author
 - [[people/christian-moraru-andrei-terian-alexandru-matei-eds-ch-1-by-t|Christian Moraru; Andrei Terian; Alexandru Matei (eds); ch. 1 by Teodora Dumitru]] — author
@@ -175,6 +176,7 @@ Authors, editors, translators and contributors credited across the Triomnibus.
 - [[people/andrew-goffey|Andrew Goffey]] — translator
 - [[people/kenneth-goldsmith|Kenneth Goldsmith]] — editor
 - [[people/e-h-gombrich|E. H. Gombrich]] — author
+- [[people/anthony-grafton|Anthony Grafton]] — author
 - [[people/patrick-greaney|Patrick Greaney]] — translator
 - [[people/michael-greaney|Michael Greaney]] — author
 - [[people/martin-greenberg|Martin Greenberg]] — translator
@@ -189,7 +191,7 @@ Authors, editors, translators and contributors credited across the Triomnibus.
 - [[people/graham-harman|Graham Harman]] — author
 - [[people/john-harman|John Harman]] — translator
 - [[people/tony-hillerman-rosemary-herbert|Tony Hillerman; Rosemary Herbert]] — author
-- [[people/jonathan-m-hess|Jonathan M. Hess]] — editor
+- [[people/jonathan-m-hess|Jonathan M. Hess]] — author, editor
 - [[people/ryan-heuser|Ryan Heuser]] — author
 - [[people/ian-higgins|Ian Higgins]] — contributor
 - [[people/ken-hirschkop|Ken Hirschkop]] — author
@@ -201,6 +203,8 @@ Authors, editors, translators and contributors credited across the Triomnibus.
 - [[people/richard-howard|Richard Howard]] — translator
 - [[people/xavier-de-maistre-intro-richard-howard|Xavier de Maistre; intro. Richard Howard]] — author
 - [[people/suzanne-p-hudson|Suzanne P. Hudson]] — author
+- [[people/e-m-huggard|E. M. Huggard]] — translator
+- [[people/andrew-hui|Andrew Hui]] — author
 - [[people/andrew-hurley|Andrew Hurley]] — translator
 - [[people/tim-ingold|Tim Ingold]] — author
 - [[people/helene-iswolsky|Hélène Iswolsky]] — translator
@@ -223,7 +227,9 @@ Authors, editors, translators and contributors credited across the Triomnibus.
 - [[people/daniel-kehlmann|Daniel Kehlmann]] — contributor
 - [[people/yoshida-kenko|Yoshida Kenkō]] — author
 - [[people/edith-kern|Edith Kern]] — author
+- [[people/sren-kierkegaard|Søren Kierkegaard]] — author
 - [[people/peter-kingsley|Peter Kingsley]] — author
+- [[people/matthew-g-kirschenbaum|Matthew G. Kirschenbaum]] — author
 - [[people/friedrich-a-kittler|Friedrich A. Kittler]] — author
 - [[people/tintti-klapuri|Tintti Klapuri]] — author
 - [[people/heinrich-von-kleist|Heinrich von Kleist]] — author
@@ -248,6 +254,7 @@ Authors, editors, translators and contributors credited across the Triomnibus.
 - [[people/gabriele-lazzari|Gabriele Lazzari]] — author
 - [[people/samuel-lee|Samuel Lee]] — translator
 - [[people/natasha-lehrer|Natasha Lehrer]] — translator
+- [[people/gottfried-wilhelm-leibniz|Gottfried Wilhelm Leibniz]] — author
 - [[people/vincent-b-leitch|Vincent B. Leitch]] — editor
 - [[people/stanisaw-lem|Stanisław Lem]] — author
 - [[people/andre-leroi-gourhan|André Leroi-Gourhan]] — author
@@ -300,6 +307,7 @@ Authors, editors, translators and contributors credited across the Triomnibus.
 - [[people/eileen-myles|Eileen Myles]] — editor
 - [[people/gabriel-garcia-marquez|Gabriel García Márquez]] — author
 - [[people/vladimir-nabokov|Vladimir Nabokov]] — author
+- [[people/julie-beth-napolin|Julie Beth Napolin]] — author
 - [[people/joachim-neugroschel|Joachim Neugroschel]] — translator
 - [[people/channa-newman|Channa Newman]] — translator
 - [[people/bran-nicol|Bran Nicol]] — author
@@ -346,6 +354,7 @@ Authors, editors, translators and contributors credited across the Triomnibus.
 - [[people/edward-s-robinson|Edward S. Robinson]] — author
 - [[people/courtney-roby|Courtney Roby]] — author
 - [[people/david-rosenberg|David Rosenberg]] — author
+- [[people/daniel-rosenberg|Daniel Rosenberg]] — author
 - [[people/kristin-ross|Kristin Ross]] — translator
 - [[people/jon-rothschild|Jon Rothschild]] — translator
 - [[people/leon-s-roudiez|Leon S. Roudiez]] — editor
@@ -407,6 +416,7 @@ Authors, editors, translators and contributors credited across the Triomnibus.
 - [[people/simone-weil|Simone Weil]] — author
 - [[people/r-j-zwi-werblowsky|R. J. Zwi Werblowsky]] — translator
 - [[people/randall-white|Randall White]] — contributor
+- [[people/richard-v-benson-eds-essay-by-christopher-wild|Richard V. Benson (eds.); essay by Christopher Wild]] — author
 - [[people/heather-andrea-williams|Heather Andrea Williams]] — author
 - [[people/tyler-m-williams|Tyler M. Williams]] — editor
 - [[people/gilda-williams|Gilda Williams]] — editor

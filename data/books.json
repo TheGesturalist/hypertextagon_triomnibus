@@ -12468,5 +12468,279 @@
       ],
       "Date": 1798070400
     }
+  },
+  {
+    "id": 383,
+    "fields": {
+      "Set": 92,
+      "Calibre_ID": 1143,
+      "Title": "Cartographies of Time: A History of the Timeline",
+      "Author": "Daniel Rosenberg, Anthony Grafton",
+      "Year": "catalogue 2013",
+      "File_Format": "PDF",
+      "Role_in_Set": "Primary (claim 7): pre-1880 machine storage of sense data. Read ch. 6 'A Tinkerer’s Art' pp. 187–188 (~1%).",
+      "Selection_Logic": "Full-text search 'phonautograph' (15 books) and 'Scott de Martinville' (8); outside the day-5 reception books; no mention of Kittler (0).",
+      "Elements": [
+        "L",
+        "Quotes",
+        "Derived list",
+        "Diagram/visual",
+        "Other"
+      ],
+      "Quotes": "“Marey shows that by the end of the nineteenth century the idea of real-time data recording had already been around for some time.” (ch. 6, p. 187)\n“Nineteenth-century inventors labored to create new chronographic instruments in many domains.” (ch. 6, p. 187)\n“he argued that the phonautograph was meant to register sound in a graphic form appropriate for measurement and analysis, not to reproduce it for entertainment.” (ch. 6, p. 188)\n“Janssen proclaimed that the photographic plate was the new ‘retina’ of the scientist.” (ch. 6, p. 188)",
+      "Themes": "chronography; phonautograph; Scott de Martinville; Marey; Janssen; storage before playback; Kittler claim 7",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        2526,
+        2524,
+        2525,
+        273,
+        2527,
+        2546,
+        2547
+      ],
+      "Date": 1798156800
+    }
+  },
+  {
+    "id": 384,
+    "fields": {
+      "Set": 92,
+      "Calibre_ID": 6962,
+      "Title": "Literary Studies and the Pursuits of Reading",
+      "Author": "Eric Downing, Jonathan M. Hess, Richard V. Benson (eds.); essay by Christopher Wild",
+      "Year": "2012",
+      "File_Format": "PDF",
+      "Role_in_Set": "Primary (claim 8; used again because the claim requires it, after a cross-check role in Set 90): Wild, 'Apertio Libri', pp. 18–19, 28 (~2%).",
+      "Selection_Logic": "Day-2 lead: Wild's 'portable random generator' against claim 8.",
+      "Elements": [
+        "L",
+        "Quotes",
+        "Derived list",
+        "Other"
+      ],
+      "Quotes": "“Jan David’s Veridicus Christianus even goes a step further in improving on the media technology of the codex by including a dial that can be used to randomly generate passages for contemplation and self-formation.” (Wild, ‘Apertio Libri’, p. 19)\n“By demotivating the reading, it actually becomes hypermotivated.” (Wild, ‘Apertio Libri’, p. 28)\n“The random generation insulates the act of reading from the intentionality of the self and makes it available as a channel for divine communication.” (Wild, ‘Apertio Libri’, p. 28)\n“As a portable random generator, in other words, the media technology of the codex allows for the production of controlled circumstantiality.” (Wild, ‘Apertio Libri’, p. 28)",
+      "Themes": "bibliomancy; random generator; codex; Veridicus Christianus; volvelle; Leibniz; Augustine; conversion; Kittler claim 8",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        2481,
+        2537,
+        2493,
+        2538,
+        2540,
+        2541,
+        2548,
+        2549,
+        2550
+      ],
+      "Date": 1798156800
+    }
+  },
+  {
+    "id": 385,
+    "fields": {
+      "Set": 92,
+      "Calibre_ID": 2977,
+      "Title": "The Fact of Resonance: Modernist Acoustics and Narrative Form",
+      "Author": "Julie Beth Napolin",
+      "Year": "2020",
+      "File_Format": "PDF",
+      "Role_in_Set": "Primary (claim 7): critique of Kittler's archive and of phonographic 'as such'. Read passages pp. 17–18, 28–34, notes pp. 241–250 (~3%).",
+      "Selection_Logic": "Named in the Day_Plan for day 4; Mentions row 3540.",
+      "Elements": [
+        "L",
+        "Quotes",
+        "Derived list",
+        "Other"
+      ],
+      "Quotes": "“it has gone largely unnoticed that Kittler’s archive is exclusively Western.” (ch. 1, p. 29)\n“Kittler and his inheritors do not include within this network the rise of ethnography” (ch. 1, p. 30)\n“The call, as a shard of colonial speech, cannot be separated from a colonial ear endowed with the power to attend to and filter sounds and voices.” (ch. 1, p. 30)\n“But what is this ‘as such’ when it concerns colonial sound space” (ch. 1, p. 33)",
+      "Themes": "acoustics; phonograph; colonial listening; ethnography; Conrad; focalization; Kittler claim 7",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        2551,
+        2468,
+        2531,
+        2532,
+        1712,
+        2037,
+        2547
+      ],
+      "Date": 1798156800
+    }
+  },
+  {
+    "id": 386,
+    "fields": {
+      "Set": 92,
+      "Calibre_ID": 15365,
+      "Title": "Track Changes: A Literary History of Word Processing",
+      "Author": "Matthew G. Kirschenbaum",
+      "Year": "2016",
+      "File_Format": "EPUB",
+      "Role_in_Set": "Primary (claims 7, 9): dictation and the typewriter; Kittler accepted then doubted. Read Preface, Introduction, ch. 1, ch. 7, last chapter in passages (~5%).",
+      "Selection_Logic": "Named in the Day_Plan for day 4; Mentions row 3772.",
+      "Elements": [
+        "L",
+        "Quotes",
+        "Derived list",
+        "Other"
+      ],
+      "Quotes": "“Friedrich Nietzsche famously declared that our writing tools shape our thoughts, a terse aphorism whose own presentation as such reflects the influence of the Malling-Hansen Writing Ball” (Introduction)\n“The typewriter was initially conceived and marketed as an aid to the blind, deaf, and motor-impaired, and for taking down dictation.” (ch. 1)\n“A typist transcribing dictation, headphones enclosing her ears, fingers moving over a keyboard, foot pumping a pedal to start and stop the recorder—here the body has become an interchangeable component in an integrated circuit, wired into the media apparatus from head to toe.” (ch. 7, ‘Unseen hands’)\n“Was Nietzsche’s well-documented embrace of the aphorism really a consequence of the Malling-Hansen Writing Ball, or of his deteriorating eyesight?” (‘After word processing’)",
+      "Themes": "word processing; typewriter; dictation; Nietzsche; writing ball; technological determinism; Kittler claims 7, 9",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        2552,
+        2553
+      ],
+      "Date": 1798156800
+    }
+  },
+  {
+    "id": 387,
+    "fields": {
+      "Set": 92,
+      "Calibre_ID": 5488,
+      "Title": "A Theory of the Aphorism: From Confucius to Twitter",
+      "Author": "Andrew Hui",
+      "Year": "2019",
+      "File_Format": "EPUB",
+      "Role_in_Set": "Primary (claim 9): three objections to the writing-ball thesis. Read ch. 6 passage and nn. 10–11 (<1%).",
+      "Selection_Logic": "Full-text hit for 'writing ball' (17 books); argues with the thesis; Mentions row 3575.",
+      "Elements": [
+        "L",
+        "Quotes",
+        "Derived list"
+      ],
+      "Quotes": "“However attractive it may be to attribute stylistic and cognitive transformations to the latest writing apparatus, I want to resist such technological determinism.” (ch. 6)\n“Second, his aphoristic, telegraphic style appears already in Human, All Too Human (1878), which predates his typewriting phase by four years.” (ch. 6)\n“Third, Nietzsche stopped using his writing ball after about five months and reverted to his notebooks.” (ch. 6)",
+      "Themes": "aphorism; Nietzsche; writing ball; technological determinism; Kittler claim 9",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        2542,
+        274,
+        2543,
+        2554,
+        2555
+      ],
+      "Date": 1798156800
+    }
+  },
+  {
+    "id": 388,
+    "fields": {
+      "Set": 92,
+      "Calibre_ID": 6240,
+      "Title": "The Order of Sounds: A Sonorous Archipelago",
+      "Author": "François J. Bonnet",
+      "Year": "2016",
+      "File_Format": "PDF",
+      "Role_in_Set": "Cross-check (claim 7): the phonautograph as graphic storage. Read p. 36 and nn. 45–46.",
+      "Selection_Logic": "Full-text hit for 'Scott de Martinville'.",
+      "Elements": [
+        "L",
+        "Quotes",
+        "Other"
+      ],
+      "Quotes": "“Although the imprinting of sound does not yet enable its reproduction, it will henceforth permit the close observation of sound, albeit in a form entirely other than the sonorous (namely, a scriptural or graphic form)” (‘imprints’, p. 36)",
+      "Themes": "imprint; phonautograph; transduction; Kittler claim 7",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        2556,
+        2524,
+        1640,
+        2547
+      ],
+      "Date": 1798156800
+    }
+  },
+  {
+    "id": 389,
+    "fields": {
+      "Set": 92,
+      "Calibre_ID": 8897,
+      "Title": "Theodicy / Essays on the Goodness of God, the Freedom of Man and the Origin of Evil",
+      "Author": "Gottfried Wilhelm Leibniz (trans. E. M. Huggard)",
+      "Year": "1710 (catalogue 2005)",
+      "File_Format": "EPUB",
+      "Role_in_Set": "Cross-check (claim 8): Wild's source on Veridicus Christianus. Read Part I §101.",
+      "Selection_Logic": "Full-text hit for 'Veridicus Christianus' (4 books).",
+      "Elements": [
+        "L",
+        "Quotes",
+        "Other"
+      ],
+      "Quotes": "“Father John Davidius, the Jesuit, wrote a book entitled Veridicus Christianus, which is like a kind of Bibliomancy, where one takes passages at random, after the pattern of the Tolle, lege of St. Augustine, and it is like a devotional game.” (Part I, §101)",
+      "Themes": "bibliomancy; chance; conversion; Kittler claim 8",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        2481,
+        1616,
+        2549,
+        2550
+      ],
+      "Date": 1798156800
+    }
+  },
+  {
+    "id": 390,
+    "fields": {
+      "Set": 92,
+      "Calibre_ID": 2239,
+      "Title": "Journals and Notebooks, Vol 2: Journals EE-KK",
+      "Author": "Søren Kierkegaard",
+      "Year": "entries 1840s (Princeton ed.)",
+      "File_Format": "PDF",
+      "Role_in_Set": "Cross-check (claim 8): Kierkegaard copies Leibniz on David, 1842–43. Read JJ:24–28 (p. 140) and commentary (p. 473).",
+      "Selection_Logic": "Full-text hit for 'Veridicus Christianus'.",
+      "Elements": [
+        "L",
+        "Quotes",
+        "Other"
+      ],
+      "Quotes": "“A Jesuit, Johan Davidius, has written a book, Veridicus Christianus, which is a kind of bibliomancy in which one can open a page at random and be gripped by the sudden and thereby become a Xstn” (Journal JJ:27, 1842–43, p. 140)",
+      "Themes": "bibliomancy; Leibniz; journals; Kittler claim 8",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        2481,
+        2541,
+        2557,
+        2550
+      ],
+      "Date": 1798156800
+    }
+  },
+  {
+    "id": 391,
+    "fields": {
+      "Set": 92,
+      "Calibre_ID": 6907,
+      "Title": "Discourse Networks 1800/1900",
+      "Author": "Friedrich A. Kittler",
+      "Year": "1985 (trans. 1990)",
+      "File_Format": "PDF",
+      "Role_in_Set": "The work on trial (day 4): wording of claims 7 and 8. Read pp. 187, 206, 229–231 (~1%).",
+      "Selection_Logic": "The work on trial.",
+      "Elements": [
+        "L",
+        "Quotes",
+        "Excerpt"
+      ],
+      "Quotes": "“For the first time in history, writing ceased to be synonymous with the serial storage of data.” (‘Technological Media’, p. 229)\n“The technological recording of the real entered into competition with the symbolic registration of the Symbolic.” (‘Technological Media’, pp. 229–230)\n“In the discourse network of 1900, discourse is produced by random generators.” (‘The Great Lalula’, p. 206)\n“Each of the two media repeats its common relation to an origin that, being a random generator, is not an origin.” (‘Nietzsche’, p. 187)",
+      "Themes": "storage; random generator; phonograph; Edison; Kittler claims 7, 8",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        2558,
+        2559
+      ],
+      "Date": 1798156800
+    }
   }
 ]
