@@ -4,7 +4,7 @@ tags:
   - apparatus
 ---
 
-All 326 distinct books resurfaced across 92 daily readings, alphabetical by first credited name. Calibre IDs refer to the Scribrarium catalogue.
+All 331 distinct books resurfaced across 93 daily readings, alphabetical by first credited name. Calibre IDs refer to the Scribrarium catalogue.
 
 - [[people/denise-markonish-ed|Denise Markonish (ed.)]]. *[[books/11174-explode-every-day-an-inquiry-into-the-phenomena-of|Explode Every Day: An Inquiry Into the Phenomena of Wonder]]*. 2016. Calibre ID 11174.
 - [[people/kathy-acker|Kathy Acker]]. *[[books/10951-blood-and-guts-in-high-school|Blood and Guts in High School]]*. 1978/1984 (Penguin Classics EPUB 2017). Calibre ID 10951.
@@ -89,6 +89,7 @@ All 326 distinct books resurfaced across 92 daily readings, alphabetical by firs
 - [[people/jodey-castricano|Jodey Castricano]]. *[[books/9756-cryptomimesis-the-gothic-and-jacques-derrida-s-gho|Cryptomimesis: The Gothic and Jacques Derrida's Ghost Writing]]*. 2001. Calibre ID 9756.
 - [[people/margaret-cavendish|Margaret Cavendish]]. *[[books/349-observations-upon-experimental-philosophy-extract|Observations upon Experimental Philosophy (extract: 'sky' sections)]]*. 1666 (2nd ed. 1668); file is a 15-page bilingual éditions Clinamen extract. Calibre ID 349.
 - [[people/daniel-frank-chamberlain|Daniel Frank Chamberlain]]. *[[books/13682-narrative-perspective-in-fiction-a-phenomenologica|Narrative Perspective in Fiction: A Phenomenological Mediation of Reader, Text, and World]]*. 1990. Calibre ID 13682.
+- [[people/jeffrey-champlin|Jeffrey Champlin]], [[people/antje-pfannkuchen-eds-hans-christian-von-herrmann-geoffrey-w|Antje Pfannkuchen (eds.); Hans-Christian von Herrmann; Geoffrey Winthrop-Young]]. *[[books/8301-the-technological-introject-friedrich-kittler-betw|The Technological Introject: Friedrich Kittler Between Implementation and the Incalculable]]*. 2018. Calibre ID 8301.
 - [[people/robert-chandler|Robert Chandler]], [[people/boris-dralyuk|Boris Dralyuk]], [[people/irina-mashinski|Irina Mashinski]]. *[[books/2599-the-penguin-book-of-russian-poetry|The Penguin Book of Russian Poetry]]*. 2015. Calibre ID 2599.
 - [[people/g-k-chesterton|G. K. Chesterton]]. *[[books/14476-delphi-complete-works-of-g-k-chesterton-illustrate|Delphi Complete Works of G. K. Chesterton (Illustrated)]]*. 2013. Calibre ID 14476.
 - [[people/curt-cloninger|Curt Cloninger]]. *[[books/7214-some-ways-of-making-nothing-apophatic-apparatuses|Some Ways of Making Nothing: Apophatic Apparatuses in Contemporary Art]]*. 2021. Calibre ID 7214.
@@ -158,6 +159,7 @@ All 326 distinct books resurfaced across 92 daily readings, alphabetical by firs
 - [[people/boris-groys|Boris Groys]] (editor). *[[books/80-russian-cosmism|Russian Cosmism]]*. 2018. Calibre ID 80.
 - [[people/felix-guattari|Félix Guattari]], [[people/andrew-goffey|Andrew Goffey]] (translator). *[[books/6595-schizoanalytic-cartographies|Schizoanalytic Cartographies]]*. 1989. Calibre ID 6595.
 - [[people/per-hage|Per Hage]], [[people/frank-harary|Frank Harary]]. *[[books/9870-structural-models-in-anthropology|Structural Models in Anthropology]]*. 1983 (Calibre lists 1984; 2007 reissue). Calibre ID 9870.
+- [[people/mark-b-n-hansen|Mark B. N. Hansen]]. *[[books/11825-new-philosophy-for-new-media|New Philosophy for New Media]]*. 2004. Calibre ID 11825.
 - [[people/micheal-o-haodha|Mícheál Ó hAodha]]. *[[books/13399-insubordinate-irish-travellers-in-the-text|'Insubordinate Irish': Travellers in the Text]]*. 2011. Calibre ID 13399.
 - [[people/graham-harman|Graham Harman]]. *[[books/389-prince-of-networks-bruno-latour-and-metaphysics|Prince of Networks: Bruno Latour and Metaphysics]]*. 2009. Calibre ID 389.
 - [[people/tony-hillerman-rosemary-herbert|Tony Hillerman; Rosemary Herbert]]. *[[books/9379-the-oxford-book-of-american-detective-stories|The Oxford Book of American Detective Stories]]*. 1996. Calibre ID 9379.
@@ -168,6 +170,7 @@ All 326 distinct books resurfaced across 92 daily readings, alphabetical by firs
 - [[people/michael-holquist|Michael Holquist]]. *[[books/6177-dialogism-bakhtin-and-his-world|Dialogism: Bakhtin and His World]]*. 1990. Calibre ID 6177.
 - [[people/xavier-de-maistre-intro-richard-howard|Xavier de Maistre; intro. Richard Howard]]. *[[books/2031-voyage-around-my-room|Voyage Around My Room]]*. 1794. Calibre ID 2031.
 - [[people/suzanne-p-hudson|Suzanne P. Hudson]]. *[[books/13363-agnes-martin-night-sea|Agnes Martin: Night Sea]]*. 2016. Calibre ID 13363.
+- [[people/erkki-huhtamo|Erkki Huhtamo]], [[people/jussi-parikka|Jussi Parikka]], [[people/untitled|)]] (editor). *[[books/8963-media-archaeology-approaches-applications-and-impl|Media Archaeology: Approaches, Applications, and Implications]]*. 2011. Calibre ID 8963.
 - [[people/andrew-hui|Andrew Hui]]. *[[books/5488-a-theory-of-the-aphorism-from-confucius-to-twitter|A Theory of the Aphorism: From Confucius to Twitter]]*. 2019. Calibre ID 5488.
 - [[people/tim-ingold|Tim Ingold]]. *[[books/10557-lines-a-brief-history|Lines: A Brief History]]*. 2007. Calibre ID 10557.
 - [[people/h-j-jackson|H. J. Jackson]]. *[[books/5645-romantic-readers-the-evidence-of-marginalia|Romantic Readers: The Evidence of Marginalia]]*. 2005. Calibre ID 5645.
@@ -285,6 +288,7 @@ All 326 distinct books resurfaced across 92 daily readings, alphabetical by firs
 - [[people/john-ruskin|John Ruskin]]. *[[books/4017-the-lamp-of-memory|The Lamp of Memory]]*. 1849. Calibre ID 4017.
 - [[people/marshall-sahlins|Marshall Sahlins]]. *[[books/8405-islands-of-history|Islands of History]]*. 1985. Calibre ID 8405.
 - [[people/edward-w-said|Edward W. Said]]. *[[books/2900-the-world-the-text-and-the-critic|The World, the Text, and the Critic]]*. 1983. Calibre ID 2900.
+- [[people/eric-l-santner|Eric L. Santner]]. *[[books/13456-my-own-private-germany-daniel-paul-schreber-s-secr|My Own Private Germany: Daniel Paul Schreber's Secret History of Modernity]]*. 1996. Calibre ID 13456.
 - [[people/jean-paul-sartre|Jean-Paul Sartre]]. *[[books/14142-the-family-idiot-gustave-flaubert-1821-1857-volume|The Family Idiot: Gustave Flaubert, 1821-1857, Volume 1]]*. 1971 (tr. Carol Cosman, University of Chicago Press 1981). Calibre ID 14142.
 - [[people/gershom-scholem|Gershom Scholem]], [[people/r-j-zwi-werblowsky|R. J. Zwi Werblowsky]] (translator). *[[books/7651-sabbatai-sevi-the-mystical-messiah-1626-1676|Sabbatai Ṣevi: The Mystical Messiah, 1626-1676]]*. 1957. Calibre ID 7651.
 - [[people/jeffrey-t-nealon-vol-6-ch-16-gen-ed-alan-d-schrift|Jeffrey T. Nealon (vol. 6 ch. 16); gen. ed. Alan D. Schrift]]. *[[books/975-the-history-of-continental-philosophy|The History of Continental Philosophy]]*. 2010. Calibre ID 975.
@@ -303,6 +307,7 @@ All 326 distinct books resurfaced across 92 daily readings, alphabetical by firs
 - [[people/george-steiner|George Steiner]]. *[[books/2137-errata-an-examined-life|Errata: An Examined Life]]*. 1997. Calibre ID 2137.
 - [[people/george-steiner|George Steiner]], [[people/robert-boyers|Robert Boyers]] (editor). *[[books/4026-george-steiner-at-the-new-yorker|George Steiner at the New Yorker]]*. 2009 ('A Tale of Three Cities', New Yorker, 22 Nov 1982). Calibre ID 4026.
 - [[people/george-steiner|George Steiner]]. *[[books/3587-lessons-of-the-masters|Lessons of the Masters]]*. 2003. Calibre ID 3587.
+- [[people/garrett-stewart|Garrett Stewart]]. *[[books/4066-the-deed-of-reading-literature-writing-language-ph|The Deed of Reading: Literature * Writing * Language * Philosophy]]*. 2015. Calibre ID 4066.
 - [[people/barry-stocker|Barry Stocker]]. *[[books/9624-routledge-philosophy-guidebook-to-derrida-on-decon|Routledge Philosophy Guidebook to Derrida on Deconstruction]]*. 2006. Calibre ID 9624.
 - [[people/rita-copeland-peter-t-struck|Rita Copeland; Peter T. Struck]]. *[[books/13131-the-cambridge-companion-to-allegory|The Cambridge Companion to Allegory]]*. 2010. Calibre ID 13131.
 - [[people/jonathan-swift|Jonathan Swift]], [[people/ian-higgins|Ian Higgins]] (contributor). *[[books/7513-gulliver-s-travels|Gulliver's Travels]]*. 1726. Calibre ID 7513.

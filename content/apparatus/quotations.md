@@ -686,6 +686,13 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “Metalepsis is unacceptable to Genette because of the fundamentally visual and spatial nature of his understanding of narrative.” (p. 82)
 - “Metalepsis, is not a level but an ‘additional detour’ to the narrative levels (237).” (p. 81)
 
+### [[books/8301-the-technological-introject-friedrich-kittler-betw|The Technological Introject: Friedrich Kittler Between Implementation and the Incalculable]]
+
+- “When Kittler rewrites or recasts established critical narratives, it is not a matter of metaphor, analogy, or transfer but of recursion.” (Winthrop-Young, ch. 14, p. 197)
+- “The younger Kittler is rewriting in discourse-analytical fashion more conventional historiographies of German literature that depict late eighteenth-century poetry, philosophy, and early psychology as repurposing of religious discourse.” (Winthrop-Young, ch. 14, p. 197)
+- “Turing’s universal machine, vulgo the computer, processes, stores, and transmits whatever data it receives, whether textbooks, measurements, or algebras.” (Kittler 2003, quoted by von Herrmann, ch. 13, p. 188)
+- “For the second time in its eight centuries, the university is technically uniform, simply because all departments share one and the same hardware.” (Kittler 2003, quoted by von Herrmann, ch. 13, p. 188)
+
 ### [[books/2599-the-penguin-book-of-russian-poetry|The Penguin Book of Russian Poetry]]
 
 - “Get lost, you mangy cur – or we’ll tickle you with our bayonets.” (Blok, 'The Twelve', trans. Robert Chandler, p. 193)
@@ -1200,6 +1207,12 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “If a graph G has a spanning cycle Z, then G is called a hamiltonian graph and Z is a hamiltonian cycle.” (p. 26)
 - “the individuals and relations represented by cutpoints and bridges would presumably be of fundamental importance in the group.” (p. 29)
 
+### [[books/11825-new-philosophy-for-new-media|New Philosophy for New Media]]
+
+- “Kittler’s theory of digital convergence can thus be traced directly to his embrace of Shannon’s structural separation of information from meaning, which means that it will succeed or fail according to the latter’s plausibility.” (ch. 2, p. 77)
+- “When Kittler subordinates aesthetics to media, he is simply retooling the very autonomy accorded the technical in Shannon’s original theory.” (ch. 2, p. 77)
+- “From his perspective, those, like Kittler, who posit an autonomy of the digital simply have things backward” (ch. 2, p. 82)
+
 ### [[books/13399-insubordinate-irish-travellers-in-the-text|'Insubordinate Irish': Travellers in the Text]]
 
 - "most scholars who have examined Shelta are now of the opinion that Shelta was formed in the modern period, possibly at that juncture when the language shift from Irish to English was taking place" (p. 18)
@@ -1264,6 +1277,14 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 ### [[books/13363-agnes-martin-night-sea|Agnes Martin: Night Sea]]
 
 - "scored and sometimes gilded, they generate pattern in and as surface." (p. 13) | "the six-foot span – Martin’s standard canvas size as of 1960 – measures the reach of her own arms." (p. 16) | "Near the top right corner, the main lines veer off track to the right, and the horizontal bands dip ever so slightly. The slopes show how her implementation of markings was keyed to her movement." (p. 16) | "Accident betrays her." (p. 17) | "these marks positively evidence what Annette Michelson once characterised as a distinctively human ‘visual tremolo’, which is to say, that they are aleatory and minutely flawed." (p. 17) | "she could not conceal the journey of her hand across the page, or the systems she put in place to attempt regulation." (p. 18) | "in addition to a T-square and ruler, Martin used threads to track vertical and horizontal coordinates, a trick assimilated from watching Tawney dress her loom" (Sachs, quoted p. 36) | "Well, when I first made a grid I happened to be thinking of the innocence of trees" (Martin, quoted p. 45)
+
+### [[books/8963-media-archaeology-approaches-applications-and-impl|Media Archaeology: Approaches, Applications, and Implications]]
+
+- “This is a centuries-old delusion, of course, no doubt tied in large part to the idea of God’s ‘Book of Life’” (Sconce, ch. 4, p. 78)
+- “Here again is a paradox of mixed, rival, and redundant systems” (Sconce, ch. 4, p. 78)
+- “Why would the majesty of intergalactic wiring terminate in pen and paper?” (Sconce, ch. 4, p. 78)
+- “the facade of innovation may mask tradition, and apparent ruptures disguise hidden continuities.” (Huhtamo, ch. 2, p. 28)
+- “Kittler has denied any affiliation with the notion of media archaeology.” (Introduction, p. 9)
 
 ### [[books/5488-a-theory-of-the-aphorism-from-confucius-to-twitter|A Theory of the Aphorism: From Confucius to Twitter]]
 
@@ -1418,6 +1439,9 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “The technological recording of the real entered into competition with the symbolic registration of the Symbolic.” (‘Technological Media’, pp. 229–230)
 - “In the discourse network of 1900, discourse is produced by random generators.” (‘The Great Lalula’, p. 206)
 - “Each of the two media repeats its common relation to an origin that, being a random generator, is not an origin.” (‘Nietzsche’, p. 187)
+- “But the classical pedagogic power of Schreber senior can only be equated with the extremely efficient disposition of power in 1900.” (‘Rebus’, p. 297)
+- “Again and again the attempt is made to explain the second industrial revolution by the first” (‘Rebus’, p. 296)
+- “Whether he (like the gods of Rousseau or the Apocalypse) still uses the book as a storage bank no longer matters.” (‘Rebus’, p. 298)
 
 ### [[books/868-selected-prose-of-heinrich-von-kleist-on-the-theat|Selected Prose of Heinrich von Kleist ('On the Theater of Marionettes')]]
 
@@ -2121,6 +2145,12 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “where the libraries are not equipped for European studies” (Secular Criticism, p. 5)
 - “And in so losing the authentic presence of the culture, as symbolized materially by libraries, research institutes, other books and scholars, the exiled European would become an exorbitantly disoriented outcast from sense, nation, and milieu.” (Secular Criticism, p. 6)
 
+### [[books/13456-my-own-private-germany-daniel-paul-schreber-s-secr|My Own Private Germany: Daniel Paul Schreber's Secret History of Modernity]]
+
+- “nothing allows us to equate the classical pedagogical power of Schreber senior with the incomparably more efficient disposition of power in 1900.” (ch. 2, §I; index pp. 74–75)
+- “I have changed the translation, which unfortunately negated the meaning of Kittler's sentence” (ch. 2, n. 18)
+- “can, by way of a "dialectic of Enlightenment," actually generate more demons.” (ch. 2, §I)
+
 ### [[books/14142-the-family-idiot-gustave-flaubert-1821-1857-volume|The Family Idiot: Gustave Flaubert, 1821-1857, Volume 1]]
 
 - “One could say that he seeks to merge with unnamable nature, fleeing the weight of nomination in the unnamed texture of things, in the irregular, indefinable movements of the foliage, of the waves.” (ch. 1, ‘Naïveté and Language’)
@@ -2233,6 +2263,12 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 ### [[books/3587-lessons-of-the-masters|Lessons of the Masters]]
 
 - "Masters have destroyed their disciples both psychologically and, in rarer cases, physically." (Intro) | "The Master learns from the disciple and is modified by this interrelation in what becomes, ideally, a process of exchange." (Intro) | "Exemplary teaching is enactment and can be mute. Perhaps it ought to be." (Intro) | "One might say that whoever grasps Socrates's intention is made an autodidact, especially in ethics." (ch. 1) | "And it has been shown that the geometrical proof that Socrates elicits by his midwifery from the slave boy in Meno is unsound." (ch. 1) | "The very word 'Master' carries the stain of slavery." (ch. 5)
+
+### [[books/4066-the-deed-of-reading-literature-writing-language-ph|The Deed of Reading: Literature * Writing * Language * Philosophy]]
+
+- “Kittler is quick to spot the “Oh!” (“Ach”) buried in Schiller’s title “Spr-ach-e” (Kittler, 3).” (ch. 3, p. 78)
+- “there is a twofold process at work about which Kittler’s emphasis is deliberately one-sided, focused as it is on exposing the bureaucratic mechanisms of acculturation.” (ch. 3, p. 100)
+- “these sounds on the cusp of the intelligible would, in poetry, come to us in a state of continuous potential return from a never wholesale repression.” (ch. 3, p. 100)
 
 ### [[books/9624-routledge-philosophy-guidebook-to-derrida-on-decon|Routledge Philosophy Guidebook to Derrida on Deconstruction]]
 

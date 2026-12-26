@@ -3763,5 +3763,110 @@
       "Evidence": "SUSPICION, not a finding. Matching vocabulary: 'random generator' (DN p. 206: 'discourse is produced by random generators') and 'media technology'; same Faust scene as DN pp. 8–15; Wild never names Kittler (the volume's two 'Kittler' hits are in Starkey's notes, as editor). Against: 'random generator' is common in computing; Wild's argument (random generation as channel for God) inverts Kittler's. Plausibility low to moderate.",
       "Verified": true
     }
+  },
+  {
+    "id": 252,
+    "fields": {
+      "Week": 16,
+      "Set": 93,
+      "Citing_Calibre_ID": 13456,
+      "Citing_Title": "My Own Private Germany: Daniel Paul Schreber's Secret History of Modernity",
+      "Citing_Author": "Eric L. Santner",
+      "Relation": "Argues with",
+      "Quote": "“nothing allows us to equate the classical pedagogical power of Schreber senior with the incomparably more efficient disposition of power in 1900.” / n. 18: “I have changed the translation, which unfortunately negated the meaning of Kittler's sentence”",
+      "Location": "ch. 2 'The Father Who Knew Too Much', §I (index pp. 74–75), nn. 16–21",
+      "Evidence": "Corrects DN p. 297 English ('can only be equated'); context p. 296 supports the correction. Accepts the break, frames it as 'dialectic of Enlightenment'. Bears on claim 1. German not checked.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 253,
+    "fields": {
+      "Week": 16,
+      "Set": 93,
+      "Citing_Calibre_ID": 8963,
+      "Citing_Title": "Media Archaeology (Jeffrey Sconce, 'On the Origins of the Origins of the Influencing Machine')",
+      "Citing_Author": "Jeffrey Sconce (in Huhtamo & Parikka, eds.)",
+      "Relation": "Argues with",
+      "Quote": "“This is a centuries-old delusion, of course, no doubt tied in large part to the idea of God’s ‘Book of Life’”; “Here again is a paradox of mixed, rival, and redundant systems”",
+      "Location": "ch. 4, pp. 77–79 (quotes DN pp. 298–299, n. 25)",
+      "Evidence": "Against DN's 'integrated system' of 1900 storage: old media layered inside the new. Kittler pre-empts on DN p. 298. Bears on claim 1.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 254,
+    "fields": {
+      "Week": 16,
+      "Set": 93,
+      "Citing_Calibre_ID": 8963,
+      "Citing_Title": "Media Archaeology (Huhtamo & Parikka, Introduction)",
+      "Citing_Author": "Erkki Huhtamo, Jussi Parikka",
+      "Relation": "Mentions",
+      "Quote": "“Kittler has denied any affiliation with the notion of media archaeology.”",
+      "Location": "Introduction pp. 8–9 (n. 33 cites DN)",
+      "Evidence": "Places Aufschreibesysteme as founding text of the German variant. Huhtamo ch. 2 p. 28 (topos: 'apparent ruptures disguise hidden continuities') is the general objection to claim 1 but does not name Kittler.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 255,
+    "fields": {
+      "Week": 16,
+      "Set": 93,
+      "Citing_Calibre_ID": 11825,
+      "Citing_Title": "New Philosophy for New Media",
+      "Citing_Author": "Mark B. N. Hansen",
+      "Relation": "Argues with",
+      "Quote": "“Kittler’s theory of digital convergence can thus be traced directly to his embrace of Shannon’s structural separation of information from meaning, which means that it will succeed or fail according to the latter’s plausibility.”",
+      "Location": "ch. 2 'Framing the Digital Image', pp. 76–77, 82",
+      "Evidence": "Target is GFT and the 1996 essay, not DN; applies to claim 10 through the shared Shannon schema (DN p. 370). Also reports Kittler's 1996 two breaks (claim 1, scale).",
+      "Verified": true
+    }
+  },
+  {
+    "id": 256,
+    "fields": {
+      "Week": 16,
+      "Set": 93,
+      "Citing_Calibre_ID": 4066,
+      "Citing_Title": "The Deed of Reading: Literature * Writing * Language * Philosophy",
+      "Citing_Author": "Garrett Stewart",
+      "Relation": "Argues with",
+      "Quote": "“there is a twofold process at work about which Kittler’s emphasis is deliberately one-sided, focused as it is on exposing the bureaucratic mechanisms of acculturation.”",
+      "Location": "ch. 3 'Errands of the Ear', pp. 77–78, 99–101",
+      "Evidence": "Quotes DN p. 3 exactly (verified). Treats the communication model's 'noise' as poetic sound. Bears on claim 10 (and 3).",
+      "Verified": true
+    }
+  },
+  {
+    "id": 257,
+    "fields": {
+      "Week": 16,
+      "Set": 93,
+      "Citing_Calibre_ID": 8301,
+      "Citing_Title": "The Technological Introject (Hans-Christian von Herrmann, 'Media Culture: Bildung in the Information Age')",
+      "Citing_Author": "Hans-Christian von Herrmann (in Champlin & Pfannkuchen, eds.)",
+      "Relation": "Quotes",
+      "Quote": "“Turing’s universal machine, vulgo the computer, processes, stores, and transmits whatever data it receives, whether textbooks, measurements, or algebras.”",
+      "Location": "ch. 13, p. 188 (quoting Kittler 2003, n. 19)",
+      "Evidence": "Quotes late Kittler, not DN; the triad matches DN p. 370 (my observation). Reads DN as aimed at educational reform (Introduction p. 5). Claims 10, 1.",
+      "Verified": true
+    }
+  },
+  {
+    "id": 258,
+    "fields": {
+      "Week": 16,
+      "Set": 93,
+      "Citing_Calibre_ID": 8301,
+      "Citing_Title": "The Technological Introject (Geoffrey Winthrop-Young, 'Recursive Innovation')",
+      "Citing_Author": "Geoffrey Winthrop-Young (in Champlin & Pfannkuchen, eds.)",
+      "Relation": "Argues with",
+      "Quote": "“When Kittler rewrites or recasts established critical narratives, it is not a matter of metaphor, analogy, or transfer but of recursion.”",
+      "Location": "ch. 14, pp. 196–198",
+      "Evidence": "Sympathetic: DN's 1800 as recursion of the secularization narrative; 'the new has to be decoded as a changed return of the old'. Bears on claim 1.",
+      "Verified": true
+    }
   }
 ]

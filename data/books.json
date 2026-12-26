@@ -12742,5 +12742,201 @@
       ],
       "Date": 1798156800
     }
+  },
+  {
+    "id": 392,
+    "fields": {
+      "Set": 93,
+      "Calibre_ID": 13456,
+      "Title": "My Own Private Germany: Daniel Paul Schreber's Secret History of Modernity",
+      "Author": "Eric L. Santner",
+      "Year": "1996",
+      "File_Format": "EPUB",
+      "Role_in_Set": "Primary (claim 1): corrects the English translation of DN p. 297 and frames the 1800/1900 break as a 'dialectic of Enlightenment'. Read ch. 2 §I and nn. 15–21, 47 (~8%).",
+      "Selection_Logic": "Day_Plan reception list; Mentions 3740; plugin snippet citing DN pp. 295–98.",
+      "Elements": [
+        "L",
+        "Excerpt",
+        "Derived list",
+        "Quotes",
+        "Other"
+      ],
+      "Quotes": "“nothing allows us to equate the classical pedagogical power of Schreber senior with the incomparably more efficient disposition of power in 1900.” (ch. 2, §I; index pp. 74–75)\n“I have changed the translation, which unfortunately negated the meaning of Kittler's sentence” (ch. 2, n. 18)\n“can, by way of a \"dialectic of Enlightenment,\" actually generate more demons.” (ch. 2, §I)",
+      "Themes": "Schreber; Flechsig; Moritz Schreber; translation error; break; dialectic of Enlightenment; Kittler claim 1",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        1115,
+        2564,
+        2565,
+        2563,
+        2560,
+        2567,
+        2584
+      ],
+      "Date": 1798243200
+    }
+  },
+  {
+    "id": 393,
+    "fields": {
+      "Set": 93,
+      "Calibre_ID": 8963,
+      "Title": "Media Archaeology: Approaches, Applications, and Implications",
+      "Author": "Erkki Huhtamo, Jussi Parikka (eds.); Jeffrey Sconce (ch. 4)",
+      "Year": "2011",
+      "File_Format": "PDF",
+      "Role_in_Set": "Primary (claim 1): Sconce on Schreber's layered media against DN pp. 298–299; Huhtamo's topos against rupture; the introduction on Kittler and the 'German variant'. Read Intro pp. 2–3, 8–11; ch. 2 pp. 27–28; ch. 4 pp. 77–79 (~6%).",
+      "Selection_Logic": "Day_Plan reception list (day-4 lead on the phonautograph, which did not hold); Mentions 3631.",
+      "Elements": [
+        "L",
+        "Excerpt",
+        "Derived list",
+        "Quotes"
+      ],
+      "Quotes": "“This is a centuries-old delusion, of course, no doubt tied in large part to the idea of God’s ‘Book of Life’” (Sconce, ch. 4, p. 78)\n“Here again is a paradox of mixed, rival, and redundant systems” (Sconce, ch. 4, p. 78)\n“Why would the majesty of intergalactic wiring terminate in pen and paper?” (Sconce, ch. 4, p. 78)\n“the facade of innovation may mask tradition, and apparent ruptures disguise hidden continuities.” (Huhtamo, ch. 2, p. 28)\n“Kittler has denied any affiliation with the notion of media archaeology.” (Introduction, p. 9)",
+      "Themes": "media archaeology; topos; Curtius; Schreber; Book of Life; layered media; rupture and continuity; Kittler claim 1",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        2572,
+        2173,
+        2021,
+        1115,
+        2570,
+        2585,
+        2586,
+        2584
+      ],
+      "Date": 1798243200
+    }
+  },
+  {
+    "id": 394,
+    "fields": {
+      "Set": 93,
+      "Calibre_ID": 11825,
+      "Title": "New Philosophy for New Media",
+      "Author": "Mark B. N. Hansen",
+      "Year": "2004",
+      "File_Format": "PDF",
+      "Role_in_Set": "Primary (claim 10, also 1): Kittler's dependence on Shannon's separation of information from meaning; Kittler's 1996 breaks. Read passages ch. 2 pp. 71–82 (~4%).",
+      "Selection_Logic": "Day_Plan reception list; Mentions 3708.",
+      "Elements": [
+        "L",
+        "Excerpt",
+        "Derived list",
+        "Quotes"
+      ],
+      "Quotes": "“Kittler’s theory of digital convergence can thus be traced directly to his embrace of Shannon’s structural separation of information from meaning, which means that it will succeed or fail according to the latter’s plausibility.” (ch. 2, p. 77)\n“When Kittler subordinates aesthetics to media, he is simply retooling the very autonomy accorded the technical in Shannon’s original theory.” (ch. 2, p. 77)\n“From his perspective, those, like Kittler, who posit an autonomy of the digital simply have things backward” (ch. 2, p. 82)",
+      "Themes": "Shannon; information and meaning; Ruyer; digital convergence; embodiment; Kittler claim 10",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        2471,
+        2576,
+        2577,
+        2587,
+        2588,
+        2589
+      ],
+      "Date": 1798243200
+    }
+  },
+  {
+    "id": 395,
+    "fields": {
+      "Set": 93,
+      "Calibre_ID": 4066,
+      "Title": "The Deed of Reading: Literature * Writing * Language * Philosophy",
+      "Author": "Garrett Stewart",
+      "Year": "2015",
+      "File_Format": "PDF",
+      "Role_in_Set": "Primary (claim 10): the information model's 'noise' as poetic sound; Kittler 'deliberately one-sided'. Read pp. 76–80, 98–102 (~3%).",
+      "Selection_Logic": "Day_Plan reception list; Mentions 3557.",
+      "Elements": [
+        "L",
+        "Excerpt",
+        "Quotes",
+        "Other"
+      ],
+      "Quotes": "“Kittler is quick to spot the “Oh!” (“Ach”) buried in Schiller’s title “Spr-ach-e” (Kittler, 3).” (ch. 3, p. 78)\n“there is a twofold process at work about which Kittler’s emphasis is deliberately one-sided, focused as it is on exposing the bureaucratic mechanisms of acculturation.” (ch. 3, p. 100)\n“these sounds on the cusp of the intelligible would, in poetry, come to us in a state of continuous potential return from a never wholesale repression.” (ch. 3, p. 100)",
+      "Themes": "secondary vocality; silent reading; noise; Schiller; Sprache; maternal pedagogy; Kittler claim 10",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        2579,
+        233,
+        1135,
+        2580,
+        2590,
+        2591,
+        2589
+      ],
+      "Date": 1798243200
+    }
+  },
+  {
+    "id": 396,
+    "fields": {
+      "Set": 93,
+      "Calibre_ID": 8301,
+      "Title": "The Technological Introject: Friedrich Kittler Between Implementation and the Incalculable",
+      "Author": "Jeffrey Champlin, Antje Pfannkuchen (eds.); Hans-Christian von Herrmann; Geoffrey Winthrop-Young",
+      "Year": "2018",
+      "File_Format": "PDF",
+      "Role_in_Set": "Primary (claims 1, 10): von Herrmann quotes late Kittler on the computer ('processes, stores, and transmits'); Winthrop-Young on recursion. Read pp. 183–189, 195–199 (~5%).",
+      "Selection_Logic": "Day_Plan reception list; Mentions 3619; searched for the Afterword's verbs and 'recursion'.",
+      "Elements": [
+        "L",
+        "Excerpt",
+        "Derived list",
+        "Quotes"
+      ],
+      "Quotes": "“When Kittler rewrites or recasts established critical narratives, it is not a matter of metaphor, analogy, or transfer but of recursion.” (Winthrop-Young, ch. 14, p. 197)\n“The younger Kittler is rewriting in discourse-analytical fashion more conventional historiographies of German literature that depict late eighteenth-century poetry, philosophy, and early psychology as repurposing of religious discourse.” (Winthrop-Young, ch. 14, p. 197)\n“Turing’s universal machine, vulgo the computer, processes, stores, and transmits whatever data it receives, whether textbooks, measurements, or algebras.” (Kittler 2003, quoted by von Herrmann, ch. 13, p. 188)\n“For the second time in its eight centuries, the university is technically uniform, simply because all departments share one and the same hardware.” (Kittler 2003, quoted by von Herrmann, ch. 13, p. 188)",
+      "Themes": "recursion; universal machine; university; Bildung; late Kittler; Kittler claims 1 and 10",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        2562,
+        2583,
+        2592,
+        2593,
+        2594,
+        2595
+      ],
+      "Date": 1798243200
+    }
+  },
+  {
+    "id": 397,
+    "fields": {
+      "Set": 93,
+      "Calibre_ID": 6907,
+      "Title": "Discourse Networks 1800/1900",
+      "Author": "Friedrich A. Kittler",
+      "Year": "1990 (English)",
+      "File_Format": "PDF",
+      "Role_in_Set": "Cross-check: the readers' quotations checked against pp. 3, 296–299, 369–370 (~1.5%).",
+      "Selection_Logic": "The work on trial (Own_Works first ID).",
+      "Elements": [
+        "L",
+        "Quotes",
+        "Excerpt"
+      ],
+      "Quotes": "“But the classical pedagogic power of Schreber senior can only be equated with the extremely efficient disposition of power in 1900.” (‘Rebus’, p. 297)\n“Again and again the attempt is made to explain the second industrial revolution by the first” (‘Rebus’, p. 296)\n“Whether he (like the gods of Rousseau or the Apocalypse) still uses the book as a storage bank no longer matters.” (‘Rebus’, p. 298)",
+      "Themes": "Schreber; Flechsig; break; translation; storage; Kittler claim 1",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        1115,
+        2564,
+        2560,
+        505,
+        2523,
+        2584
+      ],
+      "Date": 1798243200
+    }
   }
 ]

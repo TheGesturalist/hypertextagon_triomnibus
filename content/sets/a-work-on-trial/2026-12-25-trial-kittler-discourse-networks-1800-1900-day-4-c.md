@@ -244,4 +244,4 @@ Reading notes: 1143 — Rosenberg — Cartographies of Time.md (new); 6962 — D
 ---
 
 Previous: [[sets/a-work-on-trial/2026-12-24-trial-kittler-discourse-networks-1800-1900-day-3-c|Trial — Kittler, Discourse Networks 1800/1900, day 3: Counterexamples I, 1800]]  
-Next: —
+Next: [[sets/a-work-on-trial/2026-12-26-trial-kittler-discourse-networks-1800-1900-day-5-r|Trial — Kittler, Discourse Networks 1800/1900, day 5: Reception]]

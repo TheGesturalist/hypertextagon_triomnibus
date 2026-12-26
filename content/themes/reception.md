@@ -11,6 +11,7 @@ tags:
 - [[sets/a-work-on-trial/2026-12-05-trial-auerbach-mimesis-day-5-the-cock-does-not-cro|Trial — Auerbach, Mimesis, day 5: The Cock Does Not Crow]] (2026-12-05)
 - [[sets/a-work-on-trial/2026-12-12-trial-moretti-graphs-maps-trees-day-4-readers-who|Trial — Moretti, Graphs, Maps, Trees, day 4: Readers Who Answer Back]] (2026-12-12)
 - [[sets/a-work-on-trial/2026-12-18-trial-bakhtin-the-dialogic-imagination-day-5-every|Trial — Bakhtin, The Dialogic Imagination, day 5: Everyday Balzacs]] (2026-12-18)
+- [[sets/a-work-on-trial/2026-12-26-trial-kittler-discourse-networks-1800-1900-day-5-r|Trial — Kittler, Discourse Networks 1800/1900, day 5: Reception]] (2026-12-26)
 
 ## Books
 

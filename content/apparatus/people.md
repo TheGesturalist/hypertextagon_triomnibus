@@ -7,6 +7,7 @@ tags:
 Authors, editors, translators and contributors credited across the Triomnibus.
 
 - [[people/denise-markonish-ed|Denise Markonish (ed.)]] — author
+- [[people/untitled|)]] — editor
 - [[people/friedrich-achleitner|Friedrich Achleitner]] — editor
 - [[people/kathy-acker|Kathy Acker]] — author
 - [[people/giorgio-agamben|Giorgio Agamben]] — author
@@ -91,6 +92,7 @@ Authors, editors, translators and contributors credited across the Triomnibus.
 - [[people/jodey-castricano|Jodey Castricano]] — author
 - [[people/margaret-cavendish|Margaret Cavendish]] — author
 - [[people/daniel-frank-chamberlain|Daniel Frank Chamberlain]] — author
+- [[people/jeffrey-champlin|Jeffrey Champlin]] — author
 - [[people/robert-chandler|Robert Chandler]] — author
 - [[people/eileen-j-cheng|Eileen J. Cheng]] — editor
 - [[people/g-k-chesterton|G. K. Chesterton]] — author
@@ -185,6 +187,7 @@ Authors, editors, translators and contributors credited across the Triomnibus.
 - [[people/boris-groys|Boris Groys]] — editor
 - [[people/felix-guattari|Félix Guattari]] — author
 - [[people/per-hage|Per Hage]] — author
+- [[people/mark-b-n-hansen|Mark B. N. Hansen]] — author
 - [[people/micheal-o-haodha|Mícheál Ó hAodha]] — author
 - [[people/frank-harary|Frank Harary]] — author
 - [[people/john-hargraves|John Hargraves]] — translator
@@ -204,6 +207,7 @@ Authors, editors, translators and contributors credited across the Triomnibus.
 - [[people/xavier-de-maistre-intro-richard-howard|Xavier de Maistre; intro. Richard Howard]] — author
 - [[people/suzanne-p-hudson|Suzanne P. Hudson]] — author
 - [[people/e-m-huggard|E. M. Huggard]] — translator
+- [[people/erkki-huhtamo|Erkki Huhtamo]] — author
 - [[people/andrew-hui|Andrew Hui]] — author
 - [[people/andrew-hurley|Andrew Hurley]] — translator
 - [[people/tim-ingold|Tim Ingold]] — author
@@ -321,6 +325,7 @@ Authors, editors, translators and contributors credited across the Triomnibus.
 - [[people/alice-oswald|Alice Oswald]] — author
 - [[people/others|others]] — translator
 - [[people/wolfgang-palaver|Wolfgang Palaver]] — author
+- [[people/jussi-parikka|Jussi Parikka]] — author
 - [[people/m-b-parkes|M. B. Parkes]] — author
 - [[people/allan-h-pasco|Allan H. Pasco]] — author
 - [[people/robin-patterson|Robin Patterson]] — author, translator
@@ -365,6 +370,7 @@ Authors, editors, translators and contributors credited across the Triomnibus.
 - [[people/marshall-sahlins|Marshall Sahlins]] — author
 - [[people/edward-w-said|Edward W. Said]] — author
 - [[people/g-b-sansom|G. B. Sansom]] — translator
+- [[people/eric-l-santner|Eric L. Santner]] — author
 - [[people/jean-paul-sartre|Jean-Paul Sartre]] — author
 - [[people/gershom-scholem|Gershom Scholem]] — author
 - [[people/jeffrey-t-nealon-vol-6-ch-16-gen-ed-alan-d-schrift|Jeffrey T. Nealon (vol. 6 ch. 16); gen. ed. Alan D. Schrift]] — author
@@ -388,6 +394,7 @@ Authors, editors, translators and contributors credited across the Triomnibus.
 - [[people/liisa-steinby|Liisa Steinby]] — author
 - [[people/george-steiner|George Steiner]] — author
 - [[people/carol-stewart|Carol Stewart]] — translator
+- [[people/garrett-stewart|Garrett Stewart]] — author
 - [[people/jan-steyn|Jan Steyn]] — translator
 - [[people/barry-stocker|Barry Stocker]] — author
 - [[people/rita-copeland-peter-t-struck|Rita Copeland; Peter T. Struck]] — author
@@ -422,6 +429,7 @@ Authors, editors, translators and contributors credited across the Triomnibus.
 - [[people/gilda-williams|Gilda Williams]] — editor
 - [[people/michael-williamson|Michael Williamson]] — contributor
 - [[people/martin-wilson|Martin Wilson]] — translator
+- [[people/antje-pfannkuchen-eds-hans-christian-von-herrmann-geoffrey-w|Antje Pfannkuchen (eds.); Hans-Christian von Herrmann; Geoffrey Winthrop-Young]] — author
 - [[people/stanislaw-ignacy-witkiewicz|Stanislaw Ignacy Witkiewicz]] — author
 - [[people/michael-witmore|Michael Witmore]] — author
 - [[people/richard-woodfield|Richard Woodfield]] — editor

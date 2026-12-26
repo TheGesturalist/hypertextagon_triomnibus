@@ -4692,5 +4692,63 @@
       "Week_Day": 4,
       "Facet": ""
     }
+  },
+  {
+    "id": 93,
+    "fields": {
+      "Date": 1798243200,
+      "Set_Title": "Trial — Kittler, Discourse Networks 1800/1900, day 5: Reception",
+      "Thread": "Day 5 (reception). Claims 1 (core) and 10 (core) Untested → Qualified. Claim 1 (two networks, a break): Santner, My Own Private Germany (13456) ch. 2 n. 18 — DN's English p. 297 'can only be equated with the extremely efficient disposition of power in 1900' negates Kittler's sentence; Santner: 'nothing allows us to equate ...'; context p. 296 ('Again and again the attempt is made to explain the second industrial revolution by the first') supports him (German not in library). Santner frames the break in a 'dialectic of Enlightenment'. Sconce in Huhtamo & Parikka, Media Archaeology (8963) pp. 77–79: Schreber's writing-down system 'a centuries-old delusion' (Book of Life), 'mixed, rival, and redundant systems'; Kittler pre-empts on p. 298 ('Whether he ... still uses the book as a storage bank no longer matters'). Huhtamo p. 28: 'apparent ruptures disguise hidden continuities'. Winthrop-Young in Champlin & Pfannkuchen, Technological Introject (8301) p. 197: DN's 1800 rewrites the secularization narrative — 'recursion'; von Herrmann p. 188 quotes late Kittler on eight centuries of the university; Hansen (11825) p. 76 reports Kittler's 1996 breaks (writing; telegraphy–computer). The breaks shift with scale. Claim 10 (literature as data; describe, don't interpret): Hansen p. 77 — Kittler's theory 'will succeed or fail according to' Shannon's separation of information from meaning; p. 82 via Ruyer, meaning frames information. Stewart, Deed of Reading (4066) pp. 77–78, 100: Schiller quotation exact; 'noise' in the scriptive system is the poem; Kittler 'deliberately one-sided'. Observation: DN p. 370's 'processes, stores, and transmits' is the late Kittler's description of Turing's machine (8301 p. 188). Weak: Hansen and von Herrmann address later Kittler; the translation point rests on Santner; witnesses press on single cases.",
+      "Connection_Kind": [
+        "L",
+        "Conflict",
+        "Genealogy/influence"
+      ],
+      "Difficulty": 4,
+      "Themes": "Kittler; Discourse Networks 1800/1900; reception; break; continuity; recursion; translation error; Schreber; Flechsig; Moritz Schreber; Santner; dialectic of Enlightenment; Sconce; influencing machine; Book of Life; writing-down system; media archaeology; Huhtamo; topos; Curtius; Parikka; Hansen; Shannon; information and meaning; Ruyer; Stewart; secondary vocality; noise; Schiller; Winthrop-Young; von Herrmann; universal machine",
+      "Notebook_Prompts": "1. Santner's n. 18: a translation that negates its source's key sentence, in print from 1990 until 1996. Write about the 'break' as something a translator can reverse. What does a thesis of discontinuity owe to the one word ('only', 'nothing') that carries it?\n2. Sconce asks why the intergalactic wiring ends in pen and paper. Find a contemporary medium that ends in an older one (a ledger, a transcript, a signature) and describe it the way Kittler describes Schreber, then the way Sconce does.\n3. Stewart: the noise is the poem. Take one line of your own, or Jabès, and list what a Shannon channel would discard from it as noise. Is what's left the information, or the poem?",
+      "Rabbit_Holes": "https://journals.uvic.ca/index.php/ctheory/article/view/14325\nhttps://press.princeton.edu/isbn/9780691026275\nhttps://muse.jhu.edu/article/3884\nhttps://www.ucpress.edu/flyer/books/media-archaeology/paper\nhttps://api.philpapers.org/rec/HANNPF\nhttps://wellcomecollection.org/works/b3ttf49x",
+      "Carry_Quote": "“Why would the majesty of intergalactic wiring terminate in pen and paper?” — Jeffrey Sconce, 'On the Origins of the Origins of the Influencing Machine', in Huhtamo and Parikka, eds., Media Archaeology, p. 78 (Calibre 8963)",
+      "Status": "New",
+      "Theme_Links": [
+        "L",
+        2456,
+        2457,
+        1392,
+        2560,
+        2561,
+        2562,
+        2563,
+        1115,
+        2564,
+        2565,
+        2566,
+        2567,
+        2568,
+        2569,
+        2570,
+        2571,
+        2572,
+        2573,
+        2173,
+        2021,
+        2574,
+        2575,
+        2471,
+        2576,
+        2577,
+        2578,
+        2579,
+        1135,
+        2580,
+        2581,
+        2582,
+        2583
+      ],
+      "Method": 18,
+      "Author_Week": 16,
+      "Week_Day": 5,
+      "Facet": ""
+    }
   }
 ]

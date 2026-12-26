@@ -10449,6 +10449,34 @@
     }
   },
   {
+    "id": 355,
+    "fields": {
+      "Term": "ex",
+      "Status": "Auto",
+      "My_Definition": "as in the Latin preposition meaning \"out of\"",
+      "Received_Definition": "Latin preposition (with the ablative): out of, out from the interior of a thing, as opposed to in; also from, since, according to. It survives in English as the prefix ex- and in Latin phrases.",
+      "Etymology": "Latin ex, from PIE *eghs 'out' (also behind Gaulish ex-, Old Irish ess-, Russian iz). Reduced to e- before some consonants (elude, emerge). The English prefix ex- adds the senses 'completely' and 'former'.",
+      "Original_Script": "",
+      "Pronunciation": "/ɛks/",
+      "Language": "Latin",
+      "Category": 1,
+      "Gravity": 0.02,
+      "Lineages": [
+        "L",
+        137
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Filed Untranslatable because the word is invoked as Latin, kept in Latin phrases rather than translated. As the English prefix (ex-wife) it means 'former', a sense the Latin preposition did not have.",
+      "WN_Status": "Absent",
+      "WN_Synset": "",
+      "WN_Lexname": "",
+      "WN_Gloss": "Not in this sense. WordNet has only ex as a former spouse (oewn-10040258-n: a woman who was formerly a particular man's wife), the letter x, and an adjective (oewn-00977350-s: out of fashion).",
+      "WN_Hypernyms": ""
+    }
+  },
+  {
     "id": 356,
     "fields": {
       "Term": "cacoëthes",
@@ -10502,6 +10530,35 @@
       "WN_Lexname": "adj.all",
       "WN_Gloss": "not arcuate; having straight horizontal beams or lintels (rather than arches)",
       "WN_Hypernyms": ""
+    }
+  },
+  {
+    "id": 358,
+    "fields": {
+      "Term": "elided",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "Omitted or struck out; especially, of a sound or syllable, suppressed in pronunciation, as a final vowel before a following vowel.",
+      "Etymology": "Latin elidere 'strike out, force out' (ex- 'out' + laedere 'to strike'). In English first a legal term, 'annul' (1590s, via French élider); Latin grammar used elidere for suppressing a vowel, translating Greek ekthlibein; the English phonological sense dates from 1796.",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 9,
+      "Gravity": 0.1,
+      "Lineages": [
+        "L",
+        209,
+        72
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "The legal sense (annul) came first in English. WordNet keeps the verb only as 'leave or strike out'; the phonetic sense sits under elision (oewn-13494739-n).",
+      "WN_Status": "Present",
+      "WN_Synset": "oewn-00617112-v",
+      "WN_Lexname": "verb.cognition",
+      "WN_Gloss": "leave or strike out",
+      "WN_Hypernyms": "exclude"
     }
   }
 ]
