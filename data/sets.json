@@ -4750,5 +4750,63 @@
       "Week_Day": 5,
       "Facet": ""
     }
+  },
+  {
+    "id": 94,
+    "fields": {
+      "Date": 1798329600,
+      "Set_Title": "Trial — Kittler, Discourse Networks 1800/1900, day 6: The procedure on new ground",
+      "Thread": "Day 6 (procedure on new ground): DN's method applied to Melville, 'Bartleby, the Scrivener' (1853; Delphi 6054, read whole; collated with Burrows 10394), which DN never mentions (0 hits for Bartleby/Melville/scrivener; 9 'copyist' passages). Claim 12 (contrast; snapshots; the 'most ambiguous' century approached 'from two sides', pp. 370–371) Untested → Qualified: both sides grip — from 1800, Stephani's 'good copyists to our official departments' (p. 98), Heerbrand's 'dead letter that no voice animates' (p. 99), the non-reading scribe (p. 108); from 1900, typists who 'do nothing more than what they stipulate' (p. 327). But the story's causes are dated events ('the new Constitution', 'a change in the administration'), and Vismann, Files (10929) pp. 29–38, Kittler's student, uses other poles (chancery, Remington) and a chronology. Claim 10 (core) stays Qualified: Shannon's five functions (p. 370) all fill in the office (documents; voice through the screen; copying and oral examination; Dead Letter Office as drain), but 'I would prefer not to' holds none of them; Vismann explains it by quoting Deleuze (p. 35); Agamben, Potentialities (2120), 'Bartleby, or On Contingency', reads it as potentiality. Weak: one story; the application is mine; Vismann's legal history and Agamben's Romans 7:10 unchecked; no 1853 Putnam's text.",
+      "Connection_Kind": [
+        "L",
+        "Shared figure or motif",
+        "Shared form or method",
+        "Conflict"
+      ],
+      "Difficulty": 4,
+      "Themes": "Kittler; Discourse Networks 1800/1900; procedure on new ground; Melville; Bartleby; scrivener; copyist; Anselmus; Stephani; dead letter; Dead Letter Office; Shannon; five functions; drain; screen; oral collation; noise; typewriter; Vismann; Files; chancery; equity; Agamben; potentiality; writing tablet; Deleuze; formula; contrast; snapshots; nineteenth century; waste book",
+      "Notebook_Prompts": "1. DN p. 98 gives 1800 two outputs, the author and the 'good copyist', and follows only the author. Write the missing chapter: the copyist's office in 1800 from the bench's point of view. What would Anselmus look like from there?\n2. 'one reading from the copy, the other holding the original.' Verification by voice is neither the Mother's Mouth nor the typist's blind hand. Find a modern equivalent (a stenographer reading back, a proofreader, a checksum read aloud) and describe its five functions.\n3. Agamben: every letter is 'always in this sense a \"dead letter.\"' Kittler's drain receives what was sent; Agamben's dead letter is what did not happen. Write one paragraph in each voice about the same undelivered letter.",
+      "Rabbit_Holes": "https://www.gutenberg.org/ebooks/11231\nhttps://www.sup.org/books/title/?id=5353\nhttps://www.sup.org/books/title/?id=302\nhttps://openlibrary.org/works/OL17943363W\nhttps://commonplace.online/article/dead-letters-by-a-resurrectionist/\nhttps://postalmuseum.si.edu/remembering-the-dead",
+      "Carry_Quote": "“On errands of life, these letters speed to death.” — Herman Melville, 'Bartleby, the Scrivener' (1853), last paragraph (Calibre 6054)",
+      "Status": "New",
+      "Theme_Links": [
+        "L",
+        2456,
+        2457,
+        2150,
+        381,
+        2596,
+        2597,
+        86,
+        2598,
+        2599,
+        2600,
+        2601,
+        2471,
+        2602,
+        2603,
+        2604,
+        2605,
+        1135,
+        2466,
+        2606,
+        2607,
+        2608,
+        2609,
+        1037,
+        2610,
+        2611,
+        2612,
+        2372,
+        2613,
+        2614,
+        2615,
+        2616
+      ],
+      "Method": 18,
+      "Author_Week": 16,
+      "Week_Day": 6,
+      "Facet": ""
+    }
   }
 ]

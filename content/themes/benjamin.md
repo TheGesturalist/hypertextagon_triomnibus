@@ -15,4 +15,5 @@ tags:
 - [[books/729-the-originality-of-the-avant-garde-and-other-moder|The Originality of the Avant-Garde and Other Modernist Myths]]
 - [[books/1176-literal-madness-3-novels-kathy-goes-to-haiti-my-de|Literal Madness: 3 Novels: Kathy Goes to Haiti, My Death My Life by Pier Paolo Pasolini, and Florida]]
 - [[books/1200-aesthetic-theory-essential-texts-for-architecture|Aesthetic Theory: Essential Texts for Architecture and Design]]
+- [[books/2120-potentialities-collected-essays-in-philosophy|Potentialities: Collected Essays in Philosophy]]
 - [[books/2800-lady-macbeth-of-mtsensk-selected-stories-of-nikola|Lady Macbeth of Mtsensk: Selected Stories of Nikolai Leskov ('The Steel Flea')]]

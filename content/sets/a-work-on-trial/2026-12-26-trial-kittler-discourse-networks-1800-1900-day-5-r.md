@@ -243,4 +243,4 @@ Reading notes: 13456 — Santner — My Own Private Germany.md; 8963 — Huhtamo
 ---
 
 Previous: [[sets/a-work-on-trial/2026-12-25-trial-kittler-discourse-networks-1800-1900-day-4-c|Trial — Kittler, Discourse Networks 1800/1900, day 4: Counterexamples II, 1900]]  
-Next: —
+Next: [[sets/a-work-on-trial/2026-12-27-trial-kittler-discourse-networks-1800-1900-day-6-t|Trial — Kittler, Discourse Networks 1800/1900, day 6: The procedure on new ground]]

@@ -79,6 +79,7 @@ Authors, editors, translators and contributors credited across the Triomnibus.
 - [[people/sir-thomas-browne|Sir Thomas Browne]] — author
 - [[people/gerald-l-bruns|Gerald L. Bruns]] — author
 - [[people/sean-burke|Seán Burke]] — author, editor
+- [[people/david-j-burrows|David J. Burrows]] — editor
 - [[people/robert-burton|Robert Burton]] — author
 - [[people/heimrad-backer|Heimrad Bäcker]] — author
 - [[people/helen-caldwell|Helen Caldwell]] — translator
@@ -193,6 +194,7 @@ Authors, editors, translators and contributors credited across the Triomnibus.
 - [[people/john-hargraves|John Hargraves]] — translator
 - [[people/graham-harman|Graham Harman]] — author
 - [[people/john-harman|John Harman]] — translator
+- [[people/trans-daniel-heller-roazen|trans. Daniel Heller-Roazen]] — editor
 - [[people/tony-hillerman-rosemary-herbert|Tony Hillerman; Rosemary Herbert]] — author
 - [[people/jonathan-m-hess|Jonathan M. Hess]] — author, editor
 - [[people/ryan-heuser|Ryan Heuser]] — author
@@ -292,6 +294,7 @@ Authors, editors, translators and contributors credited across the Triomnibus.
 - [[people/others-eds-chapter-by-daniel-b-mcglathery|others (eds.); chapter by Daniel B. McGlathery]] — author
 - [[people/brian-mchale|Brian McHale]] — editor
 - [[people/david-mclintock|David McLintock]] — translator
+- [[people/herman-melville|Herman Melville]] — author
 - [[people/menke|Menke]] — author
 - [[people/henri-michaux|Henri Michaux]] — author
 - [[people/christopher-middleton|Christopher Middleton]] — translator
@@ -415,6 +418,7 @@ Authors, editors, translators and contributors credited across the Triomnibus.
 - [[people/monica-brito-vieira|Mónica Brito Vieira]] — author
 - [[people/enrique-vila-matas|Enrique Vila-Matas]] — author
 - [[people/virgil|Virgil]] — author
+- [[people/cornelia-vismann|Cornelia Vismann]] — author
 - [[people/graham-wallas|Graham Wallas]] — author
 - [[people/marina-warner|Marina Warner]] — contributor
 - [[people/dashiell-wasserman|Dashiell Wasserman]] — translator

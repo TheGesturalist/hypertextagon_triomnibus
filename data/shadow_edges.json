@@ -3868,5 +3868,20 @@
       "Evidence": "Sympathetic: DN's 1800 as recursion of the secularization narrative; 'the new has to be decoded as a changed return of the old'. Bears on claim 1.",
       "Verified": true
     }
+  },
+  {
+    "id": 259,
+    "fields": {
+      "Week": 16,
+      "Set": 94,
+      "Citing_Calibre_ID": 10929,
+      "Citing_Title": "Files: Law and Media Technology",
+      "Citing_Author": "Cornelia Vismann",
+      "Relation": "Mentions",
+      "Quote": "“According to Friedrich Kittler, this incorporation resulted from the way state exams linked up the education system and the civil service.” (p. 110, n. 42 → DN p. 61); “Friedrich Kittler's media theory was instrumental for the media-archaeological understanding of the impact of those files that only appear in digital format.” (Preface, p. xv)",
+      "Location": "Preface p. xv; ch. 4 p. 110 and n. 42; ch. 1 'Bartleby, Consumer of Files' pp. 29–38, nn. 98–99 (Kittler, Gramophone, Film, Typewriter)",
+      "Evidence": "Vismann (Kittler's student) credits Kittler's media theory (p. xv) and paraphrases DN p. 61 on the state exam (n. 42; checked against DN p. 61: holds). Her reading of Bartleby applies Kittlerian media history (GFT, nn. 98–99) to a book DN never discusses, using the chancery and the typewriter as poles, not DN's 1800 and 1900. Day 6 control for the procedure on new ground (claims 10, 12).",
+      "Verified": true
+    }
   }
 ]

@@ -55,6 +55,12 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - Derived list: roll call of the lost gesture (Balzac to Beckett)
 - Other: glossary (facere, agere, gerere, res gesta, mediality, gag, coupes mobiles)
 
+### [[books/2120-potentialities-collected-essays-in-philosophy|Potentialities: Collected Essays in Philosophy]]
+
+- “As a scribe who has stopped writing, Bartleby is the extreme figure of the Nothing from which all creation derives” ('Bartleby, or On Contingency', II §1)
+- “The scrivener has become the writing tablet; he is now nothing other than his white sheet.” (II §1)
+- “There could be no clearer way to suggest that undelivered letters are the cipher of joyous events that could have been, but never took place.” (II §6)
+
 ### [[books/306-the-omnibus-homo-sacer-the-sacrament-of-language-a|The Omnibus Homo Sacer ('The Sacrament of Language: An Archaeology of the Oath')]]
 
 - "The oath does not in any way constitute a remedy against the “Indo-European scourge”; instead, the scourge itself is contained within it in the form of perjury." (p. 306 / PDF 315)
@@ -556,6 +562,12 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 
 - “In its most infamous hour, the text declares:” (ch. 3 ‘Misread Intentions’, p. 122)
 - “There is nothing outside the text [there is no outside-text; il n’y a pas de horstexte].” (ch. 3, p. 122)
+
+### [[books/10394-alienation-a-casebook|Alienation: A Casebook]]
+
+- “"Bartleby the Scrivener" was first published in 1853.” (headnote, p. 159)
+- “Do you not see the reason for yourself?” (p. 177)
+- “Ah, Bartleby! Ah, humanity!” (p. 190)
 
 ### [[books/8773-the-anatomy-of-melancholy|The Anatomy of Melancholy]]
 
@@ -1442,6 +1454,10 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “But the classical pedagogic power of Schreber senior can only be equated with the extremely efficient disposition of power in 1900.” (‘Rebus’, p. 297)
 - “Again and again the attempt is made to explain the second industrial revolution by the first” (‘Rebus’, p. 296)
 - “Whether he (like the gods of Rousseau or the Apocalypse) still uses the book as a storage bank no longer matters.” (‘Rebus’, p. 298)
+- “Information networks can be described only when they are contrasted with one another.” (Afterword, p. 370)
+- “Anselmus rides the crest of his hermeneutics and has forever left the backwater of the copyist’s office.” (p. 98)
+- “Heerbrand deals only with the dead letter that no voice animates.” (p. 99)
+- “Automatized hands work better when blind.” (p. 224)
 
 ### [[books/868-selected-prose-of-heinrich-von-kleist-on-the-theat|Selected Prose of Heinrich von Kleist ('On the Theater of Marionettes')]]
 
@@ -1714,6 +1730,14 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “We live in prison,” Acker writes in Blood and Guts. “Most of us don’t know we live in prison.” (‘Kathy Acker’s Infidel Heteroglossia’, § II)
 - “Those last four words (librarians take note) would constitute a fitting catalog description of Acker’s oeuvre.” (‘Kathy Acker’s Infidel Heteroglossia’, § III)
 - “It might just be that the final measure of a writer is not so much what they achieve themselves as what they render possible for others.” (‘Kathy Acker’s Infidel Heteroglossia’, § III)
+
+### [[books/6054-masters-of-the-short-story-volume-iii-melville-bar|Masters of the Short Story - Volume III (Melville, 'Bartleby, the Scrivener: A Story of Wall-Street')]]
+
+- “It is, of course, an indispensable part of a scrivener’s business to verify the accuracy of his copy, word by word.” (about 22% through)
+- “I procured a high green folding screen, which might entirely isolate Bartleby from my sight, though not remove him from my voice.” (about 21%)
+- “Their fits relieved each other, like guards.” (about 17%)
+- “But he wrote on silently, palely, mechanically.” (about 21%)
+- “On errands of life, these letters speed to death.” (last paragraph)
 
 ### [[books/5489-a-certain-plume|A Certain Plume]]
 
@@ -2378,6 +2402,13 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “he feigns hope on his face, and keeps his anguish hidden deep in his breast” (1.209, trans. Mackail)
 - “Happy pair! if my verse is aught of avail, no length of days shall ever blot you from the memory of time” (9.446–447, trans. Mackail)
 - “Was it well, O God, that nations destined to everlasting peace should clash in so vast a shock?” (12.503–504, trans. Mackail)
+
+### [[books/10929-files-law-and-media-technology|Files: Law and Media Technology]]
+
+- “Herman Melville's story marks the other end of the arc that describes the genealogy of law.” (p. 29)
+- “a recording machine that without any sign of fatigue copies whatever it is presented with.” (p. 31)
+- “Bartleby epitomizes the transition to clerical work devoid of any human factor, that is to say, no chancery in the face of a mechanized bureau.” (p. 33)
+- “Copyists and subaltern scriveners, however, do not operate in the pneumatic mode of the living spirit.” (p. 34)
 
 ### [[books/13262-the-art-of-thought|The Art of Thought]]
 

@@ -4,13 +4,14 @@ tags:
   - apparatus
 ---
 
-All 331 distinct books resurfaced across 93 daily readings, alphabetical by first credited name. Calibre IDs refer to the Scribrarium catalogue.
+All 335 distinct books resurfaced across 94 daily readings, alphabetical by first credited name. Calibre IDs refer to the Scribrarium catalogue.
 
 - [[people/denise-markonish-ed|Denise Markonish (ed.)]]. *[[books/11174-explode-every-day-an-inquiry-into-the-phenomena-of|Explode Every Day: An Inquiry Into the Phenomena of Wonder]]*. 2016. Calibre ID 11174.
 - [[people/kathy-acker|Kathy Acker]]. *[[books/10951-blood-and-guts-in-high-school|Blood and Guts in High School]]*. 1978/1984 (Penguin Classics EPUB 2017). Calibre ID 10951.
 - [[people/kathy-acker|Kathy Acker]]. *[[books/1178-great-expectations|Great Expectations]]*. 1982 (Penguin Modern Classics EPUB 2018). Calibre ID 1178.
 - [[people/kathy-acker|Kathy Acker]]. *[[books/1176-literal-madness-3-novels-kathy-goes-to-haiti-my-de|Literal Madness: 3 Novels: Kathy Goes to Haiti, My Death My Life by Pier Paolo Pasolini, and Florida]]*. 1987 (Grove; My Death My Life first pub. Pan 1984). Calibre ID 1176.
 - [[people/giorgio-agamben|Giorgio Agamben]], [[people/vincenzo-binetti|Vincenzo Binetti]] (translator), [[people/cesare-casarino|Cesare Casarino]] (translator). *[[books/13685-means-without-end-notes-on-politics-notes-on-gestu|Means Without End: Notes on Politics ('Notes on Gesture')]]*. 1992 (essay); Eng. 2000. Calibre ID 13685.
+- [[people/giorgio-agamben|Giorgio Agamben]], [[people/trans-daniel-heller-roazen|trans. Daniel Heller-Roazen]] (editor). *[[books/2120-potentialities-collected-essays-in-philosophy|Potentialities: Collected Essays in Philosophy]]*. 1999. Calibre ID 2120.
 - [[people/giorgio-agamben|Giorgio Agamben]], [[people/adam-kotsko|Adam Kotsko]] (translator). *[[books/306-the-omnibus-homo-sacer-the-sacrament-of-language-a|The Omnibus Homo Sacer ('The Sacrament of Language: An Archaeology of the Oath')]]*. 2008. Calibre ID 306.
 - [[people/james-agee|James Agee]], [[people/walker-evans|Walker Evans]] (contributor). *[[books/889-cotton-tenants-three-families|Cotton Tenants: Three Families]]*. 1936 (written); 2013 (first published). Calibre ID 889.
 - [[people/cesar-aira|César Aira]], [[people/chris-andrews|Chris Andrews]] (translator), [[people/roberto-bolano|Roberto Bolaño]] (contributor). *[[books/8201-an-episode-in-the-life-of-a-landscape-painter|An Episode in the Life of a Landscape Painter]]*. 2000 (Un episodio en la vida del pintor viajero); Eng. 2006. Calibre ID 8201.
@@ -70,6 +71,7 @@ All 331 distinct books resurfaced across 93 daily readings, alphabetical by firs
 - [[people/gerald-l-bruns|Gerald L. Bruns]]. *[[books/4715-the-material-of-poetry-sketches-for-a-philosophica|The Material of Poetry: Sketches for a Philosophical Poetics]]*. 2005. Calibre ID 4715.
 - [[people/sean-burke|Seán Burke]] (editor). *[[books/9164-authorship-from-plato-to-the-postmodern-a-reader|Authorship: From Plato to the Postmodern: A Reader]]*. 1995. Calibre ID 9164.
 - [[people/sean-burke|Seán Burke]]. *[[books/9137-the-death-and-return-of-the-author-criticism-and-s|The Death and Return of the Author: Criticism and Subjectivity in Barthes, Foucault and Derrida]]*. 1992 (file 3rd edn 2008). Calibre ID 9137.
+- [[people/david-j-burrows|David J. Burrows]] (editor). *[[books/10394-alienation-a-casebook|Alienation: A Casebook]]*. 1969. Calibre ID 10394.
 - [[people/robert-burton|Robert Burton]]. *[[books/8773-the-anatomy-of-melancholy|The Anatomy of Melancholy]]*. 1621. Calibre ID 8773.
 - [[people/heimrad-backer|Heimrad Bäcker]], [[people/patrick-greaney|Patrick Greaney]] (translator), [[people/vincent-kling|Vincent Kling]] (translator), [[people/friedrich-achleitner|Friedrich Achleitner]] (editor). *[[books/9312-transcript|Transcript]]*. 1986. Calibre ID 9312.
 - [[people/italo-calvino|Italo Calvino]], [[people/william-weaver|William Weaver]] (translator). *[[books/7787-if-on-a-winter-s-night-a-traveler|If on a Winter's Night a Traveler]]*. 1979 (Eng. 1981). Calibre ID 7787.
@@ -229,6 +231,7 @@ All 331 distinct books resurfaced across 93 daily readings, alphabetical by firs
 - [[people/guido-mazzoni|Guido Mazzoni]]. *[[books/4923-theory-of-the-novel|Theory of the Novel]]*. 2011. Calibre ID 4923.
 - [[people/tom-mccarthy|Tom McCarthy]]. *[[books/4209-remainder|Remainder]]*. 2005 (Metronome Press); Vintage ed. 2007. Calibre ID 4209.
 - [[people/tom-mccarthy|Tom McCarthy]]. *[[books/4206-typewriters-bombs-jellyfish|Typewriters, Bombs, Jellyfish]]*. 2017 (New York Review Books). Calibre ID 4206.
+- [[people/herman-melville|Herman Melville]]. *[[books/6054-masters-of-the-short-story-volume-iii-melville-bar|Masters of the Short Story - Volume III (Melville, 'Bartleby, the Scrivener: A Story of Wall-Street')]]*. 1853 (story); 2021 (volume). Calibre ID 6054.
 - [[people/henri-michaux|Henri Michaux]], [[people/richard-sieburth|Richard Sieburth]] (translator). *[[books/5489-a-certain-plume|A Certain Plume]]*. 1930. Calibre ID 5489.
 - [[people/robert-miles|Robert Miles]]. *[[books/6909-romantic-misfits|Romantic Misfits]]*. 2008. Calibre ID 6909.
 - [[people/peta-mitchell|Peta Mitchell]]. *[[books/9104-contagious-metaphor|Contagious Metaphor]]*. 2012. Calibre ID 9104.
@@ -324,6 +327,7 @@ All 331 distinct books resurfaced across 93 daily readings, alphabetical by firs
 - [[people/various|Various]]. *[[books/5919-the-harvard-classics-fiction-collection-180-books|The Harvard Classics & Fiction Collection (180 Books)]]*. EPUB omnibus. Calibre ID 5919.
 - [[people/enrique-vila-matas|Enrique Vila-Matas]], [[people/jonathan-dunne|Jonathan Dunne]] (translator). *[[books/864-bartleby-co|Bartleby & Co.]]*. 2000 (Eng. 2004). Calibre ID 864.
 - [[people/virgil|Virgil]], [[people/j-w-mackail|J. W. Mackail]] (translator), [[people/others|others]] (translator). *[[books/12095-the-aeneid-in-the-complete-works-of-virgil|The Aeneid, in The Complete Works of Virgil]]*. 19 BC (edition 2014). Calibre ID 12095.
+- [[people/cornelia-vismann|Cornelia Vismann]]. *[[books/10929-files-law-and-media-technology|Files: Law and Media Technology]]*. 2008. Calibre ID 10929.
 - [[people/graham-wallas|Graham Wallas]]. *[[books/13262-the-art-of-thought|The Art of Thought]]*. 1926. Calibre ID 13262.
 - [[people/ian-watt|Ian Watt]]. *[[books/12230-the-rise-of-the-novel-studies-in-defoe-richardson|The Rise of the Novel: Studies in Defoe, Richardson and Fielding]]*. 1957. Calibre ID 12230.
 - [[people/simone-weil|Simone Weil]], [[people/gustave-thibon|Gustave Thibon]] (editor), [[people/emma-crawford|Emma Crawford]] (translator), [[people/mario-von-der-ruhr|Mario von der Ruhr]] (translator). *[[books/995-gravity-and-grace|Gravity and Grace]]*. 1947. Calibre ID 995.

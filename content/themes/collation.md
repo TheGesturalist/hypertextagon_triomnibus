@@ -19,4 +19,5 @@ tags:
 - [[books/6623-the-cambridge-introduction-to-postmodern-fiction|The Cambridge Introduction to Postmodern Fiction]]
 - [[books/9137-the-death-and-return-of-the-author-criticism-and-s|The Death and Return of the Author: Criticism and Subjectivity in Barthes, Foucault and Derrida]]
 - [[books/9164-authorship-from-plato-to-the-postmodern-a-reader|Authorship: From Plato to the Postmodern: A Reader]]
+- [[books/10394-alienation-a-casebook|Alienation: A Casebook]]
 - [[books/10951-blood-and-guts-in-high-school|Blood and Guts in High School]]

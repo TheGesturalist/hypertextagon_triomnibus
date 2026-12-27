@@ -12938,5 +12938,157 @@
       ],
       "Date": 1798243200
     }
+  },
+  {
+    "id": 398,
+    "fields": {
+      "Set": 94,
+      "Calibre_ID": 6054,
+      "Title": "Masters of the Short Story - Volume III (Melville, 'Bartleby, the Scrivener: A Story of Wall-Street')",
+      "Author": "Herman Melville (story); Delphi Classics (ed.)",
+      "Year": "1853 (story); 2021 (volume)",
+      "File_Format": "EPUB",
+      "Role_in_Set": "Primary (claims 10, 12): the library book DN never discusses, read with DN's procedure (Shannon's five functions; approached from 1800 and 1900). Read the whole story (~14,500 words; under 1% of the volume).",
+      "Selection_Logic": "Full-text search for the story's own words ('Ginger Nut', Nippers, Turkey, 'prefer not to', 'Dead Letter'): 5 books, 2 with the full text. DN has 0 Bartleby/Melville/scrivener and 9 copyist passages; 1853 sits in the century DN says must be approached 'from two sides'.",
+      "Elements": [
+        "L",
+        "Excerpt",
+        "Derived list",
+        "Quotes",
+        "Other"
+      ],
+      "Quotes": "“It is, of course, an indispensable part of a scrivener’s business to verify the accuracy of his copy, word by word.” (about 22% through)\n“I procured a high green folding screen, which might entirely isolate Bartleby from my sight, though not remove him from my voice.” (about 21%)\n“Their fits relieved each other, like guards.” (about 17%)\n“But he wrote on silently, palely, mechanically.” (about 21%)\n“On errands of life, these letters speed to death.” (last paragraph)",
+      "Themes": "Bartleby; scrivener; copyist; screen; oral collation; Dead Letter Office; Master in Chancery; Kittler claims 10, 12",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        2617,
+        2618
+      ],
+      "Date": 1798329600
+    }
+  },
+  {
+    "id": 399,
+    "fields": {
+      "Set": 94,
+      "Calibre_ID": 10929,
+      "Title": "Files: Law and Media Technology",
+      "Author": "Cornelia Vismann",
+      "Year": "2008",
+      "File_Format": "PDF",
+      "Role_in_Set": "Primary (claims 10, 12): Kittler's student reads Bartleby by media history, with chancery and typewriter as poles and a chronology; explains the formula by quoting Deleuze. Read 'Bartleby, Consumer of Files' pp. 29–38, nn. 90–136, p. xv, p. 110 (~6%).",
+      "Selection_Logic": "Full-text search 'Bartleby' AND 'Dead Letter Office' AND (Agamben OR Deleuze); Mentions 3692.",
+      "Elements": [
+        "L",
+        "Excerpt",
+        "Derived list",
+        "Quotes"
+      ],
+      "Quotes": "“Herman Melville's story marks the other end of the arc that describes the genealogy of law.” (p. 29)\n“a recording machine that without any sign of fatigue copies whatever it is presented with.” (p. 31)\n“Bartleby epitomizes the transition to clerical work devoid of any human factor, that is to say, no chancery in the face of a mechanized bureau.” (p. 33)\n“Copyists and subaltern scriveners, however, do not operate in the pneumatic mode of the living spirit.” (p. 34)",
+      "Themes": "files; chancery; equity; recording machine; typewriter; dead letters; Deleuze; Kittler's school",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        2607,
+        2608,
+        2609,
+        2619,
+        2466,
+        2600,
+        2612,
+        2620
+      ],
+      "Date": 1798329600
+    }
+  },
+  {
+    "id": 400,
+    "fields": {
+      "Set": 94,
+      "Calibre_ID": 2120,
+      "Title": "Potentialities: Collected Essays in Philosophy",
+      "Author": "Giorgio Agamben (ed. and trans. Daniel Heller-Roazen)",
+      "Year": "1999",
+      "File_Format": "PDF",
+      "Role_in_Set": "Secondary (claim 10): the reading of Bartleby the systems procedure cannot produce — the formula as potentiality, the dead letter as what did not happen. Read 'Bartleby, or On Contingency' II §§1, 5–6 and the introduction's summary (~3%).",
+      "Selection_Logic": "Same full-text search as Vismann; a test of what the method misses.",
+      "Elements": [
+        "L",
+        "Excerpt",
+        "Quotes",
+        "Other"
+      ],
+      "Quotes": "“As a scribe who has stopped writing, Bartleby is the extreme figure of the Nothing from which all creation derives” ('Bartleby, or On Contingency', II §1)\n“The scrivener has become the writing tablet; he is now nothing other than his white sheet.” (II §1)\n“There could be no clearer way to suggest that undelivered letters are the cipher of joyous events that could have been, but never took place.” (II §6)",
+      "Themes": "potentiality; contingency; writing tablet; dead letter; Aristotle; Benjamin; copying; Bartleby",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        2610,
+        2621,
+        2611,
+        2600,
+        2622,
+        30,
+        2,
+        2596
+      ],
+      "Date": 1798329600
+    }
+  },
+  {
+    "id": 401,
+    "fields": {
+      "Set": 94,
+      "Calibre_ID": 10394,
+      "Title": "Alienation: A Casebook",
+      "Author": "David J. Burrows et al. (eds.)",
+      "Year": "1969",
+      "File_Format": "PDF",
+      "Role_in_Set": "Cross-check: second full text of 'Bartleby' for collation against 6054. Headnote and six sentences (pp. 159–190; under 2%).",
+      "Selection_Logic": "The other full text found by the story-words search.",
+      "Elements": [
+        "L",
+        "Derived list",
+        "Quotes"
+      ],
+      "Quotes": "“\"Bartleby the Scrivener\" was first published in 1853.” (headnote, p. 159)\n“Do you not see the reason for yourself?” (p. 177)\n“Ah, Bartleby! Ah, humanity!” (p. 190)",
+      "Themes": "collation; Bartleby; textual variants",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        1267,
+        2596,
+        2623
+      ],
+      "Date": 1798329600
+    }
+  },
+  {
+    "id": 402,
+    "fields": {
+      "Set": 94,
+      "Calibre_ID": 6907,
+      "Title": "Discourse Networks 1800/1900",
+      "Author": "Friedrich A. Kittler",
+      "Year": "1985/1990",
+      "File_Format": "PDF",
+      "Role_in_Set": "The work on trial: the procedure (Afterword pp. 369–371) and the copyist passages (pp. 86, 95, 98, 101–102, 108, 259, 326), pp. 61, 224, 327. ~3% today; ~30% over the cycle.",
+      "Selection_Logic": "Required by the day (the work's own method and its copyists).",
+      "Elements": [
+        "L",
+        "Derived list",
+        "Quotes"
+      ],
+      "Quotes": "“Information networks can be described only when they are contrasted with one another.” (Afterword, p. 370)\n“Anselmus rides the crest of his hermeneutics and has forever left the backwater of the copyist’s office.” (p. 98)\n“Heerbrand deals only with the dead letter that no voice animates.” (p. 99)\n“Automatized hands work better when blind.” (p. 224)",
+      "Themes": "copyist; Anselmus; Stephani; dead letter; contrast; snapshots; nineteenth century; Kittler claims 10, 12",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        2624,
+        2618
+      ],
+      "Date": 1798329600
+    }
   }
 ]

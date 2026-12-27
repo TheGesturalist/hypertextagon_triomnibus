@@ -10560,5 +10560,34 @@
       "WN_Gloss": "leave or strike out",
       "WN_Hypernyms": "exclude"
     }
+  },
+  {
+    "id": 359,
+    "fields": {
+      "Term": "Entropocene",
+      "Status": "Auto",
+      "My_Definition": "",
+      "Received_Definition": "Bernard Stiegler's name for the Anthropocene seen as the becoming-entropic of the biosphere: a world-wide exhaustion and ruination, tied to a general toxification of the systems that make up the human habitat (Automatic Society, vol. 1). For Stiegler it marks the failure to build an economy of care, and he sets the Neganthropocene against it.",
+      "Etymology": "entropy + -cene, modeled on Anthropocene.",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 7,
+      "Gravity": 0.05,
+      "Lineages": [
+        "L",
+        260,
+        27
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "Also a Coinage candidate: Lemmens and Hui present it as Stiegler's term, but this run did not establish when or where he first used it. Not a geological epoch name, though it borrows the form of one.",
+      "WN_Status": "Absent",
+      "WN_Synset": "",
+      "WN_Lexname": "",
+      "WN_Gloss": "",
+      "WN_Hypernyms": ""
+    }
   }
 ]
