@@ -111,6 +111,7 @@ Authors, editors, translators and contributors credited across the Triomnibus.
 - [[people/emma-crawford|Emma Crawford]] — translator
 - [[people/harry-crews|Harry Crews]] — author
 - [[people/simon-critchley|Simon Critchley]] — author
+- [[people/michael-metteer-with-chris-cullens|Michael Metteer with Chris Cullens]] — translator
 - [[people/michael-j-curley|Michael J. Curley]] — translator
 - [[people/ernst-robert-curtius|Ernst Robert Curtius]] — author
 - [[people/theo-d-haen|Theo D'haen]] — editor
@@ -361,6 +362,7 @@ Authors, editors, translators and contributors credited across the Triomnibus.
 - [[people/paul-reitter|Paul Reitter]] — contributor
 - [[people/edward-s-robinson|Edward S. Robinson]] — author
 - [[people/courtney-roby|Courtney Roby]] — author
+- [[people/gabriel-rockhill|Gabriel Rockhill]] — contributor
 - [[people/david-rosenberg|David Rosenberg]] — author
 - [[people/daniel-rosenberg|Daniel Rosenberg]] — author
 - [[people/kristin-ross|Kristin Ross]] — translator
@@ -402,6 +404,7 @@ Authors, editors, translators and contributors credited across the Triomnibus.
 - [[people/barry-stocker|Barry Stocker]] — author
 - [[people/rita-copeland-peter-t-struck|Rita Copeland; Peter T. Struck]] — author
 - [[people/j-p-sullivan|J. P. Sullivan]] — translator
+- [[people/james-swenson|James Swenson]] — translator
 - [[people/jonathan-swift|Jonathan Swift]] — author
 - [[people/peter-szendy|Peter Szendy]] — author
 - [[people/joseph-tabbi|Joseph Tabbi]] — editor
@@ -434,6 +437,7 @@ Authors, editors, translators and contributors credited across the Triomnibus.
 - [[people/michael-williamson|Michael Williamson]] — contributor
 - [[people/martin-wilson|Martin Wilson]] — translator
 - [[people/antje-pfannkuchen-eds-hans-christian-von-herrmann-geoffrey-w|Antje Pfannkuchen (eds.); Hans-Christian von Herrmann; Geoffrey Winthrop-Young]] — author
+- [[people/geoffrey-winthrop-young|Geoffrey Winthrop-Young]] — translator
 - [[people/stanislaw-ignacy-witkiewicz|Stanislaw Ignacy Witkiewicz]] — author
 - [[people/michael-witmore|Michael Witmore]] — author
 - [[people/richard-woodfield|Richard Woodfield]] — editor

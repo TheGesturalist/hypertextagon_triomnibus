@@ -185,7 +185,7 @@ tor, the potatoes / vencedor, as batatas; Lord Taciturn; Capitu (FTS: 7 hits, al
 
 2. Booth’s ellipsis cut the critic, and Prince’s citation cut the author. Write the rule of quotation that would allow both cuts and forbid neither.
 
-3. “Small winner” belongs to Grossman, not to Machado. When a translator’s coinage cir-culates uncredited, whose shadow is it in?
+3. “Small winner” belongs to Grossman, not to Machado. When a translator’s coinage circulates uncredited, whose shadow is it in?
 
 **Rabbit holes**
 

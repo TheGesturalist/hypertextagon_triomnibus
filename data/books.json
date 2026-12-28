@@ -13090,5 +13090,113 @@
       ],
       "Date": 1798329600
     }
+  },
+  {
+    "id": 403,
+    "fields": {
+      "Set": 95,
+      "Calibre_ID": 7106,
+      "Title": "Mute Speech",
+      "Author": "Jacques Rancière (trans. James Swenson; intro. Gabriel Rockhill)",
+      "Year": "1998",
+      "File_Format": "EPUB",
+      "Role_in_Set": "Primary: the best rival (day 7 of the Kittler trial); claims 1, 2, 5, 11. Read: Introduction, chs. 1, 2, 5, 6 whole; passages ch. 4 and Conclusion (~24% by word count). Never names Kittler.",
+      "Selection_Logic": "Day-7 rival named by the day-3 and day-6 leads; unused in earlier sets; dates the birth of 'literature' to the same window as DN (1787–1803) and explains it by poetics. Chosen over Bakhtin and Auerbach, rivals in earlier trials. Not from the Send To pool.",
+      "Elements": [
+        "L",
+        "Quotes",
+        "Derived list",
+        "Other"
+      ],
+      "Quotes": "“Thus the passage from belles lettres to literature seems to occur through a revolution slow enough to have no need of being noticed.” (Introduction)\n“Between the beginning and the end of the Cours de littérature, the very meaning of the word changed.” (Introduction)\n“In opposition to the ideal of speech in action, the model of writing.” (ch. 1, ‘From Representation to Expression’)\n“It presupposes a plurisecular history of encounters between the poem, the stone, the people, and the Book (even if it effaces its traces).” (ch. 1)\n“It is a fragment of the poem of the world and a hermeneutics of its poeticity” (ch. 2, ‘From the Book of Stone to the Book of Life’)\n“young Fibel had taken an early passion not for reading but for letters as such, letters in their materiality.” (ch. 5, ‘The Book in Pieces’)\n“Democracy is the regime of writing, the regime in which the perversion of the letter is the law of the community.” (ch. 6, ‘The Fable of the Letter’)",
+      "Themes": "Rancière; Mute Speech; representative poetics; expressive poetics; model of writing; Vico; hermeneutics; Life of Fibel; book in pieces; orphan letter; Phaedrus; democracy; workers' literature; hieroglyph",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        2122,
+        2626,
+        2630,
+        2631,
+        2633,
+        2634,
+        1577,
+        2638,
+        2639,
+        2641,
+        1803,
+        1158,
+        2643,
+        2649
+      ],
+      "Date": 1798416000
+    }
+  },
+  {
+    "id": 404,
+    "fields": {
+      "Set": 95,
+      "Calibre_ID": 6907,
+      "Title": "Discourse Networks 1800/1900",
+      "Author": "Friedrich A. Kittler (trans. Michael Metteer with Chris Cullens)",
+      "Year": "1985",
+      "File_Format": "PDF",
+      "Role_in_Set": "The work on trial, reread where the rival touches it: pp. 19, 59 (Landrecht), pp. 110–112 (Fibel, authorship), p. 65 (Hegel on hieroglyphic writing).",
+      "Selection_Logic": "The work on trial (first Own_Works copy).",
+      "Elements": [
+        "L",
+        "Quotes",
+        "Other"
+      ],
+      "Quotes": "“Academic freedom and poetic freedom (not to be confused with poetic license) are both guaranteed by the state.” (p. 19, ‘The Scholar’s Tragedy’)\n“In 1794 the General Provincial Law [Allgemeines Landrecht] declared all professors and secondary-school teachers to be civil servants.” (p. 59, ‘The Mother’s Mouth’)\n“Authorship in the discourse network of 1800 is not a function simultaneous with the act of writing, but a deferred effect of rereading.” (p. 111, ‘Language Channels’)\n“Fibel’s forgotten and thus constantly imitated work made poetic writing so easy that philosophers could call it speaking.” (p. 112)",
+      "Themes": "Kittler; Allgemeines Landrecht; civil servants; Fibel; authorship; rereading; automatic writing; hieroglyphic writing; Hegel",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        2456,
+        2646,
+        2650,
+        2651,
+        687,
+        1436,
+        2652,
+        2653,
+        1772
+      ],
+      "Date": 1798416000
+    }
+  },
+  {
+    "id": 405,
+    "fields": {
+      "Set": 95,
+      "Calibre_ID": 10929,
+      "Title": "Files: Law and Media Technology",
+      "Author": "Cornelia Vismann (trans. Geoffrey Winthrop-Young)",
+      "Year": "2000",
+      "File_Format": "PDF",
+      "Role_in_Set": "Cross-check for claim 5 (and 11): ch. 4 'Governmental Practices', pp. 110–122 in part.",
+      "Selection_Logic": "Full-text search for 'Allgemeines Landrecht' (10 books): the only one with Prussian administration c. 1800 in its body text (n. 48, Koselleck). Read as a primary book on day 6; reused today because claim 5 requires it.",
+      "Elements": [
+        "L",
+        "Quotes",
+        "Derived list"
+      ],
+      "Quotes": "“By demanding that everybody should be able to read and write, the Prussian school reform of 1812 finalized the shift from the poet-secretary to the common individual.” (p. 110)\n“Nothing can express the hope of the reformers for author-subjects more emphatically than his depressing image of its exact opposite: the writing machines (Schreibmaschinen) or typewriters that made their German debut in this 1821 letter.” (p. 112)\n“Goethe adopted the administrative techniques of a chancery clerk to provide a foundation for the author function.” (p. 117)\n“his files, which he kept in utmost tidiness, were in fact never in a state that allowed for practical use.” (p. 116, quoting Vogel 1834)",
+      "Themes": "Vismann; files; Prussian reform; vom Stein; writing machines; Goethe as administrator; Curtius; author function; state",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        2606,
+        2607,
+        2654,
+        2648,
+        2655,
+        2647,
+        2021,
+        2477,
+        2656
+      ],
+      "Date": 1798416000
+    }
   }
 ]

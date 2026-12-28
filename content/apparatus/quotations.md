@@ -1458,6 +1458,10 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “Anselmus rides the crest of his hermeneutics and has forever left the backwater of the copyist’s office.” (p. 98)
 - “Heerbrand deals only with the dead letter that no voice animates.” (p. 99)
 - “Automatized hands work better when blind.” (p. 224)
+- “Academic freedom and poetic freedom (not to be confused with poetic license) are both guaranteed by the state.” (p. 19, ‘The Scholar’s Tragedy’)
+- “In 1794 the General Provincial Law [Allgemeines Landrecht] declared all professors and secondary-school teachers to be civil servants.” (p. 59, ‘The Mother’s Mouth’)
+- “Authorship in the discourse network of 1800 is not a function simultaneous with the act of writing, but a deferred effect of rereading.” (p. 111, ‘Language Channels’)
+- “Fibel’s forgotten and thus constantly imitated work made poetic writing so easy that philosophers could call it speaking.” (p. 112)
 
 ### [[books/868-selected-prose-of-heinrich-von-kleist-on-the-theat|Selected Prose of Heinrich von Kleist ('On the Theater of Marionettes')]]
 
@@ -2079,6 +2083,16 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “So it is pointless to try to cut short the ‘tunnel of the times’ and alight, today already, at some ‘central station’” (p. 34)
 - “The orchestra conductor’s movement retains the mystery in its place and warns the crowd about adoring itself in the new temple.” (p. 38)
 
+### [[books/7106-mute-speech|Mute Speech]]
+
+- “Thus the passage from belles lettres to literature seems to occur through a revolution slow enough to have no need of being noticed.” (Introduction)
+- “Between the beginning and the end of the Cours de littérature, the very meaning of the word changed.” (Introduction)
+- “In opposition to the ideal of speech in action, the model of writing.” (ch. 1, ‘From Representation to Expression’)
+- “It presupposes a plurisecular history of encounters between the poem, the stone, the people, and the Book (even if it effaces its traces).” (ch. 1)
+- “It is a fragment of the poem of the world and a hermeneutics of its poeticity” (ch. 2, ‘From the Book of Stone to the Book of Life’)
+- “young Fibel had taken an early passion not for reading but for letters as such, letters in their materiality.” (ch. 5, ‘The Book in Pieces’)
+- “Democracy is the regime of writing, the regime in which the perversion of the letter is the law of the community.” (ch. 6, ‘The Fable of the Letter’)
+
 ### [[books/9483-the-flesh-of-words-the-politics-of-writing|The Flesh of Words: The Politics of Writing]]
 
 - “Auerbach's analysis includes only one problematic presupposition.” (p. 74)
@@ -2409,6 +2423,10 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “a recording machine that without any sign of fatigue copies whatever it is presented with.” (p. 31)
 - “Bartleby epitomizes the transition to clerical work devoid of any human factor, that is to say, no chancery in the face of a mechanized bureau.” (p. 33)
 - “Copyists and subaltern scriveners, however, do not operate in the pneumatic mode of the living spirit.” (p. 34)
+- “By demanding that everybody should be able to read and write, the Prussian school reform of 1812 finalized the shift from the poet-secretary to the common individual.” (p. 110)
+- “Nothing can express the hope of the reformers for author-subjects more emphatically than his depressing image of its exact opposite: the writing machines (Schreibmaschinen) or typewriters that made their German debut in this 1821 letter.” (p. 112)
+- “Goethe adopted the administrative techniques of a chancery clerk to provide a foundation for the author function.” (p. 117)
+- “his files, which he kept in utmost tidiness, were in fact never in a state that allowed for practical use.” (p. 116, quoting Vogel 1834)
 
 ### [[books/13262-the-art-of-thought|The Art of Thought]]
 

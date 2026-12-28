@@ -12,3 +12,4 @@ tags:
 ## Books
 
 - [[books/8963-media-archaeology-approaches-applications-and-impl|Media Archaeology: Approaches, Applications, and Implications]]
+- [[books/10929-files-law-and-media-technology|Files: Law and Media Technology]]

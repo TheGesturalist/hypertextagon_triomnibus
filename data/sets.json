@@ -4808,5 +4808,67 @@
       "Week_Day": 6,
       "Facet": ""
     }
+  },
+  {
+    "id": 95,
+    "fields": {
+      "Date": 1798416000,
+      "Set_Title": "Trial — Kittler, Discourse Networks 1800/1900, day 7: The best rival",
+      "Thread": "Day 7 (the best rival): Rancière, Mute Speech (7106; Introduction, chs. 1, 2, 5, 6 whole, ~24%), which dates the birth of 'literature' to the same window as DN (La Harpe's Lycée 1787 to the Cours 1803: 'the very meaning of the word changed') and explains it by poetics (representation reversed into expression; 'In opposition to the ideal of speech in action, the model of writing'), not by mothers, primers or the state. Mute Speech never names Kittler; the confrontation is built here. Both books read Jean Paul's Life of Fibel: DN pp. 111–112 for 1800's 'automatic writing that was not automatic writing' and the primer that made writing pass for speech; Rancière ch. 5 for the 'book in pieces' and 'letters as such, letters in their materiality', the feature DN reserves for 1900. Claim 1 (core) stays Qualified: the rival corroborates the 1800 date from French material, but calls the revolution 'slow enough to have no need of being noticed', prepared by 'a plurisecular history' (Huet 1669, Vico 1725), with no second break before Proust. Claim 2 (core) stays Qualified: Rancière derives the rule of understanding from Vico's 'hermeneutics of its poeticity', not school reform. Claim 5 Untested → Qualified: Vismann, Files (10929) pp. 110–117 (1812 school reform; vom Stein's 1821 'writing machines'; Goethe's files as 'foundation for the author function', 'never in a state that allowed for practical use'); ALR II.12 §1 'Veranstaltungen des Staates' and §67 'privilegierter Corporationen' (web, LTO 2023, not in library); against: Rancière's 'democratic circulation of the letter'. Claim 11 evidence appended. Weak: French vs German archives; Rancière's 1809 date for Fibel against the title page's 1811 (unresolved); DN's 'dream hen' is a Hahn (rooster); Vismann partly relies on Kittler; ALR copyright clause unchecked.",
+      "Connection_Kind": [
+        "L",
+        "Conflict",
+        "Shared figure or motif"
+      ],
+      "Difficulty": 4,
+      "Themes": "Kittler; Discourse Networks 1800/1900; best rival; Rancière; Mute Speech; literature; belles lettres; La Harpe; representative poetics; expressive poetics; speech in action; model of writing; Vico; true Homer; Wolf; Hegel; hermeneutics; poeticity; Jean Paul; Life of Fibel; primer; book in pieces; materiality of the letter; orphan letter; Phaedrus; Theuth; democracy; workers' literature; Lerminier; hieroglyphic; Vismann; Files; Allgemeines Landrecht; Goethe as administrator; vom Stein; author function",
+      "Notebook_Prompts": "1. Kittler's Fibel writes in the dark; Rancière's Fibel loves 'letters in their materiality'. Take one page of Life of Fibel (the rooster chapter) and write two marginal glosses, one in each voice. Where do they touch?\n2. Rancière's fourth reversal sets 'speech in action' against 'the model of writing'; Kittler's 1800 is writing passing for speech. Write a paragraph on a contemporary form (a podcast transcript, a voice note, a dictated text) that is both at once.\n3. Vogel on Goethe: files 'never in a state that allowed for practical use.' Write the chapter of a Life of Goethe the Clerk in which the poet's archive defeats its own clerk.",
+      "Rabbit_Holes": "https://projekt-gutenberg.org/authors/jean-paul/books/leben-fibels/chapter/16\nhttps://www.projekt-gutenberg.org/jeanpaul/fibel/titlepage.html\nhttps://gutenberg.org/ebooks/1636\nhttps://www.lto.de/recht/feuilleton/f/historisches-hochschulrecht-rechtsgeschichte-erziehung-universitaet\nhttps://germanhistorydocs.org/de/das-heilige-roemische-reich-1648-1815/allgemeines-landrecht-fuer-die-preussischen-staaten-proklamiert-am-5-februar-1794-rechtskraeftig-ab-1-juni-1794-1794\nhttps://philpapers.org/browse/jacques-ranciere\nhttps://web.stanford.edu/class/history34q/readings/Kittler/DiscourseNetworks/Wellbery_Foreword.html",
+      "Carry_Quote": "“Democracy is the regime of writing, the regime in which the perversion of the letter is the law of the community.” — Jacques Rancière, Mute Speech, ch. 6, 'The Fable of the Letter' (Calibre 7106)",
+      "Status": "New",
+      "Theme_Links": [
+        "L",
+        2456,
+        2457,
+        2625,
+        2122,
+        2626,
+        2627,
+        2628,
+        2629,
+        2630,
+        2631,
+        2632,
+        2633,
+        2634,
+        2635,
+        2636,
+        1772,
+        1577,
+        2637,
+        408,
+        2638,
+        2462,
+        2639,
+        2640,
+        2641,
+        1803,
+        2642,
+        1158,
+        2643,
+        2644,
+        2645,
+        2606,
+        2607,
+        2646,
+        2647,
+        2648,
+        2477
+      ],
+      "Method": 18,
+      "Author_Week": 16,
+      "Week_Day": 7,
+      "Facet": ""
+    }
   }
 ]

@@ -4,7 +4,7 @@ tags:
   - apparatus
 ---
 
-All 335 distinct books resurfaced across 94 daily readings, alphabetical by first credited name. Calibre IDs refer to the Scribrarium catalogue.
+All 336 distinct books resurfaced across 95 daily readings, alphabetical by first credited name. Calibre IDs refer to the Scribrarium catalogue.
 
 - [[people/denise-markonish-ed|Denise Markonish (ed.)]]. *[[books/11174-explode-every-day-an-inquiry-into-the-phenomena-of|Explode Every Day: An Inquiry Into the Phenomena of Wonder]]*. 2016. Calibre ID 11174.
 - [[people/kathy-acker|Kathy Acker]]. *[[books/10951-blood-and-guts-in-high-school|Blood and Guts in High School]]*. 1978/1984 (Penguin Classics EPUB 2017). Calibre ID 10951.
@@ -279,6 +279,7 @@ All 335 distinct books resurfaced across 94 daily readings, alphabetical by firs
 - [[people/paul-rabinow|Paul Rabinow]]. *[[books/1913-unconsolable-contemporary-observing-gerhard-richte|Unconsolable Contemporary: Observing Gerhard Richter]]*. 2017. Calibre ID 1913.
 - [[people/scott-abbott-zarko-radakovic|Scott Abbott; Žarko Radaković]]. *[[books/6002-vampires-a-reasonable-dictionary|Vampires & a Reasonable Dictionary]]*. 2014. Calibre ID 6002.
 - [[people/jacques-ranciere|Jacques Rancière]], [[people/steven-corcoran|Steven Corcoran]] (translator). *[[books/8698-mallarme-the-politics-of-the-siren|Mallarmé: The Politics of the Siren]]*. 1996. Calibre ID 8698.
+- [[people/jacques-ranciere|Jacques Rancière]], [[people/james-swenson|James Swenson]] (translator), [[people/gabriel-rockhill|Gabriel Rockhill]] (contributor). *[[books/7106-mute-speech|Mute Speech]]*. 1998. Calibre ID 7106.
 - [[people/jacques-ranciere|Jacques Rancière]], [[people/charlotte-mandell|Charlotte Mandell]] (translator). *[[books/9483-the-flesh-of-words-the-politics-of-writing|The Flesh of Words: The Politics of Writing]]*. 1998 (English tr.). Calibre ID 9483.
 - [[people/jacques-ranciere|Jacques Rancière]], [[people/kristin-ross|Kristin Ross]] (translator). *[[books/8939-the-ignorant-schoolmaster-five-lessons-in-intellec|The Ignorant Schoolmaster: Five Lessons in Intellectual Emancipation]]*. 1987. Calibre ID 8939.
 - [[people/jed-rasula|Jed Rasula]]. *[[books/11293-syncopations-the-stress-of-innovation-in-contempor|Syncopations: The Stress of Innovation in Contemporary American Poetry]]*. 2004. Calibre ID 11293.
