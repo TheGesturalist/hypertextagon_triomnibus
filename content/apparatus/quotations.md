@@ -549,6 +549,12 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 
 - "I beleeve that our estranged and divided ashes shall unite againe; that our separated dust after so many pilgrimages and transformations into the parts of mineralls, Plants, Animals, Elements, shall at the voyce of God returne into their primitive shapes, and joyne againe to make up their primary and predestinated formes." (RM I.48) | "I have heard some with deepe sighs lament the lost lines of Cicero; others with as many groanes deplore the combustion of the Library of Alexandria; for my owne part, I thinke there be too many in the world, and could with patience behold the urne and ashes of the Vatican" (RM I.24) | "But who knows the fate of his bones, or how often he is to be buried? who hath the Oracle of his ashes, or whither they are to be scattered?" (UB, Epistle Dedicatory) | "He that hath the ashes of his friend, hath an everlasting treasure" (UB III) | "But the iniquity of oblivion blindely scattereth her poppy, and deals with the memory of men without distinction to merit of perpetuity." (UB V) | "The Ægyptian Mummies, which Cambyses or time hath spared, avarice now consumeth. Mummie is become Merchandise, Miszraim cures wounds, and Pharaoh is sold for balsoms." (UB V) | "Though the earth had confounded the ashes of these Ossuaries, yet the bones were so smartly burnt, that some thin plates of brasse were found half melted among them" (UB III)
 
+### [[books/4720-on-the-anarchy-of-poetry-and-philosophy-a-guide-fo|On the Anarchy of Poetry and Philosophy: A Guide for the Unruly]]
+
+- “Foucault confidently locates it at the end of the eighteenth or early in the nineteenth century, but it is also an event whose terminus has never been fixed.” (p. 62, ‘Foucault’s Modernism’)
+- “It is no longer a genre distinction but is more event than work” (p. 62)
+- “a silent, cautious disposition of the word upon the whiteness of a piece of paper, where it can possess neither sound nor interlocutor” (p. 63, quoting Foucault)
+
 ### [[books/4715-the-material-of-poetry-sketches-for-a-philosophica|The Material of Poetry: Sketches for a Philosophical Poetics]]
 
 - “Bernstein wants to turn Bakhtin’s idea inside out.” (p. 35)
@@ -995,6 +1001,10 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 
 - “And yet the social makeup, buying power, and beliefs of audiences remain more salient to the equation than Moretti seems willing to concede.” (pp. 169–70; running head at page break removed)
 - “A text’s formal properties cannot single-handedly control its cross-temporal reach, which pivots on the interplay of numerous factors as well as a hefty dose of serendipity.” (p. 170)
+
+### [[books/5460-russian-and-american-poetry-of-experiment-the-ling|Russian and American Poetry of Experiment: The Linguistic Avant-Garde]]
+
+- “Literature after Mallarmé, according to Foucault, ‘breaks with the whole definition of genres as forms adapted to an order of representations” (Introduction, p. 7)
 
 ### [[books/12573-the-history-of-tom-jones|The History of Tom Jones]]
 
@@ -1462,6 +1472,11 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “In 1794 the General Provincial Law [Allgemeines Landrecht] declared all professors and secondary-school teachers to be civil servants.” (p. 59, ‘The Mother’s Mouth’)
 - “Authorship in the discourse network of 1800 is not a function simultaneous with the act of writing, but a deferred effect of rereading.” (p. 111, ‘Language Channels’)
 - “Fibel’s forgotten and thus constantly imitated work made poetic writing so easy that philosophers could call it speaking.” (p. 112)
+- “Fibel’s forgotten and thus constantly imitated work made poetic writing so easy that philosophers could call it speaking.” (p. 112, n. 17)
+- “For only from 1896 on, when rereading was prohibited, would unconscious writing yield pure signifiers.” (p. 112)
+- “Nietzky-Nietzsche touched on the zero point on which literature in 1900 would build.” (p. 183, ‘Nietzsche’)
+- “breaks with the whole definition of genres as forms adapted to an order of representation” (p. 183, n. 26, quoting Foucault)
+- “Drama, once the genre of free subjects, becomes pathological ‘or’ experimental.” (p. 239)
 
 ### [[books/868-selected-prose-of-heinrich-von-kleist-on-the-theat|Selected Prose of Heinrich von Kleist ('On the Theater of Marionettes')]]
 
@@ -2107,6 +2122,11 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “Before being the act of the pedagogue, explication is the myth of pedagogy, the parable of a world divided into knowing minds and ignorant ones” (‘The Explicative Order’, p. 6)
 - “Entire books are learned by heart. And the Old Master becomes indignant: so this is what learning something means for you.” (‘The Island of the Book’, p. 24)
 - “Who is the child who hasn’t heard the Lord’s Prayer, who hasn’t learned the words by heart? In this way the thing is found, and the poor and ignorant father who wants to teach his son to read will not be embarrassed.” (‘The Master and Socrates’, p. 30)
+
+### [[books/11315-modernism-and-poetic-inspiration-the-shadow-mouth|Modernism and Poetic Inspiration: The Shadow Mouth]]
+
+- “Literature is the modern phenomenon par excellence: ‘it breaks with the whole definition of genres as forms adapted to an order of representations’” (p. 21, ‘The Murmur’; inner quotation marks changed to single)
+- “Poetry, in Kittler’s hypothesis, anticipates fantasies of virtual reality.” (p. 128)
 
 ### [[books/11293-syncopations-the-stress-of-innovation-in-contempor|Syncopations: The Stress of Innovation in Contemporary American Poetry]]
 

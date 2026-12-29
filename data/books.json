@@ -13198,5 +13198,136 @@
       ],
       "Date": 1798416000
     }
+  },
+  {
+    "id": 406,
+    "fields": {
+      "Set": 96,
+      "Calibre_ID": 6907,
+      "Title": "Discourse Networks 1800/1900",
+      "Author": "Friedrich A. Kittler (trans. Michael Metteer with Chris Cullens)",
+      "Year": "1985",
+      "File_Format": "PDF",
+      "Role_in_Set": "Primary: the work on trial, day 8 (verdict); claims 1, 11 checked, all twelve judged. Read today: pp. 38, 109–112, 182–183; notes pp. 378, 380, 389, 396; Works Cited pp. 440, 444; whole-text term counts (~3% today).",
+      "Selection_Logic": "The two checks day 7 left for the verdict: DN's notes on Leben Fibels (edition, date) and whether DN treats genre or decorum (Rancière's second and third principles). Not from the Send To pool.",
+      "Elements": [
+        "L",
+        "Quotes",
+        "Derived list",
+        "Diagram/visual"
+      ],
+      "Quotes": "“Authorship in the discourse network of 1800 is not a function simultaneous with the act of writing, but a deferred effect of rereading.” (p. 111, ‘Language Channels’)\n“Fibel’s forgotten and thus constantly imitated work made poetic writing so easy that philosophers could call it speaking.” (p. 112, n. 17)\n“For only from 1896 on, when rereading was prohibited, would unconscious writing yield pure signifiers.” (p. 112)\n“Nietzky-Nietzsche touched on the zero point on which literature in 1900 would build.” (p. 183, ‘Nietzsche’)\n“breaks with the whole definition of genres as forms adapted to an order of representation” (p. 183, n. 26, quoting Foucault)\n“Drama, once the genre of free subjects, becomes pathological ‘or’ experimental.” (p. 239)",
+      "Themes": "Kittler; verdict; genre; decorum; belles-lettres; Foucault; literature in 1900; Life of Fibel; vordatiert 1812; footnote audit; authorship as rereading",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        2456,
+        1171,
+        1553,
+        2657,
+        2658,
+        1849,
+        2670,
+        2638,
+        2671,
+        2200,
+        2672
+      ],
+      "Date": 1798502400
+    }
+  },
+  {
+    "id": 407,
+    "fields": {
+      "Set": 96,
+      "Calibre_ID": 4720,
+      "Title": "On the Anarchy of Poetry and Philosophy: A Guide for the Unruly",
+      "Author": "Gerald L. Bruns",
+      "Year": "2006",
+      "File_Format": "PDF",
+      "Role_in_Set": "Cross-check: how Foucault dates the sentence on genre that DN p. 183 uses for 1900. Read: 'Foucault's Modernism', pp. 62–63 (<1%). Does not name Kittler.",
+      "Selection_Logic": "One of four books the full-text index returns for the phrase 'definition of genres as forms adapted'; the only one that states Foucault's date. Not from the Send To pool.",
+      "Elements": [
+        "L",
+        "Quotes",
+        "Other"
+      ],
+      "Quotes": "“Foucault confidently locates it at the end of the eighteenth or early in the nineteenth century, but it is also an event whose terminus has never been fixed.” (p. 62, ‘Foucault’s Modernism’)\n“It is no longer a genre distinction but is more event than work” (p. 62)\n“a silent, cautious disposition of the word upon the whiteness of a piece of paper, where it can possess neither sound nor interlocutor” (p. 63, quoting Foucault)",
+      "Themes": "Foucault; literature as such; Mallarmé; genre; philology; dating; collation with DN",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        1849,
+        2660,
+        482,
+        1553,
+        2024,
+        2234,
+        2673
+      ],
+      "Date": 1798502400
+    }
+  },
+  {
+    "id": 408,
+    "fields": {
+      "Set": 96,
+      "Calibre_ID": 11315,
+      "Title": "Modernism and Poetic Inspiration: The Shadow Mouth",
+      "Author": "Jed Rasula",
+      "Year": "2009",
+      "File_Format": "PDF",
+      "Role_in_Set": "Reception and cross-check: quotes DN pp. 109, 115 exactly (edge 260) and the Foucault genre sentence. Read: pp. 20–21, 127–128 (<1%).",
+      "Selection_Logic": "Second hit for the Foucault phrase; in the cycle's Mentions (row 3703), not read before; the one book quoting both Foucault's sentence and DN. Not from the Send To pool.",
+      "Elements": [
+        "L",
+        "Quotes",
+        "Other"
+      ],
+      "Quotes": "“Literature is the modern phenomenon par excellence: ‘it breaks with the whole definition of genres as forms adapted to an order of representations’” (p. 21, ‘The Murmur’; inner quotation marks changed to single)\n“Poetry, in Kittler’s hypothesis, anticipates fantasies of virtual reality.” (p. 128)",
+      "Themes": "Kittler reception; modernism; inspiration; Foucault; genre; media; virtual reality",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        2495,
+        2108,
+        2674,
+        1849,
+        1553,
+        2675,
+        2676
+      ],
+      "Date": 1798502400
+    }
+  },
+  {
+    "id": 409,
+    "fields": {
+      "Set": 96,
+      "Calibre_ID": 5460,
+      "Title": "Russian and American Poetry of Experiment: The Linguistic Avant-Garde",
+      "Author": "Vladimir Feshchenko",
+      "Year": "2023",
+      "File_Format": "PDF",
+      "Role_in_Set": "Cross-check on the date of Foucault's genre sentence. Read: one passage, Introduction p. 7. Does not name Kittler.",
+      "Selection_Logic": "Third hit for the Foucault phrase; read only for its dating. Not from the Send To pool.",
+      "Elements": [
+        "L",
+        "Quotes",
+        "Derived list"
+      ],
+      "Quotes": "“Literature after Mallarmé, according to Foucault, ‘breaks with the whole definition of genres as forms adapted to an order of representations” (Introduction, p. 7)",
+      "Themes": "Foucault; Mallarmé; avant-garde; genre; dating",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        1849,
+        482,
+        980,
+        1553,
+        2234
+      ],
+      "Date": 1798502400
+    }
   }
 ]

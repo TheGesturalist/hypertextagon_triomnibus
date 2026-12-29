@@ -4870,5 +4870,59 @@
       "Week_Day": 7,
       "Facet": ""
     }
+  },
+  {
+    "id": 96,
+    "fields": {
+      "Date": 1798502400,
+      "Set_Title": "Trial — Kittler, Discourse Networks 1800/1900, day 8: The verdict",
+      "Thread": "Day 8 (verdict). Two checks left by day 7. (1) Genre and decorum: DN does treat genre, but in 1900. Its one programmatic sentence on genre defines 'literature in 1900' with Foucault ('breaks with the whole definition of genres as forms adapted to an order of representation', p. 183, n. 26, Order p. 300); 'decorum' occurs once, in a reformer's sentence on a child's speech (p. 38); 'belles-lettres' once, as publishing statistics (p. 109). Rancière's 1800 end of genre is Kittler's 1900. Three library quoters of the same Foucault sentence disagree on its date: Bruns (4720, p. 62) 'end of the eighteenth or early in the nineteenth century ... terminus has never been fixed'; Rasula (11315, p. 21) modernism; Feshchenko (5460, p. 7) 'after Mallarmé'. Kittler omits Foucault's dating clause ('At the moment when language ... becomes an object of knowledge', Bruns p. 63), and two words differ (representation/representations, deposition/disposition). Claim 1 (core) stays Qualified: a defining event floats a century between the networks. (2) Fibel: DN n. 11 'Leben Fibels ... (vordatiert 1812)' agrees with the 1811 title page; Rancière's 1809 unexplained; DN cites Miller's edition as both W, IV and W, VI for pp. 426/430 (one a misprint); the 'philosophers could call it speaking' sentence (p. 112) is footnoted to Jean Paul (n. 17). Claim 11 stays Qualified. Verdict: 0 Held, 12 Qualified, 0 Failed; every core claim a description that holds fastened to an exclusive clause that fails ('first time in history', 'only', 'within fifteen years'). Champion card written (Author_Weeks 16). Edge 260: Rasula quotes DN pp. 109, 115 exactly. Weak: Foucault's text not in the library; dating known only through quoters.",
+      "Connection_Kind": [
+        "L",
+        "Conflict",
+        "Genealogy/influence"
+      ],
+      "Difficulty": 4,
+      "Themes": "Kittler; Discourse Networks 1800/1900; verdict; champion card; genre; decorum; belles-lettres; Foucault; The Order of Things; literature as such; intransitive writing; Mallarmé; Nietzsche; zero point; Bruns; Rasula; Feshchenko; Rancière; Mute Speech; Jean Paul; Life of Fibel; vordatiert; footnote; episteme; Olson; Projective Verse; typewriter; Black Mountain",
+      "Notebook_Prompts": "1. Kittler moves Foucault's end of genre from the philologists' 1800 to Nietzsche's 1900 by leaving out one clause ('At the moment when language ... becomes an object of knowledge'). Write the paragraph that clause would have forced him to write.\n2. DN sources a sentence about philosophers to a novel (n. 17). Take a theory you rely on and find the footnote where its strongest sentence rests on fiction. Is that a fault, or the method?\n3. Olson: the typewriter 'can, for a poet, indicate exactly the breath'. Kittler's 1900 typewriter writes blind and without a voice. Write a short poem or page in which the machine records a breath it cannot hear.",
+      "Rabbit_Holes": "https://plato.stanford.edu/entries/foucault/\nhttps://web.stanford.edu/class/history34q/readings/Kittler/DiscourseNetworks/Wellbery_Foreword.html\nhttps://www.projekt-gutenberg.org/jeanpaul/fibel/titlepage.html\nhttps://www.poetryfoundation.org/articles/69406/projective-verse\nhttps://writing.upenn.edu/pennsound/x/Olson.php",
+      "Carry_Quote": "“Foucault confidently locates it at the end of the eighteenth or early in the nineteenth century, but it is also an event whose terminus has never been fixed.” — Gerald L. Bruns, On the Anarchy of Poetry and Philosophy, 'Foucault's Modernism', p. 62 (Calibre 4720)",
+      "Status": "New",
+      "Theme_Links": [
+        "L",
+        2456,
+        2457,
+        1171,
+        2189,
+        1553,
+        2657,
+        2658,
+        1849,
+        2659,
+        2660,
+        2661,
+        482,
+        274,
+        2662,
+        2663,
+        2664,
+        2665,
+        2122,
+        2626,
+        408,
+        2638,
+        2666,
+        859,
+        2667,
+        2668,
+        2669,
+        2466,
+        1951
+      ],
+      "Method": 18,
+      "Author_Week": 16,
+      "Week_Day": 8,
+      "Facet": ""
+    }
   }
 ]

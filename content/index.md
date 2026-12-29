@@ -4,7 +4,7 @@ title: "The Hypertext Triomnibus"
 
 *Scribrarium — Daily Resurfacings from a Thirteen-Thousand-Volume Library.*
 
-95 days and 336 distinct books resurfaced from one private library and read from their own files for what passes between them. Volume 1 (*Triads*) reads three books at a time across shared forms, motifs, genealogies, and conflicts; Volume 2 (*An Author and Their Shadow*) tracks a single writer per week across the library's full-text index.
+96 days and 339 distinct books resurfaced from one private library and read from their own files for what passes between them. Volume 1 (*Triads*) reads three books at a time across shared forms, motifs, genealogies, and conflicts; Volume 2 (*An Author and Their Shadow*) tracks a single writer per week across the library's full-text index.
 
 ## Ways in
 
@@ -32,7 +32,7 @@ title: "The Hypertext Triomnibus"
 - **Week 13:** [[shadows/weeks/auerbach-mimesis|Shadow — Auerbach, Mimesis]] (*Complete* · 509 library mentions)
 - **Week 14:** [[shadows/weeks/moretti-graphs-maps-trees|Shadow — Moretti, Graphs, Maps, Trees]] (*Complete* · 407 library mentions)
 - **Week 15:** [[shadows/weeks/bakhtin-the-dialogic-imagination|Shadow — Bakhtin, The Dialogic Imagination]] (*Complete* · 247 library mentions)
-- **Week 16:** [[shadows/weeks/kittler-discourse-networks-1800-1900|Shadow — Kittler, Discourse Networks 1800/1900]] (*In progress* · 279 library mentions)
+- **Week 16:** [[shadows/weeks/kittler-discourse-networks-1800-1900|Shadow — Kittler, Discourse Networks 1800/1900]] (*Complete* · 279 library mentions)
 
 1. 2026-10-26 — [[shadows/2026-10-26-shadow-elias-canetti-day-1-the-only-man|Shadow — Elias Canetti, day 1: The Only Man]]
 2. 2026-10-27 — [[shadows/2026-10-27-shadow-elias-canetti-day-2-the-quotation-survives|Shadow — Elias Canetti, day 2: The Quotation Survives]]
@@ -100,6 +100,7 @@ title: "The Hypertext Triomnibus"
 26. 2026-12-26 — [[sets/a-work-on-trial/2026-12-26-trial-kittler-discourse-networks-1800-1900-day-5-r|Trial — Kittler, Discourse Networks 1800/1900, day 5: Reception]] (*A work on trial*)
 27. 2026-12-27 — [[sets/a-work-on-trial/2026-12-27-trial-kittler-discourse-networks-1800-1900-day-6-t|Trial — Kittler, Discourse Networks 1800/1900, day 6: The procedure on new ground]] (*A work on trial*)
 28. 2026-12-28 — [[sets/a-work-on-trial/2026-12-28-trial-kittler-discourse-networks-1800-1900-day-7-t|Trial — Kittler, Discourse Networks 1800/1900, day 7: The best rival]] (*A work on trial*)
+29. 2026-12-29 — [[sets/a-work-on-trial/2026-12-29-trial-kittler-discourse-networks-1800-1900-day-8-t|Trial — Kittler, Discourse Networks 1800/1900, day 8: The verdict]] (*A work on trial*)
 
 ## Volume 1: The Triads
 

@@ -3883,5 +3883,20 @@
       "Evidence": "Vismann (Kittler's student) credits Kittler's media theory (p. xv) and paraphrases DN p. 61 on the state exam (n. 42; checked against DN p. 61: holds). Her reading of Bartleby applies Kittlerian media history (GFT, nn. 98–99) to a book DN never discusses, using the chancery and the typewriter as poles, not DN's 1800 and 1900. Day 6 control for the procedure on new ground (claims 10, 12).",
       "Verified": true
     }
+  },
+  {
+    "id": 260,
+    "fields": {
+      "Week": 16,
+      "Set": 96,
+      "Citing_Calibre_ID": 11315,
+      "Citing_Title": "Modernism and Poetic Inspiration: The Shadow Mouth",
+      "Citing_Author": "Jed Rasula",
+      "Relation": "Quotes",
+      "Quote": "“Poetry is proximate to engineering, not humanities: “In the discourse network of 1800, the Book of Poetry became the first medium in the modern sense. Following McLuhan’s law, according to which the content of a medium is always another medium, poetry supplemented the data of the senses in a way that was reproducible and multiplicatory” (115).”",
+      "Location": "pp. 127–128 (quoting DN pp. 109, 115); index: Kittler, 128, 134; also 'The Murmur' p. 21 (Foucault, Order 300)",
+      "Evidence": "Both DN quotations exact against the PDF (pp. 109, 115; DN's scan repeats p. 115 on PDF 147/149); inner double quotes changed to single. Rasula reads DN's 1800 forward ('anticipates fantasies of virtual reality'). On p. 21 he quotes the Foucault sentence DN p. 183 uses for 1900, and calls literature in that sense 'the modern phenomenon par excellence'. Mentions row 3703 promoted.",
+      "Verified": true
+    }
   }
 ]

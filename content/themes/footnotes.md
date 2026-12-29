@@ -9,6 +9,7 @@ tags:
 - [[shadows/2026-11-12-shadow-machado-de-assis-day-4-psychiatrist-find-an|Shadow — Machado de Assis, day 4: Psychiatrist, Find and Replace]] (2026-11-12)
 - [[shadows/2026-11-17-shadow-gerard-genette-day-2-according-to-riffaterr|Shadow — Gérard Genette, day 2: According to Riffaterre]] (2026-11-17)
 - [[shadows/2026-11-20-shadow-gerard-genette-day-5-gerard-ginette|Shadow — Gérard Genette, day 5: Gerard Ginette]] (2026-11-20)
+- [[sets/a-work-on-trial/2026-12-29-trial-kittler-discourse-networks-1800-1900-day-8-t|Trial — Kittler, Discourse Networks 1800/1900, day 8: The verdict]] (2026-12-29)
 
 ## Books
 

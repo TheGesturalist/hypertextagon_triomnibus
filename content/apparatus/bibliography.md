@@ -4,7 +4,7 @@ tags:
   - apparatus
 ---
 
-All 336 distinct books resurfaced across 95 daily readings, alphabetical by first credited name. Calibre IDs refer to the Scribrarium catalogue.
+All 339 distinct books resurfaced across 96 daily readings, alphabetical by first credited name. Calibre IDs refer to the Scribrarium catalogue.
 
 - [[people/denise-markonish-ed|Denise Markonish (ed.)]]. *[[books/11174-explode-every-day-an-inquiry-into-the-phenomena-of|Explode Every Day: An Inquiry Into the Phenomena of Wonder]]*. 2016. Calibre ID 11174.
 - [[people/kathy-acker|Kathy Acker]]. *[[books/10951-blood-and-guts-in-high-school|Blood and Guts in High School]]*. 1978/1984 (Penguin Classics EPUB 2017). Calibre ID 10951.
@@ -68,6 +68,7 @@ All 336 distinct books resurfaced across 95 daily readings, alphabetical by firs
 - [[people/paul-breslin|Paul Breslin]]. *[[books/8804-nobody-s-nation-reading-derek-walcott|Nobody's Nation: Reading Derek Walcott]]*. 2001. Calibre ID 8804.
 - [[people/christine-brooke-rose|Christine Brooke-Rose]]. *[[books/721-four-novels-out-64-such-66-between-68-thru-75-the|Four Novels: Out ('64), Such ('66), Between ('68) & Thru ('75): The Christine Brooke-Rose Omnibus]]*. 1986. Calibre ID 721.
 - [[people/sir-thomas-browne|Sir Thomas Browne]]. *[[books/149-religio-medici-and-urne-buriall|Religio Medici and Urne-Buriall]]*. 1658. Calibre ID 149.
+- [[people/gerald-l-bruns|Gerald L. Bruns]]. *[[books/4720-on-the-anarchy-of-poetry-and-philosophy-a-guide-fo|On the Anarchy of Poetry and Philosophy: A Guide for the Unruly]]*. 2006. Calibre ID 4720.
 - [[people/gerald-l-bruns|Gerald L. Bruns]]. *[[books/4715-the-material-of-poetry-sketches-for-a-philosophica|The Material of Poetry: Sketches for a Philosophical Poetics]]*. 2005. Calibre ID 4715.
 - [[people/sean-burke|Seán Burke]] (editor). *[[books/9164-authorship-from-plato-to-the-postmodern-a-reader|Authorship: From Plato to the Postmodern: A Reader]]*. 1995. Calibre ID 9164.
 - [[people/sean-burke|Seán Burke]]. *[[books/9137-the-death-and-return-of-the-author-criticism-and-s|The Death and Return of the Author: Criticism and Subjectivity in Barthes, Foucault and Derrida]]*. 1992 (file 3rd edn 2008). Calibre ID 9137.
@@ -132,6 +133,7 @@ All 336 distinct books resurfaced across 95 daily readings, alphabetical by firs
 - [[people/joseph-epstein|Joseph Epstein]]. *[[books/13790-the-ideal-of-culture-essays|The Ideal of Culture: Essays]]*. 2018. Calibre ID 13790.
 - [[people/desiderius-erasmus|Desiderius Erasmus]], [[people/betty-radice|Betty Radice]] (translator). *[[books/626-praise-of-folly|Praise of Folly]]*. 1511. Calibre ID 626.
 - [[people/rita-felski|Rita Felski]]. *[[books/9618-the-limits-of-critique|The Limits of Critique]]*. 2015. Calibre ID 9618.
+- [[people/vladimir-feshchenko|Vladimir Feshchenko]]. *[[books/5460-russian-and-american-poetry-of-experiment-the-ling|Russian and American Poetry of Experiment: The Linguistic Avant-Garde]]*. 2023. Calibre ID 5460.
 - [[people/henry-fielding|Henry Fielding]]. *[[books/12573-the-history-of-tom-jones|The History of Tom Jones]]*. 1749. Calibre ID 12573.
 - [[people/slavoj-zizek-ch-8-eds-finkelde|Slavoj Žižek (ch. 8); eds Finkelde]], [[people/zizek|Žižek]], [[people/menke|Menke]]. *[[books/7078-parallax-the-dialectics-of-mind-and-world|Parallax: The Dialectics of Mind and World]]*. 2021. Calibre ID 7078.
 - [[people/alice-w-flaherty|Alice W. Flaherty]]. *[[books/9808-the-midnight-disease-the-drive-to-write-writer-s-b|The Midnight Disease: The Drive to Write, Writer's Block, and the Creative Brain]]*. 2004. Calibre ID 9808.
@@ -282,6 +284,7 @@ All 336 distinct books resurfaced across 95 daily readings, alphabetical by firs
 - [[people/jacques-ranciere|Jacques Rancière]], [[people/james-swenson|James Swenson]] (translator), [[people/gabriel-rockhill|Gabriel Rockhill]] (contributor). *[[books/7106-mute-speech|Mute Speech]]*. 1998. Calibre ID 7106.
 - [[people/jacques-ranciere|Jacques Rancière]], [[people/charlotte-mandell|Charlotte Mandell]] (translator). *[[books/9483-the-flesh-of-words-the-politics-of-writing|The Flesh of Words: The Politics of Writing]]*. 1998 (English tr.). Calibre ID 9483.
 - [[people/jacques-ranciere|Jacques Rancière]], [[people/kristin-ross|Kristin Ross]] (translator). *[[books/8939-the-ignorant-schoolmaster-five-lessons-in-intellec|The Ignorant Schoolmaster: Five Lessons in Intellectual Emancipation]]*. 1987. Calibre ID 8939.
+- [[people/jed-rasula|Jed Rasula]]. *[[books/11315-modernism-and-poetic-inspiration-the-shadow-mouth|Modernism and Poetic Inspiration: The Shadow Mouth]]*. 2009. Calibre ID 11315.
 - [[people/jed-rasula|Jed Rasula]]. *[[books/11293-syncopations-the-stress-of-innovation-in-contempor|Syncopations: The Stress of Innovation in Contemporary American Poetry]]*. 2004. Calibre ID 11293.
 - [[people/edward-s-robinson|Edward S. Robinson]]. *[[books/5612-shift-linguals-cut-up-narratives-from-william-s-bu|Shift Linguals: Cut-Up Narratives From William S Burroughs to the Present]]*. 2011 (Rodopi). Calibre ID 5612.
 - [[people/courtney-roby|Courtney Roby]]. *[[books/4232-technical-ekphrasis-in-greek-and-roman-science-and|Technical Ekphrasis in Greek and Roman Science and Literature]]*. 2016. Calibre ID 4232.

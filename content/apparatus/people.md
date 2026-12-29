@@ -147,6 +147,7 @@ Authors, editors, translators and contributors credited across the Triomnibus.
 - [[people/desiderius-erasmus|Desiderius Erasmus]] — author
 - [[people/walker-evans|Walker Evans]] — contributor
 - [[people/rita-felski|Rita Felski]] — author
+- [[people/vladimir-feshchenko|Vladimir Feshchenko]] — author
 - [[people/henry-fielding|Henry Fielding]] — author
 - [[people/slavoj-zizek-ch-8-eds-finkelde|Slavoj Žižek (ch. 8); eds Finkelde]] — author
 - [[people/will-firth|Will Firth]] — translator

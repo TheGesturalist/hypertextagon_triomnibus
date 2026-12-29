@@ -5,7 +5,7 @@ tags:
   - shadow
 ---
 
-*Volume 2: An Author and Their Shadow · Week 16 · Status: In progress · Started 2026-12-22 · 279 Scribrarium volumes mention Kittler, Discourse Networks 1800/1900.*
+*Volume 2: An Author and Their Shadow · Week 16 · Status: Complete · Started 2026-12-22 · 279 Scribrarium volumes mention Kittler, Discourse Networks 1800/1900.*
 
 ## Citation & argument map (`Shadow_Edges`)
 
@@ -26,3 +26,15 @@ tags:
 | [[books/8301-the-technological-introject-friedrich-kittler-betw|The Technological Introject (Hans-Christian von Herrmann, 'Media Culture: Bildung in the Information Age')]] | Hans-Christian von Herrmann (in Champlin & Pfannkuchen, eds.) | **Quotes** | Kittler, Discourse Networks 1800/1900 | ch. 13, p. 188 (quoting Kittler 2003, n. 19) |
 | [[books/8301-the-technological-introject-friedrich-kittler-betw|The Technological Introject (Geoffrey Winthrop-Young, 'Recursive Innovation')]] | Geoffrey Winthrop-Young (in Champlin & Pfannkuchen, eds.) | **Argues with** | Kittler, Discourse Networks 1800/1900 | ch. 14, pp. 196–198 |
 | [[books/10929-files-law-and-media-technology|Files: Law and Media Technology]] | Cornelia Vismann | **Mentions** | Kittler, Discourse Networks 1800/1900 | Preface p. xv; ch. 4 p. 110 and n. 42; ch. 1 'Bartleby, Consumer of Files' pp. 29–38, nn. 98–99 (Kittler, Gramophone, Film, Typewriter) |
+| [[books/11315-modernism-and-poetic-inspiration-the-shadow-mouth|Modernism and Poetic Inspiration: The Shadow Mouth]] | Jed Rasula | **Quotes** | Kittler, Discourse Networks 1800/1900 | pp. 127–128 (quoting DN pp. 109, 115); index: Kittler, 128, 134; also 'The Murmur' p. 21 (Foucault, Order 300) |
+
+## Closing essay
+
+CHAMPION CARD — Kittler, Discourse Networks 1800/1900 (trial 22–29 December 2026, Sets 89–96). Final ledger: 0 Held, 12 Qualified, 0 Failed, 0 Untestable here; core claims 1, 2, 3, 7, 10 all Qualified.
+Verdict in one line: the descriptions hold and the exclusive clauses fail ('for the first time in history', 'only when they are contrasted', 'within about fifteen years').
+THREE STRONGEST SURVIVING CLAIMS: (1) Claim 1, the 1800 half: a turn in what writing is between about 1787 and 1803, dated independently by the strongest rival (Rancière, Mute Speech 7106, La Harpe's Cours). (2) Claim 10 as description: literature processes, stores and transmits data; all five of Shannon's functions found their occupants in 'Bartleby' (6054). (3) Claim 7, narrowed: c. 1877–1900 playback and industrial-scale storage of sound and image put writing in competition with machines.
+WORST FAILURE: claim 7's 'For the first time in history, writing ceased to be synonymous with the serial storage of data' (p. 229): the phonautograph (1857) and Marey's graphic method stored sense data as a new writing twenty years earlier (Rosenberg & Grafton 1143), and DN never names them. Structural: the fall of the genre system is put in 1900 (p. 183, via Foucault, with his dating clause omitted) while the rival puts it in 1800, so the networks' contents depend on what is counted.
+METHOD IN ONE SENTENCE: Ask of a text not what it means but which system of instruction, storage and transmission had to exist for it to be written and read, and date that system by setting it against another.
+RIVAL IT MOST NEEDS TO FACE: Rancière, Mute Speech (7106): same 1800, different cause (poetics, not media), no 1900. Give both Jean Paul's Life of Fibel (DN pp. 111–112; Mute Speech ch. 5) and Foucault's sentence on genre (DN p. 183; Mute Speech ch. 1).
+WHAT THE SHELVES SAY: 279 books name Kittler (33 homonyms excluded), 96 also say 'discourse network(s)'; the library holds his theory, not his archive (0 of 51 sampled Works Cited entries owned as cited). The best witnesses against the book were counterexamples, critics and its own footnotes (n. 17 sources a sentence about philosophers to a novel).
+NOTE FOR DAY 100: second all-Qualified ledger in a row (after Bakhtin); the final chart scores each claim's holding half and failing half separately, as the Bakhtin card asked.

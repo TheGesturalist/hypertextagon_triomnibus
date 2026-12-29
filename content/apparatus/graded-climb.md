@@ -109,3 +109,4 @@ Readings ordered by difficulty, from the most visible connections to the most ob
 - [[sets/a-work-on-trial/2026-12-26-trial-kittler-discourse-networks-1800-1900-day-5-r|Trial — Kittler, Discourse Networks 1800/1900, day 5: Reception]] (2026-12-26) · *A work on trial*
 - [[sets/a-work-on-trial/2026-12-27-trial-kittler-discourse-networks-1800-1900-day-6-t|Trial — Kittler, Discourse Networks 1800/1900, day 6: The procedure on new ground]] (2026-12-27) · *A work on trial*
 - [[sets/a-work-on-trial/2026-12-28-trial-kittler-discourse-networks-1800-1900-day-7-t|Trial — Kittler, Discourse Networks 1800/1900, day 7: The best rival]] (2026-12-28) · *A work on trial*
+- [[sets/a-work-on-trial/2026-12-29-trial-kittler-discourse-networks-1800-1900-day-8-t|Trial — Kittler, Discourse Networks 1800/1900, day 8: The verdict]] (2026-12-29) · *A work on trial*

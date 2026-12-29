@@ -210,4 +210,4 @@ Reading notes: 7106 — Rancière — Mute Speech.md (new); 6907 — Kittler —
 ---
 
 Previous: [[sets/a-work-on-trial/2026-12-27-trial-kittler-discourse-networks-1800-1900-day-6-t|Trial — Kittler, Discourse Networks 1800/1900, day 6: The procedure on new ground]]  
-Next: —
+Next: [[sets/a-work-on-trial/2026-12-29-trial-kittler-discourse-networks-1800-1900-day-8-t|Trial — Kittler, Discourse Networks 1800/1900, day 8: The verdict]]
