@@ -540,6 +540,13 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “The epic, in this view, was never the font of orthodox authority that critical accounts from Hegel through Bakhtin claim it was.” (p. 244)
 - “a novel in verse rather than a putatively monologic, imperial epic” (p. 243)
 
+### [[books/14444-delphi-complete-works-of-the-bronte-sisters-jane-e|Delphi Complete Works of the Bronte Sisters (Jane Eyre, ch. XIII)]]
+
+- “Where did you see Latmos? For that is Latmos. There! put the drawings away!” (ch. XIII)
+- “The second picture contained for foreground only the dim peak of a hill, with grass and some leaves slanting as if by a breeze.” (ch. XIII)
+- “I can recognise patchwork.” (ch. XIII)
+- “you have secured the shadow of your thought; but no more, probably.” (ch. XIII)
+
 ### [[books/721-four-novels-out-64-such-66-between-68-thru-75-the|Four Novels: Out ('64), Such ('66), Between ('68) & Thru ('75): The Christine Brooke-Rose Omnibus]]
 
 - “But if he’s a small winner he’s at least a great loser.” (Thru, seminar scene, Doreen's essay)
@@ -1209,6 +1216,18 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 
 - “Schomberg is one of Conrad’s stock of ‘transtextual’” (chapter on ‘Falk’ and Victory)
 
+### [[books/1928-miletos-a-history|Miletos: A History]]
+
+- “The granite (granodiorite) found to the east of Milesia above Herakleia, and which forms the mass of Mount Latmos and the imposing cliffs of Bafa Gölü, is a result of intrusive volcanics.” (ch. 1, p. 4)
+- “These marble quarries were very important in a region that is otherwise almost completely lacking in mineral resources and ownership of these quarries was hotly contested in antiquity.” (ch. 1, p. 13)
+- “There are deposits of iron ores at Çavdar and the Koçarlı-Salhane ore field in the area around and to the north of ancient Mount Latmos, modern Beşparmak Dag.” (ch. 1, p. 14)
+- “A fascinating series of cave-paintings from Mount Latmos, which appears to have had cult significance from a very early date, are evidence of prehistoric activity in the area.” (ch. 2, p. 41)
+
+### [[books/4401-the-oxford-handbook-of-the-bronze-age-aegean|The Oxford Handbook of the Bronze Age Aegean]]
+
+- “Just as Mycenaean finds are widely reported, so, too, are new Hittite findspots such as Beçparmak Dagı, Kadı Kalesi (Greaves and Helwing 2004), and Ephesos (Bammer and Muss 2007).” (ch. 65, 'Western Anatolia')
+- “Peschlow-Bindokat, Anneliese. 2001. ‘Eine hethitische Grossprinzeninschrift aus dem Latmos. Vorläufiger Bericht.’ AA 3 (2001): 363–78.” (ch. 65, Bibliography; inner quotation marks changed to single)
+
 ### [[books/80-russian-cosmism|Russian Cosmism]]
 
 - "The museum, by contrast, is a machine for making things last, making them immortal." (Groys, Introduction) | "And the state must become the museum of its population." (Groys, Introduction) | "Art, if it is the work of a rational being, must consist precisely in the resurrection of everything destroyed by blind force" (Fedorov, 'Astronomy and Architecture') | "For the arts (sculpture, painting) offer but to replace those bodies destroyed, with stone, with metal, with figurations not easily effaced" (Fedorov, 'Astronomy and Architecture') | "Being a cemetery, the Earth holds within it as many generations as there are worlds in the universe not ruled by reason" (Fedorov, 'Astronomy and Architecture') | "with resurrection being relegated to third place" (Svyatogor, 'The Doctrine of the Fathers and Anarchism-Biocosmism') | "“To burn at the stake! At the very least, it will be beautiful.”" (Bogdanov, 'Immortality Day', §6) | "Tongues of fire twisted around his body, hissing: “Everything repeats itself!”" (Bogdanov, 'Immortality Day', §6)
@@ -1575,6 +1594,10 @@ Every quotation recorded for a book, grouped by book. Each was checked against t
 - “This hybrid preface has been set out in a way which may not, perhaps, appear natural enough” (Sixth Canto, opening; letter-spaced OCR, stray spaces removed)
 - “the preface of the renegade with the dusky face” (Sixth Canto, opening; letter-spaced OCR, stray spaces removed)
 - “Also, "fundament" —a punning anal paradox to contrast with” (Notes, n. 85)
+
+### [[books/959-delphi-complete-works-of-d-h-lawrence-illustrated|Delphi Complete Works of D.H. Lawrence (Illustrated) (Etruscan Places)]]
+
+- “The Tomba dei Vasi Dipinti, Tomb of the Painted Vases, has great amphorae painted on the side wall, and springing towards them is a weird dancer, the ends of his waist-cloth flying.” (Etruscan Places, ch. 3, 'The Painted Tombs of Tarquinia — 1')
 
 ### [[books/10644-new-global-realism-thinking-totality-in-the-contem|New Global Realism: Thinking Totality in the Contemporary Novel]]
 

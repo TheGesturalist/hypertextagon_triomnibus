@@ -4,7 +4,7 @@ tags:
   - apparatus
 ---
 
-All 339 distinct books resurfaced across 96 daily readings, alphabetical by first credited name. Calibre IDs refer to the Scribrarium catalogue.
+All 343 distinct books resurfaced across 97 daily readings, alphabetical by first credited name. Calibre IDs refer to the Scribrarium catalogue.
 
 - [[people/denise-markonish-ed|Denise Markonish (ed.)]]. *[[books/11174-explode-every-day-an-inquiry-into-the-phenomena-of|Explode Every Day: An Inquiry Into the Phenomena of Wonder]]*. 2016. Calibre ID 11174.
 - [[people/kathy-acker|Kathy Acker]]. *[[books/10951-blood-and-guts-in-high-school|Blood and Guts in High School]]*. 1978/1984 (Penguin Classics EPUB 2017). Calibre ID 10951.
@@ -66,6 +66,7 @@ All 339 distinct books resurfaced across 96 daily readings, alphabetical by firs
 - [[people/joe-bray|Joe Bray]] (editor), [[people/alison-gibbons|Alison Gibbons]] (editor), [[people/brian-mchale|Brian McHale]] (editor). *[[books/708-the-routledge-companion-to-experimental-literature|The Routledge Companion to Experimental Literature]]*. 2012 (Routledge). Calibre ID 708.
 - [[people/katharine-breen|Katharine Breen]]. *[[books/13964-machines-of-the-mind-personification-in-medieval-l|Machines of the Mind: Personification in Medieval Literature]]*. 2021. Calibre ID 13964.
 - [[people/paul-breslin|Paul Breslin]]. *[[books/8804-nobody-s-nation-reading-derek-walcott|Nobody's Nation: Reading Derek Walcott]]*. 2001. Calibre ID 8804.
+- [[people/charlotte-bronte|Charlotte Brontë]]. *[[books/14444-delphi-complete-works-of-the-bronte-sisters-jane-e|Delphi Complete Works of the Bronte Sisters (Jane Eyre, ch. XIII)]]*. 1847. Calibre ID 14444.
 - [[people/christine-brooke-rose|Christine Brooke-Rose]]. *[[books/721-four-novels-out-64-such-66-between-68-thru-75-the|Four Novels: Out ('64), Such ('66), Between ('68) & Thru ('75): The Christine Brooke-Rose Omnibus]]*. 1986. Calibre ID 721.
 - [[people/sir-thomas-browne|Sir Thomas Browne]]. *[[books/149-religio-medici-and-urne-buriall|Religio Medici and Urne-Buriall]]*. 1658. Calibre ID 149.
 - [[people/gerald-l-bruns|Gerald L. Bruns]]. *[[books/4720-on-the-anarchy-of-poetry-and-philosophy-a-guide-fo|On the Anarchy of Poetry and Philosophy: A Guide for the Unruly]]*. 2006. Calibre ID 4720.
@@ -160,6 +161,8 @@ All 339 distinct books resurfaced across 96 daily readings, alphabetical by firs
 - [[people/johann-wolfgang-von-goethe|Johann Wolfgang von Goethe]]. *[[books/3396-delphi-complete-works-of-johann-wolfgang-von-goeth|Delphi Complete Works of Johann Wolfgang Von Goethe (Illustrated)]]*. 2013. Calibre ID 3396.
 - [[people/e-h-gombrich|E. H. Gombrich]], [[people/richard-woodfield|Richard Woodfield]] (editor). *[[books/408-the-essential-gombrich-truth-and-the-stereotype|The Essential Gombrich ('Truth and the Stereotype')]]*. 1960 (Art and Illusion ch. 2); anthology 1996. Calibre ID 408.
 - [[people/michael-greaney|Michael Greaney]]. *[[books/4688-conrad-language-and-narrative|Conrad, Language, and Narrative]]*. catalogue 1997. Calibre ID 4688.
+- [[people/alan-m-greaves|Alan M. Greaves]]. *[[books/1928-miletos-a-history|Miletos: A History]]*. 2002. Calibre ID 1928.
+- [[people/eric-h-cline-ed-ch-65-alan-m-greaves|Eric H. Cline (ed.); ch. 65 Alan M. Greaves]]. *[[books/4401-the-oxford-handbook-of-the-bronze-age-aegean|The Oxford Handbook of the Bronze Age Aegean]]*. 2010. Calibre ID 4401.
 - [[people/boris-groys|Boris Groys]] (editor). *[[books/80-russian-cosmism|Russian Cosmism]]*. 2018. Calibre ID 80.
 - [[people/felix-guattari|Félix Guattari]], [[people/andrew-goffey|Andrew Goffey]] (translator). *[[books/6595-schizoanalytic-cartographies|Schizoanalytic Cartographies]]*. 1989. Calibre ID 6595.
 - [[people/per-hage|Per Hage]], [[people/frank-harary|Frank Harary]]. *[[books/9870-structural-models-in-anthropology|Structural Models in Anthropology]]*. 1983 (Calibre lists 1984; 2007 reissue). Calibre ID 9870.
@@ -209,6 +212,7 @@ All 339 distinct books resurfaced across 96 daily readings, alphabetical by firs
 - [[people/jacques-lacan|Jacques Lacan]]. *[[books/946-ecrits-the-first-complete-edition-in-english|Ecrits: The First Complete Edition in English]]*. 2006. Calibre ID 946.
 - [[people/jacques-lacan|Jacques Lacan]]. *[[books/10310-ecrits|Écrits]]*. 1966 (Sheridan selection). Calibre ID 10310.
 - [[people/comte-de-lautreamont|Comte de Lautréamont]], [[people/alexis-lykiard|Alexis Lykiard]] (translator). *[[books/837-maldoror-and-poems|Maldoror and Poems]]*. 1869. Calibre ID 837.
+- [[people/d-h-lawrence|D. H. Lawrence]]. *[[books/959-delphi-complete-works-of-d-h-lawrence-illustrated|Delphi Complete Works of D.H. Lawrence (Illustrated) (Etruscan Places)]]*. 1932. Calibre ID 959.
 - [[people/gabriele-lazzari|Gabriele Lazzari]]. *[[books/10644-new-global-realism-thinking-totality-in-the-contem|New Global Realism: Thinking Totality in the Contemporary Novel]]*. 2024. Calibre ID 10644.
 - [[people/gottfried-wilhelm-leibniz|Gottfried Wilhelm Leibniz]], [[people/e-m-huggard|E. M. Huggard]] (translator). *[[books/8897-theodicy-essays-on-the-goodness-of-god-the-freedom|Theodicy / Essays on the Goodness of God, the Freedom of Man and the Origin of Evil]]*. 1710 (catalogue 2005). Calibre ID 8897.
 - [[people/vincent-b-leitch|Vincent B. Leitch]] (editor). *[[books/3266-the-norton-anthology-of-theory-and-criticism|The Norton Anthology of Theory and Criticism]]*. 2001. Calibre ID 3266.

@@ -13329,5 +13329,134 @@
       ],
       "Date": 1798502400
     }
+  },
+  {
+    "id": 410,
+    "fields": {
+      "Set": 97,
+      "Calibre_ID": 14444,
+      "Title": "Delphi Complete Works of the Bronte Sisters (Jane Eyre, ch. XIII)",
+      "Author": "Charlotte Brontë",
+      "Year": "1847",
+      "File_Format": "EPUB",
+      "Role_in_Set": "Primary (the far book): the only one of 50 Latmos books in which Latmos is a painting. Read: ch. XIII whole (4,067 words), from EPUB spine file 031.",
+      "Selection_Logic": "News oracle: full-text search for 'Latmos' (then Latmus, Latmian, Beşparmak) after NPR's report on the Latmos rock paintings; chosen as the book that illuminates the news from the greatest distance in field. Not from the Send To pool.",
+      "Elements": [
+        "L",
+        "Excerpt",
+        "Quotes",
+        "Other"
+      ],
+      "Quotes": "“Where did you see Latmos? For that is Latmos. There! put the drawings away!” (ch. XIII)\n“The second picture contained for foreground only the dim peak of a hill, with grass and some leaves slanting as if by a breeze.” (ch. XIII)\n“I can recognise patchwork.” (ch. XIII)\n“you have secured the shadow of your thought; but no more, probably.” (ch. XIII)",
+      "Themes": "Latmos; Endymion; Evening Star; water-colour; provenance; copies; Rochester; Jane Eyre",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        2677,
+        2680,
+        2682,
+        2697,
+        25,
+        2698,
+        2696,
+        2695
+      ],
+      "Date": 1798588800
+    }
+  },
+  {
+    "id": 411,
+    "fields": {
+      "Set": 97,
+      "Calibre_ID": 1928,
+      "Title": "Miletos: A History",
+      "Author": "Alan M. Greaves",
+      "Year": "2002",
+      "File_Format": "PDF",
+      "Role_in_Set": "Nearer hit 1: the only library book that mentions the Latmos paintings (one sentence, p. 41); geology and ores of the mountain. Read: passages pp. 4, 13, 14, 32, 41 (~3%).",
+      "Selection_Logic": "Most 'Latmos' occurrences in the library (19); nearest in field to the news. Not from the Send To pool.",
+      "Elements": [
+        "L",
+        "Quotes",
+        "Derived list"
+      ],
+      "Quotes": "“The granite (granodiorite) found to the east of Milesia above Herakleia, and which forms the mass of Mount Latmos and the imposing cliffs of Bafa Gölü, is a result of intrusive volcanics.” (ch. 1, p. 4)\n“These marble quarries were very important in a region that is otherwise almost completely lacking in mineral resources and ownership of these quarries was hotly contested in antiquity.” (ch. 1, p. 13)\n“There are deposits of iron ores at Çavdar and the Koçarlı-Salhane ore field in the area around and to the north of ancient Mount Latmos, modern Beşparmak Dag.” (ch. 1, p. 14)\n“A fascinating series of cave-paintings from Mount Latmos, which appears to have had cult significance from a very early date, are evidence of prehistoric activity in the area.” (ch. 2, p. 41)",
+      "Themes": "Latmos; Miletos; Caria; granodiorite; quarries; mineral resources; Çavdar; rock paintings; Peschlow-Bindokat",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        2677,
+        2693,
+        2691,
+        2707,
+        2708,
+        2709,
+        2690,
+        2683,
+        2694
+      ],
+      "Date": 1798588800
+    }
+  },
+  {
+    "id": 412,
+    "fields": {
+      "Set": 97,
+      "Calibre_ID": 4401,
+      "Title": "The Oxford Handbook of the Bronze Age Aegean",
+      "Author": "Eric H. Cline (ed.); ch. 65 Alan M. Greaves",
+      "Year": "2010",
+      "File_Format": "EPUB",
+      "Role_in_Set": "Nearer hit 2: ch. 65 'Western Anatolia' (Greaves) names the mountain as a Hittite findspot ('Beçparmak' sic); no paintings. Read: ch. 65 searched whole, Hittite paragraph and bibliography read (<1%).",
+      "Selection_Logic": "Only other book naming the mountain as Beşparmak in its text; same author as Miletos, eight years later. Not from the Send To pool.",
+      "Elements": [
+        "L",
+        "Quotes",
+        "Derived list"
+      ],
+      "Quotes": "“Just as Mycenaean finds are widely reported, so, too, are new Hittite findspots such as Beçparmak Dagı, Kadı Kalesi (Greaves and Helwing 2004), and Ephesos (Bammer and Muss 2007).” (ch. 65, 'Western Anatolia')\n“Peschlow-Bindokat, Anneliese. 2001. ‘Eine hethitische Grossprinzeninschrift aus dem Latmos. Vorläufiger Bericht.’ AA 3 (2001): 363–78.” (ch. 65, Bibliography; inner quotation marks changed to single)",
+      "Themes": "Latmos; Beşparmak; Hittite; western Anatolia; Bronze Age; Greaves",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        2677,
+        2679,
+        2704,
+        2710,
+        2711,
+        2703
+      ],
+      "Date": 1798588800
+    }
+  },
+  {
+    "id": 413,
+    "fields": {
+      "Set": 97,
+      "Calibre_ID": 959,
+      "Title": "Delphi Complete Works of D.H. Lawrence (Illustrated) (Etruscan Places)",
+      "Author": "D. H. Lawrence",
+      "Year": "1932",
+      "File_Format": "EPUB",
+      "Role_in_Set": "Lexicon cross-check: verified occurrence of 'dipinti' (Etruscan Places, ch. 3). Read: one paragraph (~600 words).",
+      "Selection_Logic": "Full-text search for the day's Lexicon term 'dipinti'; the occurrence nearest the day's subject (painted walls, a dancer, a couple). Not from the Send To pool.",
+      "Elements": [
+        "L",
+        "Quotes",
+        "Other"
+      ],
+      "Quotes": "“The Tomba dei Vasi Dipinti, Tomb of the Painted Vases, has great amphorae painted on the side wall, and springing towards them is a weird dancer, the ends of his waist-cloth flying.” (Etruscan Places, ch. 3, 'The Painted Tombs of Tarquinia — 1')",
+      "Themes": "dipinti; Etruscan tombs; painted walls; dancer; Lawrence",
+      "Followed_Up": false,
+      "Theme_Links": [
+        "L",
+        2705,
+        2712,
+        2713,
+        2714,
+        2715
+      ],
+      "Date": 1798588800
+    }
   }
 ]

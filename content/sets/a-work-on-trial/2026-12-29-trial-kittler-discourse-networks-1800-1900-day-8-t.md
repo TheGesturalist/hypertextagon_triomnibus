@@ -280,4 +280,4 @@ Reading notes: 6907 — Kittler — Discourse Networks 1800-1900.md (appended); 
 ---
 
 Previous: [[sets/a-work-on-trial/2026-12-28-trial-kittler-discourse-networks-1800-1900-day-7-t|Trial — Kittler, Discourse Networks 1800/1900, day 7: The best rival]]  
-Next: —
+Next: [[sets/news-oracle/2026-12-30-news-oracle-where-did-you-see-latmos|News oracle — Where did you see Latmos?]]

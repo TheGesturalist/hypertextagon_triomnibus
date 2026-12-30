@@ -4,7 +4,7 @@ title: "The Hypertext Triomnibus"
 
 *Scribrarium — Daily Resurfacings from a Thirteen-Thousand-Volume Library.*
 
-96 days and 339 distinct books resurfaced from one private library and read from their own files for what passes between them. Volume 1 (*Triads*) reads three books at a time across shared forms, motifs, genealogies, and conflicts; Volume 2 (*An Author and Their Shadow*) tracks a single writer per week across the library's full-text index.
+97 days and 343 distinct books resurfaced from one private library and read from their own files for what passes between them. Volume 1 (*Triads*) reads three books at a time across shared forms, motifs, genealogies, and conflicts; Volume 2 (*An Author and Their Shadow*) tracks a single writer per week across the library's full-text index.
 
 ## Ways in
 
@@ -101,6 +101,7 @@ title: "The Hypertext Triomnibus"
 27. 2026-12-27 — [[sets/a-work-on-trial/2026-12-27-trial-kittler-discourse-networks-1800-1900-day-6-t|Trial — Kittler, Discourse Networks 1800/1900, day 6: The procedure on new ground]] (*A work on trial*)
 28. 2026-12-28 — [[sets/a-work-on-trial/2026-12-28-trial-kittler-discourse-networks-1800-1900-day-7-t|Trial — Kittler, Discourse Networks 1800/1900, day 7: The best rival]] (*A work on trial*)
 29. 2026-12-29 — [[sets/a-work-on-trial/2026-12-29-trial-kittler-discourse-networks-1800-1900-day-8-t|Trial — Kittler, Discourse Networks 1800/1900, day 8: The verdict]] (*A work on trial*)
+30. 2026-12-30 — [[sets/news-oracle/2026-12-30-news-oracle-where-did-you-see-latmos|News oracle — Where did you see Latmos?]] (*News oracle*)
 
 ## Volume 1: The Triads
 

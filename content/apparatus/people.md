@@ -74,6 +74,7 @@ Authors, editors, translators and contributors credited across the Triomnibus.
 - [[people/paul-breslin|Paul Breslin]] — author
 - [[people/fred-bridgham|Fred Bridgham]] — translator
 - [[people/max-brod|Max Brod]] — editor
+- [[people/charlotte-bronte|Charlotte Brontë]] — author
 - [[people/christine-brooke-rose|Christine Brooke-Rose]] — author
 - [[people/alastair-brotchie|Alastair Brotchie]] — editor
 - [[people/sir-thomas-browne|Sir Thomas Browne]] — author
@@ -184,6 +185,8 @@ Authors, editors, translators and contributors credited across the Triomnibus.
 - [[people/anthony-grafton|Anthony Grafton]] — author
 - [[people/patrick-greaney|Patrick Greaney]] — translator
 - [[people/michael-greaney|Michael Greaney]] — author
+- [[people/alan-m-greaves|Alan M. Greaves]] — author
+- [[people/eric-h-cline-ed-ch-65-alan-m-greaves|Eric H. Cline (ed.); ch. 65 Alan M. Greaves]] — author
 - [[people/martin-greenberg|Martin Greenberg]] — translator
 - [[people/patrick-gregory|Patrick Gregory]] — translator
 - [[people/william-l-grossman|William L. Grossman]] — translator
@@ -259,6 +262,7 @@ Authors, editors, translators and contributors credited across the Triomnibus.
 - [[people/armin-lange|Armin Lange]] — editor
 - [[people/ronald-latham|Ronald Latham]] — translator
 - [[people/comte-de-lautreamont|Comte de Lautréamont]] — author
+- [[people/d-h-lawrence|D. H. Lawrence]] — author
 - [[people/gabriele-lazzari|Gabriele Lazzari]] — author
 - [[people/samuel-lee|Samuel Lee]] — translator
 - [[people/natasha-lehrer|Natasha Lehrer]] — translator

@@ -10589,5 +10589,35 @@
       "WN_Gloss": "",
       "WN_Hypernyms": ""
     }
+  },
+  {
+    "id": 360,
+    "fields": {
+      "Term": "auguste",
+      "Status": "Auto",
+      "My_Definition": "i certain kind of clown who is often the anti \"whiteface\"",
+      "Received_Definition": "The red clown: the clumsy, low-status fool of the classic pairing with the sophisticated whiteface, who gives instructions that the Auguste fails at or resists. Tom Belling senior developed the type (as 'Dummer August') around 1870 at Circus Renz in Vienna; his makeup is pink, red or tan with the mouth and eyes outlined in white.",
+      "Etymology": "From the German stage name 'Dummer August' ('stupid August'), Tom Belling's red clown (c. 1870).",
+      "Original_Script": "",
+      "Pronunciation": "",
+      "Language": "",
+      "Category": 4,
+      "Gravity": 0.05,
+      "Lineages": [
+        "L",
+        348,
+        349,
+        156
+      ],
+      "Bastardization_Op": "faithful",
+      "Projects": null,
+      "Portable_Axiom": "",
+      "Boundary_Tensions": "The whiteface descends from Pierrot; the pairing goes back to Pierrot and Harlequin in commedia dell'arte. A contra-auguste mediates between the two, below the whiteface and above the Auguste. Not the adjective august ('majestic'), which the OneLook source on this row defines.",
+      "WN_Status": "Absent",
+      "WN_Synset": "",
+      "WN_Lexname": "",
+      "WN_Gloss": "",
+      "WN_Hypernyms": ""
+    }
   }
 ]

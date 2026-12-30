@@ -4924,5 +4924,62 @@
       "Week_Day": 8,
       "Facet": ""
     }
+  },
+  {
+    "id": 97,
+    "fields": {
+      "Date": 1798588800,
+      "Set_Title": "News oracle — Where did you see Latmos?",
+      "Thread": "Gap day, News oracle by rotation. News: NPR (Hadeel Al-Shalchi; aired 18 Dec, listed 29 Dec) on the 8,000-year-old iron-oxide rock paintings of the Latmos mountains (Beşparmak), threatened by feldspar and quartz quarries; one scene shows a man and a woman dancing. Library: 50 books name Latmos/Latmus/Latmian/Beşparmak; 41 are the Endymion Latmos (Keats, Catullus, Callimachus, Burton, Lemprière, Wilde, Cavafy, Millay, DFW), 7 geography/epigraphy/archaeology/catalogues, 2 OCR false positives; one sentence mentions the paintings (Greaves, Miletos 2002, p. 41). Far book: Jane Eyre ch. XIII, where Rochester names Jane's water-colour of a hill with a woman's shape rising into the dusk: 'Where did you see Latmos? For that is Latmos.' She painted it 'Out of my head'. For two thousand years on these shelves Latmos is a mountain recognised without being seen; the 1994 survey found on it paintings of couples by people who did see it; if it is quarried, the image loses its one referent. Nearer hits: Greaves 2002 (granodiorite 'forms the mass of Mount Latmos', p. 4; iron ores at Çavdar, the NPR village, p. 14; region 'almost completely lacking in mineral resources', p. 13) and Greaves, ch. 65 of the Oxford Handbook of the Bronze Age Aegean 2010 (mountain as a Hittite findspot, 'Beçparmak' sic; no paintings). Weak: the Brontë link is through the name only; Selene reading and Çavdar–pigment link are mine.",
+      "Connection_Kind": [
+        "L",
+        "Shared figure or motif",
+        "Oblique/structural"
+      ],
+      "Difficulty": 4,
+      "Themes": "Latmos; Latmus; Beşparmak; Endymion; Selene; Evening Star; rock paintings; Neolithic; iron oxide; feldspar; quartz; quarrying; mining; Çavdar; Caria; Herakleia; Miletos; Peschlow-Bindokat; Jane Eyre; Rochester; water-colour; provenance; copies; out of my head; patchwork; Milton; Paradise Lost; Greaves; Hittite; dipinti; news oracle",
+      "Notebook_Prompts": "1. Rochester asks 'Where did you see Latmos?' of a picture Jane made 'Out of my head.' Write the scene from the far side: a Neolithic painter on the real Latmos is asked where she got her copies.\n2. Greaves: 'almost completely lacking in mineral resources' (p. 13); NPR: 'rich in minerals like feldspar and quartz.' Same rock, different centuries of demand. What else becomes a resource only because of what a later age wants to make?\n3. Jane's third picture is captioned with two phrases from Milton's Death (Paradise Lost II.666–73). Her pictures are 'out of my head', yet captioned from Milton. Patchwork or not?",
+      "Rabbit_Holes": "NPR via NHPR, Prehistoric caves in Turkey are at risk from mining — https://nhpr.org/2026-12-18/prehistoric-caves-in-turkey-are-at-risk-from-mining\nPeschlow-Bindokat on the endangered Latmos paintings (Tracce) — https://www.tracce.eu/2015/05/20/latmos-mountains-turkey-endangered-rock-paintings/\nDVA statement on Latmos and feldspar mining (PDF) — https://www.dvarch.de/fileadmin/redakteure/Stellungnahmen/Kulturgutschutz/DVA_000016_2015_Stellungnahme_Latmos.pdf\nTürkiye Today, Latmos rock art faces irreversible damage — https://www.turkiyetoday.com/culture/ancient-rock-art-in-turkiyes-latmos-mountains-faces-irreversible-damage-3218983\nJane Eyre (Gutenberg) — https://www.gutenberg.org/ebooks/1260\nKeats, Endymion (Gutenberg) — https://www.gutenberg.org/ebooks/24280",
+      "Carry_Quote": "“Where did you see Latmos? For that is Latmos.” — Charlotte Brontë, Jane Eyre (1847), ch. XIII (Rochester to Jane)",
+      "Status": "New",
+      "Theme_Links": [
+        "L",
+        2677,
+        2678,
+        2679,
+        2680,
+        2681,
+        2682,
+        2683,
+        2684,
+        2685,
+        2686,
+        2687,
+        2688,
+        2689,
+        2690,
+        2691,
+        2692,
+        2693,
+        2694,
+        2695,
+        2696,
+        2697,
+        25,
+        2698,
+        2699,
+        2700,
+        2701,
+        2702,
+        2703,
+        2704,
+        2705,
+        2706
+      ],
+      "Method": 4,
+      "Author_Week": 0,
+      "Week_Day": 1,
+      "Facet": ""
+    }
   }
 ]
